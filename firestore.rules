@@ -1,0 +1,13 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Each signed-in person can only read and write their own space: u/<their uid>/...
+    // Only this email can use it,
+    // so nobody else can use your Firebase project even if they create an account.
+    match /u/{uid}/{document=**} {
+      allow read, write: if request.auth != null
+                         && request.auth.uid == uid
+                         && request.auth.token.email == "mikemusungu22@gmail.com";
+    }
+  }
+}
