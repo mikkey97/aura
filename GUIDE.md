@@ -10,25 +10,27 @@ Paste this file into any AI assistant (ChatGPT, Gemini, Claude, Copilot) **befor
 
 ## Files
 
+All files sit side by side in the top folder of the repo.
+
 | File | What it does |
 |---|---|
 | `index.html` | All the page layout: header, tabs and every panel (Today, Looking Ahead, Workout, Studio, …). Loads everything else in order. |
-| `css/aura.css` | All of AURA's styles (colors, cards, tabs, layout, phone sizes). |
+| `aura.css` | All of AURA's styles (colors, cards, tabs, layout, phone sizes). |
 | `firebase-config.js` | Your Firebase project settings. |
 | `aura-cloud.js` | Connects AURA to Firebase: sign-in screen, data storage, backup import, offline mode, app install. **Rarely needs changes.** |
-| `js/aura-core.js` | The main AURA app: Today, reminders/inbox, assignments, calendar & events (Looking Ahead), habits, books, quotes, search, tabs. |
-| `js/workout.js` | The Workout tab (weekly plan). |
-| `js/syllabus.js` | Syllabus upload box (needs AI, inactive in this version). |
-| `js/money-engine.js` | Money math only: balances, commitments, buckets, budgets, available balance. Amounts are integer **cents**. |
-| `js/money-storage.js` | How Money data is saved (in chunks, synced). |
-| `js/money-app.js` | Money tab screens: the account bubbles, forms, buckets, history, settings. Uses Preact + `htm` templates. |
-| `js/money-glue.js` | Puts the Money app inside AURA's Money tab and the money card on Today. |
-| `js/money-excel-import.js`, `js/money-demo-data.js` | Excel import and demo data for Money. |
-| `js/studio.js` | The 3D Studio office (Three.js): rooms, agents, walking, budget keeper. |
-| `js/event-times.js`, `js/event-endhint.js` | Time pickers for events. |
-| `js/refresh.js` | Pull-to-refresh. |
-| `js/backup.js` | The "Back up all data" button. |
-| `sw.js`, `manifest.webmanifest`, `icons/` | Makes AURA installable and work offline. |
+| `aura-core.js` | The main AURA app: Today, reminders/inbox, assignments, calendar & events (Looking Ahead), habits, books, quotes, search, tabs. |
+| `workout.js` | The Workout tab (weekly plan). |
+| `syllabus.js` | Syllabus upload box (needs AI, inactive in this version). |
+| `money-engine.js` | Money math only: balances, commitments, buckets, budgets, available balance. Amounts are integer **cents**. |
+| `money-storage.js` | How Money data is saved (in chunks, synced). |
+| `money-app.js` | Money tab screens: the account bubbles, forms, buckets, history, settings. Uses Preact + `htm` templates. |
+| `money-glue.js` | Puts the Money app inside AURA's Money tab and the money card on Today. |
+| `money-excel-import.js`, `money-demo-data.js` | Excel import and demo data for Money. |
+| `studio.js` | The 3D Studio office (Three.js): rooms, agents, walking, budget keeper. |
+| `event-times.js`, `event-endhint.js` | Time pickers for events. |
+| `refresh.js` | Pull-to-refresh. |
+| `backup.js` | The "Back up all data" button. |
+| `sw.js`, `manifest.webmanifest`, `icon-*.png` | Makes AURA installable and work offline. |
 
 ## How data is saved
 
@@ -48,7 +50,7 @@ Collections in use: `inbox` (reminders), `assignments`, `events`, `books`, `quot
 
 **Add a new section to Today**
 1. In `index.html`, find `<section class="panel" id="v-today"` and add your HTML (copy the structure of an existing `card`).
-2. In `js/aura-core.js`, add a `renderMyThing()` function and call it where the others are called (e.g. inside the `live(...)` callbacks), or once at startup.
+2. In `aura-core.js`, add a `renderMyThing()` function and call it where the others are called (e.g. inside the `live(...)` callbacks), or once at startup.
 
 **Add a new tab**
 1. In `index.html`, add a button next to the others: `<button role="tab" data-v="mytab" aria-selected="false">My tab</button>`.
@@ -56,10 +58,10 @@ Collections in use: `inbox` (reminders), `assignments`, `events`, `books`, `quot
 3. The existing `show(v)` function switches tabs by these names.
 
 **Store something new**
-Use a new collection name, e.g. `DB.collection("goals")`. No setup needed: Firestore creates it on first write. Add the name to the `COLS` list in `js/backup.js` so backups include it.
+Use a new collection name, e.g. `DB.collection("goals")`. No setup needed: Firestore creates it on first write. Add the name to the `COLS` list in `backup.js` so backups include it.
 
 **Change colors or spacing**
-Edit `css/aura.css`. Colors are CSS variables at the top (`:root { --… }`).
+Edit `aura.css`. Colors are CSS variables at the top (`:root { --… }`).
 
 ## Testing a change before going live (optional)
 
