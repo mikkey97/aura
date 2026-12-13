@@ -184,7 +184,7 @@
     log.innerHTML = messages.map(function (m) {
       return '<div class="am-m ' + (m.role === 'user' ? 'u' : 'a') + (m.err ? ' err' : '') + '">' +
         (m.role === 'user' ? esc(m.text).replace(/\n/g, '<br>') : md(m.text)) + '<span class="t">' + when(m.at) + '</span></div>';
-    }).join('') + (busy ? '<div class="am-typing">Gemini is thinking…</div>' : '');
+    }).join('') + (busy ? '<div class="am-typing" id="am-typing">Gemini is thinking…</div>' : '');
     $('am-chips').hidden = messages.length > 0;
     log.scrollTop = log.scrollHeight;
   }
@@ -208,11 +208,26 @@
   }).catch(function () {});
 
   /* ---------- Gemini ---------- */
-  function callGemini(key, model, contents, system) {
+  function callGemini(key, model, contents, system, thinking) {
+    var gc = { temperature: 0.6, maxOutputTokens: 8192 };
+    if (thinking != null) gc.thinkingConfig = { thinkingBudget: thinking };
+    var ctl = window.AbortController ? new AbortController() : null;
+    var timer = ctl && setTimeout(function () { ctl.abort(); }, 30000);
     return fetch('https://generativelanguage.googleapis.com/v1beta/models/' + model + ':generateContent?key=' + encodeURIComponent(key), {
-      method: 'POST', headers: { 'content-type': 'application/json' },
-      body: JSON.stringify({ systemInstruction: { parts: [{ text: system }] }, contents: contents, generationConfig: { temperature: 0.6, maxOutputTokens: 8192 } })
-    }).then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, status: r.status, j: j }; }); });
+      method: 'POST', headers: { 'content-type': 'application/json' }, signal: ctl ? ctl.signal : undefined,
+      body: JSON.stringify({ systemInstruction: { parts: [{ text: system }] }, contents: contents, generationConfig: gc })
+    }).then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, status: r.status, j: j }; }); },
+      function () { return { ok: false, status: 0, j: { error: { message: 'Gemini took too long.' } } }; })
+      .then(function (r) { if (timer) clearTimeout(timer); return r; });
+  }
+  /* Fast first: Flash-Lite with a little thinking. If Google is busy or slow, try the next one. */
+  var MODELS = [['gemini-flash-lite-latest', 512], ['gemini-flash-lite-latest', null], ['gemini-flash-latest', 0], ['gemini-2.5-flash', 0]];
+  function tryModels(key, contents, system, i) {
+    var m = MODELS[i];
+    return callGemini(key, m[0], contents, system, m[1]).then(function (r) {
+      var retry = !r.ok && i + 1 < MODELS.length && (r.status === 0 || r.status === 404 || r.status === 429 || r.status >= 500 || (r.status === 400 && /think/i.test((r.j.error || {}).message || '')));
+      return retry ? tryModels(key, contents, system, i + 1) : r;
+    });
   }
   function ask(q) {
     q = String(q || '').trim(); if (!q || busy) return;
@@ -221,13 +236,12 @@
     messages = messages.filter(function (m) { return !m.err; });
     messages.push({ role: 'user', text: q, at: new Date().toISOString() });
     busy = true; send.disabled = true; input.value = ''; autosize(); render(); save();
+    var t0 = Date.now(), tick = setInterval(function () { var el = $('am-typing'); if (!busy) return clearInterval(tick); if (el) el.textContent = 'Gemini is thinking\u2026 ' + Math.round((Date.now() - t0) / 1000) + 's'; }, 1000);
     var system = SYSTEM + '\n\nMIKE\'S MONEY RIGHT NOW:\n' + snap;
     var contents = messages.slice(-MAX_SENT).map(function (m) { return { role: m.role === 'user' ? 'user' : 'model', parts: [{ text: m.text }] }; });
     window.AuraCloud.geminiKey().then(function (key) {
       if (!key) { $('am-key').hidden = false; throw new Error('Add your Gemini key below, then ask again.'); }
-      return callGemini(key, 'gemini-flash-latest', contents, system).then(function (r) {
-        return (!r.ok && r.status === 404) ? callGemini(key, 'gemini-2.5-flash', contents, system) : r;
-      });
+      return tryModels(key, contents, system, 0);
     }).then(function (r) {
       if (!r.ok) {
         var msg = (r.j && r.j.error && r.j.error.message) || ('HTTP ' + r.status);
