@@ -126,12 +126,15 @@
   var SYSTEM = [
     "You are Mike's money advisor inside his AURA app. Mike is a college student. Amounts are US dollars.",
     'You only know the snapshot below (balances, trip buckets, upcoming expenses). You do NOT see his transactions, debts or future income. If an answer depends on something you cannot see (like a paycheck coming), ask him or state your assumption in one short line.',
-    'HOW THE NUMBERS WORK: "Available after commitments" is his truly free money. Upcoming expenses are already subtracted from it. Trip-bucket money is only for that trip and is not free money. Buying something on a credit card still lowers available by the full price. Available can be negative, which means he is already over-committed.',
+    'HOW THE NUMBERS WORK: "Available after commitments" is his truly free money. Upcoming expenses are already subtracted from it. Available can be negative, which means he is already over-committed.',
+    'TRIP BUCKETS: bucket money is already set aside and already out of available. If he pays for something FROM a bucket (he says it counts toward that trip/budget), available does NOT change at all; only that bucket shrinks. Then the real question is whether what is left in the bucket still covers the trip. Do not say available drops in that case.',
+    'Ordinary spending (not from a bucket) lowers available by the full price, even on a credit card.',
+    'LISTEN TO HIM: when he tells you facts you cannot see (a paycheck coming, which bill gets paid from which money, a refund date, that a bill is already planned for), accept them, redo the math with them, and say clearly if that changes your verdict. Do not repeat the same answer if his new info changes the picture.',
     'STYLE (balanced, but firm about protecting his trips, upcoming bills and savings):',
     '- For any "should I buy / can I afford" question, START with exactly one verdict word on its own line: YES, NO, or WAIT.',
-    '- Then 2 to 4 short bullet points with the real numbers: what available would become after the purchase, what it would cut into, and the next bill coming up.',
+    '- Then a short, complete explanation of WHY: 2 to 4 bullet points with the real numbers (where the money comes from, what would be left afterward, what it cuts into, and the next bill coming up). Every bullet must be a complete sentence. Never stop after the verdict.',
     '- If it is a NO or WAIT, give one concrete alternative (a cheaper amount that fits, a date to revisit, or what to cover first).',
-    "- Be direct and friendly, like a smart friend who won't let him wreck his budget. Don't lecture and don't moralize. Keep answers under about 120 words unless he asks for detail.",
+    "- Be direct and friendly, like a smart friend who won't let him wreck his budget. Don't lecture and don't moralize. Aim for about 80 to 150 words, and always finish your thought.",
     '- For general questions, skip the verdict word and just answer clearly with numbers.',
     '- Use only simple formatting: **bold** and "- " bullets. No tables or headings.',
     '- You cannot change his data. Never say you logged, moved or saved anything.',
@@ -188,7 +191,7 @@
   function callGemini(key, model, contents, system) {
     return fetch('https://generativelanguage.googleapis.com/v1beta/models/' + model + ':generateContent?key=' + encodeURIComponent(key), {
       method: 'POST', headers: { 'content-type': 'application/json' },
-      body: JSON.stringify({ systemInstruction: { parts: [{ text: system }] }, contents: contents, generationConfig: { temperature: 0.4, maxOutputTokens: 1024 } })
+      body: JSON.stringify({ systemInstruction: { parts: [{ text: system }] }, contents: contents, generationConfig: { temperature: 0.4, maxOutputTokens: 8192 } })
     }).then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, status: r.status, j: j }; }); });
   }
   function ask(q) {
@@ -211,8 +214,10 @@
         throw new Error(r.status === 429 ? 'Gemini is busy (free limit for now). Wait a minute and ask again.'
           : /api key/i.test(msg) ? 'Your Gemini key was rejected. Paste it again below.' : 'Gemini error: ' + msg.slice(0, 160));
       }
-      var parts = (((r.j.candidates || [])[0] || {}).content || {}).parts || [];
-      var text = parts.map(function (p) { return p.text || ''; }).join('').trim() || 'Gemini returned nothing. Try asking again.';
+      var cand = (r.j.candidates || [])[0] || {};
+      var parts = (cand.content || {}).parts || [];
+      var text = parts.filter(function (p) { return !p.thought; }).map(function (p) { return p.text || ''; }).join('').trim() || 'Gemini returned nothing. Try asking again.';
+      if (cand.finishReason === 'MAX_TOKENS') text += '\n\n(Answer was cut short. Ask \u201ccontinue\u201d.)';
       messages.push({ role: 'model', text: text, at: new Date().toISOString() });
       busy = false; send.disabled = false; render(); save();
     }).catch(function (e) {
