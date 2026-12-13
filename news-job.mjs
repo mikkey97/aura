@@ -93,6 +93,15 @@ const gnews = q => `https://news.google.com/rss/search?q=${encodeURIComponent(q 
 async function main() {
   AUTH = await signIn();
   console.log('Signed in. Today (ET):', todayET);
+
+  // 0) Daily Stoic quote: one per day from quotes-library.json (never overwrites)
+  try {
+    const lib = JSON.parse(readFileSync(new URL('./quotes-library.json', import.meta.url), 'utf8'));
+    const day = Math.round((Date.parse(todayET) - Date.parse('2026-12-13')) / 864e5);
+    const q = lib[((day % lib.length) + lib.length) % lib.length];
+    const made = await createDoc('quotes/' + todayET, { date: todayET, quote: q.quote, author: q.author, source: q.source, theme: q.theme, auto: true });
+    console.log(made ? `Quote for ${todayET}: ${q.author}` : `Quote for ${todayET} already saved`);
+  } catch (e) { console.warn('Quote step failed:', e.message); }
   const now = Date.now(), maxAge = (CFG.maxAgeHours || 36) * 3600e3;
   const fresh = d => { const t = Date.parse(d); return !isNaN(t) && now - t <= maxAge; };
 
