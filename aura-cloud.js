@@ -114,16 +114,48 @@
     }
   };
 
+  /* ---- AI for the syllabus reader: Google Gemini with your own free key.
+     The key is saved privately in your Firebase (config/gemini), never in the code. ---- */
+  function geminiKey() { return fs.doc('u/' + uid + '/config/gemini').get().then(function (s) { return s.exists ? (s.data().apiKey || '') : ''; }); }
+  function askGeminiApi(key, model, system, text) {
+    return fetch('https://generativelanguage.googleapis.com/v1beta/models/' + model + ':generateContent?key=' + encodeURIComponent(key), {
+      method: 'POST', headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ systemInstruction: { parts: [{ text: system || '' }] }, contents: [{ role: 'user', parts: [{ text: text }] }], generationConfig: { temperature: 0.1, responseMimeType: 'application/json' } })
+    }).then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, status: r.status, j: j }; }); });
+  }
+  var gemini = {
+    callTool: function (server, tool, args) {
+      return geminiKey().then(function (key) {
+        if (!key) { var e = new Error('Add your free Gemini key first: paste it in the "Gemini key" box, press Save key, then try again.'); e.code = 'no_key'; throw e; }
+        var text = ((args && args.messages) || []).map(function (m) { return typeof m.content === 'string' ? m.content : ''; }).join('\n\n');
+        return askGeminiApi(key, 'gemini-flash-latest', args && args.system, text).then(function (r) {
+          return (!r.ok && r.status === 404) ? askGeminiApi(key, 'gemini-2.5-flash', args && args.system, text) : r;
+        }).then(function (r) {
+          if (!r.ok) {
+            var msg = (r.j && r.j.error && r.j.error.message) || ('HTTP ' + r.status);
+            throw new Error(r.status === 429 ? 'Gemini is busy (free limit reached). Wait a minute and press Find assignments again.'
+              : /api key/i.test(msg) ? 'Your Gemini key was rejected. Paste it again in the "Gemini key" box.' : 'Gemini error: ' + msg.slice(0, 140));
+          }
+          var parts = (((r.j.candidates || [])[0] || {}).content || {}).parts || [];
+          return { payload: { text: parts.map(function (p) { return p.text || ''; }).join('') } };
+        });
+      });
+    }
+  };
+
   var caps = {};
   window.claude = Object.freeze({
     use: function (name) {
       if (name === 'downloads') return Promise.resolve(downloads);
+      if (name === 'mcp') return ready.then(function () { return gemini; });
       if (name === 'db') return ready.then(function () { return caps.db || (caps.db = makeDb()); });
       if (name === 'user') return ready.then(function () { return { id: function () { return Promise.resolve(uid); }, email: function () { return Promise.resolve(auth.currentUser && auth.currentUser.email); } }; });
       return Promise.resolve(null);
     }
   });
-  window.AuraCloud = { signOut: function () { return auth && auth.signOut().then(function () { location.reload(); }); }, importFile: importFile };
+  window.AuraCloud = { signOut: function () { return auth && auth.signOut().then(function () { location.reload(); }); }, importFile: importFile,
+    geminiKey: function () { return ready.then(geminiKey); },
+    setGeminiKey: function (k) { return ready.then(function () { return fs.doc('u/' + uid + '/config/gemini').set({ apiKey: k, updated: new Date().toISOString() }); }); } };
 
   /* ---- Sign-in screen ---- */
   var CSS = '#aura-gate{position:fixed;inset:0;z-index:99999;background:#f7f6fb;display:flex;align-items:center;justify-content:center;font-family:"IBM Plex Sans",system-ui,sans-serif;padding:20px}' +
@@ -270,4 +302,27 @@
     .catch(function (e) {
       onDom(function () { gate('<h1>AURA</h1><p>Couldn’t start: ' + String(e && e.message || e).replace(/</g, '&lt;') + '</p><button class="pri" onclick="location.reload()">Try again</button>'); });
     });
+})();
+
+/* ---- "Gemini key" box in the syllabus uploader (Assignments tab) ---- */
+(function () {
+  function add() {
+    var btn = document.getElementById('sy-read');
+    if (!btn || document.getElementById('sy-gkey') || !window.AuraCloud || !window.AuraCloud.geminiKey) return false;
+    var box = document.createElement('div'); box.id = 'sy-gkey'; box.className = 'lbl';
+    box.style.cssText = 'display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:8px 0';
+    box.innerHTML = '<span>Gemini key</span><input type="password" id="sy-gkey-in" autocomplete="off" placeholder="Paste your free Gemini API key" style="flex:1 1 220px;font:inherit;padding:6px 9px;border:1px solid var(--line);border-radius:8px">' +
+      '<button type="button" class="abtn ghost" id="sy-gkey-save">Save key</button><span id="sy-gkey-st"></span>' +
+      '<a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Get your key</a>';
+    var anchor = btn.closest('.aformbtns') || btn.parentNode; anchor.parentNode.insertBefore(box, anchor);
+    var eng = document.querySelector('.sy-engine'); if (eng) eng.title = 'Syllabi are read by Google Gemini using your own free key (saved privately in your account).';
+    var st = box.querySelector('#sy-gkey-st'), inp = box.querySelector('#sy-gkey-in');
+    window.AuraCloud.geminiKey().then(function (k) { st.textContent = k ? '✓ key saved' : 'not set yet'; }).catch(function () {});
+    box.querySelector('#sy-gkey-save').onclick = function () {
+      var v = inp.value.trim(); if (!v) { st.textContent = 'Paste the key first'; return; }
+      window.AuraCloud.setGeminiKey(v).then(function () { inp.value = ''; st.textContent = '✓ key saved'; }, function (e) { st.textContent = 'Could not save: ' + (e && e.message || e); });
+    };
+    return true;
+  }
+  var tries = 0, t = setInterval(function () { if (add() || ++tries > 60) clearInterval(t); }, 500);
 })();
