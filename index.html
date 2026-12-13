@@ -28,7 +28,6 @@
     <button role="tab" data-v="gym" aria-selected="false">Workout</button>
     <button role="tab" data-v="assign" aria-selected="false">Assignments <span class="n" id="c-assign"></span></button>
     <button role="tab" data-v="news" aria-selected="false">News &amp; Markets <span class="n" id="c-news"></span></button>
-    <button role="tab" data-v="studio" aria-selected="false">Studio</button>
     <button role="tab" data-v="inbox" aria-selected="false">Inbox <span class="n" id="c-inbox"></span></button>
     <button role="tab" data-v="themes" aria-selected="false">Themes</button>
     <button role="tab" data-v="books" aria-selected="false">Book List <span class="n" id="c-books"></span></button>
@@ -329,27 +328,6 @@
   </section>
 
   <!-- ============ STUDIO (3D office) ============ -->
-  <section class="panel" id="v-studio" hidden>
-    <div class="card pad sec studio-card">
-      <div class="cardhead"><h2>Studio</h2><span class="rule"></span><span class="lbl">Drag to move · tap the floor to walk · tap an agent to talk</span></div>
-      <div class="studio-wrap">
-        <div id="studio-stage"></div>
-        <div id="st-msg" class="st-msg" hidden></div>
-        <div id="st-card" class="st-card" hidden></div>
-        <div id="st-budget" class="bk-ov" hidden></div>
-        <div id="studio-ctl" class="st-ctl">
-          <button type="button" data-c="l" aria-label="Rotate left">&#8634;</button>
-          <button type="button" data-c="u" aria-label="Move up">&#9650;</button>
-          <button type="button" data-c="d" aria-label="Move down">&#9660;</button>
-          <button type="button" data-c="r" aria-label="Rotate right">&#8635;</button>
-          <button type="button" data-c="out" aria-label="Zoom out">&minus;</button>
-          <button type="button" data-c="in" aria-label="Zoom in">+</button>
-          <button type="button" data-c="home" aria-label="Reset view">&#8962;</button>
-          <button type="button" data-c="report" class="wide">Morning report</button>
-        </div>
-      </div>
-    </div>
-  </section>
 
   <!-- ============ KNOWLEDGE ============ -->
   <section class="panel" id="v-know" hidden>
@@ -482,7 +460,6 @@
 
 <script src="event-times.js"></script>
 <script src="event-endhint.js"></script>
-<script src="studio.js"></script>
 
 <script src="backup.js"></script>
 </body></html>
