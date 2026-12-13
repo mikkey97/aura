@@ -1,0 +1,21 @@
+{
+  "_help": "Each line is a Google News search turned into an RSS feed. 'q' is what to search (same as typing it into Google News), 'tag' is the AURA topic it files under, 'max' is how many new stories to keep per morning. Your Google Alerts feeds are read separately (Today → Manage alerts).",
+  "perSourceMax": 4,
+  "maxAgeHours": 36,
+  "searches": [
+    { "name": "Morning Brew",            "q": "site:morningbrew.com",                     "tag": "rates",          "max": 3 },
+    { "name": "Torsten Slok (Apollo)",   "q": "\"Torsten Slok\" OR site:apolloacademy.com", "tag": "rates",          "max": 3 },
+    { "name": "PitchBook News",          "q": "site:pitchbook.com/news",                  "tag": "private-credit", "max": 4 },
+    { "name": "Federal Reserve",         "q": "Federal Reserve interest rates",           "tag": "fed",            "max": 3 },
+    { "name": "Inflation",               "q": "CPI OR PCE inflation report",              "tag": "inflation",      "max": 2 },
+    { "name": "Treasury yields",         "q": "Treasury yields",                          "tag": "treasuries",     "max": 2 },
+    { "name": "Leveraged loans",         "q": "\"leveraged loan\" OR \"leveraged loans\"", "tag": "lev-loans",      "max": 3 },
+    { "name": "Private credit",          "q": "\"private credit\"",                       "tag": "private-credit", "max": 3 },
+    { "name": "High-yield bonds",        "q": "\"high-yield bonds\" OR \"junk bonds\"",   "tag": "hy",             "max": 2 },
+    { "name": "LBOs",                    "q": "\"leveraged buyout\" OR \"take-private\"", "tag": "lbo",            "max": 3 },
+    { "name": "Restructuring",           "q": "\"Chapter 11\" OR \"debt restructuring\" OR \"liability management\"", "tag": "distressed", "max": 3 },
+    { "name": "Refinancing",             "q": "refinancing term loan maturity",           "tag": "refi",           "max": 2 },
+    { "name": "CLOs",                    "q": "CLO \"collateralized loan\"",              "tag": "clo",            "max": 2 },
+    { "name": "Houlihan Lokey",          "q": "\"Houlihan Lokey\"",                       "tag": "sponsors",       "max": 2 }
+  ]
+}
