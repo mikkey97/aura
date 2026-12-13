@@ -137,7 +137,9 @@
               : /api key/i.test(msg) ? 'Your Gemini key was rejected. Paste it again in the "Gemini key" box.' : 'Gemini error: ' + msg.slice(0, 140));
           }
           var parts = (((r.j.candidates || [])[0] || {}).content || {}).parts || [];
-          return { payload: { text: parts.map(function (p) { return p.text || ''; }).join('') } };
+          var out = parts.map(function (p) { return p.text || ''; }).join('');
+          if (window.AuraBuffer) out = window.AuraBuffer.applyToSyllabus(out);
+          return { payload: { text: out } };
         });
       });
     }
