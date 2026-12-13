@@ -1,0 +1,20 @@
+name: AURA daily news
+on:
+  schedule:
+    - cron: "17 11 * * *"   # every day at 11:17 UTC = 6:17 AM ET (7:17 in summer)
+  workflow_dispatch: {}       # lets you run it by hand from the Actions tab
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node news-job.mjs
+        env:
+          FIREBASE_API_KEY: AIzaSyAuALGjdAwFt5fCxMvLL_Kp74iqOnsbusQ
+          FIREBASE_PROJECT_ID: personal-os-e28b9
+          AURA_EMAIL: ${{ secrets.AURA_EMAIL }}
+          AURA_PASSWORD: ${{ secrets.AURA_PASSWORD }}
