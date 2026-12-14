@@ -246,9 +246,12 @@ async function main() {
   for (const x of fresh8) if (!pick.includes(x) && !(slokId && x.slot === 'slok') && !(brewId && x.slot === 'brew')) pick.push(x);
   const storyIds = [...new Set([...(slokId ? [slokId] : []), ...(brewId ? [brewId] : []), ...pick.map(x => x.id), ...keep])].slice(0, 8);
   if (storyIds.length) {
-    for (const x of pick.filter(x => x.story && storyIds.includes(x.id))) {
-      const r = await summarize(x.story);
-      if (r) await updateDoc('stories/' + x.id, { summary: r.summary, facts: [r.summary], connections: r.why ? [r.why] : [] });
+    for (const id of storyIds) {
+      const d = (pick.find(x => x.id === id) || {}).story || await getDoc('stories/' + id);
+      if (!d || (Array.isArray(d.connections) && d.connections.length)) continue;  // already summarized
+      if (d.slot === 'slok' && d.summary) continue;                              // Slok has his own summary
+      const r = await summarize(d);
+      if (r) await updateDoc('stories/' + id, { summary: r.summary, facts: [r.summary], connections: r.why ? [r.why] : [] });
     }
     await setDoc('state/brief', { date: todayET, storyIds, lede: '', auto: true });
   }
