@@ -89,6 +89,56 @@ function parseRss(xml) {
 }
 const gnews = q => `https://news.google.com/rss/search?q=${encodeURIComponent(q + ' when:2d')}&hl=en-US&gl=US&ceid=US:en`;
 
+/* ---------- Torsten Slok: The Daily Spark (apollo.com) ---------- */
+const SPARK_LIST = 'https://www.apollo.com/wealth/insights-news/insights/daily-spark';
+const meta = (html, key) => { const m = html.match(new RegExp(`<meta[^>]+(?:property|name)=["']${key}["'][^>]*content=["']([^"']*)["']`, 'i')) || html.match(new RegExp(`<meta[^>]+content=["']([^"']*)["'][^>]*(?:property|name)=["']${key}["']`, 'i')); return m ? decode(m[1]).trim() : ''; };
+async function dailySpark() {
+  const html = await getText(SPARK_LIST);
+  const paths = [...new Set([...html.matchAll(/href=["']((?:https:\/\/www\.apollo\.com)?\/[a-z/-]*insights-news\/insights\/daily-spark\/[a-z0-9-]+)\/?["']/gi)].map(m => m[1].replace(/^https:\/\/www\.apollo\.com/, '')))];
+  const out = [];
+  for (const p of paths.slice(0, 2)) {
+    try {
+      const url = 'https://www.apollo.com' + p, page = await getText(url);
+      const title = (meta(page, 'og:title') || text(tag(page, 'title'))).replace(/\s*[|–-]\s*Apollo.*$/i, '').trim();
+      const summary = meta(page, 'og:description') || meta(page, 'description');
+      const pubRaw = meta(page, 'article:published_time') || (page.match(/"datePublished"\s*:\s*"([^"]+)"/) || [])[1] || '';
+      const pub = pubRaw && !isNaN(Date.parse(pubRaw)) ? new Date(pubRaw) : null;
+      if (title) out.push({ title, url, summary, published: pub });
+    } catch (e) { console.warn('Daily Spark post failed:', e.message); }
+  }
+  console.log(`Daily Spark: ${paths.length} links on the list page, ${out.length} read`);
+  return out;
+}
+
+/* ---------- Short summaries with Gemini (optional: needs the GEMINI_API_KEY secret) ---------- */
+const GEMINI = process.env.GEMINI_API_KEY;
+async function summarize(story) {
+  if (!GEMINI) return null;
+  const prompt = `Find this news article with Google Search and summarize what it actually reports.\nHeadline: "${story.headline}"\nPublisher: ${story.sources?.[0]?.name || ''}\nDate: ${story.date}\n` +
+    `Reply in exactly two lines:\nSUMMARY: one or two plain sentences (max 45 words) on what happened, with key numbers.\nWHY: one short sentence (max 25 words) on why it matters for interest rates, credit markets or deal-making.\n` +
+    `If you cannot find this specific article, reply only: SKIP`;
+  for (const model of ['gemini-flash-lite-latest', 'gemini-flash-latest', 'gemini-2.5-flash']) {
+    try {
+      const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${GEMINI}`, {
+        method: 'POST', headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: prompt }] }], tools: [{ google_search: {} }], generationConfig: { temperature: 0.2, maxOutputTokens: 2048 } }) });
+      if (!r.ok) { console.warn(`Gemini ${model}: ${r.status}`); continue; }
+      const j = await r.json();
+      const t = ((j.candidates?.[0]?.content?.parts) || []).filter(x => !x.thought).map(x => x.text || '').join('').trim();
+      if (!t || /^SKIP/i.test(t)) return null;
+      const sum = (t.match(/SUMMARY:\s*([\s\S]*?)(?:\n\s*WHY:|$)/i) || [])[1], why = (t.match(/WHY:\s*([\s\S]*)$/i) || [])[1];
+      return sum ? { summary: sum.replace(/\s+/g, ' ').trim(), why: why ? why.replace(/\s+/g, ' ').trim() : '' } : null;
+    } catch (e) { console.warn(`Gemini ${model} failed:`, e.message); }
+  }
+  return null;
+}
+async function updateDoc(p, data) {
+  const mask = Object.keys(data).map(k => 'updateMask.fieldPaths=' + encodeURIComponent(k)).join('&');
+  const r = await fetch(docUrl(p) + '?' + mask, { method: 'PATCH', headers: { authorization: 'Bearer ' + AUTH.token, 'content-type': 'application/json' }, body: JSON.stringify({ fields: toValue(data).mapValue.fields }) });
+  if (!r.ok) throw new Error(`Update ${p}: ${r.status} ${await r.text()}`);
+}
+const SLOT_OF = { 'Torsten Slok (Apollo)': 'slok', 'Morning Brew': 'brew', 'Federal Reserve': 'rates', 'Inflation': 'rates', 'Treasury yields': 'rates' };
+
 /* ---------- Run ---------- */
 async function main() {
   // Scheduled runs before 6:00 AM ET do nothing (one schedule line covers both winter and summer time).
@@ -136,24 +186,48 @@ async function main() {
         if (n >= (s.max || CFG.perSourceMax || 4)) break;
         const id = idOf(key);
         const pub = new Date(it.published);
-        const story = { headline: it.title, summary: it.snippet ? it.snippet.slice(0, 500) : `${it.publisher || 'News'} · ${s.name}`,
+        const story = { headline: it.title, summary: it.snippet ? it.snippet.slice(0, 500) : '', slot: SLOT_OF[s.name] || 'credit',
           date: dateET(pub), published: pub.toISOString(), tags: s.tag ? [s.tag] : [], feed: s.name,
           sources: [{ name: it.publisher || s.name, url: it.url }], auto: true, added: todayET };
-        if (await createDoc('stories/' + id, story)) { saved.push({ id, t: pub.getTime() }); }
+        if (await createDoc('stories/' + id, story)) { saved.push({ id, t: pub.getTime(), slot: story.slot, story }); }
         n++;
       }
       console.log(`Search "${s.name}": ${items.length} recent, ${n} kept`);
     } catch (e) { console.warn(`Search "${s.name}" failed:`, e.message); }
   }
 
-  // 3) Today's brief card: newest stories saved this run
-  if (saved.length) {
-    const prev = await getDoc('state/brief');
-    const newIds = saved.sort((a, b) => b.t - a.t).map(x => x.id);
-    const keep = (prev && prev.date === todayET && Array.isArray(prev.storyIds)) ? prev.storyIds : [];
-    const storyIds = [...new Set([...newIds, ...keep])].slice(0, 8);
+  // 3) Torsten Slok: newest Daily Spark post (always its own card)
+  let slokId = null;
+  try {
+    for (const sp of await dailySpark()) {
+      const pub = sp.published || new Date();
+      if (now - pub.getTime() > 4 * 864e5) continue;
+      const id = idOf('spark ' + sp.url);
+      const story = { headline: sp.title, summary: sp.summary.slice(0, 500), slot: 'slok', date: dateET(pub), published: pub.toISOString(),
+        tags: ['rates'], feed: 'Torsten Slok (Apollo)', sources: [{ name: 'Apollo · The Daily Spark', url: sp.url }], auto: true, added: todayET };
+      await createDoc('stories/' + id, story);
+      slokId = id; break;
+    }
+  } catch (e) { console.warn('Daily Spark failed:', e.message); }
+
+  // 4) Today's Morning Intelligence: Slok + Rates + Morning Brew + credit stories (up to 8), each with a short summary
+  const prev = await getDoc('state/brief');
+  const keep = (prev && prev.date === todayET && Array.isArray(prev.storyIds)) ? prev.storyIds : [];
+  const fresh8 = saved.sort((a, b) => b.t - a.t);
+  const firstOf = slot => fresh8.find(x => x.slot === slot);
+  const pick = [];
+  if (slokId) pick.push({ id: slokId });
+  for (const sl of ['rates', 'brew']) { const x = firstOf(sl); if (x) pick.push(x); }
+  for (const x of fresh8) if (!pick.includes(x)) pick.push(x);
+  const storyIds = [...new Set([...(slokId ? [slokId] : []), ...pick.map(x => x.id), ...keep])].slice(0, 8);
+  if (storyIds.length) {
+    for (const x of pick.filter(x => x.story && storyIds.includes(x.id))) {
+      const r = await summarize(x.story);
+      if (r) await updateDoc('stories/' + x.id, { summary: r.summary, facts: [r.summary], connections: r.why ? [r.why] : [] });
+    }
     await setDoc('state/brief', { date: todayET, storyIds, lede: '', auto: true });
   }
+  console.log(`Brief: ${storyIds.length} stories${slokId ? ' (incl. Torsten Slok)' : ''}; summaries ${GEMINI ? 'on' : 'off (no GEMINI_API_KEY)'}`);
   console.log(`Done: ${saved.length} new stories, ${newAlerts} new alerts.`);
 }
 main().catch(e => { console.error(e.message || e); process.exit(1); });
