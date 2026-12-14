@@ -70,6 +70,14 @@
       out.push({ key: 'gemini-app', level: 'warn', title: 'Gemini key isn\u2019t working in AURA',
         detail: 'The syllabus reader and Ask Money can\u2019t answer. ' + (g.msg || ''), fix: 'gemini' });
     }
+    var nt = h.notify || null;
+    if (nt && nt.enabled && nt.devices > 0) {
+      var ntAge = daysAgo(nt.at) * 24;
+      if (nt.ok === false && ntAge < 3) out.push({ key: 'notify-failed', level: 'warn', title: 'Notifications failed to send',
+        detail: nt.error || 'The notifications job hit an error.', fix: 'notify' });
+      else if (ntAge > 3) out.push({ key: 'notify-late', level: 'warn', title: 'Notifications haven\u2019t run in ' + Math.floor(ntAge) + ' hours',
+        detail: 'The GitHub job that sends your iPhone alerts seems to have stopped.', fix: 'notify' });
+    }
     var bk = h.backup || null, bkErr = h.backupError || null;
     if (!bk) {
       out.push({ key: 'backup-none', level: 'info', title: 'Weekly backups aren\u2019t running yet',
