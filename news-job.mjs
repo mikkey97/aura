@@ -136,7 +136,12 @@ async function articleText(url) {
     if (!r.ok) return '';
     const html = await r.text();
     const desc = meta(html, 'og:description') || meta(html, 'description');
-    const paras = [...html.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)].map(m => text(m[1])).filter(x => x.length > 60).slice(0, 12).join('\n');
+    let paras = [...html.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)].map(m => text(m[1])).filter(x => x.length > 60).slice(0, 12).join('\n');
+    if (paras.length < 300) {  // pages built with JavaScript keep their text in a data script
+      const data = [...html.matchAll(/<script[^>]*(?:__NEXT_DATA__|application\/ld\+json)[^>]*>([\s\S]*?)<\/script>/gi)].map(m => m[1]).join(' ');
+      const strs = [...data.matchAll(/"((?:[^"\\]|\\.){80,})"/g)].map(m => { try { return text(JSON.parse('"' + m[1] + '"')); } catch (_) { return ''; } }).filter(x => x && !/^https?:|[{}<>]/.test(x));
+      paras = (paras + '\n' + strs.slice(0, 15).join('\n')).trim();
+    }
     return (desc + '\n' + paras).trim().slice(0, 4000);
   } catch (_) { return ''; }
 }
@@ -204,10 +209,11 @@ async function main() {
   // 1) Google Alerts
   const feedsDoc = await getDoc('state/alertfeeds');
   const feeds = (feedsDoc && Array.isArray(feedsDoc.feeds)) ? feedsDoc.feeds : [];
-  let newAlerts = 0;
+  let newAlerts = 0; const alertPool = [];
   for (const f of feeds) {
     try {
       const items = parseAtom(await getText(f.url)).filter(x => fresh(x.published));
+      for (const a of items) alertPool.push({ ...a, topic: f.topic || 'alert' });
       for (const a of items) {
         const ok = await createDoc('alerts/' + idOf(a.url), { title: a.title, url: a.url, source: host(a.url), published: new Date(a.published).toISOString(),
           firstSeen: todayET, snippet: a.snippet.slice(0, 400), topic: f.topic || 'alert', auto: true });
@@ -276,24 +282,45 @@ async function main() {
   if (brewId) pick.push({ id: brewId, story: brewStory });
   for (const sl of brewId ? ['rates'] : ['rates', 'brew']) { const x = firstOf(sl); if (x) pick.push(x); }
   for (const x of fresh8) if (!pick.includes(x) && !(slokId && x.slot === 'slok') && !(brewId && x.slot === 'brew')) pick.push(x);
-  const storyIds = [...new Set([...(slokId ? [slokId] : []), ...(brewId ? [brewId] : []), ...pick.map(x => x.id), ...keep])].slice(0, 8);
-  if (storyIds.length) {
-    for (const id of storyIds) {
-      const d = (pick.find(x => x.id === id) || {}).story || await getDoc('stories/' + id);
-      if (!d || (Array.isArray(d.connections) && d.connections.length)) continue;  // already summarized
-      if (d.slot === 'slok' && d.summary) continue;                              // Slok has his own summary
+  // Fill up to 8 cards. Slok and Morning Brew always stay; every other card needs a real summary,
+  // so stories whose article can't be read are swapped for the next one (then for fresh Google Alerts hits).
+  const fixed = [slokId, brewId].filter(Boolean);
+  const pool = [...new Set([...pick.map(x => x.id), ...keep])].filter(id => !fixed.includes(id));
+  const seenUrl = new Set();
+  for (const a of alertPool.sort((x, y) => Date.parse(y.published) - Date.parse(x.published))) {
+    if (seenUrl.has(a.url)) continue; seenUrl.add(a.url);
+    const id = idOf('alert ' + a.url);
+    const st = { headline: a.title, summary: '', slot: 'credit', date: dateET(new Date(a.published)), published: new Date(a.published).toISOString(),
+      tags: [], feed: 'Alert: ' + a.topic, sources: [{ name: host(a.url), url: a.url }], auto: true, added: todayET, snippet: a.snippet.slice(0, 400) };
+    pick.push({ id, story: st, fromAlert: true }); pool.push(id);
+    if (pool.length > 40) break;
+  }
+  const storyIds = [...fixed]; let tries = 0;
+  for (const id of [...fixed, ...pool]) {
+    if (storyIds.length >= 8 && !fixed.includes(id)) break;
+    if (!fixed.includes(id) && storyIds.includes(id)) continue;
+    const entry = pick.find(x => x.id === id) || {};
+    const d = entry.story || await getDoc('stories/' + id);
+    if (!d) continue;
+    let ok = (Array.isArray(d.connections) && d.connections.length) || (d.slot === 'slok' && d.summary);
+    if (!ok && tries < 24) {
+      tries++;
       const link = d.sources?.[0]?.url || '';
       const real = /news\.google\.com/.test(link) ? await realNewsUrl(link) : link;
-      const body = real ? await articleText(real) : '';
-      const r = await summarize(d, real, body.length > 200 ? body : '');
+      let body = real ? await articleText(real) : '';
+      if (body.length < 200 && d.snippet) body = (d.snippet + '\n' + body).trim();
+      const r = await summarize(d, real, body.length > 120 ? body : '');
       const upd = {};
       if (real && real !== link) upd.sources = [{ name: d.sources[0].name, url: real }, ...d.sources.slice(1)];
       if (r) Object.assign(upd, { summary: r.summary, facts: [r.summary], connections: r.why ? [r.why] : [] });
-      if (Object.keys(upd).length) await updateDoc('stories/' + id, upd);
-      console.log(`Summary ${r ? 'ok' : 'skipped'}: ${d.headline.slice(0, 50)}${real ? '' : ' (no real link)'}`);
+      if (entry.fromAlert) { if (r) await createDoc('stories/' + id, { ...d, ...upd }); }
+      else if (Object.keys(upd).length) await updateDoc('stories/' + id, upd);
+      ok = !!r;
+      console.log(`Summary ${r ? 'ok' : 'skipped'}: ${d.headline.slice(0, 50)}`);
     }
-    await setDoc('state/brief', { date: todayET, storyIds, lede: '', auto: true });
+    if (fixed.includes(id) || ok) { if (!storyIds.includes(id)) storyIds.push(id); }
   }
+  if (storyIds.length) await setDoc('state/brief', { date: todayET, storyIds, lede: '', auto: true });
   console.log(`Brief: ${storyIds.length} stories${slokId ? ' (incl. Torsten Slok)' : ''}; summaries ${GEMINI ? 'on' : 'off (no GEMINI_API_KEY)'}`);
   console.log(`Done: ${saved.length} new stories, ${newAlerts} new alerts.`);
 }
