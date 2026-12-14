@@ -110,18 +110,50 @@ async function dailySpark() {
   return out;
 }
 
-/* ---------- Short summaries with Gemini (optional: needs the GEMINI_API_KEY secret) ---------- */
+/* ---------- Google News links → the real article link ---------- */
+async function realNewsUrl(gnUrl) {
+  try {
+    const u = new URL(gnUrl); if (!u.hostname.endsWith('news.google.com')) return gnUrl;
+    const id = u.pathname.split('/').pop();
+    const html = await getText(`https://news.google.com/rss/articles/${id}`);
+    const sg = (html.match(/data-n-a-sg="([^"]+)"/) || [])[1], ts = (html.match(/data-n-a-ts="([^"]+)"/) || [])[1];
+    if (!sg || !ts) return null;
+    const inner = JSON.stringify(['garturlreq', [['X', 'X', ['X', 'X'], null, null, 1, 1, 'US:en', null, 1, null, null, null, null, null, 0, 1], 'X', 'X', 1, [1, 1, 1], 1, 1, null, 0, 0, null, 0], id, Number(ts), sg]);
+    const r = await fetch('https://news.google.com/_/DotsSplashUi/data/batchexecute', { method: 'POST',
+      headers: { 'content-type': 'application/x-www-form-urlencoded;charset=UTF-8', 'user-agent': UA },
+      body: 'f.req=' + encodeURIComponent(JSON.stringify([[['Fbv4je', inner, null, 'generic']]])) });
+    const t = await r.text();
+    for (const line of t.split('\n')) {
+      if (!line.startsWith('[[')) continue;
+      try { for (const row of JSON.parse(line)) { if (row[1] === 'Fbv4je' && row[2]) { const v = JSON.parse(row[2]); if (v[0] === 'garturlres' && /^https?:/.test(v[1])) return v[1]; } } } catch (_) {}
+    }
+  } catch (e) { console.warn('Link decode failed:', e.message); }
+  return null;
+}
+async function articleText(url) {
+  try {
+    const r = await fetch(url, { headers: { 'user-agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36', accept: 'text/html' }, redirect: 'follow' });
+    if (!r.ok) return '';
+    const html = await r.text();
+    const desc = meta(html, 'og:description') || meta(html, 'description');
+    const paras = [...html.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)].map(m => text(m[1])).filter(x => x.length > 60).slice(0, 12).join('\n');
+    return (desc + '\n' + paras).trim().slice(0, 4000);
+  } catch (_) { return ''; }
+}
+
+/* ---------- Short summaries with Gemini (needs the GEMINI_API_KEY / API_KEY secret) ---------- */
 const GEMINI = process.env.GEMINI_API_KEY;
-async function summarize(story) {
-  if (!GEMINI) return null;
-  const prompt = `Find this news article with Google Search and summarize what it actually reports.\nHeadline: "${story.headline}"\nPublisher: ${story.sources?.[0]?.name || ''}\nDate: ${story.date}\n` +
-    `Reply in exactly two lines:\nSUMMARY: one or two plain sentences (max 45 words) on what happened, with key numbers.\nWHY: one short sentence (max 25 words) on why it matters for interest rates, credit markets or deal-making.\n` +
-    `If you cannot find this specific article, reply only: SKIP`;
-  for (const model of ['gemini-flash-lite-latest', 'gemini-flash-latest', 'gemini-2.5-flash']) {
+async function summarize(story, url, body) {
+  if (!GEMINI || !url) return null;
+  const prompt = `Summarize this news article for a finance student.\nHeadline: "${story.headline}"\nPublisher: ${story.sources?.[0]?.name || ''}\nArticle link: ${url}\n` +
+    (body ? `Article text (may be partial):\n"""${body}"""\n` : 'Read the article at the link.\n') +
+    `Reply in exactly two lines:\nSUMMARY: one or two plain sentences (max 45 words) on what the article reports, with key numbers.\nWHY: one short sentence (max 25 words) on why it matters for interest rates, credit markets or deal-making.\n` +
+    `Use only what the article says. If you cannot read the article, reply only: SKIP`;
+  for (const model of ['gemini-flash-lite-latest', 'gemini-flash-latest']) {
     try {
       const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${GEMINI}`, {
         method: 'POST', headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: prompt }] }], tools: [{ google_search: {} }], generationConfig: { temperature: 0.2, maxOutputTokens: 2048 } }) });
+        body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: prompt }] }], tools: body ? undefined : [{ url_context: {} }], generationConfig: { temperature: 0.2, maxOutputTokens: 2048 } }) });
       if (!r.ok) { console.warn(`Gemini ${model}: ${r.status}`); continue; }
       const j = await r.json();
       const t = ((j.candidates?.[0]?.content?.parts) || []).filter(x => !x.thought).map(x => x.text || '').join('').trim();
@@ -250,8 +282,15 @@ async function main() {
       const d = (pick.find(x => x.id === id) || {}).story || await getDoc('stories/' + id);
       if (!d || (Array.isArray(d.connections) && d.connections.length)) continue;  // already summarized
       if (d.slot === 'slok' && d.summary) continue;                              // Slok has his own summary
-      const r = await summarize(d);
-      if (r) await updateDoc('stories/' + id, { summary: r.summary, facts: [r.summary], connections: r.why ? [r.why] : [] });
+      const link = d.sources?.[0]?.url || '';
+      const real = /news\.google\.com/.test(link) ? await realNewsUrl(link) : link;
+      const body = real ? await articleText(real) : '';
+      const r = await summarize(d, real, body.length > 200 ? body : '');
+      const upd = {};
+      if (real && real !== link) upd.sources = [{ name: d.sources[0].name, url: real }, ...d.sources.slice(1)];
+      if (r) Object.assign(upd, { summary: r.summary, facts: [r.summary], connections: r.why ? [r.why] : [] });
+      if (Object.keys(upd).length) await updateDoc('stories/' + id, upd);
+      console.log(`Summary ${r ? 'ok' : 'skipped'}: ${d.headline.slice(0, 50)}${real ? '' : ' (no real link)'}`);
     }
     await setDoc('state/brief', { date: todayET, storyIds, lede: '', auto: true });
   }
