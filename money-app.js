@@ -1754,13 +1754,9 @@ function Analytics() {
   return html`<section class="block" id="analytics"><div class="wrap">
     <div class="section-head"><div><div class="eyebrow">Financial analytics</div><h2 class="section-title">Progress over time</h2><p>Every chart is drawn from recorded transactions only.<${Help} topic="graphs" /></p></div></div>
     <div class="charts">
-      <div class="chart-card">
+      <div class="chart-card span2">
         <div class="chart-head"><div><h3>Wealthfront savings</h3><p>Recorded balance, day by day</p></div>${rangeSeg(range, setRange)}</div>
         <${LineChart} label="Wealthfront savings over time" series=${[{ name: 'Wealthfront', hex: '#7C5CF0', points: savings }]} />
-      </div>
-      <div class="chart-card">
-        <div class="chart-head"><div><h3>Available money after commitments</h3><p>Not net worth: cash minus card balances and reserved expenses</p></div>${rangeSeg(posRange, setPosRange)}</div>
-        <${LineChart} label="Available after commitments over time" series=${[{ name: 'Available', hex: '#E8458F', points: position }]} />
       </div>
       <div class="chart-card span2">
         <div class="chart-head"><div><h3>Spending by card and debit</h3><p>Purchases counted in the month they happened. Card payments are not counted again.</p></div></div>
