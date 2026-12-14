@@ -91,6 +91,9 @@ const gnews = q => `https://news.google.com/rss/search?q=${encodeURIComponent(q 
 
 /* ---------- Run ---------- */
 async function main() {
+  // Scheduled runs before 6:00 AM ET do nothing (one schedule line covers both winter and summer time).
+  const hourET = Number(new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', hour: 'numeric', hourCycle: 'h23' }).format(new Date()));
+  if (process.env.GITHUB_EVENT_NAME === 'schedule' && hourET < 6) { console.log('Before 6 AM ET, skipping this run.'); return; }
   AUTH = await signIn();
   console.log('Signed in. Today (ET):', todayET);
 
@@ -145,7 +148,10 @@ async function main() {
 
   // 3) Today's brief card: newest stories saved this run
   if (saved.length) {
-    const storyIds = saved.sort((a, b) => b.t - a.t).slice(0, 8).map(x => x.id);
+    const prev = await getDoc('state/brief');
+    const newIds = saved.sort((a, b) => b.t - a.t).map(x => x.id);
+    const keep = (prev && prev.date === todayET && Array.isArray(prev.storyIds)) ? prev.storyIds : [];
+    const storyIds = [...new Set([...newIds, ...keep])].slice(0, 8);
     await setDoc('state/brief', { date: todayET, storyIds, lede: '', auto: true });
   }
   console.log(`Done: ${saved.length} new stories, ${newAlerts} new alerts.`);
