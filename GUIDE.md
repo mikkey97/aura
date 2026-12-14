@@ -26,6 +26,7 @@ All files sit side by side in the top folder of the repo.
 | `buffer.js` | The optional 0/1/2-day "finish early" buffer for non-exam assignments. |
 | `budget-ai.js` | The **Ask Money** tab (Gemini chat about your money, history in `askmoney/chat`; shows the key box when the key is missing or rejected). |
 | `internship.js` | The **Internship** tab: *Before* (Houlihan Lokey prep plan: courses, module check-offs, study hours, pace) and *During* (tasks, networking, weekly log, deals), plus its Today card and Reminders rows. Data in `intern/plan`, `studylog`, `itasks`, `contacts`, `weeklog`, `deals`. |
+| `notify.js` | The **Notifications** card at the bottom of Today: turns iPhone alerts on/off for a device (`push/<id>`), makes the push keys (`config/vapid`), saves your choices (`config/notify`) and the test button (`config/notifytest`). `sw.js` shows the alerts. |
 | `quote-fallback.js` | Shows a Stoic quote even if the morning job hasn't added today's yet. |
 | `money-engine.js` | Money math only: balances, commitments, buckets, budgets, available balance. Amounts are integer **cents**. |
 | `money-storage.js` | How Money data is saved (in chunks, synced). |
@@ -37,6 +38,7 @@ All files sit side by side in the top folder of the repo.
 | `refresh.js` | Pull-to-refresh. |
 | `backup.js` | The "Back up all data" button. |
 | `news-job.mjs`, `news-sources.json`, `quotes-library.json` | The daily 6 AM GitHub Actions job (news, alerts, summaries, quote) and its settings. Runs on GitHub, not in the app. |
+| `notify-job.mjs`, `.github/workflows/notify.yml` | The every-10-minutes GitHub job that sends iPhone notifications. Remembers what it sent in `state/notified`. |
 | `.github/workflows/news.yml` | When the news job runs, plus the keep-alive step. |
 | `sw.js`, `manifest.webmanifest`, `icon-*.png` | Makes AURA installable and work offline. |
 
@@ -52,7 +54,7 @@ DB.doc("inbox/" + id).delete();                                           // rem
 DB.collection("inbox").onSnapshot(s => s.docs.map(d => ({ id: d.id, ...d.data() }))); // live list
 ```
 
-Collections in use: `inbox` (reminders), `assignments`, `events`, `books`, `quotes`, `stories` and `alerts` (news), `workouts`, `askmoney`, `networth`, `intern`, `studylog`, `itasks`, `contacts`, `weeklog`, `deals`, `habits/…`, `prefs/tabs` (tab order), `caledits/main`, `config/gemini` (your Gemini key), `state/…` (`state/brief`, `state/health`, `state/alertfeeds`, …), and `data/users/<id>/…` (Money records and the monthly budget).
+Collections in use: `inbox` (reminders), `assignments`, `events`, `books`, `quotes`, `stories` and `alerts` (news), `workouts`, `askmoney`, `networth`, `intern`, `studylog`, `itasks`, `contacts`, `weeklog`, `deals`, `push`, `config/notify`, `config/vapid`, `habits/…`, `prefs/tabs` (tab order), `caledits/main`, `config/gemini` (your Gemini key), `state/…` (`state/brief`, `state/health`, `state/alertfeeds`, …), and `data/users/<id>/…` (Money records and the monthly budget).
 
 The weekly backup in the private `aura-backups` repo finds every collection by itself, so new ones are backed up automatically.
 
