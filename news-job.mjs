@@ -148,6 +148,7 @@ async function articleText(url) {
 
 /* ---------- Short summaries with Gemini (needs the GEMINI_API_KEY / API_KEY secret) ---------- */
 const GEMINI = process.env.GEMINI_API_KEY;
+const GEM = { ok: 0, fail: 0, keyProblem: '' };   // reported to AURA's health check
 async function summarize(story, url, body) {
   if (!GEMINI || !url) return null;
   const prompt = `Summarize this news article for a finance student.\nHeadline: "${story.headline}"\nPublisher: ${story.sources?.[0]?.name || ''}\nArticle link: ${url}\n` +
@@ -159,7 +160,8 @@ async function summarize(story, url, body) {
       const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${GEMINI}`, {
         method: 'POST', headers: { 'content-type': 'application/json' },
         body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: prompt }] }], tools: body ? undefined : [{ url_context: {} }], generationConfig: { temperature: 0.2, maxOutputTokens: 2048 } }) });
-      if (!r.ok) { console.warn(`Gemini ${model}: ${r.status}`); continue; }
+      if (!r.ok) { GEM.fail++; if (r.status === 400 || r.status === 401 || r.status === 403) { const t = await r.text(); if (/API.?key|PERMISSION_DENIED|UNAUTHENTICATED/i.test(t)) GEM.keyProblem = `Gemini said ${r.status}: ${t.slice(0, 160)}`; } console.warn(`Gemini ${model}: ${r.status}`); continue; }
+      GEM.ok++;
       const j = await r.json();
       const t = ((j.candidates?.[0]?.content?.parts) || []).filter(x => !x.thought).map(x => x.text || '').join('').trim();
       if (!t || /^SKIP/i.test(t)) return null;
@@ -323,5 +325,15 @@ async function main() {
   if (storyIds.length) await setDoc('state/brief', { date: todayET, storyIds, lede: '', auto: true });
   console.log(`Brief: ${storyIds.length} stories${slokId ? ' (incl. Torsten Slok)' : ''}; summaries ${GEMINI ? 'on' : 'off (no GEMINI_API_KEY)'}`);
   console.log(`Done: ${saved.length} new stories, ${newAlerts} new alerts.`);
+  await reportHealth({ ok: true, at: new Date().toISOString(), date: todayET, stories: saved.length, alerts: newAlerts, briefCards: storyIds.length,
+    gemini: !GEMINI ? 'no key' : (GEM.keyProblem && !GEM.ok) ? 'key problem' : 'ok', geminiNote: GEM.keyProblem && !GEM.ok ? GEM.keyProblem : '' });
 }
-main().catch(e => { console.error(e.message || e); process.exit(1); });
+/** Tells AURA how this run went (state/health → news), so Today can warn you when something breaks. */
+async function reportHealth(news) {
+  try { await updateDoc('state/health', { news }); } catch (e) { console.warn('Could not save health status:', e.message); }
+}
+main().catch(async e => {
+  console.error(e.message || e);
+  if (AUTH) await reportHealth({ ok: false, at: new Date().toISOString(), date: todayET, error: String(e.message || e).slice(0, 300) });
+  process.exit(1);
+});
