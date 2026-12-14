@@ -273,6 +273,11 @@
       return;
     }
     if (!auth) gate('<h1>AURA</h1><p>Loading…</p>');
+    setTimeout(function () {  // still stuck after 12 s: offer a way out instead of a blank screen
+      var g = document.getElementById('aura-gate');
+      if (g && /Loading…/.test(g.textContent) && !g.querySelector('.pri')) g.querySelector('.box').insertAdjacentHTML('beforeend',
+        '<p>This is taking longer than usual (slow connection?).</p><button class="pri" onclick="location.reload()">Try again</button>');
+    }, 12000);
   });
 
   if ('serviceWorker' in navigator && location.protocol === 'https:') {
@@ -285,7 +290,7 @@
     .then(function () {
       var app = firebase.initializeApp(CFG);
       auth = firebase.auth(); fs = firebase.firestore();
-      try { fs.settings({ ignoreUndefinedProperties: true, merge: true }); } catch (_) {}
+      try { fs.settings({ ignoreUndefinedProperties: true, experimentalAutoDetectLongPolling: true, merge: true }); } catch (_) {}
       return fs.enablePersistence({ synchronizeTabs: true }).catch(function () {});
     })
     .then(function () {
@@ -295,10 +300,13 @@
         if (uid && uid !== u.uid) { location.reload(); return; }
         if (!first) return; first = false;
         uid = u.uid;
-        fs.doc('u/' + uid + '/aura/setup').get().then(function (s) {
-          if (!s.exists) { onDom(showWelcome); return; }
-          onDom(function () { closeGate(); resolveReady(); setTimeout(addAccountRow, 1500); });
-        }, function () { onDom(function () { closeGate(); resolveReady(); setTimeout(addAccountRow, 1500); }); });
+        var open = function () { onDom(function () { closeGate(); resolveReady(); setTimeout(addAccountRow, 1500); }); };
+        var setupRef = fs.doc('u/' + uid + '/aura/setup');
+        // Open straight from what's saved on this device; only ask the server if this device has never seen AURA.
+        setupRef.get({ source: 'cache' }).then(function (s) { if (s.exists) open(); else throw 0; })
+          .catch(function () {
+            setupRef.get().then(function (s) { if (!s.exists) { onDom(showWelcome); return; } open(); }, open);
+          });
       });
     })
     .catch(function (e) {
