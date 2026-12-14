@@ -140,10 +140,13 @@
     { id: 'chase', name: 'Chase Freedom', short: 'Freedom Card', kind: 'credit' },
     { id: 'apple', name: 'Apple Card', short: 'Apple Card', kind: 'credit' },
     { id: 'discover', name: 'Discover', short: 'Discover', kind: 'credit' },
+    { id: 'united', name: 'United Explorer', short: 'United', kind: 'credit' },
   ];
   const ACCOUNT_IDS = ACCOUNT_DEFS.map(a => a.id);
   const isCash = id => id === 'wealthfront' || id === 'checking';
-  const isCredit = id => id === 'chase' || id === 'apple' || id === 'discover';
+  const isCredit = id => (ACCOUNT_DEFS.find(a => a.id === id) || {}).kind === 'credit';
+  const CREDIT_IDS = ACCOUNT_DEFS.filter(a => a.kind === 'credit').map(a => a.id);
+  const zeroByAccount = () => Object.fromEntries(ACCOUNT_IDS.map(id => [id, 0]));
 
   const DEFAULT_CATEGORIES = ['Food', 'Groceries', 'Restaurants', 'Shopping', 'Housing', 'Transportation', 'Entertainment', 'Travel', 'Subscriptions', 'Personal', 'Education', 'Miscellaneous'];
 
@@ -228,11 +231,11 @@
     const issues = [];
 
     const reservedTotal = () => Object.values(commits).reduce((s, c) => s + c.remaining, 0);
-    const avail = () => bal.wealthfront + bal.checking - bal.chase - bal.apple - bal.discover - reservedTotal();
+    const avail = () => bal.wealthfront + bal.checking - CREDIT_IDS.reduce((s, id) => s + bal[id], 0) - reservedTotal();
 
     const month = mk => months[mk] || (months[mk] = {
       key: mk, earnedIncome: 0, otherIncome: 0, spending: 0, newSpending: 0, reservedPayments: 0,
-      byAccount: { wealthfront: 0, checking: 0, chase: 0, apple: 0, discover: 0 },
+      byAccount: zeroByAccount(),
       byCategory: {}, creditPurchases: 0, debitPurchases: 0, transfers: 0, ccPayments: 0,
       newCommitments: 0, released: 0, adjustments: 0, debtCollected: 0, debtPaid: 0, opening: 0, txCount: 0,
     });
@@ -380,6 +383,7 @@
       { key: 'chase', label: 'Chase Freedom owed', amount: -bal.chase, why: 'Money already spent on the card. You will have to pay it, so it is subtracted.' },
       { key: 'apple', label: 'Apple Card owed', amount: -bal.apple, why: 'Money already spent on the card. You will have to pay it, so it is subtracted.' },
       { key: 'discover', label: 'Discover owed', amount: -bal.discover, why: 'Money already spent on the card. You will have to pay it, so it is subtracted.' },
+      { key: 'united', label: 'United Explorer owed', amount: -bal.united, why: 'Money already spent on the card. You will have to pay it, so it is subtracted.' },
       { key: 'upcoming', label: 'Upcoming expenses (remaining)', amount: -upcomingReserved, why: 'Money you have set aside for future obligations. It is reserved, so it is subtracted.' },
     ];
 
@@ -396,7 +400,7 @@
 
   /** Month summary that reconciles exactly: start + Σ impacts = end. */
   function monthSummary(L, mk) {
-    const m = L.months[mk] || { key: mk, earnedIncome: 0, otherIncome: 0, spending: 0, newSpending: 0, reservedPayments: 0, byAccount: { wealthfront: 0, checking: 0, chase: 0, apple: 0, discover: 0 }, byCategory: {}, creditPurchases: 0, debitPurchases: 0, transfers: 0, ccPayments: 0, newCommitments: 0, released: 0, adjustments: 0, debtCollected: 0, debtPaid: 0, opening: 0, txCount: 0 };
+    const m = L.months[mk] || { key: mk, earnedIncome: 0, otherIncome: 0, spending: 0, newSpending: 0, reservedPayments: 0, byAccount: zeroByAccount(), byCategory: {}, creditPurchases: 0, debitPurchases: 0, transfers: 0, ccPayments: 0, newCommitments: 0, released: 0, adjustments: 0, debtCollected: 0, debtPaid: 0, opening: 0, txCount: 0 };
     const start = snapshotAt(L, D.addDays(D.monthStart(mk), -1));
     const end = snapshotAt(L, D.monthEnd(mk));
     const lines = [
