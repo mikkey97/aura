@@ -4,12 +4,16 @@ on:
     - cron: "0 10,11 * * *"     # 6:00 AM ET (10:00 UTC in summer, 11:00 UTC in winter; the job skips runs before 6 AM ET)
     - cron: "0 12,13,15 * * *"  # backup runs in case GitHub starts the 6 AM run late (repeating a run is safe)
   workflow_dispatch: {}       # lets you run it by hand from the Actions tab
+permissions:
+  contents: write              # only used by the keep-alive step below
 jobs:
   news:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
       - uses: actions/setup-node@v4
         with:
           node-version: 20
@@ -20,3 +24,16 @@ jobs:
           AURA_EMAIL: ${{ secrets.AURA_EMAIL }}
           AURA_PASSWORD: ${{ secrets.AURA_PASSWORD }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.API_KEY }}
+      # GitHub turns off scheduled jobs in a public repo after 60 days with no commits.
+      # If nothing has been committed for 45 days, this adds an empty "keep-alive" commit so the news never stops.
+      - name: Keep the schedule alive
+        if: always()
+        run: |
+          last=$(git log -1 --format=%ct)
+          if [ $(( $(date +%s) - last )) -gt $(( 45*24*3600 )) ]; then
+            git config user.name "AURA keep-alive"
+            git config user.email "actions@users.noreply.github.com"
+            git commit -q --allow-empty -m "Keep-alive (no changes)" && git push -q && echo "Keep-alive commit pushed."
+          else
+            echo "Recent activity, no keep-alive needed."
+          fi
