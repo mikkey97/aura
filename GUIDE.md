@@ -25,6 +25,7 @@ All files sit side by side in the top folder of the repo.
 | `syllabus.js` | Syllabus drop box: Gemini reads a syllabus and proposes assignments. |
 | `buffer.js` | The optional 0/1/2-day "finish early" buffer for non-exam assignments. |
 | `budget-ai.js` | The **Ask Money** tab (Gemini chat about your money, history in `askmoney/chat`; shows the key box when the key is missing or rejected). |
+| `internship.js` | The **Internship** tab: *Before* (Houlihan Lokey prep plan: courses, module check-offs, study hours, pace) and *During* (tasks, networking, weekly log, deals), plus its Today card and Reminders rows. Data in `intern/plan`, `studylog`, `itasks`, `contacts`, `weeklog`, `deals`. |
 | `quote-fallback.js` | Shows a Stoic quote even if the morning job hasn't added today's yet. |
 | `money-engine.js` | Money math only: balances, commitments, buckets, budgets, available balance. Amounts are integer **cents**. |
 | `money-storage.js` | How Money data is saved (in chunks, synced). |
@@ -51,7 +52,7 @@ DB.doc("inbox/" + id).delete();                                           // rem
 DB.collection("inbox").onSnapshot(s => s.docs.map(d => ({ id: d.id, ...d.data() }))); // live list
 ```
 
-Collections in use: `inbox` (reminders), `assignments`, `events`, `books`, `quotes`, `stories` and `alerts` (news), `workouts`, `askmoney`, `habits/…`, `prefs/tabs` (tab order), `caledits/main`, `config/gemini` (your Gemini key), `state/…` (`state/brief`, `state/health`, `state/alertfeeds`, …), and `data/users/<id>/…` (Money records and the monthly budget).
+Collections in use: `inbox` (reminders), `assignments`, `events`, `books`, `quotes`, `stories` and `alerts` (news), `workouts`, `askmoney`, `networth`, `intern`, `studylog`, `itasks`, `contacts`, `weeklog`, `deals`, `habits/…`, `prefs/tabs` (tab order), `caledits/main`, `config/gemini` (your Gemini key), `state/…` (`state/brief`, `state/health`, `state/alertfeeds`, …), and `data/users/<id>/…` (Money records and the monthly budget).
 
 The weekly backup in the private `aura-backups` repo finds every collection by itself, so new ones are backed up automatically.
 
