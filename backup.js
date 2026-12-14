@@ -1,6 +1,6 @@
 /* ===== Full backup: every AURA document as one JSON file (used to move AURA off Claude) ===== */
 (function(){
-  const COLS=["inbox","assignments","events","books","quotes","stories","alerts","state","prefs","habits","caledits","config"];
+  const COLS=["inbox","assignments","events","books","quotes","stories","alerts","state","prefs","habits","caledits","config","workouts","askmoney","aura"];
   async function run(){
     const btn=document.getElementById("aura-backup-btn"), note=document.getElementById("aura-backup-note");
     const c=window.claude; if(!c||!c.use){ note.textContent="Backup needs you to be signed in."; return; }
