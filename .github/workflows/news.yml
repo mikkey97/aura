@@ -1,7 +1,7 @@
 name: AURA daily news
 on:
   schedule:
-    - cron: "17 11 * * *"   # every day at 11:17 UTC = 6:17 AM ET (7:17 in summer)
+    - cron: "17 */3 * * *"  # every 3 hours. GitHub often runs schedules late, so several runs a day keep news fresh
   workflow_dispatch: {}       # lets you run it by hand from the Actions tab
 jobs:
   news:
