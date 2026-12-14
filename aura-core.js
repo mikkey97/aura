@@ -741,12 +741,12 @@ function renderAlerts(){
   const el=$("#alerts-list"); if(!el) return;
   const cutoff = addDays(TODAY, alertsAll ? -14 : -3);
   const recent = alerts.filter(a=>!a.hidden && (a.published||a.firstSeen||"").slice(0,10) >= cutoff)
-    .sort((a,b)=> (b.pick?1:0)-(a.pick?1:0) || (b.published||"").localeCompare(a.published||""));
+    .sort((a,b)=> (b.published||b.firstSeen||"").slice(0,10).localeCompare((a.published||a.firstSeen||"").slice(0,10)) || (b.pick?1:0)-(a.pick?1:0) || (b.published||"").localeCompare(a.published||""));
   const show = alertsAll ? recent : recent.slice(0,6);
   if(!alertFeeds.length && !alerts.length){
     el.innerHTML = `<div class="empty">No alerts yet. Open “Manage alerts” and add a Google Alerts RSS link.</div>`;
   } else if(!show.length){
-    el.innerHTML = `<div class="empty">No new alert hits in the last ${alertsAll?14:3} days. Your feeds are checked every morning at 7:17.</div>`;
+    el.innerHTML = `<div class="empty">No new alert hits in the last ${alertsAll?14:3} days. Your feeds are checked every morning at 6:00.</div>`;
   } else {
     el.innerHTML = show.map(a=>{
       const when = a.published ? niceDate(a.published.slice(0,10)) : "";
@@ -995,15 +995,17 @@ function renderPlan(){
 const SLOTS = {rates:"Rates", slok:"Torsten Slok", brew:"Morning Brew", credit:"Credit"};
 const SLOT_ORDER = ["rates","slok","brew","credit"];
 function briefCard(s){
-  const fact = (s.facts&&s.facts[0]) || s.summary || "";
+  let fact = (s.facts&&s.facts[0]) || s.summary || "";
+  const src0 = (s.sources&&s.sources[0]&&s.sources[0].name)||"";
+  if (fact && s.feed && (fact === src0+" · "+s.feed || fact.endsWith(" · "+s.feed))) fact = ""; // old headline-only stories
   const conn = (s.connections&&s.connections[0]) || "";
   const badge = s.slot && SLOTS[s.slot] ? `<span class="slot s-${esc(s.slot)}">${esc(SLOTS[s.slot])}</span>` : `<span class="chip c-mag">${esc(storyCat(s))}</span>`;
   return `<div class="card bc">
     <div>${badge}
       <span class="lbl" style="margin-left:6px">${esc(niceDate(s.date))}</span></div>
     <h3>${esc(s.headline)}</h3>
-    <div class="seg"><b>Fact</b>${esc(clip(fact,150))}</div>
-    ${conn?`<div class="seg"><b>Connection</b>${esc(clip(conn,110))}</div>`:""}
+    ${fact?`<div class="seg"><b>Summary</b>${esc(clip(fact,260))}</div>`:""}
+    ${conn?`<div class="seg"><b>Why it matters</b>${esc(clip(conn,160))}</div>`:""}
     ${readMore(s)}
     <details><summary class="open">Open full story</summary><div style="margin-top:10px">${storyHTML(s,true)}</div></details>
   </div>`;
