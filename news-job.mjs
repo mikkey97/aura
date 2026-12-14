@@ -222,13 +222,15 @@ async function main() {
   } catch (e) { console.warn('Daily Spark failed:', e.message); }
 
   // 3b) Morning Brew: today's newsletter (its own card)
-  let brewId = null;
+  let brewId = null, brewStory = null;
   try {
     const mb = await brewLatest();
     if (mb && now - mb.published.getTime() < 3 * 864e5) {
       brewId = idOf('brew ' + mb.url);
-      await createDoc('stories/' + brewId, { headline: mb.title, summary: (mb.summary || '').slice(0, 500), slot: 'brew', date: dateET(mb.published), published: mb.published.toISOString(),
-        tags: [], feed: 'Morning Brew', sources: [{ name: 'Morning Brew', url: mb.url }], auto: true, added: todayET });
+      const head = /^latest issue$/i.test(mb.title) && mb.summary ? mb.summary.replace(/^[A-Z][a-z]{2} \d{1,2}(st|nd|rd|th)?,? \d{4}\s*[-\u2013\u2014]\s*/, '') : mb.title;
+      brewStory = { headline: head, summary: '', slot: 'brew', date: dateET(mb.published), published: mb.published.toISOString(),
+        tags: [], feed: 'Morning Brew', sources: [{ name: 'Morning Brew', url: mb.url }], auto: true, added: todayET };
+      if (!(await createDoc('stories/' + brewId, brewStory))) await updateDoc('stories/' + brewId, { headline: head });
     }
   } catch (e) { console.warn('Morning Brew failed:', e.message); }
 
@@ -239,7 +241,7 @@ async function main() {
   const firstOf = slot => fresh8.find(x => x.slot === slot);
   const pick = [];
   if (slokId) pick.push({ id: slokId });
-  if (brewId) pick.push({ id: brewId });
+  if (brewId) pick.push({ id: brewId, story: brewStory });
   for (const sl of brewId ? ['rates'] : ['rates', 'brew']) { const x = firstOf(sl); if (x) pick.push(x); }
   for (const x of fresh8) if (!pick.includes(x) && !(slokId && x.slot === 'slok') && !(brewId && x.slot === 'brew')) pick.push(x);
   const storyIds = [...new Set([...(slokId ? [slokId] : []), ...(brewId ? [brewId] : []), ...pick.map(x => x.id), ...keep])].slice(0, 8);
