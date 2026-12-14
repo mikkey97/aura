@@ -99,7 +99,7 @@ async function dailySpark() {
   for (const p of paths.slice(0, 2)) {
     try {
       const url = 'https://www.apollo.com' + p, page = await getText(url);
-      const title = (meta(page, 'og:title') || text(tag(page, 'title'))).replace(/\s*[|–-]\s*Apollo.*$/i, '').trim();
+      const title = (meta(page, 'og:title') || text(tag(page, 'title'))).replace(/\s*\|.*$/, '').replace(/\s*[\u2013-]\s*Apollo.*$/i, '').trim();
       const summary = meta(page, 'og:description') || meta(page, 'description');
       const pubRaw = meta(page, 'article:published_time') || (page.match(/"datePublished"\s*:\s*"([^"]+)"/) || [])[1] || '';
       const pub = pubRaw && !isNaN(Date.parse(pubRaw)) ? new Date(pubRaw) : null;
@@ -136,6 +136,17 @@ async function updateDoc(p, data) {
   const mask = Object.keys(data).map(k => 'updateMask.fieldPaths=' + encodeURIComponent(k)).join('&');
   const r = await fetch(docUrl(p) + '?' + mask, { method: 'PATCH', headers: { authorization: 'Bearer ' + AUTH.token, 'content-type': 'application/json' }, body: JSON.stringify({ fields: toValue(data).mapValue.fields }) });
   if (!r.ok) throw new Error(`Update ${p}: ${r.status} ${await r.text()}`);
+}
+/* ---------- Morning Brew: today's newsletter (morningbrew.com/issues/latest) ---------- */
+async function brewLatest() {
+  const page = await getText('https://www.morningbrew.com/issues/latest');
+  const title = (meta(page, 'og:title') || text(tag(page, 'title'))).replace(/\s*\|\s*Morning Brew.*$/i, '').trim();
+  const summary = meta(page, 'og:description') || meta(page, 'description');
+  const canon = (page.match(/<link[^>]+rel=["']canonical["'][^>]*href=["']([^"']+)["']/i) || [])[1] || meta(page, 'og:url') || 'https://www.morningbrew.com/issues/latest';
+  const pubRaw = meta(page, 'article:published_time') || (page.match(/"datePublished"\s*:\s*"([^"]+)"/) || [])[1] || '';
+  const pub = pubRaw && !isNaN(Date.parse(pubRaw)) ? new Date(pubRaw) : new Date();
+  console.log(`Morning Brew latest: ${title ? 'found' : 'not found'}`);
+  return title ? { title, url: canon, summary, published: pub } : null;
 }
 const SLOT_OF = { 'Torsten Slok (Apollo)': 'slok', 'Morning Brew': 'brew', 'Federal Reserve': 'rates', 'Inflation': 'rates', 'Treasury yields': 'rates' };
 
@@ -210,6 +221,17 @@ async function main() {
     }
   } catch (e) { console.warn('Daily Spark failed:', e.message); }
 
+  // 3b) Morning Brew: today's newsletter (its own card)
+  let brewId = null;
+  try {
+    const mb = await brewLatest();
+    if (mb && now - mb.published.getTime() < 3 * 864e5) {
+      brewId = idOf('brew ' + mb.url);
+      await createDoc('stories/' + brewId, { headline: mb.title, summary: (mb.summary || '').slice(0, 500), slot: 'brew', date: dateET(mb.published), published: mb.published.toISOString(),
+        tags: [], feed: 'Morning Brew', sources: [{ name: 'Morning Brew', url: mb.url }], auto: true, added: todayET });
+    }
+  } catch (e) { console.warn('Morning Brew failed:', e.message); }
+
   // 4) Today's Morning Intelligence: Slok + Rates + Morning Brew + credit stories (up to 8), each with a short summary
   const prev = await getDoc('state/brief');
   const keep = (prev && prev.date === todayET && Array.isArray(prev.storyIds)) ? prev.storyIds : [];
@@ -217,9 +239,10 @@ async function main() {
   const firstOf = slot => fresh8.find(x => x.slot === slot);
   const pick = [];
   if (slokId) pick.push({ id: slokId });
-  for (const sl of ['rates', 'brew']) { const x = firstOf(sl); if (x) pick.push(x); }
-  for (const x of fresh8) if (!pick.includes(x)) pick.push(x);
-  const storyIds = [...new Set([...(slokId ? [slokId] : []), ...pick.map(x => x.id), ...keep])].slice(0, 8);
+  if (brewId) pick.push({ id: brewId });
+  for (const sl of brewId ? ['rates'] : ['rates', 'brew']) { const x = firstOf(sl); if (x) pick.push(x); }
+  for (const x of fresh8) if (!pick.includes(x) && !(slokId && x.slot === 'slok') && !(brewId && x.slot === 'brew')) pick.push(x);
+  const storyIds = [...new Set([...(slokId ? [slokId] : []), ...(brewId ? [brewId] : []), ...pick.map(x => x.id), ...keep])].slice(0, 8);
   if (storyIds.length) {
     for (const x of pick.filter(x => x.story && storyIds.includes(x.id))) {
       const r = await summarize(x.story);
