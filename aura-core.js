@@ -997,13 +997,15 @@ const SLOT_ORDER = ["rates","slok","brew","credit"];
 function briefCard(s){
   let fact = (s.facts&&s.facts[0]) || s.summary || "";
   const src0 = (s.sources&&s.sources[0]&&s.sources[0].name)||"";
+  let head = String(s.headline||"").replace(/\s*\|\s*The Daily Spark.*$/i,"");
+  if (/^latest issue$/i.test(head) && fact) { head = fact.replace(/^[A-Z][a-z]{2} \d{1,2}(st|nd|rd|th)?,? \d{4}\s*[-\u2013\u2014]\s*/,""); fact = ""; }
   if (fact && s.feed && (fact === src0+" · "+s.feed || fact.endsWith(" · "+s.feed))) fact = ""; // old headline-only stories
   const conn = (s.connections&&s.connections[0]) || "";
   const badge = s.slot && SLOTS[s.slot] ? `<span class="slot s-${esc(s.slot)}">${esc(SLOTS[s.slot])}</span>` : `<span class="chip c-mag">${esc(storyCat(s))}</span>`;
   return `<div class="card bc">
     <div>${badge}
       <span class="lbl" style="margin-left:6px">${esc(niceDate(s.date))}</span></div>
-    <h3>${esc(s.headline)}</h3>
+    <h3>${esc(head)}</h3>
     ${fact?`<div class="seg"><b>Summary</b>${esc(clip(fact,260))}</div>`:""}
     ${conn?`<div class="seg"><b>Why it matters</b>${esc(clip(conn,160))}</div>`:""}
     ${readMore(s)}
