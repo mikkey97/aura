@@ -1,15 +1,26 @@
-/* AURA service worker: makes AURA installable and opens it even offline.
-   Network first (so edits you push show up right away), cached copy as fallback. */
-const CACHE = 'aura-v2';
+/* AURA service worker: makes AURA installable, opens instantly, and works offline.
+   It shows the saved copy right away and quietly downloads the newest version in the
+   background, so updates you push appear the next time AURA is opened.
+   The Firebase library files (gstatic.com) are saved too, so a slow network can't hold AURA up. */
+const CACHE = 'aura-v3';
 self.addEventListener('install', e => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(
   caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())
 ));
 self.addEventListener('fetch', e => {
   const req = e.request;
-  if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
-  e.respondWith(
-    fetch(req, { cache: 'no-cache' }).then(res => { const copy = res.clone(); caches.open(CACHE).then(c => c.put(req, copy)); return res; })
-      .catch(() => caches.match(req).then(r => r || caches.match('./')))
-  );
+  if (req.method !== 'GET') return;
+  const url = new URL(req.url);
+  const mine = url.origin === location.origin;
+  const firebaseLib = url.hostname === 'www.gstatic.com' && url.pathname.startsWith('/firebasejs/');
+  if (!mine && !firebaseLib) return;
+  e.respondWith(caches.open(CACHE).then(async cache => {
+    const cached = await cache.match(req, { ignoreSearch: mine && req.mode === 'navigate' });
+    const fresh = fetch(req, mine ? { cache: 'no-cache' } : undefined)
+      .then(res => { if (res && (res.ok || res.type === 'opaque')) cache.put(req, res.clone()); return res; })
+      .catch(() => null);
+    if (cached) { e.waitUntil(fresh); return cached; }          // instant: saved copy now, update in the background
+    const res = await fresh;                                     // first visit: wait for the network
+    return res || (await cache.match('./')) || Response.error();
+  }));
 });
