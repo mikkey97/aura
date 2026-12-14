@@ -19,6 +19,7 @@ AURA runs entirely on your own free accounts. **Nothing here depends on Claude.*
 | **The 6 AM trigger** | **cron-job.org** (your account) | Starts the news job at exactly 6:00 AM ET. GitHub's own schedule (6, 7, 8 and 10 AM) is the backup if it's late. | GitHub token **"AURA 6am"**, which expires about Dec 2027. GitHub emails you before it does. |
 | **Weekly backup** | private repo `aura-backups`, run by **GitHub Actions** | Every Sunday around 3 AM ET it saves *everything* into `backups/AURA backup YYYY-MM-DD.json` and keeps the newest 12. | Secrets `AURA_EMAIL`, `AURA_PASSWORD` in **that** repo |
 | **Gemini (AI)** | Your own free Google AI Studio key | The syllabus reader and Ask Money in the app, plus the news summaries | The key, saved in AURA (Ask Money) and as the `GEMINI_API_KEY` secret here |
+| **iPhone notifications** | `notify-job.mjs`, run by **GitHub Actions** every 10 minutes (Actions tab → *AURA notifications*) | Morning summary, event alerts, midday reminder/bill nudges and internship alerts, sent to the devices you turned on at the bottom of **Today → Notifications** | The same `AURA_EMAIL` / `AURA_PASSWORD` secrets. Push keys are made on your phone and kept in your Firebase (`config/vapid`). |
 | **Health check** | `health.js` | Shows a **Needs a fix** card at the top of Today when one of the parts above breaks. It shows nothing when all is well. | Nothing |
 | **Keep-alive** | last step of the news job | GitHub turns off scheduled jobs in a public repo after 60 days without a commit. If nothing has been committed for 45 days, the job adds an empty commit so the news never stops. | Nothing |
 
@@ -41,6 +42,11 @@ Your key was deleted, expired, or hit a permanent block. (When Gemini is only *b
 1. Go to **aistudio.google.com → Get API key** and create a new free key.
 2. **In the app:** open **Ask Money** and ask anything. A *Paste your Gemini key* box appears. Paste the key and press **Save key**.
 3. **For the news summaries:** in this repo, go to **Settings → Secrets and variables → Actions** and update `GEMINI_API_KEY`.
+
+### "Notifications haven't run" or "Notifications failed to send"
+1. Open this repo → **Actions** → **AURA notifications** and look at the newest run. If it says "disabled", press **Enable workflow**.
+2. `Sign-in failed` means the `AURA_PASSWORD` secret is out of date (see above).
+3. If alerts stopped only on your iPhone: open AURA from the Home Screen → bottom of **Today** → **Notifications** → **Turn off on this device**, then **Turn on for this iPhone** again. Also check **Settings → Notifications → AURA** is allowed.
 
 ### "Weekly backups aren't running yet", "the last backup failed" or "your last backup was N days ago"
 1. Open **`mikkey97/aura-backups` → Actions → AURA weekly backup** and look at the newest run.
