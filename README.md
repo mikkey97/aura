@@ -1,71 +1,84 @@
-# AURA — standalone version
+# AURA: how it works and how to keep it running
 
-Your AURA dashboard, running on your own free accounts: **GitHub Pages** hosts the app and **Firebase** stores your data and syncs it between your phone and laptop. Nothing here depends on Claude.
+AURA runs entirely on your own free accounts. **Nothing here depends on Claude.** This page explains each moving part, what to do when Today shows a warning, and how to change AURA with any AI assistant.
 
-Setup takes about 20 minutes, once.
-
----
-
-## Step 1 — Back up your data from the old AURA (do this before your Claude plan ends)
-
-1. Open the old AURA on Claude.
-2. On **Today**, scroll to the bottom and press **Back up all data**.
-3. Keep the downloaded file (`AURA backup YYYY-MM-DD.json`). You'll import it in step 5.
-
-Tip: do this again right before you switch, so the backup has your latest entries.
-
-## Step 2 — Create your Firebase project (free)
-
-1. Go to **console.firebase.google.com** → **Create a project** → name it `aura` → you can turn off Google Analytics → **Create**.
-2. **Turn on sign-in:** left menu **Build → Authentication → Get started → Email/Password → Enable → Save**.
-3. **Create the database:** left menu **Build → Firestore Database → Create database** → pick a location near you (e.g. `nam5 (United States)`) → **Start in production mode** → **Create**.
-4. **Paste the security rules:** in Firestore, open the **Rules** tab, replace everything with the contents of `firestore.rules` from this folder, change `YOUR_EMAIL` to the email you'll sign in with (lowercase), and press **Publish**.
-5. **Get your settings:** gear icon ⚙ → **Project settings** → under *Your apps* press the **</>** (Web) button → nickname `aura` → **Register app**. Firebase shows a `firebaseConfig = { ... }` block.
-6. Open `firebase-config.js` in this folder and replace each `PASTE_...` value with the matching value from that block.
-
-These settings are not secret. Your data is protected by the rules from step 4: only you, signed in with your email, can read or write it.
-
-## Step 3 — Put AURA on GitHub Pages (free)
-
-1. On **github.com**, create a new **public** repository named `aura` (no README).
-2. Upload every file and folder from this folder (on the repo page: **Add file → Upload files**, drag everything in, then **Commit changes**).
-3. Repo **Settings → Pages** → *Source*: **Deploy from a branch** → Branch: **main** / **(root)** → **Save**.
-4. After a minute your app is live at **`https://YOUR-GITHUB-NAME.github.io/aura/`**.
-
-## Step 4 — Create your AURA account
-
-Open your new link → type your email (the same one you put in the rules) and a password → **Create account**.
-On every other device you'll press **Sign in** with the same email and password.
-
-Optional, for extra safety: after creating your account, in Firebase go to **Authentication → Settings → User actions** and turn off **Enable create (sign-up)**, so nobody can make new accounts.
-
-## Step 5 — Import your data
-
-Right after creating your account AURA asks for your backup file. Choose the file from step 1 → **Import backup**. Everything comes over: money (including buckets and budgets), assignments, events, reminders, habits, books and settings.
-
-(Later you can import again from **Today → bottom → Import backup**.)
-
-## Step 6 — Install it as an app
-
-- **Mac / Windows (Chrome or Edge):** open your AURA link → the **Install** icon at the right end of the address bar (or menu ⋮ → *Cast, save and share → Install page as app*). AURA opens in its own window with its icon, like the old AURA app.
-- **Mac (Safari):** **File → Add to Dock**.
-- **iPhone (Safari):** **Share → Add to Home Screen**.
-- **Android (Chrome):** menu ⋮ → **Add to Home screen / Install app**.
-
-Once the new app works, you can remove the old Claude AURA app from your computer.
+- **App:** https://mikkey97.github.io/aura/ (installed as an app in Chrome on the Mac and on the iPhone home screen)
+- **Code:** this repo, `mikkey97/aura` (public). Your data is **not** in here.
+- **Data:** Firebase project **"Personal OS"** (`personal-os-e28b9`), signed in as mikemusungu22@gmail.com. Only that account can read or write it.
+- **Backups:** the private repo **`mikkey97/aura-backups`**. Only you can see it.
 
 ---
 
-## What's different from the Claude version
+## The moving parts
 
-- **Same:** Today, Money (balances, buckets, budgets, upcoming expenses), Workout, Studio, Looking Ahead, assignments, habits, reminders, books, search.
-- **Not included:** things that needed Claude or AI — the morning brief, Claude-written summaries, automatic news and markets updates, and reading syllabi automatically (add assignments by hand instead).
-- **Works offline:** you can open AURA and see your data without internet; changes sync when you're back online.
+| Part | Where it lives | What it does | What it needs |
+|---|---|---|---|
+| **The app** | GitHub Pages (this repo) | Every tab: Today, Looking Ahead, Assignments, Workout, Money, Ask Money, Books, Habits, News | Nothing. A commit goes live in about a minute. |
+| **Your data** | Firebase Firestore | Saves everything and syncs phone and laptop. Works offline and syncs later. | Your AURA email and password |
+| **Daily news + Stoic quote** | `news-job.mjs`, run by **GitHub Actions** (Actions tab → *AURA daily news*) | Every morning around 6 AM ET: Google News searches (`news-sources.json`), your Google Alerts feeds, Torsten Slok, Morning Brew, short Gemini summaries, and one quote from `quotes-library.json` | Repo secrets `AURA_EMAIL`, `AURA_PASSWORD`, `GEMINI_API_KEY` |
+| **The 6 AM trigger** | **cron-job.org** (your account) | Starts the news job at exactly 6:00 AM ET. GitHub's own schedule (6, 7, 8 and 10 AM) is the backup if it's late. | GitHub token **"AURA 6am"**, which expires about Dec 2027. GitHub emails you before it does. |
+| **Weekly backup** | private repo `aura-backups`, run by **GitHub Actions** | Every Sunday around 3 AM ET it saves *everything* into `backups/AURA backup YYYY-MM-DD.json` and keeps the newest 12. | Secrets `AURA_EMAIL`, `AURA_PASSWORD` in **that** repo |
+| **Gemini (AI)** | Your own free Google AI Studio key | The syllabus reader and Ask Money in the app, plus the news summaries | The key, saved in AURA (Ask Money) and as the `GEMINI_API_KEY` secret here |
+| **Health check** | `health.js` | Shows a **Needs a fix** card at the top of Today when one of the parts above breaks. It shows nothing when all is well. | Nothing |
+| **Keep-alive** | last step of the news job | GitHub turns off scheduled jobs in a public repo after 60 days without a commit. If nothing has been committed for 45 days, the job adds an empty commit so the news never stops. | Nothing |
 
-## Backups
+---
 
-Every so often, press **Back up all data** on Today and keep the file somewhere safe (Google Drive, iCloud).
+## If Today shows a warning
 
-## Changing or adding things
+Each warning has **Hide for today**. If the problem is still there tomorrow, it comes back.
 
-See **GUIDE.md**.
+### "News hasn't updated today" or "This morning's news update failed"
+1. Open this repo → **Actions** → **AURA daily news** → click the newest run. The red step shows the error.
+2. Match the error:
+   - **`Sign-in failed` / `INVALID_PASSWORD`**: you changed your AURA password. Go to **Settings → Secrets and variables → Actions**, edit `AURA_PASSWORD`, and paste the new one. Do the same in `aura-backups`.
+   - **No run at all today**: the cron-job.org job or its GitHub token may have stopped. Log in to cron-job.org and check the job's history. If it says 401, make a new token (github.com/settings/personal-access-tokens → *Only select repositories*: `aura` → *Actions: Read and write*) and paste it into the job's `Authorization` header as `Bearer <token>`.
+   - **The workflow says "disabled"**: press **Enable workflow** on the Actions page.
+3. To test, press **Run workflow** on the same page. Reopen AURA after a minute or two.
+
+### "Gemini key isn't working…"
+Your key was deleted, expired, or hit a permanent block. (When Gemini is only *busy*, AURA doesn't warn you. Wait a minute instead.)
+1. Go to **aistudio.google.com → Get API key** and create a new free key.
+2. **In the app:** open **Ask Money** and ask anything. A *Paste your Gemini key* box appears. Paste the key and press **Save key**.
+3. **For the news summaries:** in this repo, go to **Settings → Secrets and variables → Actions** and update `GEMINI_API_KEY`.
+
+### "Weekly backups aren't running yet", "the last backup failed" or "your last backup was N days ago"
+1. Open **`mikkey97/aura-backups` → Actions → AURA weekly backup** and look at the newest run.
+2. The usual causes are a changed password (update `AURA_PASSWORD` there) or a workflow GitHub disabled (press **Enable workflow**).
+3. Press **Run workflow** to back up now. The warning clears when it finishes.
+
+---
+
+## Restoring from a backup
+
+Use this if data goes missing, something gets overwritten, or you move AURA to a new Firebase project.
+
+1. Open **`mikkey97/aura-backups` → `backups`** and click the newest file (or the last one from before the problem).
+2. Click **Download raw file** (the download icon).
+3. In AURA, scroll to the bottom of **Today** → **Import backup**, and choose that file.
+
+Importing **adds back and overwrites** items with what's in the file. It doesn't delete anything you've added since. For a manual copy any time, use **Back up all data** at the bottom of Today. It uses the same format.
+
+---
+
+## Changing AURA without Claude
+
+1. Open **GUIDE.md** in this repo and paste it into any AI assistant (ChatGPT, Gemini, Claude's free plan, Copilot).
+2. Say what you want changed, then paste the one file it asks for.
+3. On GitHub, open that file → pencil icon ✏️ → replace the text → **Commit changes**.
+4. Wait about a minute, then close and reopen AURA.
+
+**Easy changes you can make by hand:**
+- **Add or remove a news search:** edit `news-sources.json`. Each entry has a `name` and a Google News `q` search.
+- **Add Google Alerts:** in AURA, use **Today → Manage alerts** and paste the alert's RSS link.
+- **Add Stoic quotes:** add entries to `quotes-library.json` in the same shape as the others.
+- **Undo a bad change:** open the file → **History** → open the last good version → copy it back. Or ask an AI for help with `git revert`.
+
+---
+
+## Rebuilding from scratch (only if Firebase or GitHub is ever lost)
+
+1. **Firebase:** console.firebase.google.com → create a project → **Authentication**: turn on Email/Password → **Firestore**: create the database → paste `firestore.rules` into Rules and publish → **Project settings → Your apps → Web** → copy the settings into `firebase-config.js`.
+2. **GitHub Pages:** repo **Settings → Pages** → Deploy from branch **main** / **(root)**.
+3. Open AURA, create your account with the same email, then **Import backup** with your newest file from `aura-backups`.
+4. Re-add the repo secrets (`AURA_EMAIL`, `AURA_PASSWORD`, `GEMINI_API_KEY`), and update `FIREBASE_API_KEY` and `FIREBASE_PROJECT_ID` in both workflow files.
