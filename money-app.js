@@ -911,9 +911,9 @@ function CardSettingsForm({ prefill = {}, onClose }) {
 /* ---------------- Manual setup ---------------- */
 function SetupForm({ onClose }) {
   const [date, setDate] = useState(store.today());
-  const [v, setV] = useState({ wealthfront: '', checking: '', chase: '', apple: '', discover: '' });
-  const [lim, setLim] = useState({ chase: '9800', apple: '6500', discover: '' });
-  const [stmt, setStmt] = useState({ chase: '13', apple: '30', discover: '30' });
+  const [v, setV] = useState({ wealthfront: '', checking: '', chase: '', apple: '', discover: '', united: '' });
+  const [lim, setLim] = useState({ chase: '9800', apple: '6500', discover: '', united: '' });
+  const [stmt, setStmt] = useState({ chase: '13', apple: '30', discover: '30', united: '' });
   const L = store.L;
   const has = store.state.transactions.length > 0;
   const build = () => {
@@ -934,7 +934,7 @@ function SetupForm({ onClose }) {
       <${Field} label="Wealthfront Savings"><${MoneyInput} id="s-wealthfront" value=${v.wealthfront} onInput=${x => set('wealthfront', x)} autofocus /><//>
       <${Field} label="Checking / Debit"><${MoneyInput} id="s-checking" value=${v.checking} onInput=${x => set('checking', x)} /><//>
     </div>
-    ${['chase', 'apple', 'discover'].map(k => html`<div class="grid3">
+    ${['chase', 'apple', 'discover', 'united'].map(k => html`<div class="grid3">
       <${Field} label=${`${accName(k)} owed`}><${MoneyInput} id=${`s-${k}`} value=${v[k]} onInput=${x => set(k, x)} /><//>
       <${Field} label="Credit limit"><${MoneyInput} value=${lim[k]} onInput=${x => setLim(p => ({ ...p, [k]: x }))} /><//>
       <${Field} label="Statement day"><input type="number" min="1" max="31" value=${stmt[k]} onInput=${e => { const val = e.target.value; setStmt(p => ({ ...p, [k]: val })); }} /><//>
@@ -987,7 +987,7 @@ function PastSpendingForm({ prefill = {}, onClose }) {
   // Remember what the form first showed: after saving, the starting balance can be $0.
   const seen = useRef({});
   const openingFor = id => { const o = E.sortTx(st.transactions).find(t => t.type === 'opening' && t.account === id && t.amount > 0); if (o) seen.current[id] = o; return o || null; };
-  const [cards] = useState(() => ['chase', 'apple', 'discover'].filter(id => openingFor(id)));
+  const [cards] = useState(() => ['chase', 'apple', 'discover', 'united'].filter(id => openingFor(id)));
   const [card, setCard] = useState(prefill.account && cards.includes(prefill.account) ? prefill.account : cards[0] || 'chase');
   const op = openingFor(card) || seen.current[card] || null;
   const [amount, setAmount] = useState(op ? M.toInput(op.amount) : '');
@@ -1068,13 +1068,13 @@ const FORMS = {
    INTERACTIVE FINANCIAL NETWORK + node panels + center breakdown
    Animations are visual only; they never gate or alter financial operations.
    ========================================================================== */
-const NODE_IDS = ['wealthfront', 'checking', 'chase', 'apple', 'discover', 'upcoming', 'debt', 'income'];
+const NODE_IDS = ['wealthfront', 'checking', 'chase', 'apple', 'discover', 'united', 'upcoming', 'debt', 'income'];
 const LAYOUTS = {
-  desktop: { center: [0.5, 0.5], wealthfront: [0.21, 0.32], checking: [0.19, 0.73], chase: [0.5, 0.12], apple: [0.79, 0.27], discover: [0.83, 0.66], upcoming: [0.62, 0.88], debt: [0.37, 0.89], income: [0.07, 0.13] },
-  mobile: { center: [0.5, 0.48], wealthfront: [0.2, 0.2], checking: [0.17, 0.72], chase: [0.5, 0.09], apple: [0.81, 0.24], discover: [0.84, 0.7], upcoming: [0.66, 0.9], debt: [0.33, 0.9], income: [0.12, 0.05] },
+  desktop: { center: [0.5, 0.5], wealthfront: [0.21, 0.32], checking: [0.19, 0.73], chase: [0.5, 0.12], apple: [0.79, 0.27], discover: [0.83, 0.66], united: [0.91, 0.46], upcoming: [0.62, 0.88], debt: [0.37, 0.89], income: [0.07, 0.13] },
+  mobile: { center: [0.5, 0.48], wealthfront: [0.2, 0.2], checking: [0.17, 0.72], chase: [0.5, 0.09], apple: [0.81, 0.24], discover: [0.84, 0.7], united: [0.86, 0.47], upcoming: [0.66, 0.9], debt: [0.33, 0.9], income: [0.12, 0.05] },
 };
-const LINKS = [['income', 'wealthfront'], ['wealthfront', 'checking'], ['wealthfront', 'chase'], ['wealthfront', 'apple'], ['wealthfront', 'discover'], ['wealthfront', 'upcoming'], ['checking', 'upcoming'], ['checking', 'debt'], ['checking', 'chase']];
-const SPOKES = ['wealthfront', 'checking', 'chase', 'apple', 'discover', 'upcoming', 'debt'];
+const LINKS = [['income', 'wealthfront'], ['wealthfront', 'checking'], ['wealthfront', 'chase'], ['wealthfront', 'apple'], ['wealthfront', 'discover'], ['wealthfront', 'united'], ['wealthfront', 'upcoming'], ['checking', 'upcoming'], ['checking', 'debt'], ['checking', 'chase']];
+const SPOKES = ['wealthfront', 'checking', 'chase', 'apple', 'discover', 'united', 'upcoming', 'debt'];
 const MENU_ITEMS = [
   ['income', 'Add income'], ['expense', 'Add expense'], ['transfer', 'Transfer money'], ['payCard', 'Pay credit card'],
   ['commitAdd', 'Add upcoming expense'], ['debtAdd', 'Add debt'], ['reimburse', 'Record reimbursement'], ['shared', 'Split a shared expense'],
@@ -1521,8 +1521,8 @@ function DebtPanel({ onClose }) {
 /* ==========================================================================
    SECTIONS — overview, analytics, calendar, goals, transaction history
    ========================================================================== */
-const SERIES = { chase: 'var(--s-chase)', apple: 'var(--s-apple)', discover: 'var(--s-discover)', checking: 'var(--s-debit)' };
-const SERIES_HEX = { chase: '#6A3FD9', apple: '#E8458F', discover: '#E08A00', checking: '#1B8FC9' };
+const SERIES = { chase: 'var(--s-chase)', apple: 'var(--s-apple)', discover: 'var(--s-discover)', united: '#0B6E4F', checking: 'var(--s-debit)' };
+const SERIES_HEX = { chase: '#6A3FD9', apple: '#E8458F', discover: '#E08A00', united: '#0B6E4F', checking: '#1B8FC9' };
 const CAT_COLORS = ['#7C5CF0', '#E8458F', '#C42BB8', '#1B8FC9', '#E08A00', '#0E8A62', '#A78BFA', '#F472B6', '#64748B', '#B45309', '#0891B2', '#9333EA'];
 
 function useWidth(ref, fallback = 600) {
@@ -1729,8 +1729,8 @@ function Analytics() {
   const fromStart = pts => (since ? pts.map(p => (p.date < since ? { ...p, value: null } : p)) : pts);
   const savings = useMemo(() => { const [a, b] = rangeDates(range, today); return thin(fromStart(E.seriesDaily(L, a, b, x => x.bal.wealthfront))); }, [L, range, today, since]);
   const position = useMemo(() => { const [a, b] = rangeDates(posRange, today); return thin(fromStart(E.seriesDaily(L, a, b, x => x.available))); }, [L, posRange, today, since]);
-  const groups = useMemo(() => Array.from({ length: 6 }, (_, i) => D.addMonths(curMk, i - 5)).map(mk => { const m = L.months[mk]; return { label: D.monthLabel(mk, true), full: D.monthLabel(mk), values: { chase: m ? m.byAccount.chase : 0, apple: m ? m.byAccount.apple : 0, discover: m ? m.byAccount.discover : 0, checking: m ? m.byAccount.checking : 0 } }; }), [L, curMk]);
-  const keys = ['chase', 'apple', 'discover', 'checking'];
+  const groups = useMemo(() => Array.from({ length: 6 }, (_, i) => D.addMonths(curMk, i - 5)).map(mk => { const m = L.months[mk]; return { label: D.monthLabel(mk, true), full: D.monthLabel(mk), values: { chase: m ? m.byAccount.chase : 0, apple: m ? m.byAccount.apple : 0, discover: m ? m.byAccount.discover : 0, united: m ? (m.byAccount.united || 0) : 0, checking: m ? m.byAccount.checking : 0 } }; }), [L, curMk]);
+  const keys = ['chase', 'apple', 'discover', 'united', 'checking'];
   const ins = E.insights(L, curMk);
   const cm = L.months[catMk];
   const cats = cm ? Object.entries(cm.byCategory).sort((a, b) => b[1] - a[1]) : [];
@@ -2197,7 +2197,7 @@ function SettingsSection() {
       </div>
       <div class="panel">
         <h3>Credit cards</h3>
-        ${['chase', 'apple', 'discover'].map(id => { const a = s.state.accounts.find(x => x.id === id); return html`<div class="item-top" style="align-items:center"><div><b>${accName(id)}</b><div class="muted" style="font-size:12.5px">Limit ${a.creditLimit != null ? fmt(a.creditLimit) : 'not set'} · statement ${a.statementDay ? `day ${a.statementDay}` : '—'} · due ${a.dueDay ? `day ${a.dueDay}` : '—'}</div></div><button class="btn sm" onClick=${() => bus.openForm('cardSettings', { id })}>Edit</button></div>`; })}
+        ${['chase', 'apple', 'discover', 'united'].map(id => { const a = s.state.accounts.find(x => x.id === id) || {}; return html`<div class="item-top" style="align-items:center"><div><b>${accName(id)}</b><div class="muted" style="font-size:12.5px">Limit ${a.creditLimit != null ? fmt(a.creditLimit) : 'not set'} · statement ${a.statementDay ? `day ${a.statementDay}` : '—'} · due ${a.dueDay ? `day ${a.dueDay}` : '—'}</div></div><button class="btn sm" onClick=${() => bus.openForm('cardSettings', { id })}>Edit</button></div>`; })}
       </div>
       <div class="panel">
         <h3>Expense categories</h3>
@@ -2352,7 +2352,7 @@ function App() {
 function summary() {
   if (!store.ready) return { ready: false };
   const L = store.L, today = store.today();
-  const cards = ['chase', 'apple', 'discover'].map(id => { const a = store.state.accounts.find(x => x.id === id) || {}; return { id, name: accName(id), owed: L.balances[id], util: a.creditLimit ? Math.round((L.balances[id] / a.creditLimit) * 1000) / 10 : null }; });
+  const cards = ['chase', 'apple', 'discover', 'united'].map(id => { const a = store.state.accounts.find(x => x.id === id) || {}; return { id, name: accName(id), owed: L.balances[id], util: a.creditLimit ? Math.round((L.balances[id] / a.creditLimit) * 1000) / 10 : null }; });
   const due = calendarEvents(L, store.state, today, D.addDays(today, 7), today).filter(e => e.amount).map(e => ({ ...e, days: D.diff(e.date, today) }));
   const overdue = L.commitments.filter(c => c.urgency === 'overdue').map(c => ({ title: c.name, amount: c.remaining, date: c.dueDate, days: c.daysLeft, kind: 'overdue' }));
   return { ready: true, mode: store.mode, storageError: store.storageError, initialized: !!store.state.transactions.length,
