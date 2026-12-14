@@ -19,4 +19,4 @@ jobs:
           FIREBASE_PROJECT_ID: personal-os-e28b9
           AURA_EMAIL: ${{ secrets.AURA_EMAIL }}
           AURA_PASSWORD: ${{ secrets.AURA_PASSWORD }}
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.API_KEY }}
