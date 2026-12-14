@@ -82,7 +82,7 @@
   /* ---------- money snapshot (balances + upcoming only) ---------- */
   function usd(c) { var n = (c || 0) / 100; return (n < 0 ? '-$' : '$') + Math.abs(n).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
   function store() { try { var s = window.OrbitMoney && window.OrbitMoney._debug.store; return s && s.ready && s.L ? s : null; } catch (e) { return null; } }
-  var NAMES = { wealthfront: 'Wealthfront', checking: 'Checking', apple: 'Apple Card', chase: 'Chase card', discover: 'Discover card' };
+  var NAMES = { wealthfront: 'Wealthfront', checking: 'Checking', apple: 'Apple Card', chase: 'Chase card', discover: 'Discover card', united: 'United Explorer card' };
 
   function snapshotText() {
     var st = store(); if (!st) return null;
@@ -92,7 +92,7 @@
     lines.push('Today: ' + today);
     lines.push('AVAILABLE AFTER COMMITMENTS (free money right now): ' + usd(L.available));
     lines.push('Cash: Wealthfront total ' + usd(b.wealthfront) + ' (Primary ' + usd(L.primary) + ', in trip buckets ' + usd(L.bucketReserved) + '), Checking ' + usd(b.checking));
-    ['apple', 'chase', 'discover'].forEach(function (id) {
+    ['apple', 'chase', 'discover', 'united'].forEach(function (id) {
       var a = accts[id] || {};
       lines.push(NAMES[id] + ': owed ' + usd(b[id]) + (a.creditLimit ? ', limit ' + usd(a.creditLimit) : '') + (a.dueDay ? ', payment due day ' + a.dueDay + ' of the month' : ''));
     });
@@ -114,7 +114,7 @@
   function renderSnap() {
     var st = store(), el = $('am-snap');
     if (!st) { el.innerHTML = '<div>Loading your money…</div>'; return; }
-    var L = st.L, b = L.balances, cards = (b.apple || 0) + (b.chase || 0) + (b.discover || 0);
+    var L = st.L, b = L.balances, cards = (b.apple || 0) + (b.chase || 0) + (b.discover || 0) + (b.united || 0);
     el.innerHTML =
       '<div class="' + (L.available < 0 ? 'neg' : '') + '">Available <b>' + usd(L.available) + '</b></div>' +
       '<div>Wealthfront <b>' + usd(b.wealthfront) + '</b></div>' +
