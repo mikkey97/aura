@@ -476,8 +476,13 @@
     if (started) { if (user.id !== uid) location.reload(); return; }
     started = true; uid = user.id; email = user.email || '';
     idbOpen('aura-sb-' + uid).then(function (d) { idb = d; return idbAll(); }).then(function (saved) {
-      saved.docs.forEach(function (kv) { setLocal(kv[0], kv[1]); });
       lastSync = saved.meta.lastSync || '';
+      // Away for 50+ days: old "deleted" markers may have been cleaned up, so start this device's copy fresh.
+      if (lastSync && Date.now() - Date.parse(lastSync) > 50 * 864e5) {
+        saved.docs = []; lastSync = '';
+        try { idb.transaction('docs', 'readwrite').objectStore('docs').clear(); } catch (e) {}
+      }
+      saved.docs.forEach(function (kv) { setLocal(kv[0], kv[1]); });
       resolveAuthed();
       var open = function () { onDom(function () { closeGate(); resolveReady(); setTimeout(addAccountRow, 1500); }); };
       var haveCopy = saved.docs.length > 0;
