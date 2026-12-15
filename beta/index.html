@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AURA (beta)</title></head>
+<body>
+<!-- AURA beta: the same app as ../index.html, but storing data in Supabase instead of Firebase.
+     It loads the main page and swaps the two storage files, so the beta always matches the real AURA. -->
+<script>
+fetch('../index.html', { cache: 'no-cache' }).then(function (r) { return r.text(); }).then(function (h) {
+  h = h.replace('<head>', '<head><base href="../">')
+       .replace('src="firebase-config.js"', 'src="supabase-config.js"')
+       .replace('src="aura-cloud.js"', 'src="aura-cloud-sb.js"')
+       .replace(/<title>([^<]*)<\/title>/, '<title>$1 (beta)</title>');
+  document.open(); document.write(h); document.close();
+}).catch(function (e) { document.body.textContent = 'Could not load AURA beta: ' + e.message; });
+</script>
+</body></html>
