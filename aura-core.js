@@ -229,6 +229,7 @@ let events = [];       // Mike's own calendar events (Looking Ahead), incl. recu
 let caledits = {days:{}, from:{}};
 let alerts = [];       // Google Alerts hits written by the morning run (alerts/<id>)
 let alertFeeds = [];   // state/alertfeeds.feeds: [{topic, url, added}]
+let fileBrief = null;  // backup copy of today's brief from brief.json (see loadFileBrief)
 let alertsAll = false, alertsRecent = [], alertsOld = [], alertsOldLoaded = false;
 function mergeAlerts(){ const m=new Map(); alertsOld.forEach(a=>m.set(a.id,a)); alertsRecent.forEach(a=>m.set(a.id,a)); alerts=[...m.values()]; renderAlerts(); }  // Mike's changes to the built-in calendar: hidden for a day / from a date on
 let activeTopic = null, activeAuthor = null, activeNode = null, activeSource = null;
@@ -950,11 +951,12 @@ function stoicHTML(q, stale){
 }
 function renderStoic(){
   const el=$("#stoic"), big=$("#stoic-big");
-  if(!quotes.length){
+  if(!quotes.length && !(fileBrief && fileBrief.quote)){
     const m=`<div class="by">No quote yet. The 7:30 brief writes one each morning.</div>`;
     el.innerHTML=m; big.innerHTML=m; return;
   }
-  const today = quotes.find(q=>q.date===TODAY);
+  let today = quotes.find(q=>q.date===TODAY);
+  if(!today && fileBrief && fileBrief.quote && fileBrief.quote.date===TODAY) today = fileBrief.quote;
   const q = today || quotes[0];
   el.innerHTML = stoicHTML(q,!today); big.innerHTML = stoicHTML(q,!today);
 }
@@ -1013,15 +1015,27 @@ function briefCard(s){
     <details><summary class="open">Open full story</summary><div style="margin-top:10px">${storyHTML(s,true)}</div></details>
   </div>`;
 }
+/* Backup copy of the brief: the 6 AM job also saves it to brief.json in the GitHub repo.
+   When the database is behind (e.g. out of its free daily quota), Today shows that file instead. */
+function loadFileBrief(){
+  fetch("https://raw.githubusercontent.com/mikkey97/aura/main/brief.json?t="+Date.now(), {cache:"no-store"})
+    .then(r=>r.ok?r.json():null).then(j=>{
+      if(!j || !j.date) return;
+      fileBrief = j; window.AuraFileBrief = j;
+      renderBrief(); renderStoic();
+      try{ window.dispatchEvent(new Event("aura-filebrief")); }catch(_){}
+    }).catch(()=>{});
+}
 function renderBrief(){
   const el=$("#brief-cards");
-  if(!brief){ el.innerHTML=`<div class="empty">No Morning Brief saved yet.</div>`; $("#brief-as").textContent=""; return; }
-  const ids = Array.isArray(brief.storyIds)?brief.storyIds:[];
-  const picked = ids.map(id=>stories.find(s=>s.id===id)).filter(Boolean)
+  const useFile = !!(fileBrief && fileBrief.date===TODAY && Array.isArray(fileBrief.stories) && fileBrief.stories.length && (!brief || brief.date!==TODAY));
+  if(!brief && !useFile){ el.innerHTML=`<div class="empty">No Morning Brief saved yet.</div>`; $("#brief-as").textContent=""; return; }
+  const ids = useFile ? [] : (Array.isArray(brief.storyIds)?brief.storyIds:[]);
+  const picked = (useFile ? fileBrief.stories.slice() : ids.map(id=>stories.find(s=>s.id===id)).filter(Boolean))
     .sort((a,b)=>{ const ia=SLOT_ORDER.indexOf(a.slot), ib=SLOT_ORDER.indexOf(b.slot); return (ia<0?9:ia)-(ib<0?9:ib); });
   el.dataset.n = String(picked.length);
-  $("#brief-as").textContent = `${brief.date} · ${picked.length} ${picked.length===1?"story":"stories"}`;
-  el.innerHTML = (brief.lede?`<div class="card pad" style="grid-column:1/-1"><div class="lbl">Lede</div>
+  $("#brief-as").textContent = `${useFile?fileBrief.date:brief.date} · ${picked.length} ${picked.length===1?"story":"stories"}${useFile?" · backup copy":""}`;
+  el.innerHTML = (!useFile && brief.lede?`<div class="card pad" style="grid-column:1/-1"><div class="lbl">Lede</div>
       <p style="font-size:14.5px;line-height:1.55;margin-top:7px;max-width:78ch">${esc(brief.lede)}</p></div>`:"")
     + (picked.length ? picked.map(briefCard).join("") : `<div class="empty">Brief saved with no stories attached.</div>`);
 }
@@ -1737,6 +1751,8 @@ document.addEventListener("visibilitychange", ()=>{
 });
 setInterval(()=>{ if(!document.hidden && todayISO()!==TODAY) location.reload(); }, 60*1000);
 (async () => {
+  loadFileBrief();
+  document.addEventListener("visibilitychange", ()=>{ if(!document.hidden) loadFileBrief(); });
   DB = await (window.claude?.use ? window.claude.use("db") : Promise.resolve(null));
   if(!DB){ $("#nodata").hidden = false; $("#inbox-note").textContent = "Storage unavailable in this view — new items can't be saved right now."; renderStatus(); return; }
   const sortInbox = a => a.sort((x,y)=>(y.added||"").localeCompare(x.added||""));
