@@ -739,12 +739,27 @@ function renderReminders(){
    your alerts — Google Alerts RSS, read by the 7:17 AM run
    ============================================================ */
 function alertHost(u){ try{ return new URL(u).hostname.replace(/^www\./,""); }catch(e){ return ""; } }
+/* The 6 on the card: mostly finance (one per topic, newest first), plus up to 2 from your other topics
+   (Congo, Black Families...), so one busy feed can't fill the card. "Show all" lists everything by date. */
+const NONFIN_TOPIC = /congo|\bdrc\b|black famil/i;
+function mixAlerts(list, n){
+  const fin = list.filter(a=>!NONFIN_TOPIC.test(a.topic||"")), oth = list.filter(a=>NONFIN_TOPIC.test(a.topic||""));
+  const roundRobin = (arr, k) => {
+    const byTopic = new Map(); arr.forEach(a=>{ const t=(a.topic||"").toLowerCase(); if(!byTopic.has(t)) byTopic.set(t,[]); byTopic.get(t).push(a); });
+    const queues = [...byTopic.values()], out = [];
+    while(out.length<k && queues.some(q=>q.length)) for(const q of queues){ if(out.length>=k) break; if(q.length) out.push(q.shift()); }
+    return out;
+  };
+  let nOth = Math.min(2, oth.length), nFin = Math.min(n - nOth, fin.length);
+  nOth = Math.min(oth.length, n - nFin);
+  return [...roundRobin(fin, nFin), ...roundRobin(oth, nOth)];
+}
 function renderAlerts(){
   const el=$("#alerts-list"); if(!el) return;
   const cutoff = addDays(TODAY, alertsAll ? -14 : -3);
   const recent = alerts.filter(a=>!a.hidden && (a.published||a.firstSeen||"").slice(0,10) >= cutoff)
     .sort((a,b)=> (b.published||b.firstSeen||"").slice(0,10).localeCompare((a.published||a.firstSeen||"").slice(0,10)) || (b.pick?1:0)-(a.pick?1:0) || (b.published||"").localeCompare(a.published||""));
-  const show = alertsAll ? recent : recent.slice(0,6);
+  const show = alertsAll ? recent : mixAlerts(recent, 6);
   if(!alertFeeds.length && !alerts.length){
     el.innerHTML = `<div class="empty">No alerts yet. Open “Manage alerts” and add a Google Alerts RSS link.</div>`;
   } else if(!show.length){
