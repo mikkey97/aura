@@ -4,7 +4,7 @@
    3. Runs the Google News searches in news-sources.json and saves new articles as News stories.
    4. Puts today's newest stories in the Morning Brief card on Today.
    Nothing is ever deleted. Run it by hand from the repo's Actions tab → "AURA daily news" → Run workflow. */
-import { readFileSync } from 'node:fs';
+import { readFileSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 
 const API_KEY = process.env.FIREBASE_API_KEY, PROJECT = process.env.FIREBASE_PROJECT_ID;
@@ -40,21 +40,32 @@ function fromValue(v) {
   return null;
 }
 let AUTH;
+/* If the database is out of its free daily quota (or can't be reached), the job keeps going without it:
+   it still pulls the news, writes the Gemini summaries and saves the brief to brief.json in the repo,
+   which AURA shows when the database is behind. */
+let DBDOWN = false;
+const quotaHit = (status, text) => status === 429 || /RESOURCE_EXHAUSTED/.test(text || '');
+function dbDown(why) { if (!DBDOWN) console.warn('Database unavailable, continuing without it:', String(why).slice(0, 160)); DBDOWN = true; }
 const docUrl = p => `https://firestore.googleapis.com/v1/projects/${PROJECT}/databases/(default)/documents/u/${AUTH.uid}/${p}`;
 async function getDoc(p) {
+  if (DBDOWN) return null;
   const r = await fetch(docUrl(p), { headers: { authorization: 'Bearer ' + AUTH.token } });
-  if (r.status === 404) return null; if (!r.ok) throw new Error(`Read ${p}: ${r.status} ${await r.text()}`);
+  if (r.status === 404) return null;
+  if (!r.ok) { const t = await r.text(); if (quotaHit(r.status, t)) { dbDown(`Read ${p}: ${r.status}`); return null; } throw new Error(`Read ${p}: ${r.status} ${t}`); }
   const j = await r.json(); return fromValue({ mapValue: { fields: j.fields || {} } });
 }
 /** Create only if missing (keeps what's already saved). Returns true if created. */
 async function createDoc(p, data) {
+  if (DBDOWN) return true;
   const r = await fetch(docUrl(p) + '?currentDocument.exists=false', { method: 'PATCH', headers: { authorization: 'Bearer ' + AUTH.token, 'content-type': 'application/json' }, body: JSON.stringify({ fields: toValue(data).mapValue.fields }) });
   if (r.ok) return true; if (r.status === 400 || r.status === 409 || r.status === 412) return false;
-  throw new Error(`Write ${p}: ${r.status} ${await r.text()}`);
+  const t = await r.text(); if (quotaHit(r.status, t)) { dbDown(`Write ${p}: ${r.status}`); return true; }
+  throw new Error(`Write ${p}: ${r.status} ${t}`);
 }
 async function setDoc(p, data) {
+  if (DBDOWN) return;
   const r = await fetch(docUrl(p), { method: 'PATCH', headers: { authorization: 'Bearer ' + AUTH.token, 'content-type': 'application/json' }, body: JSON.stringify({ fields: toValue(data).mapValue.fields }) });
-  if (!r.ok) throw new Error(`Write ${p}: ${r.status} ${await r.text()}`);
+  if (!r.ok) { const t = await r.text(); if (quotaHit(r.status, t)) return dbDown(`Write ${p}: ${r.status}`); throw new Error(`Write ${p}: ${r.status} ${t}`); }
 }
 
 /* ---------- Feeds ---------- */
@@ -172,9 +183,10 @@ async function summarize(story, url, body) {
   return null;
 }
 async function updateDoc(p, data) {
+  if (DBDOWN) return;
   const mask = Object.keys(data).map(k => 'updateMask.fieldPaths=' + encodeURIComponent(k)).join('&');
   const r = await fetch(docUrl(p) + '?' + mask, { method: 'PATCH', headers: { authorization: 'Bearer ' + AUTH.token, 'content-type': 'application/json' }, body: JSON.stringify({ fields: toValue(data).mapValue.fields }) });
-  if (!r.ok) throw new Error(`Update ${p}: ${r.status} ${await r.text()}`);
+  if (!r.ok) { const t = await r.text(); if (quotaHit(r.status, t)) return dbDown(`Update ${p}: ${r.status}`); throw new Error(`Update ${p}: ${r.status} ${t}`); }
 }
 /* ---------- Morning Brew: today's newsletter (morningbrew.com/issues/latest) ---------- */
 async function brewLatest() {
@@ -194,6 +206,7 @@ const SLOT_OF = { 'Torsten Slok (Apollo)': 'slok', 'Morning Brew': 'brew', 'Fede
 /* Keep the alerts collection small: every open of AURA reads it, and the free database plan
    allows 50,000 reads a day. Deletes alerts first seen over 14 days ago, and hidden ones over 2 days old. */
 async function pruneAlerts() {
+  if (DBDOWN) return;
   const parent = `projects/${PROJECT}/databases/(default)/documents/u/${AUTH.uid}`;
   const base = `https://firestore.googleapis.com/v1/${parent}`;
   const minus = n => dateET(new Date(Date.now() - n * 864e5));
@@ -218,14 +231,16 @@ async function main() {
   // Scheduled runs before 6:00 AM ET do nothing (one schedule line covers both winter and summer time).
   const hourET = Number(new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', hour: 'numeric', hourCycle: 'h23' }).format(new Date()));
   if (process.env.GITHUB_EVENT_NAME === 'schedule' && hourET < 6) { console.log('Before 6 AM ET, skipping this run.'); return; }
-  AUTH = await signIn();
-  console.log('Signed in. Today (ET):', todayET);
+  try { AUTH = await signIn(); console.log('Signed in. Today (ET):', todayET); }
+  catch (e) { dbDown(e.message); }
 
+  let fileQuote = null;
   // 0) Daily Stoic quote: one per day from quotes-library.json (never overwrites)
   try {
     const lib = JSON.parse(readFileSync(new URL('./quotes-library.json', import.meta.url), 'utf8'));
     const day = Math.round((Date.parse(todayET) - Date.parse('2026-12-13')) / 864e5);
     const q = lib[((day % lib.length) + lib.length) % lib.length];
+    fileQuote = { date: todayET, quote: q.quote, author: q.author, source: q.source, theme: q.theme };
     const made = await createDoc('quotes/' + todayET, { date: todayET, quote: q.quote, author: q.author, source: q.source, theme: q.theme, auto: true });
     console.log(made ? `Quote for ${todayET}: ${q.author}` : `Quote for ${todayET} already saved`);
   } catch (e) { console.warn('Quote step failed:', e.message); }
@@ -274,7 +289,7 @@ async function main() {
   }
 
   // 3) Torsten Slok: newest Daily Spark post (always its own card)
-  let slokId = null;
+  let slokId = null, slokStory = null;
   try {
     for (const sp of await dailySpark()) {
       const pub = sp.published || new Date();
@@ -283,7 +298,7 @@ async function main() {
       const story = { headline: sp.title, summary: sp.summary.slice(0, 500), slot: 'slok', date: dateET(pub), published: pub.toISOString(),
         tags: ['rates'], feed: 'Torsten Slok (Apollo)', sources: [{ name: 'Apollo · The Daily Spark', url: sp.url }], auto: true, added: todayET };
       await createDoc('stories/' + id, story);
-      slokId = id; break;
+      slokId = id; slokStory = story; break;
     }
   } catch (e) { console.warn('Daily Spark failed:', e.message); }
 
@@ -306,7 +321,7 @@ async function main() {
   const fresh8 = saved.sort((a, b) => b.t - a.t);
   const firstOf = slot => fresh8.find(x => x.slot === slot);
   const pick = [];
-  if (slokId) pick.push({ id: slokId });
+  if (slokId) pick.push({ id: slokId, story: slokStory });
   if (brewId) pick.push({ id: brewId, story: brewStory });
   for (const sl of brewId ? ['rates'] : ['rates', 'brew']) { const x = firstOf(sl); if (x) pick.push(x); }
   for (const x of fresh8) if (!pick.includes(x) && !(slokId && x.slot === 'slok') && !(brewId && x.slot === 'brew')) pick.push(x);
@@ -323,7 +338,7 @@ async function main() {
     pick.push({ id, story: st, fromAlert: true }); pool.push(id);
     if (pool.length > 40) break;
   }
-  const storyIds = [...fixed]; let tries = 0;
+  const storyIds = [...fixed]; let tries = 0; const cardData = {};
   for (const id of [...fixed, ...pool]) {
     if (storyIds.length >= 8 && !fixed.includes(id)) break;
     if (!fixed.includes(id) && storyIds.includes(id)) continue;
@@ -344,18 +359,33 @@ async function main() {
       if (entry.fromAlert) { if (r) await createDoc('stories/' + id, { ...d, ...upd }); }
       else if (Object.keys(upd).length) await updateDoc('stories/' + id, upd);
       ok = !!r;
+      cardData[id] = { ...d, ...upd, fromAlert: !!entry.fromAlert };
       console.log(`Summary ${r ? 'ok' : 'skipped'}: ${d.headline.slice(0, 50)}`);
     }
+    if (!cardData[id]) cardData[id] = { ...d, fromAlert: !!entry.fromAlert };
     if (fixed.includes(id) || ok) { if (!storyIds.includes(id)) storyIds.push(id); }
   }
   if (storyIds.length) await setDoc('state/brief', { date: todayET, storyIds, lede: '', auto: true });
+  // Same brief, saved to brief.json in the repo (public): AURA shows it if the database is behind.
+  // Cards that came from your private Google Alerts are left out of this file.
+  try {
+    const pick2 = k => ({ headline: k.headline, summary: k.summary || '', facts: k.facts || [], connections: k.connections || [], slot: k.slot || 'credit',
+      date: k.date, published: k.published, tags: k.tags || [], feed: k.feed, sources: (k.sources || []).filter(x => x && x.url).slice(0, 3) });
+    const cards = storyIds.filter(id => cardData[id] && !cardData[id].fromAlert).map(id => ({ id, ...pick2(cardData[id]) }));
+    if (cards.length) {
+      writeFileSync(new URL('./brief.json', import.meta.url), JSON.stringify({ date: todayET, generatedAt: new Date().toISOString(), databaseSaved: !DBDOWN, stories: cards, quote: fileQuote }, null, 1) + '\n');
+      console.log(`brief.json: ${cards.length} stories`);
+    }
+  } catch (e) { console.warn('brief.json failed:', e.message); }
   console.log(`Brief: ${storyIds.length} stories${slokId ? ' (incl. Torsten Slok)' : ''}; summaries ${GEMINI ? 'on' : 'off (no GEMINI_API_KEY)'}`);
   console.log(`Done: ${saved.length} new stories, ${newAlerts} new alerts.`);
+  if (DBDOWN) console.log('Database was unavailable: today\'s brief is in brief.json only.');
   await reportHealth({ ok: true, at: new Date().toISOString(), date: todayET, stories: saved.length, alerts: newAlerts, briefCards: storyIds.length,
     gemini: !GEMINI ? 'no key' : (GEM.keyProblem && !GEM.ok) ? 'key problem' : 'ok', geminiNote: GEM.keyProblem && !GEM.ok ? GEM.keyProblem : '' });
 }
 /** Tells AURA how this run went (state/health → news), so Today can warn you when something breaks. */
 async function reportHealth(news) {
+  if (DBDOWN) return;
   try { await updateDoc('state/health', { news }); } catch (e) { console.warn('Could not save health status:', e.message); }
 }
 main().catch(async e => {
