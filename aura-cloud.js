@@ -294,6 +294,17 @@
       return fs.enablePersistence({ synchronizeTabs: true }).catch(function () {});
     })
     .then(function () {
+      /* Save database reads: when AURA has been in the background for a minute (another tab, phone locked,
+         app switched), stop its live connection; it reconnects the moment you come back. A page left open
+         in the background could otherwise keep reconnecting and re-reading everything all night. */
+      var pauseT = null, paused = false;
+      document.addEventListener('visibilitychange', function () {
+        clearTimeout(pauseT);
+        if (document.hidden) pauseT = setTimeout(function () { if (document.hidden && !paused) { paused = true; fs.disableNetwork().catch(function () {}); } }, 60000);
+        else if (paused) { paused = false; fs.enableNetwork().catch(function () {}); }
+      });
+    })
+    .then(function () {
       var first = true;
       auth.onAuthStateChanged(function (u) {
         if (!u) { if (uid) location.reload(); else onDom(showSignIn); return; }
