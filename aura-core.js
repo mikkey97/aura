@@ -1719,7 +1719,9 @@ function live(mk, name, fn){
     try{
       mk().onSnapshot(s=>{ if(dead) return; tries=0; if(liveErr.delete(name)) renderLiveErr(); fn(s); },
         err=>{ dead=true; liveErr.add(name); renderLiveErr();
-          const code=err&&err.code; if(code==="revoked"||code==="invalid_argument") return;
+          const code=err&&err.code; if(code==="revoked"||code==="invalid_argument"||code==="invalid-argument") return;
+          /* out of the daily database quota: retrying only burns more reads, so wait 20 minutes */
+          if(code==="resource-exhausted"){ setTimeout(start, 20*60*1000); return; }
           tries++; setTimeout(start, Math.min(60000, 2000*2**Math.min(tries,5)) + Math.random()*1500); });
     }catch(e){ liveErr.add(name); renderLiveErr(); tries++; setTimeout(start, Math.min(60000, 2000*2**Math.min(tries,5))); }
   };
@@ -1821,7 +1823,7 @@ setInterval(()=>{ if(!document.hidden && todayISO()!==TODAY) location.reload(); 
       bioBusy=false;
     }
   });
-  live(()=>DB.collection("alerts"), "alerts", s=>{ alerts = s.docs.map(d=>({id:d.id, ...d.data()})); renderAlerts(); }, ()=>{});
+  live(()=>DB.collection("alerts").where("firstSeen", ">=", addDays(TODAY,-15)), "alerts", s=>{ alerts = s.docs.map(d=>({id:d.id, ...d.data()})); renderAlerts(); }, ()=>{});
   live(()=>DB.doc("state/alertfeeds"), "state/alertfeeds", s=>{ alertFeeds = s.exists && Array.isArray(s.data().feeds) ? s.data().feeds : []; renderAlerts(); }, ()=>{});
   const saveFeeds = feeds => DB.doc("state/alertfeeds").set({feeds, updated:TODAY});
   $("#alerts-add").addEventListener("submit", async e=>{
