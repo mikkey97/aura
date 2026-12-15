@@ -190,6 +190,30 @@ async function brewLatest() {
 const SLOT_OF = { 'Torsten Slok (Apollo)': 'slok', 'Morning Brew': 'brew', 'Federal Reserve': 'rates', 'Inflation': 'rates', 'Treasury yields': 'rates' };
 
 /* ---------- Run ---------- */
+
+/* Keep the alerts collection small: every open of AURA reads it, and the free database plan
+   allows 50,000 reads a day. Deletes alerts first seen over 14 days ago, and hidden ones over 2 days old. */
+async function pruneAlerts() {
+  const parent = `projects/${PROJECT}/databases/(default)/documents/u/${AUTH.uid}`;
+  const base = `https://firestore.googleapis.com/v1/${parent}`;
+  const minus = n => dateET(new Date(Date.now() - n * 864e5));
+  const query = async where => {
+    const r = await fetch(base + ':runQuery', { method: 'POST', headers: { authorization: 'Bearer ' + AUTH.token, 'content-type': 'application/json' },
+      body: JSON.stringify({ structuredQuery: { from: [{ collectionId: 'alerts' }], where, select: { fields: [{ fieldPath: '__name__' }] }, limit: 2000 } }) });
+    if (!r.ok) throw new Error(`prune query: ${r.status} ${(await r.text()).slice(0, 160)}`);
+    return (await r.json()).filter(x => x.document).map(x => x.document.name);
+  };
+  const old = await query({ fieldFilter: { field: { fieldPath: 'firstSeen' }, op: 'LESS_THAN', value: { stringValue: minus(14) } } });
+  const hidden = (await query({ fieldFilter: { field: { fieldPath: 'hidden' }, op: 'EQUAL', value: { booleanValue: true } } }));
+  const names = [...new Set([...old, ...hidden])];
+  for (let i = 0; i < names.length; i += 400) {
+    const r = await fetch(`https://firestore.googleapis.com/v1/projects/${PROJECT}/databases/(default)/documents:commit`, { method: 'POST',
+      headers: { authorization: 'Bearer ' + AUTH.token, 'content-type': 'application/json' }, body: JSON.stringify({ writes: names.slice(i, i + 400).map(n => ({ delete: n })) }) });
+    if (!r.ok) throw new Error(`prune delete: ${r.status}`);
+  }
+  if (names.length) console.log(`Removed ${names.length} old or hidden alerts`);
+}
+
 async function main() {
   // Scheduled runs before 6:00 AM ET do nothing (one schedule line covers both winter and summer time).
   const hourET = Number(new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', hour: 'numeric', hourCycle: 'h23' }).format(new Date()));
@@ -207,6 +231,8 @@ async function main() {
   } catch (e) { console.warn('Quote step failed:', e.message); }
   const now = Date.now(), maxAge = (CFG.maxAgeHours || 36) * 3600e3;
   const fresh = d => { const t = Date.parse(d); return !isNaN(t) && now - t <= maxAge; };
+
+  try { await pruneAlerts(); } catch (e) { console.warn('Alert cleanup failed:', e.message); }
 
   // 1) Google Alerts
   const feedsDoc = await getDoc('state/alertfeeds');
@@ -334,6 +360,7 @@ async function reportHealth(news) {
 }
 main().catch(async e => {
   console.error(e.message || e);
-  if (AUTH) await reportHealth({ ok: false, at: new Date().toISOString(), date: todayET, error: String(e.message || e).slice(0, 300) });
+  const msg = String(e.message || e); const quota = /RESOURCE_EXHAUSTED|: 429/.test(msg);
+  if (AUTH) await reportHealth({ ok: false, at: new Date().toISOString(), date: todayET, error: (quota ? 'The database hit its free daily read limit (resets 3 AM ET). ' : '') + msg.slice(0, 260) });
   process.exit(1);
 });
