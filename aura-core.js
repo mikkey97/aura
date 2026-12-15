@@ -229,7 +229,8 @@ let events = [];       // Mike's own calendar events (Looking Ahead), incl. recu
 let caledits = {days:{}, from:{}};
 let alerts = [];       // Google Alerts hits written by the morning run (alerts/<id>)
 let alertFeeds = [];   // state/alertfeeds.feeds: [{topic, url, added}]
-let alertsAll = false;  // Mike's changes to the built-in calendar: hidden for a day / from a date on
+let alertsAll = false, alertsRecent = [], alertsOld = [], alertsOldLoaded = false;
+function mergeAlerts(){ const m=new Map(); alertsOld.forEach(a=>m.set(a.id,a)); alertsRecent.forEach(a=>m.set(a.id,a)); alerts=[...m.values()]; renderAlerts(); }  // Mike's changes to the built-in calendar: hidden for a day / from a date on
 let activeTopic = null, activeAuthor = null, activeNode = null, activeSource = null;
 
 /* ============================================================
@@ -759,8 +760,8 @@ function renderAlerts(){
   }
   const more=$("#alerts-more");
   const total = alerts.filter(a=>!a.hidden && (a.published||a.firstSeen||"").slice(0,10) >= addDays(TODAY,-14)).length;
-  more.hidden = !(alertsAll || total > show.length);
-  more.textContent = alertsAll ? "Show fewer" : `Show all (${total}, last 2 weeks)`;
+  more.hidden = !(alertsAll || total > show.length || (!alertsOldLoaded && alerts.length));
+  more.textContent = alertsAll ? "Show fewer" : (alertsOldLoaded ? `Show all (${total}, last 2 weeks)` : "Show all (last 2 weeks)");
   const last = alerts.map(a=>a.firstSeen||"").sort().pop();
   $("#alerts-as").textContent = alertFeeds.length ? `${alertFeeds.length} feed${alertFeeds.length>1?"s":""}${last?` · checked ${niceDate(last)}`:""}` : "";
   $("#alerts-feeds").innerHTML = alertFeeds.map((f,i)=>`<div class="al-feed"><span class="al-topic">${esc(f.topic||"alert")}</span><span class="u">${esc(f.url)}</span><button class="ed" type="button" data-alrm="${i}">Remove</button></div>`).join("")
@@ -1823,7 +1824,9 @@ setInterval(()=>{ if(!document.hidden && todayISO()!==TODAY) location.reload(); 
       bioBusy=false;
     }
   });
-  live(()=>DB.collection("alerts").where("firstSeen", ">=", addDays(TODAY,-15)), "alerts", s=>{ alerts = s.docs.map(d=>({id:d.id, ...d.data()})); renderAlerts(); }, ()=>{});
+  /* Only the last 4 days stay live (the card shows 3); the 2-week list is fetched once, when you ask for it.
+     Every open of AURA reads these, so this keeps the free database quota safe. */
+  live(()=>DB.collection("alerts").where("firstSeen", ">=", addDays(TODAY,-4)), "alerts", s=>{ alertsRecent = s.docs.map(d=>({id:d.id, ...d.data()})); mergeAlerts(); }, ()=>{});
   live(()=>DB.doc("state/alertfeeds"), "state/alertfeeds", s=>{ alertFeeds = s.exists && Array.isArray(s.data().feeds) ? s.data().feeds : []; renderAlerts(); }, ()=>{});
   const saveFeeds = feeds => DB.doc("state/alertfeeds").set({feeds, updated:TODAY});
   $("#alerts-add").addEventListener("submit", async e=>{
@@ -1839,7 +1842,9 @@ setInterval(()=>{ if(!document.hidden && todayISO()!==TODAY) location.reload(); 
     if(b.dataset.confirm!=="1"){ b.dataset.confirm="1"; b.textContent="Tap again"; return; }
     try{ await saveFeeds(alertFeeds.filter((_,i)=>i!==+b.dataset.alrm)); }catch(err){}
   });
-  $("#alerts-more").addEventListener("click", ()=>{ alertsAll=!alertsAll; renderAlerts(); });
+  $("#alerts-more").addEventListener("click", ()=>{ alertsAll=!alertsAll; renderAlerts();
+    if(alertsAll && !alertsOldLoaded){ alertsOldLoaded=true;
+      DB.collection("alerts").where("firstSeen", ">=", addDays(TODAY,-15)).get().then(s=>{ alertsOld = s.docs.map(d=>({id:d.id, ...d.data()})); mergeAlerts(); }, ()=>{ alertsOldLoaded=false; }); } });
   live(()=>DB.doc("prefs/tabs"), "prefs/tabs", s=>{
     if(tabDrag.active || !s.exists) return;
     const o = s.data().order; applyTabOrder(o);
