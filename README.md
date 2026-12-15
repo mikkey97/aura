@@ -4,7 +4,10 @@ AURA runs entirely on your own free accounts. **Nothing here depends on Claude.*
 
 - **App:** https://mikkey97.github.io/aura/ (installed as an app in Chrome on the Mac and on the iPhone home screen)
 - **Code:** this repo, `mikkey97/aura` (public). Your data is **not** in here.
-- **Data:** Firebase project **"Personal OS"** (`personal-os-e28b9`), signed in as mikemusungu22@gmail.com. Only that account can read or write it.
+- **Data:** Supabase project **"AURA"** (`moxdmsustizcbbuaszvn`, free plan, no daily read limit), table `docs`, signed in with your AURA email and password. Row-level security means only your account can read or write it. Each device keeps its own copy, so AURA opens instantly and works offline (saving needs a connection).
+  - Storage code: `aura-cloud-sb.js` (app) and `supa.mjs` (GitHub jobs). Settings: `supabase-config.js` (the publishable key is meant to be public).
+  - Moved from Firebase on Dec 15, 2026. The old Firebase project and code (`aura-cloud.js`, `firebase-config.js`, branch `pre-supabase`) are kept as a fallback: to go back, point the two storage script tags in `index.html` at them again.
+  - New sign-ups are turned off in Supabase (Authentication → Sign In / Providers), so nobody else can create an account.
 - **Backups:** the private repo **`mikkey97/aura-backups`**. Only you can see it.
 
 ---
