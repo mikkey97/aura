@@ -1,8 +1,8 @@
 /* AURA service worker: makes AURA installable, opens instantly, and works offline.
    It shows the saved copy right away and quietly downloads the newest version in the
    background, so updates you push appear the next time AURA is opened.
-   The Firebase library files (gstatic.com) are saved too, so a slow network can't hold AURA up. */
-const CACHE = 'aura-v3';
+   The database library files (Firebase on gstatic.com, Supabase on jsdelivr) are saved too, so a slow network can't hold AURA up. */
+const CACHE = 'aura-v4';
 self.addEventListener('install', e => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(
   caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())
@@ -13,7 +13,8 @@ self.addEventListener('fetch', e => {
   const url = new URL(req.url);
   const mine = url.origin === location.origin;
   const firebaseLib = url.hostname === 'www.gstatic.com' && url.pathname.startsWith('/firebasejs/');
-  if (!mine && !firebaseLib) return;
+  const cdnLib = url.hostname === 'cdn.jsdelivr.net' && /^\/npm\/(@supabase\/supabase-js@2|htm@)/.test(url.pathname);   // Supabase + Money's UI library
+  if (!mine && !firebaseLib && !cdnLib) return;
   e.respondWith(caches.open(CACHE).then(async cache => {
     const cached = await cache.match(req, { ignoreSearch: mine && req.mode === 'navigate' });
     const fresh = fetch(req, mine ? { cache: 'no-cache' } : undefined)
