@@ -54,7 +54,10 @@
     h = h || {}; var et = etParts(now), out = [];
     var news = h.news || null;
     var newsDate = (news && news.date) || (b && b.date) || '';
-    if (news && news.ok === false && news.date === et.date) {
+    var fb = (typeof window !== 'undefined' && window.AuraFileBrief) || null;
+    if (fb && fb.date === et.date && news && news.date !== et.date) news = null;   // today's brief arrived via brief.json
+    if (fb && fb.date === et.date) newsDate = et.date;
+    if (news && news.ok === false && news.date === et.date && !(fb && fb.date === et.date)) {
       out.push({ key: 'news-failed', level: 'crit', title: 'This morning\u2019s news update failed',
         detail: news.error || 'The GitHub job stopped with an error.', fix: 'news' });
     } else if (newsDate !== et.date && et.mins >= 7 * 60 + 30) {
@@ -133,6 +136,7 @@
     c.use('db').then(function (DB) {
       if (!DB) return;
       DB.doc('state/health').onSnapshot(function (s) { health = s.exists ? s.data() : {}; loaded = true; render(); }, function () {});
+      window.addEventListener('aura-filebrief', function () { render(); });
       DB.doc('state/brief').onSnapshot(function (s) { brief = s.exists ? s.data() : null; render(); }, function () {});
     }).catch(function () {});
     setInterval(render, 10 * 60 * 1000);   // re-check every 10 minutes (e.g. after 7:30 AM)
