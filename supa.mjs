@@ -89,3 +89,13 @@ export async function purgeDeleted(days) {
   const cut = new Date(Date.now() - days * 864e5).toISOString();
   await rest(`docs?deleted=is.true&updated_at=lt.${q(cut)}`, { method: 'DELETE', prefer: 'return=minimal' });
 }
+/** Every path you have, including deleted ones (used when merging an old backup, so deletions stay deleted). */
+export async function allPaths() {
+  const out = new Set();
+  for (let from = 0; ; from += 1000) {
+    const j = await rest(`docs?select=path&order=path.asc&limit=1000&offset=${from}`);
+    for (const d of j) out.add(d.path);
+    if (j.length < 1000) break;
+  }
+  return out;
+}
