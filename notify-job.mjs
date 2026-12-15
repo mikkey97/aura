@@ -12,13 +12,11 @@
 import { readFileSync } from 'node:fs';
 import vm from 'node:vm';
 import webpush from 'web-push';
+import * as SB from './supa.mjs';
 
-const API_KEY = process.env.FIREBASE_API_KEY, PROJECT = process.env.FIREBASE_PROJECT_ID;
 const EMAIL = process.env.AURA_EMAIL, PASSWORD = process.env.AURA_PASSWORD;
-const FS_BASE = process.env.FIRESTORE_BASE || 'https://firestore.googleapis.com/v1';   // changeable only for testing
-const AUTH_BASE = process.env.AUTH_BASE || 'https://identitytoolkit.googleapis.com/v1';
 const DRY = process.env.DRY_RUN === '1';
-if (!API_KEY || !PROJECT || !EMAIL || !PASSWORD) { console.error('Missing settings: FIREBASE_API_KEY, FIREBASE_PROJECT_ID, AURA_EMAIL, AURA_PASSWORD'); process.exit(1); }
+if (!EMAIL || !PASSWORD) { console.error('Missing settings: AURA_EMAIL, AURA_PASSWORD'); process.exit(1); }
 
 /* ---------- time (Eastern) ---------- */
 const NOW = process.env.NOW ? new Date(process.env.NOW) : new Date();
@@ -34,58 +32,18 @@ const weekday = d => new Date(d2n(d) * 864e5).getUTCDay();
 const t12 = hm => { let [h, m] = hm.split(':').map(Number); const ap = h >= 12 ? 'PM' : 'AM'; h = h % 12 || 12; return `${h}:${String(m).padStart(2, '0')} ${ap}`; };
 const niceDate = d => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', timeZone: 'UTC' });
 
-/* ---------- Firebase (REST) ---------- */
+/* ---------- Database (Supabase, see supa.mjs) ---------- */
 let AUTH;
-async function signIn() {
-  const r = await fetch(`${AUTH_BASE}/accounts:signInWithPassword?key=${API_KEY}`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ email: EMAIL, password: PASSWORD, returnSecureToken: true }) });
-  const j = await r.json().catch(() => ({})); if (!r.ok) throw new Error('Sign-in failed: ' + JSON.stringify(j.error || j));
-  return { token: j.idToken, uid: j.localId };
-}
-const root = () => `${FS_BASE}/projects/${PROJECT}/databases/(default)/documents/u/${AUTH.uid}`;
-function fromValue(v) {
-  if (!v) return null;
-  if ('stringValue' in v) return v.stringValue; if ('integerValue' in v) return Number(v.integerValue);
-  if ('doubleValue' in v) return v.doubleValue; if ('booleanValue' in v) return v.booleanValue; if ('nullValue' in v) return null;
-  if ('timestampValue' in v) return v.timestampValue;
-  if ('arrayValue' in v) return (v.arrayValue.values || []).map(fromValue);
-  if ('mapValue' in v) return Object.fromEntries(Object.entries(v.mapValue.fields || {}).map(([k, x]) => [k, fromValue(x)]));
-  return null;
-}
-function dec(v) {   // undo AURA's nested-array wrapping (same as aura-cloud.js)
+async function signIn() { return SB.signIn(EMAIL, PASSWORD); }
+function dec(v) {   // undo AURA's old nested-array wrapping (same as aura-cloud-sb.js)
   if (Array.isArray(v)) return v.map(dec);
   if (v && typeof v === 'object') { const k = Object.keys(v); if (k.length === 1 && k[0] === '__auraArr') return dec(v.__auraArr); return Object.fromEntries(k.map(x => [x, dec(v[x])])); }
   return v;
 }
-function toValue(v) {
-  if (v === null || v === undefined) return { nullValue: null };
-  if (typeof v === 'boolean') return { booleanValue: v };
-  if (typeof v === 'number') return Number.isInteger(v) ? { integerValue: String(v) } : { doubleValue: v };
-  if (typeof v === 'string') return { stringValue: v };
-  if (Array.isArray(v)) return { arrayValue: { values: v.map(toValue) } };
-  return { mapValue: { fields: Object.fromEntries(Object.entries(v).filter(([, x]) => x !== undefined).map(([k, x]) => [k, toValue(x)])) } };
-}
-async function call(url, opts = {}) {
-  const r = await fetch(url, { ...opts, headers: { authorization: 'Bearer ' + AUTH.token, 'content-type': 'application/json' } });
-  if (r.status === 404) return null;
-  if (!r.ok) throw new Error(`${opts.method || 'GET'} ${url.replace(root(), '…')}: ${r.status} ${(await r.text()).slice(0, 200)}`);
-  return r.json();
-}
-async function getDoc(p) { const j = await call(`${root()}/${p}`); return j ? dec(fromValue({ mapValue: { fields: j.fields || {} } })) : null; }
-async function listCol(p) {
-  const out = []; let pageToken;
-  do {
-    const q = new URLSearchParams({ pageSize: '300' }); if (pageToken) q.set('pageToken', pageToken);
-    const j = await call(`${root()}/${p}?${q}`); if (!j) break;
-    for (const d of j.documents || []) out.push({ id: d.name.split('/').pop(), ...dec(fromValue({ mapValue: { fields: d.fields || {} } })) });
-    pageToken = j.nextPageToken;
-  } while (pageToken);
-  return out;
-}
-async function setFields(p, data) {
-  const mask = Object.keys(data).map(k => 'updateMask.fieldPaths=' + encodeURIComponent(k)).join('&');
-  return call(`${root()}/${p}?${mask}`, { method: 'PATCH', body: JSON.stringify({ fields: toValue(data).mapValue.fields }) });
-}
-async function delDoc(p) { return call(`${root()}/${p}`, { method: 'DELETE' }); }
+async function getDoc(p) { const d = await SB.getDoc(p); return d ? dec(d) : null; }
+async function listCol(p) { return (await SB.listCol(p)).map(dec); }
+async function setFields(p, data) { return SB.mergeDoc(p, data); }
+async function delDoc(p) { return SB.delDoc(p); }
 
 /* ---------- the calendar, exactly as AURA builds it (built-in classes/routine/one-offs + your events) ---------- */
 function builtins() {
