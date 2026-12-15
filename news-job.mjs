@@ -1,72 +1,37 @@
 /* AURA daily news job — runs on GitHub Actions every morning (no Claude, no AI).
-   1. Signs in to your AURA account (Firebase email + password from GitHub secrets).
+   1. Signs in to your AURA account (Supabase; email + password from GitHub secrets).
    2. Reads your Google Alerts feeds (saved in AURA under Today → Manage alerts) and saves new hits as Alerts.
    3. Runs the Google News searches in news-sources.json and saves new articles as News stories.
    4. Puts today's newest stories in the Morning Brief card on Today.
-   Nothing is ever deleted. Run it by hand from the repo's Actions tab → "AURA daily news" → Run workflow. */
+   Alerts older than 14 days are cleaned out; nothing else is deleted. Run it by hand from the repo's Actions tab → "AURA daily news" → Run workflow. */
 import { readFileSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
+import * as SB from './supa.mjs';
 
-const API_KEY = process.env.FIREBASE_API_KEY, PROJECT = process.env.FIREBASE_PROJECT_ID;
 const EMAIL = process.env.AURA_EMAIL, PASSWORD = process.env.AURA_PASSWORD;
-if (!API_KEY || !PROJECT || !EMAIL || !PASSWORD) { console.error('Missing settings: FIREBASE_API_KEY, FIREBASE_PROJECT_ID, AURA_EMAIL, AURA_PASSWORD'); process.exit(1); }
+if (!EMAIL || !PASSWORD) { console.error('Missing settings: AURA_EMAIL, AURA_PASSWORD'); process.exit(1); }
 const CFG = JSON.parse(readFileSync(new URL('./news-sources.json', import.meta.url), 'utf8'));
 const UA = 'Mozilla/5.0 (AURA news job; +https://github.com)';
 const todayET = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(new Date());
 const dateET = d => new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(d);
 const idOf = s => createHash('sha1').update(s).digest('hex').slice(0, 20);
 
-/* ---------- Firebase (REST) ---------- */
-async function signIn() {
-  const r = await fetch(`https://identitytoolkit.googleapis.com/v1/accounts:signInWithPassword?key=${API_KEY}`,
-    { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ email: EMAIL, password: PASSWORD, returnSecureToken: true }) });
-  const j = await r.json(); if (!r.ok) throw new Error('Sign-in failed: ' + JSON.stringify(j.error || j));
-  return { token: j.idToken, uid: j.localId };
-}
-function toValue(v) {
-  if (v === null || v === undefined) return { nullValue: null };
-  if (typeof v === 'boolean') return { booleanValue: v };
-  if (typeof v === 'number') return Number.isInteger(v) ? { integerValue: String(v) } : { doubleValue: v };
-  if (typeof v === 'string') return { stringValue: v };
-  if (Array.isArray(v)) return { arrayValue: { values: v.map(toValue) } };
-  return { mapValue: { fields: Object.fromEntries(Object.entries(v).filter(([, x]) => x !== undefined).map(([k, x]) => [k, toValue(x)])) } };
-}
-function fromValue(v) {
-  if (!v) return null;
-  if ('stringValue' in v) return v.stringValue; if ('integerValue' in v) return Number(v.integerValue);
-  if ('doubleValue' in v) return v.doubleValue; if ('booleanValue' in v) return v.booleanValue; if ('nullValue' in v) return null;
-  if ('arrayValue' in v) return (v.arrayValue.values || []).map(fromValue);
-  if ('mapValue' in v) return Object.fromEntries(Object.entries(v.mapValue.fields || {}).map(([k, x]) => [k, fromValue(x)]));
-  return null;
-}
+/* ---------- Database (Supabase, see supa.mjs) ---------- */
 let AUTH;
-/* If the database is out of its free daily quota (or can't be reached), the job keeps going without it:
-   it still pulls the news, writes the Gemini summaries and saves the brief to brief.json in the repo,
-   which AURA shows when the database is behind. */
+/* If the database can't be reached, the job keeps going without it: it still pulls the news,
+   writes the Gemini summaries and saves the brief to brief.json in the repo, which AURA shows
+   when the database is behind. */
 let DBDOWN = false;
-const quotaHit = (status, text) => status === 429 || /RESOURCE_EXHAUSTED/.test(text || '');
 function dbDown(why) { if (!DBDOWN) console.warn('Database unavailable, continuing without it:', String(why).slice(0, 160)); DBDOWN = true; }
-const docUrl = p => `https://firestore.googleapis.com/v1/projects/${PROJECT}/databases/(default)/documents/u/${AUTH.uid}/${p}`;
-async function getDoc(p) {
-  if (DBDOWN) return null;
-  const r = await fetch(docUrl(p), { headers: { authorization: 'Bearer ' + AUTH.token } });
-  if (r.status === 404) return null;
-  if (!r.ok) { const t = await r.text(); if (quotaHit(r.status, t)) { dbDown(`Read ${p}: ${r.status}`); return null; } throw new Error(`Read ${p}: ${r.status} ${t}`); }
-  const j = await r.json(); return fromValue({ mapValue: { fields: j.fields || {} } });
+async function guard(fn, fallback) {
+  if (DBDOWN || !AUTH) return fallback;
+  try { return await fn(); } catch (e) { if (e.down) { dbDown(e.message); return fallback; } throw e; }
 }
+const getDoc = p => guard(() => SB.getDoc(p), null);
 /** Create only if missing (keeps what's already saved). Returns true if created. */
-async function createDoc(p, data) {
-  if (DBDOWN) return true;
-  const r = await fetch(docUrl(p) + '?currentDocument.exists=false', { method: 'PATCH', headers: { authorization: 'Bearer ' + AUTH.token, 'content-type': 'application/json' }, body: JSON.stringify({ fields: toValue(data).mapValue.fields }) });
-  if (r.ok) return true; if (r.status === 400 || r.status === 409 || r.status === 412) return false;
-  const t = await r.text(); if (quotaHit(r.status, t)) { dbDown(`Write ${p}: ${r.status}`); return true; }
-  throw new Error(`Write ${p}: ${r.status} ${t}`);
-}
-async function setDoc(p, data) {
-  if (DBDOWN) return;
-  const r = await fetch(docUrl(p), { method: 'PATCH', headers: { authorization: 'Bearer ' + AUTH.token, 'content-type': 'application/json' }, body: JSON.stringify({ fields: toValue(data).mapValue.fields }) });
-  if (!r.ok) { const t = await r.text(); if (quotaHit(r.status, t)) return dbDown(`Write ${p}: ${r.status}`); throw new Error(`Write ${p}: ${r.status} ${t}`); }
-}
+const createDoc = (p, data) => guard(() => SB.createDoc(p, data), true);
+const setDoc = (p, data) => guard(() => SB.setDoc(p, data), undefined);
+const updateDoc = (p, data) => guard(() => SB.mergeDoc(p, data), undefined);
 
 /* ---------- Feeds ---------- */
 const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', '#39': "'" };
@@ -182,12 +147,6 @@ async function summarize(story, url, body) {
   }
   return null;
 }
-async function updateDoc(p, data) {
-  if (DBDOWN) return;
-  const mask = Object.keys(data).map(k => 'updateMask.fieldPaths=' + encodeURIComponent(k)).join('&');
-  const r = await fetch(docUrl(p) + '?' + mask, { method: 'PATCH', headers: { authorization: 'Bearer ' + AUTH.token, 'content-type': 'application/json' }, body: JSON.stringify({ fields: toValue(data).mapValue.fields }) });
-  if (!r.ok) { const t = await r.text(); if (quotaHit(r.status, t)) return dbDown(`Update ${p}: ${r.status}`); throw new Error(`Update ${p}: ${r.status} ${t}`); }
-}
 /* ---------- Morning Brew: today's newsletter (morningbrew.com/issues/latest) ---------- */
 async function brewLatest() {
   const page = await getText('https://www.morningbrew.com/issues/latest');
@@ -206,24 +165,13 @@ const SLOT_OF = { 'Torsten Slok (Apollo)': 'slok', 'Morning Brew': 'brew', 'Fede
 /* Keep the alerts collection small: every open of AURA reads it, and the free database plan
    allows 50,000 reads a day. Deletes alerts first seen over 14 days ago, and hidden ones over 2 days old. */
 async function pruneAlerts() {
-  if (DBDOWN) return;
-  const parent = `projects/${PROJECT}/databases/(default)/documents/u/${AUTH.uid}`;
-  const base = `https://firestore.googleapis.com/v1/${parent}`;
+  if (DBDOWN || !AUTH) return;
   const minus = n => dateET(new Date(Date.now() - n * 864e5));
-  const query = async where => {
-    const r = await fetch(base + ':runQuery', { method: 'POST', headers: { authorization: 'Bearer ' + AUTH.token, 'content-type': 'application/json' },
-      body: JSON.stringify({ structuredQuery: { from: [{ collectionId: 'alerts' }], where, select: { fields: [{ fieldPath: '__name__' }] }, limit: 2000 } }) });
-    if (!r.ok) throw new Error(`prune query: ${r.status} ${(await r.text()).slice(0, 160)}`);
-    return (await r.json()).filter(x => x.document).map(x => x.document.name);
-  };
-  const old = await query({ fieldFilter: { field: { fieldPath: 'firstSeen' }, op: 'LESS_THAN', value: { stringValue: minus(14) } } });
-  const hidden = (await query({ fieldFilter: { field: { fieldPath: 'hidden' }, op: 'EQUAL', value: { booleanValue: true } } }));
+  const old = await SB.findPaths('alerts', `data->>firstSeen=lt.${minus(14)}`);
+  const hidden = await SB.findPaths('alerts', 'data->>hidden=eq.true');
   const names = [...new Set([...old, ...hidden])];
-  for (let i = 0; i < names.length; i += 400) {
-    const r = await fetch(`https://firestore.googleapis.com/v1/projects/${PROJECT}/databases/(default)/documents:commit`, { method: 'POST',
-      headers: { authorization: 'Bearer ' + AUTH.token, 'content-type': 'application/json' }, body: JSON.stringify({ writes: names.slice(i, i + 400).map(n => ({ delete: n })) }) });
-    if (!r.ok) throw new Error(`prune delete: ${r.status}`);
-  }
+  await SB.delMany(names);
+  await SB.purgeDeleted(60);   // old "deleted" markers
   if (names.length) console.log(`Removed ${names.length} old or hidden alerts`);
 }
 
@@ -231,8 +179,8 @@ async function main() {
   // Scheduled runs before 6:00 AM ET do nothing (one schedule line covers both winter and summer time).
   const hourET = Number(new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', hour: 'numeric', hourCycle: 'h23' }).format(new Date()));
   if (process.env.GITHUB_EVENT_NAME === 'schedule' && hourET < 6) { console.log('Before 6 AM ET, skipping this run.'); return; }
-  try { AUTH = await signIn(); console.log('Signed in. Today (ET):', todayET); }
-  catch (e) { dbDown(e.message); }
+  try { AUTH = await SB.signIn(EMAIL, PASSWORD); console.log('Signed in. Today (ET):', todayET); }
+  catch (e) { if (e.down) dbDown(e.message); else throw e; }
 
   let fileQuote = null;
   // 0) Daily Stoic quote: one per day from quotes-library.json (never overwrites)
@@ -390,7 +338,7 @@ async function reportHealth(news) {
 }
 main().catch(async e => {
   console.error(e.message || e);
-  const msg = String(e.message || e); const quota = /RESOURCE_EXHAUSTED|: 429/.test(msg);
-  if (AUTH) await reportHealth({ ok: false, at: new Date().toISOString(), date: todayET, error: (quota ? 'The database hit its free daily read limit (resets 3 AM ET). ' : '') + msg.slice(0, 260) });
+  const msg = String(e.message || e); const quota = !!e.down;
+  if (AUTH) await reportHealth({ ok: false, at: new Date().toISOString(), date: todayET, error: (quota ? 'The database could not be reached. ' : '') + msg.slice(0, 260) });
   process.exit(1);
 });
