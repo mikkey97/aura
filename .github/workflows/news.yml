@@ -5,7 +5,7 @@ on:
     - cron: "0 12,13,15 * * *"  # backup runs in case GitHub starts the 6 AM run late (repeating a run is safe)
   workflow_dispatch: {}       # lets you run it by hand from the Actions tab
 permissions:
-  contents: write              # only used by the keep-alive step below
+  contents: write              # saves brief.json, and the keep-alive step below
 jobs:
   news:
     runs-on: ubuntu-latest
@@ -24,6 +24,18 @@ jobs:
           AURA_EMAIL: ${{ secrets.AURA_EMAIL }}
           AURA_PASSWORD: ${{ secrets.AURA_PASSWORD }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.API_KEY }}
+      # Save today's brief to brief.json in the repo, so AURA can show it even when the database is out of quota.
+      - name: Save brief.json
+        if: always()
+        run: |
+          if [ -f brief.json ] && [ -n "$(git status --porcelain brief.json)" ]; then
+            git config user.name "AURA news"
+            git config user.email "actions@users.noreply.github.com"
+            git add brief.json && git commit -q -m "News brief $(TZ=America/New_York date +%F)"
+            for i in 1 2 3; do git pull -q --rebase && git push -q && echo "brief.json saved." && break; sleep 5; done
+          else
+            echo "No brief.json changes."
+          fi
       # GitHub turns off scheduled jobs in a public repo after 60 days with no commits.
       # If nothing has been committed for 45 days, this adds an empty "keep-alive" commit so the news never stops.
       - name: Keep the schedule alive
