@@ -1,0 +1,196 @@
+{
+ "date": "2026-12-15",
+ "generatedAt": "2026-12-15T16:10:08.795Z",
+ "databaseSaved": false,
+ "stories": [
+  {
+   "id": "749eed79dd3d8a067ba4",
+   "headline": "Key Topics for Investors in 2027",
+   "summary": "The two stories most likely to shape markets in 2027 are whether AI investment translates into real productivity gains, and whether the Fed will hold rates higher as that plays out. Subscribe for daily updates.",
+   "facts": [],
+   "connections": [],
+   "slot": "slok",
+   "date": "2026-12-15",
+   "published": "2026-12-15T16:05:22.482Z",
+   "tags": [
+    "rates"
+   ],
+   "feed": "Torsten Slok (Apollo)",
+   "sources": [
+    {
+     "name": "Apollo · The Daily Spark",
+     "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/key-topics-for-investors-in-2027"
+    }
+   ]
+  },
+  {
+   "id": "c5825b47a1dfe67cb2e1",
+   "headline": "A chip restriction fight is brewing at the G20...",
+   "summary": "",
+   "facts": [],
+   "connections": [],
+   "slot": "brew",
+   "date": "2026-12-15",
+   "published": "2026-12-15T16:05:22.725Z",
+   "tags": [],
+   "feed": "Morning Brew",
+   "sources": [
+    {
+     "name": "Morning Brew",
+     "url": "https://www.morningbrew.com/issues/latest"
+    }
+   ]
+  },
+  {
+   "id": "9b8afca501a06cd44a91",
+   "headline": "Council Publishes Final Compromise Texts Amending EU Securitisation Regulation and Capital Requirements Regulation",
+   "summary": "The EU Council published final compromise texts amending the Securitisation Regulation and Capital Requirements Regulation following an October 21 trilogue. Publication is expected in Q2 next year, entering into force 20 days later.",
+   "facts": [
+    "The EU Council published final compromise texts amending the Securitisation Regulation and Capital Requirements Regulation following an October 21 trilogue. Publication is expected in Q2 next year, entering into force 20 days later."
+   ],
+   "connections": [
+    "The updated regulations carry direct implications for credit markets, specifically CLOs and other securitisations of leveraged loans."
+   ],
+   "slot": "credit",
+   "date": "2026-12-15",
+   "published": "2026-12-15T15:48:01.000Z",
+   "tags": [
+    "lev-loans"
+   ],
+   "feed": "Leveraged loans",
+   "sources": [
+    {
+     "name": "JD Supra",
+     "url": "https://www.jdsupra.com/legalnews/council-publishes-final-compromise-7558120/"
+    }
+   ]
+  },
+  {
+   "id": "86e897695d2878552599",
+   "headline": "Profit-starved CLO managers experiment with new deal structures",
+   "summary": "In the $1.4 trillion collateralized loan obligation market, profit-starved managers are experimenting with new deal structures, private credit, and collateralized fund obligations to cope with a shortage of leveraged buyout debt.",
+   "facts": [
+    "In the $1.4 trillion collateralized loan obligation market, profit-starved managers are experimenting with new deal structures, private credit, and collateralized fund obligations to cope with a shortage of leveraged buyout debt."
+   ],
+   "connections": [
+    "This shift impacts credit markets and deal-making as managers try to maintain economics amid tight arbitrage and a looming 2028 debt maturity wall."
+   ],
+   "slot": "credit",
+   "date": "2026-12-15",
+   "published": "2026-12-15T15:15:25.000Z",
+   "tags": [
+    "lev-loans"
+   ],
+   "feed": "Leveraged loans",
+   "sources": [
+    {
+     "name": "Asset Securitization Report",
+     "url": "https://asreport.americanbanker.com/external-article/profit-starved-clo-managers-experiment-with-new-deal-structures"
+    }
+   ]
+  },
+  {
+   "id": "59c61497d20491d41add",
+   "headline": "Rackspace: Lost In The Cloud",
+   "summary": "Apollo took Rackspace private for $4.3bn in 2016, took it public in 2020 with heavy debt, and executed a 2024 liability management exercise. Rackspace's recent AI pivot with AMD and Palantir caused its distressed second-out term loan to rally from the mid-20s to roughly 90.",
+   "facts": [
+    "Apollo took Rackspace private for $4.3bn in 2016, took it public in 2020 with heavy debt, and executed a 2024 liability management exercise. Rackspace's recent AI pivot with AMD and Palantir caused its distressed second-out term loan to rally from the mid-20s to roughly 90."
+   ],
+   "connections": [
+    "It illustrates how distressed credit and liability management outcomes can be radically flipped by sudden operational turnarounds like an AI pivot."
+   ],
+   "slot": "credit",
+   "date": "2026-12-15",
+   "published": "2026-12-15T14:28:07.000Z",
+   "tags": [
+    "refi"
+   ],
+   "feed": "Refinancing",
+   "sources": [
+    {
+     "name": "Hedge Fund Alpha",
+     "url": "https://hedgefundalpha.com/stocks/rackspace-lost-in-the-cloud/"
+    }
+   ]
+  },
+  {
+   "id": "91fcbf85b96937e6eb40",
+   "headline": "Chorus Capital closes sixth private credit fund at $4.4bn",
+   "summary": "London-based Chorus Capital closed its sixth private credit fund at $4.4bn (£3.4bn), exceeding its target by 25% and raising 75% more than its predecessor. North American investors provided 57% of capital, with pension funds making up 72%.",
+   "facts": [
+    "London-based Chorus Capital closed its sixth private credit fund at $4.4bn (£3.4bn), exceeding its target by 25% and raising 75% more than its predecessor. North American investors provided 57% of capital, with pension funds making up 72%."
+   ],
+   "connections": [
+    "This highlights robust institutional demand and significant dry powder for private credit deployment, driven largely by pension fund allocations."
+   ],
+   "slot": "credit",
+   "date": "2026-12-15",
+   "published": "2026-12-15T13:22:54.000Z",
+   "tags": [
+    "private-credit"
+   ],
+   "feed": "Private credit",
+   "sources": [
+    {
+     "name": "Alternative Credit Investor",
+     "url": "https://alternativecreditinvestor.com/2026/12/15/chorus-capital-closes-sixth-private-credit-fund-at-4-4bn/"
+    }
+   ]
+  },
+  {
+   "id": "924f4bfd7753fea7c4fc",
+   "headline": "PE is rolling up gyms as costs bite",
+   "summary": "Private equity deal value in fitness gyms reached $4 billion globally by November 18, 2026, up from $2.5 billion in 2025, driven by buy-and-build consolidation strategies to offset rising energy and wage costs.",
+   "facts": [
+    "Private equity deal value in fitness gyms reached $4 billion globally by November 18, 2026, up from $2.5 billion in 2025, driven by buy-and-build consolidation strategies to offset rising energy and wage costs."
+   ],
+   "connections": [
+    "This highlights active mid-market M&A deal-making and regional roll-ups as sponsors seek scale to combat rising operating overhead."
+   ],
+   "slot": "credit",
+   "date": "2026-12-15",
+   "published": "2026-12-15T12:40:11.000Z",
+   "tags": [
+    "private-credit"
+   ],
+   "feed": "PitchBook News",
+   "sources": [
+    {
+     "name": "PitchBook",
+     "url": "https://pitchbook.com/news/articles/pe-is-rolling-up-gyms-as-costs-bite"
+    }
+   ]
+  },
+  {
+   "id": "b551992370484969358a",
+   "headline": "3 Hotchkis & Wiley Mutual Funds for Disciplined Value Investing",
+   "summary": "Hotchkis & Wiley manages $39B using a disciplined value strategy, highlighting three top-ranked mutual funds: HWGAX (18.8% 3-year return, 1% expense ratio), HOMPX (14.8% 3-year return, 0.21% expense ratio), and HWHAX.",
+   "facts": [
+    "Hotchkis & Wiley manages $39B using a disciplined value strategy, highlighting three top-ranked mutual funds: HWGAX (18.8% 3-year return, 1% expense ratio), HOMPX (14.8% 3-year return, 0.21% expense ratio), and HWHAX."
+   ],
+   "connections": [
+    "It highlights active value equity and high-yield fixed-income options as investors reassess growth stocks and debt markets amid economic uncertainty."
+   ],
+   "slot": "credit",
+   "date": "2026-12-15",
+   "published": "2026-12-15T12:00:00.000Z",
+   "tags": [
+    "hy"
+   ],
+   "feed": "High-yield bonds",
+   "sources": [
+    {
+     "name": "TradingView",
+     "url": "https://www.tradingview.com/news/zacks:426f56c2d094b:0-3-hotchkis-wiley-mutual-funds-for-disciplined-value-investing/"
+    }
+   ]
+  }
+ ],
+ "quote": {
+  "date": "2026-12-15",
+  "quote": "No man is free who is not master of himself.",
+  "author": "Epictetus",
+  "source": "Fragments, George Long translation (1877)",
+  "theme": "Master yourself"
+ }
+}
