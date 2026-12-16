@@ -1,17 +1,17 @@
 {
  "date": "2026-12-16",
- "generatedAt": "2026-12-16T11:06:20.759Z",
+ "generatedAt": "2026-12-16T19:46:24.143Z",
  "databaseSaved": true,
  "stories": [
   {
-   "id": "749eed79dd3d8a067ba4",
-   "headline": "Key Topics for Investors in 2027",
-   "summary": "The two stories most likely to shape markets in 2027 are whether AI investment translates into real productivity gains, and whether the Fed will hold rates higher as that plays out. Subscribe for daily updates.",
+   "id": "185baab83adbee00d964",
+   "headline": "2027 Data Center Outlook",
+   "summary": "With AI currently accounting for more than 1% of GDP growth, the outlook for AI spending has become unusually important for the Fed and markets. Subscribe for daily updates.",
    "facts": [],
    "connections": [],
    "slot": "slok",
    "date": "2026-12-16",
-   "published": "2026-12-16T11:01:03.207Z",
+   "published": "2026-12-16T19:45:50.416Z",
    "tags": [
     "rates"
    ],
@@ -19,7 +19,7 @@
    "sources": [
     {
      "name": "Apollo · The Daily Spark",
-     "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/key-topics-for-investors-in-2027"
+     "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/2027-data-center-outlook"
     }
    ]
   },
@@ -31,7 +31,7 @@
    "connections": [],
    "slot": "brew",
    "date": "2026-12-16",
-   "published": "2026-12-16T11:01:03.637Z",
+   "published": "2026-12-16T19:45:51.034Z",
    "tags": [],
    "feed": "Morning Brew",
    "sources": [
@@ -42,146 +42,146 @@
    ]
   },
   {
-   "id": "4a7ee2c70a77764a179a",
-   "headline": "Private Markets in Focus: 2026 in Review",
-   "summary": "The private markets reached about $17 trillion, with retail investors projected to invest nearly $1 trillion by 2030, prompting stricter SEC valuation rules and a DOL fiduciary guideline for defined contribution plans.",
+   "id": "e0da079979f68e0ce5f4",
+   "headline": "The Federal Reserve Plans to Hike Interest Rates Again. What Does That Mean for the Crypto Market in 2027?",
+   "summary": "The Fed raised the federal funds rate to 4%-4.25% and signaled two more hikes in 2027, which typically headwind crypto's speculative demand and expensive leverage.",
    "facts": [
-    "The private markets reached about $17 trillion, with retail investors projected to invest nearly $1 trillion by 2030, prompting stricter SEC valuation rules and a DOL fiduciary guideline for defined contribution plans."
+    "The Fed raised the federal funds rate to 4%-4.25% and signaled two more hikes in 2027, which typically headwind crypto's speculative demand and expensive leverage."
    ],
    "connections": [
-    "Regulatory changes and credit defaults are shifting private credit toward asset-backed finance and altering direct lending standards."
+    "Higher risk-free rates make fixed-income alternatives more attractive and increase borrowing costs, dampening leveraged trading and risk-taking."
    ],
-   "slot": "credit",
+   "slot": "rates",
    "date": "2026-12-16",
-   "published": "2026-12-16T08:51:26.000Z",
+   "published": "2026-12-16T17:00:02.000Z",
    "tags": [
-    "private-credit"
+    "fed"
    ],
-   "feed": "Private credit",
+   "feed": "Federal Reserve",
    "sources": [
     {
-     "name": "Kroll",
-     "url": "https://www.kroll.com/en/tools-and-platforms/private-markets-in-focus-2026-review"
+     "name": "The Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/16/the-federal-reserve-plans-to-hike-interest-rates-again-what-does-that-mean-for-the-crypto-market-in-2027/"
     }
    ]
   },
   {
-   "id": "0a809b1abea128c605d6",
-   "headline": "Zionsville Deputy Mayor Justin Hage steps down to take private sector job",
-   "summary": "Zionsville Deputy Mayor Justin Hage is stepping down at the end of the year to take a private sector job, after serving since August 2024 and leading economic development since January 2025.",
+   "id": "e3c752ab511384d7fbf0",
+   "headline": "S&P follows Fitch in cutting Icahn Enterprise rating further into junk",
+   "summary": "S&P downgraded Icahn Enterprises' issuer credit rating two notches from B+ to B- with a negative outlook, following a similar move by Moody's, causing the stock to slide 16%.",
    "facts": [
-    "Zionsville Deputy Mayor Justin Hage is stepping down at the end of the year to take a private sector job, after serving since August 2024 and leading economic development since January 2025."
+    "S&P downgraded Icahn Enterprises' issuer credit rating two notches from B+ to B- with a negative outlook, following a similar move by Moody's, causing the stock to slide 16%."
    ],
    "connections": [
-    "This local administrative personnel change has no direct impact on interest rates, credit markets, or corporate deal-making."
+    "It highlights how credit rating downgrades severely reduce a firm's financial flexibility and heighten refinancing risks for upcoming debt maturities like the $1.38B due in 2027."
    ],
    "slot": "credit",
    "date": "2026-12-16",
-   "published": "2026-12-16T08:05:04.000Z",
+   "published": "2026-12-16T19:06:56.000Z",
+   "tags": [
+    "refi"
+   ],
+   "feed": "Refinancing",
+   "sources": [
+    {
+     "name": "TradingView",
+     "url": "https://www.tradingview.com/news/seekingalpha:31495ed39094b:0-s-p-follows-fitch-in-cutting-icahn-enterprise-rating-further-into-junk/"
+    }
+   ]
+  },
+  {
+   "id": "cc59a16341214d971da7",
+   "headline": "Nuveen Closes Largest CLO Equity Fund Yet With $541 Million In Commitments",
+   "summary": "Nuveen closed its third CLO equity fund at $541 million, exceeding its target and marking its largest CLO equity fund to date. The fund targets institutional and wealth investors globally.",
+   "facts": [
+    "Nuveen closed its third CLO equity fund at $541 million, exceeding its target and marking its largest CLO equity fund to date. The fund targets institutional and wealth investors globally."
+   ],
+   "connections": [
+    "It highlights robust investor demand for alternative credit and yield amid ongoing market volatility."
+   ],
+   "slot": "credit",
+   "date": "2026-12-16",
+   "published": "2026-12-16T18:14:15.000Z",
+   "tags": [
+    "clo"
+   ],
+   "feed": "CLOs",
+   "sources": [
+    {
+     "name": "Pulse 2.0",
+     "url": "https://pulse2.com/nuveen-closes-largest-clo-equity-fund-yet-with-541-million-in-commitments/"
+    }
+   ]
+  },
+  {
+   "id": "51f86c00cb6dd606ede9",
+   "headline": "Northern dam backers argue in court to take private property",
+   "summary": "The Nowood Watershed Improvement District argued in court that it acted in substantial compliance with state law to acquire private easements from five landowners and a bank for a northern Wyoming dam.",
+   "facts": [
+    "The Nowood Watershed Improvement District argued in court that it acted in substantial compliance with state law to acquire private easements from five landowners and a bank for a northern Wyoming dam."
+   ],
+   "connections": [
+    "Eminent domain disputes and property rights litigation directly impact capital project execution, project financing costs, and the enforceability of infrastructure deal-making."
+   ],
+   "slot": "credit",
+   "date": "2026-12-16",
+   "published": "2026-12-16T17:05:46.000Z",
    "tags": [
     "lbo"
    ],
    "feed": "LBOs",
    "sources": [
     {
-     "name": "The Hamilton County Reporter",
-     "url": "https://readthereporter.com/zionsville-deputy-mayor-justin-hage-steps-down-to-take-private-sector-job/"
+     "name": "Douglas Budget",
+     "url": "https://www.douglas-budget.com/article/2017,northern-dam-backers-argue-in-court-to-take-private-property"
     }
    ]
   },
   {
-   "id": "6039a4c9c7343bef11ba",
-   "headline": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
-   "summary": "U.S. Treasury yields held steady following a two-session decline driven by an equities sell-off, with the 10-year at 4.8432%, the 2-year at 4.6894%, and the 30-year at 5.2405%, as markets await retail sales data.",
+   "id": "b959a6241f036fa5c602",
+   "headline": "Divergence in the US Leveraged Loan Market: Lower-Credit-Quality Borrowers Face Discounted Financing, While Hot M&A Loans Drive Down Interest Rates",
+   "summary": "Stressed U.S. leveraged loan borrowers face discounted financing and stricter covenants (e.g., Brookfield's $1.35B loan dropping from 98.5 to 95 cents). Conversely, oversubscribed M&A loans like CCC's $2.85B deal drove spreads down from 425 to 375 bps.",
    "facts": [
-    "U.S. Treasury yields held steady following a two-session decline driven by an equities sell-off, with the 10-year at 4.8432%, the 2-year at 4.6894%, and the 30-year at 5.2405%, as markets await retail sales data."
+    "Stressed U.S. leveraged loan borrowers face discounted financing and stricter covenants (e.g., Brookfield's $1.35B loan dropping from 98.5 to 95 cents). Conversely, oversubscribed M&A loans like CCC's $2.85B deal drove spreads down from 425 to 375 bps."
    ],
    "connections": [
-    "Yield stability reflects safe-haven demand amid sticky core inflation and equities volatility, influencing borrowing costs and market expectations ahead of Fed commentary."
-   ],
-   "slot": "rates",
-   "date": "2026-12-16",
-   "published": "2026-12-16T07:34:44.000Z",
-   "tags": [
-    "treasuries"
-   ],
-   "feed": "Treasury yields",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html"
-    }
-   ]
-  },
-  {
-   "id": "0dd7becf811c0ceeccb8",
-   "headline": "UK inflation holds at 3.6% despite pressure from fuel and energy prices",
-   "summary": "UK annual CPI inflation held steady at 3.6% in November, beating economists' forecasts of 3.7% as easing fuel prices offset rises in food, clothing, and energy costs.",
-   "facts": [
-    "UK annual CPI inflation held steady at 3.6% in November, beating economists' forecasts of 3.7% as easing fuel prices offset rises in food, clothing, and energy costs."
-   ],
-   "connections": [
-    "This lower-than-expected reading eases pressure on the Bank of England ahead of its upcoming interest rate decision."
-   ],
-   "slot": "rates",
-   "date": "2026-12-16",
-   "published": "2026-12-16T07:03:00.000Z",
-   "tags": [
-    "inflation"
-   ],
-   "feed": "Inflation",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates"
-    }
-   ]
-  },
-  {
-   "id": "22eaa5227bd3fe902216",
-   "headline": "Breaking: United Kingdom CPI inflation stays unchanged at 3.6% YoY in November, misses estimates",
-   "summary": "UK headline CPI inflation stayed unchanged at 3.6% YoY in November, missing market forecasts of 3.7%. Core CPI rose 2.8% YoY, also missing expectations.",
-   "facts": [
-    "UK headline CPI inflation stayed unchanged at 3.6% YoY in November, missing market forecasts of 3.7%. Core CPI rose 2.8% YoY, also missing expectations."
-   ],
-   "connections": [
-    "Slower inflation growth reduces pressure on the Bank of England to raise interest rates, impacting yields, borrowing costs, and valuation models."
-   ],
-   "slot": "rates",
-   "date": "2026-12-16",
-   "published": "2026-12-16T07:01:33.000Z",
-   "tags": [
-    "inflation"
-   ],
-   "feed": "Inflation",
-   "sources": [
-    {
-     "name": "FXStreet",
-     "url": "https://www.fxstreet.com/news/breaking-united-kingdom-cpi-inflation-stays-unchanged-at-36-yoy-in-november-misses-estimates-202612160701"
-    }
-   ]
-  },
-  {
-   "id": "9af575c5b8b4e4038d6d",
-   "headline": "Syndicated Loan Markets & Lending Data",
-   "summary": "PitchBook provides an index page of syndicated loan market research, lending data, and credit news, featuring reports on European and US leveraged loan outlooks, distressed debt, and default trends.",
-   "facts": [
-    "PitchBook provides an index page of syndicated loan market research, lending data, and credit news, featuring reports on European and US leveraged loan outlooks, distressed debt, and default trends."
-   ],
-   "connections": [
-    "This data helps finance professionals track credit risk, refinancing pressures, and lending conditions across private capital markets."
+    "This divergence shows credit markets increasingly segment financing terms based on specific issuer quality and investor demand rather than broad trends."
    ],
    "slot": "credit",
-   "date": "2026-12-15",
-   "published": "2026-12-15T17:46:43.000Z",
+   "date": "2026-12-16",
+   "published": "2026-12-16T16:42:05.000Z",
+   "tags": [
+    "lev-loans"
+   ],
+   "feed": "Leveraged loans",
+   "sources": [
+    {
+     "name": "富途牛牛",
+     "url": "https://news.futunn.com/en/post/1007568427/divergence-in-the-us-leveraged-loan-market-lower-credit-quality"
+    }
+   ]
+  },
+  {
+   "id": "2f02372b863c5d161f56",
+   "headline": "Private Credit's Next Challenge: Managing Regulatory and Litigation Risk",
+   "summary": "Regulators like the SEC and FINRA are increasing scrutiny on private credit as it expands to retail investors, focusing on fair-value methodologies, liquidity management, disclosures, and governance.",
+   "facts": [
+    "Regulators like the SEC and FINRA are increasing scrutiny on private credit as it expands to retail investors, focusing on fair-value methodologies, liquidity management, disclosures, and governance."
+   ],
+   "connections": [
+    "It shifts credit market deal-making by forcing private funds to prioritize operational infrastructure, valuation discipline, and robust risk management to prevent litigation."
+   ],
+   "slot": "credit",
+   "date": "2026-12-16",
+   "published": "2026-12-16T15:59:01.000Z",
    "tags": [
     "private-credit"
    ],
-   "feed": "PitchBook News",
+   "feed": "Private credit",
    "sources": [
     {
-     "name": "PitchBook",
-     "url": "https://pitchbook.com/news/syndicated-loans?p=275"
+     "name": "Alvarez & Marsal",
+     "url": "https://www.alvarezandmarsal.com/thought-leadership/private-credit-s-next-challenge-managing-regulatory-and-litigation-risk"
     }
    ]
   }
