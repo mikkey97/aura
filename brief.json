@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "generatedAt": "2026-12-15T17:11:45.200Z",
+ "generatedAt": "2026-12-16T04:39:15.701Z",
  "databaseSaved": true,
  "stories": [
   {
@@ -11,7 +11,7 @@
    "connections": [],
    "slot": "slok",
    "date": "2026-12-15",
-   "published": "2026-12-15T17:10:34.315Z",
+   "published": "2026-12-16T04:38:50.050Z",
    "tags": [
     "rates"
    ],
@@ -31,7 +31,7 @@
    "connections": [],
    "slot": "brew",
    "date": "2026-12-15",
-   "published": "2026-12-15T17:10:34.840Z",
+   "published": "2026-12-16T04:38:50.391Z",
    "tags": [],
    "feed": "Morning Brew",
    "sources": [
@@ -42,146 +42,146 @@
    ]
   },
   {
-   "id": "04dda54fd392c3e62dd6",
-   "headline": "2027 European Leveraged Loan Outlook: Banks eye improved returns, with rates in spotlight",
-   "summary": "Banks forecast European leveraged loan returns of 5.4% to 7.5% for 2027, driven mostly by carry, up from 2.1% in 2026. Gross supply is projected between €65B and €90B.",
+   "id": "99cb7cd8843c39d638b5",
+   "headline": "British Pound weakens on soft jobs data, traders brace for UK CPI inflation release",
+   "summary": "The British Pound softened to near 1.2840 as the UK unemployment rate unexpectedly rose to 4.7% in October and regular wage growth slowed to 3.4%. Traders are awaiting the UK CPI release and the Bank of England policy decision.",
    "facts": [
-    "Banks forecast European leveraged loan returns of 5.4% to 7.5% for 2027, driven mostly by carry, up from 2.1% in 2026. Gross supply is projected between €65B and €90B."
+    "The British Pound softened to near 1.2840 as the UK unemployment rate unexpectedly rose to 4.7% in October and regular wage growth slowed to 3.4%. Traders are awaiting the UK CPI release and the Bank of England policy decision."
    ],
    "connections": [
-    "ECB interest rate paths and higher funding costs will dictate loan carry, return levels, and the feasibility of M&A and refinancing deals."
+    "Softer UK labor and wage data challenge market expectations for future Bank of England interest rate hikes and terminal rate pricing."
    ],
-   "slot": "credit",
+   "slot": "rates",
    "date": "2026-12-15",
-   "published": "2026-12-15T16:44:17.000Z",
+   "published": "2026-12-16T01:00:42.000Z",
    "tags": [
-    "lev-loans"
+    "inflation"
    ],
-   "feed": "Leveraged loans",
+   "feed": "Inflation",
    "sources": [
     {
-     "name": "PitchBook",
-     "url": "https://pitchbook.com/news/articles/2027-european-leveraged-loan-outlook-banks-eye-improved-returns-with-rates-in-spotlight"
+     "name": "FXStreet",
+     "url": "https://www.fxstreet.com/news/british-pound-weakens-on-soft-jobs-data-traders-brace-for-uk-cpi-inflation-release-202612160100"
     }
    ]
   },
   {
-   "id": "fe0f57ec178ba1ddb7ca",
-   "headline": "Valuation gaps power take-private push in the energy sector",
-   "summary": "Energy giant AES was taken private in a record $10.7bn megadeal to escape public market valuation gaps, avoiding the J-curve pressures of heavy renewables capital expenditure.",
+   "id": "83dabf136582fd9f7f6b",
+   "headline": "Filing Alert: Quality Aircraft Parts Chapter 11",
+   "summary": "Quality Aircraft Parts filed for Chapter 11 bankruptcy in the Southern District of Florida on Dec. 15, reporting $1 million to $10 million in assets and $10 million to $50 million in liabilities.",
    "facts": [
-    "Energy giant AES was taken private in a record $10.7bn megadeal to escape public market valuation gaps, avoiding the J-curve pressures of heavy renewables capital expenditure."
+    "Quality Aircraft Parts filed for Chapter 11 bankruptcy in the Southern District of Florida on Dec. 15, reporting $1 million to $10 million in assets and $10 million to $50 million in liabilities."
    ],
    "connections": [
-    "It illustrates how private markets and co-investors bypass public short-termism to fund infrastructure-heavy energy transitions driven by AI demand."
+    "This case matters for credit markets because it highlights corporate distress and recovery prospects for unsecured creditors in the aviation sector."
    ],
    "slot": "credit",
    "date": "2026-12-15",
-   "published": "2026-12-15T16:00:00.000Z",
+   "published": "2026-12-16T02:56:27.000Z",
    "tags": [
-    "lbo"
+    "distressed"
    ],
-   "feed": "LBOs",
+   "feed": "Restructuring",
    "sources": [
     {
-     "name": "Net Zero Investor",
-     "url": "https://www.netzeroinvestor.net/news-and-views/valuation-gaps-power-take-private-push-in-the-energy-sector"
+     "name": "Bondoro",
+     "url": "https://bondoro.com/quality-aircraft-parts-filing-alert/"
     }
    ]
   },
   {
-   "id": "9b8afca501a06cd44a91",
-   "headline": "Council Publishes Final Compromise Texts Amending EU Securitisation Regulation and Capital Requirements Regulation",
-   "summary": "The Council of the European Union published final compromise texts amending the EU Securitisation Regulation and Capital Requirements Regulation following trilogue negotiations concluded on October 21 and a December 10 non-objection period, with formal publication expected in Q2 next year.",
+   "id": "a77fad417fe2ac068907",
+   "headline": "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market?",
+   "summary": "Persisting inflation at 3.7% and strong 4.3% GDP growth drive expectations of two Federal Reserve rate hikes in 2027, pushing the benchmark rate to 4.75%.",
    "facts": [
-    "The Council of the European Union published final compromise texts amending the EU Securitisation Regulation and Capital Requirements Regulation following trilogue negotiations concluded on October 21 and a December 10 non-objection period, with formal publication expected in Q2 next year."
+    "Persisting inflation at 3.7% and strong 4.3% GDP growth drive expectations of two Federal Reserve rate hikes in 2027, pushing the benchmark rate to 4.75%."
    ],
    "connections": [
-    "These regulatory amendments directly impact the structuring, capital requirements, and deal-making environment for CLOs and European securitisations of leveraged loans."
+    "Higher borrowing costs threaten to increase debt-financing expenses and slow down capital-intensive sectors like the $2.4 trillion AI infrastructure buildout."
    ],
-   "slot": "credit",
+   "slot": "rates",
    "date": "2026-12-15",
-   "published": "2026-12-15T15:48:01.000Z",
+   "published": "2026-12-16T01:00:00.000Z",
    "tags": [
-    "lev-loans"
+    "fed"
    ],
-   "feed": "Leveraged loans",
+   "feed": "Federal Reserve",
    "sources": [
     {
-     "name": "JD Supra",
-     "url": "https://www.jdsupra.com/legalnews/council-publishes-final-compromise-7558120/"
+     "name": "The Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/15/the-federal-reserve-keeps-hiking-interest-rates-will-it-crash-the-stock-market/"
     }
    ]
   },
   {
-   "id": "01f6747368cb46635c6e",
-   "headline": "Veritone, Inc. Enters into Exchange Agreements to Refinance Convertible Notes Through Term Loans and Warrants",
-   "summary": "Veritone exchanged approximately $38.7 million of its maturing 1.75% convertible notes for a new senior secured term loan facility of equal principal, alongside warrants and $8.7 million in deferred cash fees. The term loans carry a 6% interest rate initially, jumping to 12% after six months.",
+   "id": "60015358b0b50affe650",
+   "headline": "NVIDIA Extends Payment Terms, Resumes Guarantees, Anthropic Subsidizes Interest: Is the AI Central Bank Starting to Implement Required Reserve Ratio Cuts and Interest Rate Reductions?",
+   "summary": "NVIDIA extended payment terms to 364 days for Amazon and 90 days for Meta while backing Nscale's loans, and Anthropic subsidized interest exceeding 8.6% on TeraWulf's $5.25 billion bonds to ease AI capital crunches.",
    "facts": [
-    "Veritone exchanged approximately $38.7 million of its maturing 1.75% convertible notes for a new senior secured term loan facility of equal principal, alongside warrants and $8.7 million in deferred cash fees. The term loans carry a 6% interest rate initially, jumping to 12% after six months."
+    "NVIDIA extended payment terms to 364 days for Amazon and 90 days for Meta while backing Nscale's loans, and Anthropic subsidized interest exceeding 8.6% on TeraWulf's $5.25 billion bonds to ease AI capital crunches."
    ],
    "connections": [
-    "It illustrates distressed debt restructuring and high-cost capital refinancing using equity-linked kickers like warrants to entice existing noteholders."
+    "This functions as a sector-specific monetary easing, relieving strained credit chains and sustaining capital-intensive AI infrastructure financing."
    ],
    "slot": "credit",
    "date": "2026-12-15",
-   "published": "2026-12-15T14:29:00.000Z",
+   "published": "2026-12-16T00:40:37.000Z",
    "tags": [
-    "refi"
+    "hy"
    ],
-   "feed": "Refinancing",
+   "feed": "High-yield bonds",
    "sources": [
     {
-     "name": "Nasdaq",
-     "url": "https://www.nasdaq.com/articles/veritone-inc-enters-exchange-agreements-refinance-convertible-notes-through-term-loans-and"
+     "name": "36Kr",
+     "url": "https://eu.36kr.com/en/p/4114139096286729"
     }
    ]
   },
   {
-   "id": "59c61497d20491d41add",
-   "headline": "Rackspace: Lost In The Cloud",
-   "summary": "Apollo-backed Rackspace executed a 2024 liability management exercise (LME) after struggling with debt and legacy hosting declines following its $4.3bn 2016 buyout, but a recent AI pivot caused its distressed second-out term loan to rally from the mid-20s to roughly 90.",
+   "id": "896e7ab6a0bcc6b54a7a",
+   "headline": "Euro futures rebound to 1.082 as Treasury yields move lower.",
+   "summary": "Euro futures climbed roughly 0.25% to 1.082, rebounding from a 21-month low as U.S. Treasury yields declined and the dollar pulled back following PPI data and Fed commentary.",
    "facts": [
-    "Apollo-backed Rackspace executed a 2024 liability management exercise (LME) after struggling with debt and legacy hosting declines following its $4.3bn 2016 buyout, but a recent AI pivot caused its distressed second-out term loan to rally from the mid-20s to roughly 90."
+    "Euro futures climbed roughly 0.25% to 1.082, rebounding from a 21-month low as U.S. Treasury yields declined and the dollar pulled back following PPI data and Fed commentary."
    ],
    "connections": [
-    "It illustrates how operational pivots can dramatically reverse distressed debt outcomes and upend traditional LME creditor hierarchies before major maturities."
+    "Declining Treasury yields and a weaker dollar directly impact cross-border borrowing costs, interest rate expectations, and foreign exchange risk in deal-making."
    ],
-   "slot": "credit",
+   "slot": "rates",
    "date": "2026-12-15",
-   "published": "2026-12-15T14:28:07.000Z",
+   "published": "2026-12-15T23:43:42.000Z",
    "tags": [
-    "refi"
+    "treasuries"
    ],
-   "feed": "Refinancing",
+   "feed": "Treasury yields",
    "sources": [
     {
-     "name": "Hedge Fund Alpha",
-     "url": "https://hedgefundalpha.com/stocks/rackspace-lost-in-the-cloud/"
+     "name": "CME Group",
+     "url": "https://www.cmegroup.com/videos/2026/12/15/euro-futures-rebound-to-1-082-as-treasury-yields-move-lower-12-.html?utm_source=cmegroup&utm_medium=rss&utm_campaign=distribution"
     }
    ]
   },
   {
-   "id": "91fcbf85b96937e6eb40",
-   "headline": "Chorus Capital closes sixth private credit fund at $4.4bn",
-   "summary": "Chorus Capital closed its sixth private credit fund at $4.4bn, exceeding its target by 25 per cent and raising 75 per cent more than its predecessor.",
+   "id": "f0fee1375f3a07d5b403",
+   "headline": "BTG Pactual Global Alternatives' Performing Credit Strategy Closes First CLO",
+   "summary": "BTG Pactual Global Alternatives closed its first Collateralized Loan Obligation, BTG Pactual CLO 2026-1, totaling $410.6 million. The $410.6 million vehicle syndicated to over 20 investors, features a five-year re-investment period, and was 95% ramped at closing.",
    "facts": [
-    "Chorus Capital closed its sixth private credit fund at $4.4bn, exceeding its target by 25 per cent and raising 75 per cent more than its predecessor."
+    "BTG Pactual Global Alternatives closed its first Collateralized Loan Obligation, BTG Pactual CLO 2026-1, totaling $410.6 million. The $410.6 million vehicle syndicated to over 20 investors, features a five-year re-investment period, and was 95% ramped at closing."
    ],
    "connections": [
-    "This highlights strong institutional demand and significant capital availability for alternative lending strategies from North American pension funds."
+    "This transaction establishes the firm's new CLO issuance platform, expanding its credit capabilities and investor reach in the structured finance market."
    ],
    "slot": "credit",
    "date": "2026-12-15",
-   "published": "2026-12-15T13:22:54.000Z",
+   "published": "2026-12-15T23:26:32.000Z",
    "tags": [
-    "private-credit"
+    "clo"
    ],
-   "feed": "Private credit",
+   "feed": "CLOs",
    "sources": [
     {
-     "name": "Alternative Credit Investor",
-     "url": "https://alternativecreditinvestor.com/2026/12/15/chorus-capital-closes-sixth-private-credit-fund-at-4-4bn/"
+     "name": "TMCnet",
+     "url": "https://www.tmcnet.com/usubmit/-btg-pactual-global-alternatives-performing-credit-strategy-closes-/2026/12/15/10496629.htm"
     }
    ]
   }
