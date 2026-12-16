@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "generatedAt": "2026-12-16T19:46:24.143Z",
+ "generatedAt": "2026-12-16T20:58:42.207Z",
  "databaseSaved": true,
  "stories": [
   {
@@ -11,7 +11,7 @@
    "connections": [],
    "slot": "slok",
    "date": "2026-12-16",
-   "published": "2026-12-16T19:45:50.416Z",
+   "published": "2026-12-16T20:57:59.770Z",
    "tags": [
     "rates"
    ],
@@ -31,13 +31,133 @@
    "connections": [],
    "slot": "brew",
    "date": "2026-12-16",
-   "published": "2026-12-16T19:45:51.034Z",
+   "published": "2026-12-16T20:58:00.115Z",
    "tags": [],
    "feed": "Morning Brew",
    "sources": [
     {
      "name": "Morning Brew",
      "url": "https://www.morningbrew.com/issues/latest"
+    }
+   ]
+  },
+  {
+   "id": "f1a0b7d6d2712b8b4333",
+   "headline": "Treasury Rates Today: December 15, 2026",
+   "summary": "The article reports U.S. Treasury yields on December 15, 2026, including a 1-month T-bill rate of 4.30% and a 10-year Treasury note yield of 4.84%.",
+   "facts": [
+    "The article reports U.S. Treasury yields on December 15, 2026, including a 1-month T-bill rate of 4.30% and a 10-year Treasury note yield of 4.84%."
+   ],
+   "connections": [
+    "These benchmark yields dictate risk-free rates, directly influencing borrowing costs across credit markets, debt pricing, and valuation benchmarks for deal-making."
+   ],
+   "slot": "rates",
+   "date": "2026-12-16",
+   "published": "2026-12-16T19:09:10.000Z",
+   "tags": [
+    "treasuries"
+   ],
+   "feed": "Treasury yields",
+   "sources": [
+    {
+     "name": "Forbes",
+     "url": "https://www.forbes.com/advisor/investing/treasury-rates/"
+    }
+   ]
+  },
+  {
+   "id": "6ffadea580e23d88b34b",
+   "headline": "Caesarstone Files Voluntary Chapter 11 in U.S.",
+   "summary": "Caesarstone Ltd. filed for Chapter 11 bankruptcy in Delaware to execute a business sale, securing a $35 million DIP financing package from Klirmark. The filing follows a $47.7 million silica-related personal injury judgment and roughly 700 pending lawsuits.",
+   "facts": [
+    "Caesarstone Ltd. filed for Chapter 11 bankruptcy in Delaware to execute a business sale, securing a $35 million DIP financing package from Klirmark. The filing follows a $47.7 million silica-related personal injury judgment and roughly 700 pending lawsuits."
+   ],
+   "connections": [
+    "This case highlights credit market distress driven by massive tort liabilities and regulatory bans, utilizing DIP financing to fund operations while restructuring."
+   ],
+   "slot": "credit",
+   "date": "2026-12-16",
+   "published": "2026-12-16T20:07:39.000Z",
+   "tags": [
+    "distressed"
+   ],
+   "feed": "Restructuring",
+   "sources": [
+    {
+     "name": "Kitchen & Bath Design News",
+     "url": "https://www.kitchenbathdesign.com/caesarstone-files-voluntary-chapter-11-in-u-s/"
+    }
+   ]
+  },
+  {
+   "id": "7ef46f9ffcc8b1b438ca",
+   "headline": "Annapolis-based Hats in the Belfry files for Chapter 11 bankruptcy",
+   "summary": "Annapolis-based luxury hat retailer Hats in the Belfry filed for Chapter 11 bankruptcy on Dec. 7, listing about $1.9 million in liabilities against just over $1 million in assets as of Oct. 31.",
+   "facts": [
+    "Annapolis-based luxury hat retailer Hats in the Belfry filed for Chapter 11 bankruptcy on Dec. 7, listing about $1.9 million in liabilities against just over $1 million in assets as of Oct. 31."
+   ],
+   "connections": [
+    "It highlights how persistent retail distress impacts credit risk and restructuring activity for small, localized corporate borrowers."
+   ],
+   "slot": "credit",
+   "date": "2026-12-16",
+   "published": "2026-12-16T19:53:00.000Z",
+   "tags": [
+    "distressed"
+   ],
+   "feed": "Restructuring",
+   "sources": [
+    {
+     "name": "WBAL-TV",
+     "url": "https://www.wbaltv.com/article/annapolis-hats-in-the-belfry-chapter-11-bankruptcy/74723945"
+    }
+   ]
+  },
+  {
+   "id": "a8d371a4ee0d060bd3ef",
+   "headline": "EMEA & APAC Private Market Insights",
+   "summary": "PitchBook's EMEA and APAC market insights page indexes regional private market reports and articles, such as European private credit and leveraged loan outlooks for 2027, highlighting shifts in lender strategies and deal flow.",
+   "facts": [
+    "PitchBook's EMEA and APAC market insights page indexes regional private market reports and articles, such as European private credit and leveraged loan outlooks for 2027, highlighting shifts in lender strategies and deal flow."
+   ],
+   "connections": [
+    "It matters because changing lender caution and interest rate environments directly dictate credit market terms and deal-making viability."
+   ],
+   "slot": "credit",
+   "date": "2026-12-16",
+   "published": "2026-12-16T13:00:58.000Z",
+   "tags": [
+    "private-credit"
+   ],
+   "feed": "PitchBook News",
+   "sources": [
+    {
+     "name": "PitchBook",
+     "url": "https://pitchbook.com/news/emea-apac-market-insights?p=673"
+    }
+   ]
+  },
+  {
+   "id": "75ce8a76a76a46243357",
+   "headline": "Pebblebrook Hotel Trust (PEB) Repays $350M in Notes, Cuts Net Debt by $260M",
+   "summary": "Pebblebrook Hotel Trust repaid $350 million of 1.75% Convertible Senior Notes using cash on hand and $90 million from a term loan, reducing net outstanding debt by $260 million.",
+   "facts": [
+    "Pebblebrook Hotel Trust repaid $350 million of 1.75% Convertible Senior Notes using cash on hand and $90 million from a term loan, reducing net outstanding debt by $260 million."
+   ],
+   "connections": [
+    "This deleveraging event successfully executes the company's previously announced funding plan, improving its balance sheet profile."
+   ],
+   "slot": "credit",
+   "date": "2026-12-16",
+   "published": "2026-12-16T12:00:00.000Z",
+   "tags": [
+    "refi"
+   ],
+   "feed": "Refinancing",
+   "sources": [
+    {
+     "name": "TradingView",
+     "url": "https://www.tradingview.com/news/tradingview:fd9d556b3dadd:0-pebblebrook-hotel-trust-peb-repays-350m-in-notes-cuts-net-debt-by-260m/"
     }
    ]
   },
@@ -60,128 +180,8 @@
    "feed": "Federal Reserve",
    "sources": [
     {
-     "name": "The Motley Fool",
-     "url": "https://www.fool.com/investing/2026/12/16/the-federal-reserve-plans-to-hike-interest-rates-again-what-does-that-mean-for-the-crypto-market-in-2027/"
-    }
-   ]
-  },
-  {
-   "id": "e3c752ab511384d7fbf0",
-   "headline": "S&P follows Fitch in cutting Icahn Enterprise rating further into junk",
-   "summary": "S&P downgraded Icahn Enterprises' issuer credit rating two notches from B+ to B- with a negative outlook, following a similar move by Moody's, causing the stock to slide 16%.",
-   "facts": [
-    "S&P downgraded Icahn Enterprises' issuer credit rating two notches from B+ to B- with a negative outlook, following a similar move by Moody's, causing the stock to slide 16%."
-   ],
-   "connections": [
-    "It highlights how credit rating downgrades severely reduce a firm's financial flexibility and heighten refinancing risks for upcoming debt maturities like the $1.38B due in 2027."
-   ],
-   "slot": "credit",
-   "date": "2026-12-16",
-   "published": "2026-12-16T19:06:56.000Z",
-   "tags": [
-    "refi"
-   ],
-   "feed": "Refinancing",
-   "sources": [
-    {
-     "name": "TradingView",
-     "url": "https://www.tradingview.com/news/seekingalpha:31495ed39094b:0-s-p-follows-fitch-in-cutting-icahn-enterprise-rating-further-into-junk/"
-    }
-   ]
-  },
-  {
-   "id": "cc59a16341214d971da7",
-   "headline": "Nuveen Closes Largest CLO Equity Fund Yet With $541 Million In Commitments",
-   "summary": "Nuveen closed its third CLO equity fund at $541 million, exceeding its target and marking its largest CLO equity fund to date. The fund targets institutional and wealth investors globally.",
-   "facts": [
-    "Nuveen closed its third CLO equity fund at $541 million, exceeding its target and marking its largest CLO equity fund to date. The fund targets institutional and wealth investors globally."
-   ],
-   "connections": [
-    "It highlights robust investor demand for alternative credit and yield amid ongoing market volatility."
-   ],
-   "slot": "credit",
-   "date": "2026-12-16",
-   "published": "2026-12-16T18:14:15.000Z",
-   "tags": [
-    "clo"
-   ],
-   "feed": "CLOs",
-   "sources": [
-    {
-     "name": "Pulse 2.0",
-     "url": "https://pulse2.com/nuveen-closes-largest-clo-equity-fund-yet-with-541-million-in-commitments/"
-    }
-   ]
-  },
-  {
-   "id": "51f86c00cb6dd606ede9",
-   "headline": "Northern dam backers argue in court to take private property",
-   "summary": "The Nowood Watershed Improvement District argued in court that it acted in substantial compliance with state law to acquire private easements from five landowners and a bank for a northern Wyoming dam.",
-   "facts": [
-    "The Nowood Watershed Improvement District argued in court that it acted in substantial compliance with state law to acquire private easements from five landowners and a bank for a northern Wyoming dam."
-   ],
-   "connections": [
-    "Eminent domain disputes and property rights litigation directly impact capital project execution, project financing costs, and the enforceability of infrastructure deal-making."
-   ],
-   "slot": "credit",
-   "date": "2026-12-16",
-   "published": "2026-12-16T17:05:46.000Z",
-   "tags": [
-    "lbo"
-   ],
-   "feed": "LBOs",
-   "sources": [
-    {
-     "name": "Douglas Budget",
-     "url": "https://www.douglas-budget.com/article/2017,northern-dam-backers-argue-in-court-to-take-private-property"
-    }
-   ]
-  },
-  {
-   "id": "b959a6241f036fa5c602",
-   "headline": "Divergence in the US Leveraged Loan Market: Lower-Credit-Quality Borrowers Face Discounted Financing, While Hot M&A Loans Drive Down Interest Rates",
-   "summary": "Stressed U.S. leveraged loan borrowers face discounted financing and stricter covenants (e.g., Brookfield's $1.35B loan dropping from 98.5 to 95 cents). Conversely, oversubscribed M&A loans like CCC's $2.85B deal drove spreads down from 425 to 375 bps.",
-   "facts": [
-    "Stressed U.S. leveraged loan borrowers face discounted financing and stricter covenants (e.g., Brookfield's $1.35B loan dropping from 98.5 to 95 cents). Conversely, oversubscribed M&A loans like CCC's $2.85B deal drove spreads down from 425 to 375 bps."
-   ],
-   "connections": [
-    "This divergence shows credit markets increasingly segment financing terms based on specific issuer quality and investor demand rather than broad trends."
-   ],
-   "slot": "credit",
-   "date": "2026-12-16",
-   "published": "2026-12-16T16:42:05.000Z",
-   "tags": [
-    "lev-loans"
-   ],
-   "feed": "Leveraged loans",
-   "sources": [
-    {
-     "name": "富途牛牛",
-     "url": "https://news.futunn.com/en/post/1007568427/divergence-in-the-us-leveraged-loan-market-lower-credit-quality"
-    }
-   ]
-  },
-  {
-   "id": "2f02372b863c5d161f56",
-   "headline": "Private Credit's Next Challenge: Managing Regulatory and Litigation Risk",
-   "summary": "Regulators like the SEC and FINRA are increasing scrutiny on private credit as it expands to retail investors, focusing on fair-value methodologies, liquidity management, disclosures, and governance.",
-   "facts": [
-    "Regulators like the SEC and FINRA are increasing scrutiny on private credit as it expands to retail investors, focusing on fair-value methodologies, liquidity management, disclosures, and governance."
-   ],
-   "connections": [
-    "It shifts credit market deal-making by forcing private funds to prioritize operational infrastructure, valuation discipline, and robust risk management to prevent litigation."
-   ],
-   "slot": "credit",
-   "date": "2026-12-16",
-   "published": "2026-12-16T15:59:01.000Z",
-   "tags": [
-    "private-credit"
-   ],
-   "feed": "Private credit",
-   "sources": [
-    {
-     "name": "Alvarez & Marsal",
-     "url": "https://www.alvarezandmarsal.com/thought-leadership/private-credit-s-next-challenge-managing-regulatory-and-litigation-risk"
+     "url": "https://www.fool.com/investing/2026/12/16/the-federal-reserve-plans-to-hike-interest-rates-again-what-does-that-mean-for-the-crypto-market-in-2027/",
+     "name": "The Motley Fool"
     }
    ]
   }
