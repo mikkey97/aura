@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "generatedAt": "2026-12-17T11:01:14.854Z",
+ "generatedAt": "2026-12-17T16:15:22.843Z",
  "databaseSaved": true,
  "stories": [
   {
@@ -11,7 +11,7 @@
    "connections": [],
    "slot": "slok",
    "date": "2026-12-17",
-   "published": "2026-12-17T11:00:51.288Z",
+   "published": "2026-12-17T16:14:21.164Z",
    "tags": [
     "rates"
    ],
@@ -26,18 +26,142 @@
   {
    "id": "c5825b47a1dfe67cb2e1",
    "headline": "The housing market doesn't look ready to thaw...",
-   "summary": "",
-   "facts": [],
-   "connections": [],
+   "summary": "SKIP",
+   "facts": [
+    "SKIP"
+   ],
+   "connections": [
+    "SKIP"
+   ],
    "slot": "brew",
    "date": "2026-12-17",
-   "published": "2026-12-17T11:00:51.782Z",
+   "published": "2026-12-17T16:14:21.593Z",
    "tags": [],
    "feed": "Morning Brew",
    "sources": [
     {
      "name": "Morning Brew",
      "url": "https://www.morningbrew.com/issues/latest"
+    }
+   ]
+  },
+  {
+   "id": "5c5d8c5598dd7842b247",
+   "headline": "Optimum Files Chapter 11 Bankruptcy, Says Customers 'Will Not Experience Changes'",
+   "summary": "Optimum Communications filed for Chapter 11 bankruptcy protection to restructure and reduce its massive debt load by $18 billion.",
+   "facts": [
+    "Optimum Communications filed for Chapter 11 bankruptcy protection to restructure and reduce its massive debt load by $18 billion."
+   ],
+   "connections": [
+    "This major restructuring highlights high corporate leverage risks and impacts credit markets and debt pricing."
+   ],
+   "slot": "credit",
+   "date": "2026-12-17",
+   "published": "2026-12-17T15:25:00.000Z",
+   "tags": [
+    "distressed"
+   ],
+   "feed": "Restructuring",
+   "sources": [
+    {
+     "name": "Variety",
+     "url": "https://variety.com/2026/tv/news/optimum-chapter-11-bankruptcy-customers-service-pricing-1236977873/"
+    }
+   ]
+  },
+  {
+   "id": "748b613845e78ace7f06",
+   "headline": "A financial crisis in waiting? Here’s how the private credit market works.",
+   "summary": "The Boston Globe reports that the US private credit market has surged to over $2 trillion, driven by institutional investors seeking higher yields. However, rising defaults, software industry write-downs, and increased use of payment-in-kind loans are raising systemic risk concerns.",
+   "facts": [
+    "The Boston Globe reports that the US private credit market has surged to over $2 trillion, driven by institutional investors seeking higher yields. However, rising defaults, software industry write-downs, and increased use of payment-in-kind loans are raising systemic risk concerns."
+   ],
+   "connections": [
+    "This matters because hidden distress and rising default rates in a major, less-regulated lending sector could trigger a broader financial crisis."
+   ],
+   "slot": "credit",
+   "date": "2026-12-17",
+   "published": "2026-12-17T14:06:38.000Z",
+   "tags": [
+    "private-credit"
+   ],
+   "feed": "Private credit",
+   "sources": [
+    {
+     "name": "The Boston Globe",
+     "url": "https://www.bostonglobe.com/2026/12/17/business/private-credit/"
+    }
+   ]
+  },
+  {
+   "id": "9fb83db47f0db5a420e7",
+   "headline": "Asset Management Firm Intervenes in Chapter 11 Partnership Dispute",
+   "summary": "An asset management firm and private investment firm are intervening in a Chapter 11 bankruptcy dispute in Texas regarding which agreements govern real estate development partnerships, where opposing sides claim either a 99% limited partner interest or interests via a trust.",
+   "facts": [
+    "An asset management firm and private investment firm are intervening in a Chapter 11 bankruptcy dispute in Texas regarding which agreements govern real estate development partnerships, where opposing sides claim either a 99% limited partner interest or interests via a trust."
+   ],
+   "connections": [
+    "This highlights complex creditor and ownership disputes in bankruptcy restructuring, directly impacting deal-making, private equity governance, and distressed real estate asset valuations."
+   ],
+   "slot": "credit",
+   "date": "2026-12-17",
+   "published": "2026-12-17T14:00:47.000Z",
+   "tags": [
+    "distressed"
+   ],
+   "feed": "Restructuring",
+   "sources": [
+    {
+     "name": "Faegre Drinker Biddle & Reath LLP",
+     "url": "https://www.faegredrinker.com/en/services/experience/2026/12/asset-management-firm-intervenes-in-chapter-11-partnership-dispute"
+    }
+   ]
+  },
+  {
+   "id": "858086c68b433f919be0",
+   "headline": "Treasury yields rise for a second day as stocks recover and oil climbs",
+   "summary": "U.S. Treasury yields rose for a second day alongside equities and oil, with the 10-year note up 8 basis points to 4.975% and the 2-year note up over 7 basis points to 4.975%.",
+   "facts": [
+    "U.S. Treasury yields rose for a second day alongside equities and oil, with the 10-year note up 8 basis points to 4.975% and the 2-year note up over 7 basis points to 4.975%."
+   ],
+   "connections": [
+    "It highlights rising borrowing costs and anticipated Federal Reserve rate hikes driven by hotter-than-expected import inflation and geopolitical oil shocks."
+   ],
+   "slot": "rates",
+   "date": "2026-12-17",
+   "published": "2026-12-17T09:59:56.000Z",
+   "tags": [
+    "treasuries"
+   ],
+   "feed": "Treasury yields",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html"
+    }
+   ]
+  },
+  {
+   "id": "4c631cf3259c6ba10d81",
+   "headline": "Federal Reserve raises interest rates for the 1st time since 2023",
+   "summary": "The Federal Reserve raised its benchmark interest rate by a quarter-point to 3.75%–4.00% to combat inflation driven by the Iran war, marking its first hike since July 2023.",
+   "facts": [
+    "The Federal Reserve raised its benchmark interest rate by a quarter-point to 3.75%–4.00% to combat inflation driven by the Iran war, marking its first hike since July 2023."
+   ],
+   "connections": [
+    "Higher rates increase borrowing costs and corporate credit expenses, triggering a negative market reaction with major stock indexes closing lower."
+   ],
+   "slot": "rates",
+   "date": "2026-12-16",
+   "published": "2026-12-16T06:23:37.000Z",
+   "tags": [
+    "fed"
+   ],
+   "feed": "Federal Reserve",
+   "sources": [
+    {
+     "name": "ABC News - Breaking News, Latest News and Videos",
+     "url": "https://abcnews.com/Business/federal-reserve-expected-raise-interest-rates-time-2023/story?id=136457761"
     }
    ]
   },
@@ -60,128 +184,8 @@
    "feed": "Treasury yields",
    "sources": [
     {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html"
-    }
-   ]
-  },
-  {
-   "id": "96a348eb6ac552d94fbb",
-   "headline": "Keefe, Bruyette & Woods Downgrades Houlihan Lokey (HLI) to Market Perform",
-   "summary": "Keefe, Bruyette & Woods downgraded Houlihan Lokey (HLI) from Outperform to Market Perform, setting a price target of $142.00. The stock previously closed at $128.81.",
-   "facts": [
-    "Keefe, Bruyette & Woods downgraded Houlihan Lokey (HLI) from Outperform to Market Perform, setting a price target of $142.00. The stock previously closed at $128.81."
-   ],
-   "connections": [
-    "It signals changing analyst expectations for a major investment banking and advisory firm active in corporate deal-making."
-   ],
-   "slot": "credit",
-   "date": "2026-12-17",
-   "published": "2026-12-17T08:33:42.000Z",
-   "tags": [
-    "sponsors"
-   ],
-   "feed": "Houlihan Lokey",
-   "sources": [
-    {
-     "name": "StreetInsider",
-     "url": "https://www.streetinsider.com/Downgrades/Keefe%2C+Bruyette+%26+Woods+Downgrades+Houlihan+Lokey+%28HLI%29+to+Market+Perform/27486728.html"
-    }
-   ]
-  },
-  {
-   "id": "a31bf587a3139815e23b",
-   "headline": "Reservoir Media Confirms $1.2 Billion Take-Private Deal Following Months-Long Review Process",
-   "summary": "Reservoir Media agreed to a $1.2 billion take-private acquisition at $11.75 per share, backed by existing major holders, Ares funds, and Truist Securities, with completion expected in early 2027.",
-   "facts": [
-    "Reservoir Media agreed to a $1.2 billion take-private acquisition at $11.75 per share, backed by existing major holders, Ares funds, and Truist Securities, with completion expected in early 2027."
-   ],
-   "connections": [
-    "It highlights private equity-style deal-making funded by Ares debt and equity commitments amid public market valuation disconnects in music IP."
-   ],
-   "slot": "credit",
-   "date": "2026-12-16",
-   "published": "2026-12-17T01:05:41.000Z",
-   "tags": [
-    "lbo"
-   ],
-   "feed": "LBOs",
-   "sources": [
-    {
-     "name": "Digital Music News",
-     "url": "https://www.digitalmusicnews.com/2026/12/16/reservoir-media-take-private-deal/"
-    }
-   ]
-  },
-  {
-   "id": "169dc9c10a79ef55be92",
-   "headline": "6 Firms Guide $1.2B Reservoir Media Take-Private Deal",
-   "summary": "Independent music company Reservoir Media agreed to be acquired by Wesbild and Richmond Hill Investment Co. in a $1.2 billion take-private transaction involving six law firms.",
-   "facts": [
-    "Independent music company Reservoir Media agreed to be acquired by Wesbild and Richmond Hill Investment Co. in a $1.2 billion take-private transaction involving six law firms."
-   ],
-   "connections": [
-    "This deal highlights active private equity and M&A deal-making in the specialty asset and entertainment sectors despite complex legal structures."
-   ],
-   "slot": "credit",
-   "date": "2026-12-16",
-   "published": "2026-12-16T22:44:36.000Z",
-   "tags": [
-    "lbo"
-   ],
-   "feed": "LBOs",
-   "sources": [
-    {
-     "name": "Law360",
-     "url": "https://www.law360.com/articles/2567916/6-firms-guide-1-2b-reservoir-media-take-private-deal"
-    }
-   ]
-  },
-  {
-   "id": "7c5206d775686d12a849",
-   "headline": "Private Credit Funds: Trips and Traps",
-   "summary": "Akin’s video series outlines structuring, economic, and operational considerations for private credit funds, highlighting common pitfalls across four distinct lifecycle topics.",
-   "facts": [
-    "Akin’s video series outlines structuring, economic, and operational considerations for private credit funds, highlighting common pitfalls across four distinct lifecycle topics."
-   ],
-   "connections": [
-    "It matters for deal-making because private credit structures differ from private equity, requiring careful planning to avoid pitfalls in leverage and valuations."
-   ],
-   "slot": "credit",
-   "date": "2026-12-16",
-   "published": "2026-12-16T21:12:05.000Z",
-   "tags": [
-    "private-credit"
-   ],
-   "feed": "Private credit",
-   "sources": [
-    {
-     "name": "Akin Gump Strauss Hauer & Feld LLP",
-     "url": "https://www.akingump.com/en/insights/alerts/private-credit-funds-trips-and-traps"
-    }
-   ]
-  },
-  {
-   "id": "f371e226ebf4e4e94d15",
-   "headline": "Direct lending’s share of Europe’s leveraged debt market doubles",
-   "summary": "In Europe's third quarter of 2026, direct lending's share of the leveraged debt market more than doubled to 22%, driven by a significant decline in syndicated leveraged loans and high-yield bonds.",
-   "facts": [
-    "In Europe's third quarter of 2026, direct lending's share of the leveraged debt market more than doubled to 22%, driven by a significant decline in syndicated leveraged loans and high-yield bonds."
-   ],
-   "connections": [
-    "It highlights private credit capturing market share amid a broader 42.5% drop in total quarterly European leveraged debt issuance."
-   ],
-   "slot": "credit",
-   "date": "2026-12-16",
-   "published": "2026-12-16T12:12:19.000Z",
-   "tags": [
-    "lev-loans"
-   ],
-   "feed": "Leveraged loans",
-   "sources": [
-    {
-     "name": "Alternative Credit Investor",
-     "url": "https://alternativecreditinvestor.com/2026/12/16/direct-lendings-share-of-europes-leveraged-debt-market-doubles/"
+     "url": "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html",
+     "name": "CNBC"
     }
    ]
   }
