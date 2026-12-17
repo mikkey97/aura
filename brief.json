@@ -1,17 +1,17 @@
 {
- "date": "2026-12-16",
- "generatedAt": "2026-12-16T20:58:42.207Z",
+ "date": "2026-12-17",
+ "generatedAt": "2026-12-17T11:01:14.854Z",
  "databaseSaved": true,
  "stories": [
   {
-   "id": "185baab83adbee00d964",
-   "headline": "2027 Data Center Outlook",
-   "summary": "With AI currently accounting for more than 1% of GDP growth, the outlook for AI spending has become unusually important for the Fed and markets. Subscribe for daily updates.",
+   "id": "3e44727ec8f37fdd2cee",
+   "headline": "Where To Look for Signs of an AI Bubble",
+   "summary": "There are two AI bubble risks playing out in parallel, one in the real economy and one in asset prices. Subscribe for daily updates.",
    "facts": [],
    "connections": [],
    "slot": "slok",
-   "date": "2026-12-16",
-   "published": "2026-12-16T20:57:59.770Z",
+   "date": "2026-12-17",
+   "published": "2026-12-17T11:00:51.288Z",
    "tags": [
     "rates"
    ],
@@ -19,19 +19,19 @@
    "sources": [
     {
      "name": "Apollo · The Daily Spark",
-     "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/2027-data-center-outlook"
+     "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/where-to-look-for-signs-of-an-ai-bubble"
     }
    ]
   },
   {
    "id": "c5825b47a1dfe67cb2e1",
-   "headline": "Theaters brace for record “Dunesday” weekend...",
+   "headline": "The housing market doesn't look ready to thaw...",
    "summary": "",
    "facts": [],
    "connections": [],
    "slot": "brew",
-   "date": "2026-12-16",
-   "published": "2026-12-16T20:58:00.115Z",
+   "date": "2026-12-17",
+   "published": "2026-12-17T11:00:51.782Z",
    "tags": [],
    "feed": "Morning Brew",
    "sources": [
@@ -42,155 +42,155 @@
    ]
   },
   {
-   "id": "f1a0b7d6d2712b8b4333",
-   "headline": "Treasury Rates Today: December 15, 2026",
-   "summary": "The article reports U.S. Treasury yields on December 15, 2026, including a 1-month T-bill rate of 4.30% and a 10-year Treasury note yield of 4.84%.",
+   "id": "b0a2352ccb9b3222d23a",
+   "headline": "Treasury yields rise as stocks recover and oil climbs",
+   "summary": "U.S. Treasury yields rose on Thursday morning, with the 10-year note up 5 basis points to 4.943%, the 2-year yield up 3 basis points to 4.746%, and the 30-year yield up 4 basis points to 5.301%, alongside rebounding stocks and higher oil prices.",
    "facts": [
-    "The article reports U.S. Treasury yields on December 15, 2026, including a 1-month T-bill rate of 4.30% and a 10-year Treasury note yield of 4.84%."
+    "U.S. Treasury yields rose on Thursday morning, with the 10-year note up 5 basis points to 4.943%, the 2-year yield up 3 basis points to 4.746%, and the 30-year yield up 4 basis points to 5.301%, alongside rebounding stocks and higher oil prices."
    ],
    "connections": [
-    "These benchmark yields dictate risk-free rates, directly influencing borrowing costs across credit markets, debt pricing, and valuation benchmarks for deal-making."
+    "This matters because higher yields increase borrowing costs for mortgages, auto loans, and credit card debt while markets digest persistent inflationary pressures ahead of the Fed's PCE index."
    ],
    "slot": "rates",
-   "date": "2026-12-16",
-   "published": "2026-12-16T19:09:10.000Z",
+   "date": "2026-12-17",
+   "published": "2026-12-17T09:59:56.000Z",
    "tags": [
     "treasuries"
    ],
    "feed": "Treasury yields",
    "sources": [
     {
-     "name": "Forbes",
-     "url": "https://www.forbes.com/advisor/investing/treasury-rates/"
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html"
     }
    ]
   },
   {
-   "id": "6ffadea580e23d88b34b",
-   "headline": "Caesarstone Files Voluntary Chapter 11 in U.S.",
-   "summary": "Caesarstone Ltd. filed for Chapter 11 bankruptcy in Delaware to execute a business sale, securing a $35 million DIP financing package from Klirmark. The filing follows a $47.7 million silica-related personal injury judgment and roughly 700 pending lawsuits.",
+   "id": "96a348eb6ac552d94fbb",
+   "headline": "Keefe, Bruyette & Woods Downgrades Houlihan Lokey (HLI) to Market Perform",
+   "summary": "Keefe, Bruyette & Woods downgraded Houlihan Lokey (HLI) from Outperform to Market Perform, setting a price target of $142.00. The stock previously closed at $128.81.",
    "facts": [
-    "Caesarstone Ltd. filed for Chapter 11 bankruptcy in Delaware to execute a business sale, securing a $35 million DIP financing package from Klirmark. The filing follows a $47.7 million silica-related personal injury judgment and roughly 700 pending lawsuits."
+    "Keefe, Bruyette & Woods downgraded Houlihan Lokey (HLI) from Outperform to Market Perform, setting a price target of $142.00. The stock previously closed at $128.81."
    ],
    "connections": [
-    "This case highlights credit market distress driven by massive tort liabilities and regulatory bans, utilizing DIP financing to fund operations while restructuring."
+    "It signals changing analyst expectations for a major investment banking and advisory firm active in corporate deal-making."
    ],
    "slot": "credit",
-   "date": "2026-12-16",
-   "published": "2026-12-16T20:07:39.000Z",
+   "date": "2026-12-17",
+   "published": "2026-12-17T08:33:42.000Z",
    "tags": [
-    "distressed"
+    "sponsors"
    ],
-   "feed": "Restructuring",
+   "feed": "Houlihan Lokey",
    "sources": [
     {
-     "name": "Kitchen & Bath Design News",
-     "url": "https://www.kitchenbathdesign.com/caesarstone-files-voluntary-chapter-11-in-u-s/"
+     "name": "StreetInsider",
+     "url": "https://www.streetinsider.com/Downgrades/Keefe%2C+Bruyette+%26+Woods+Downgrades+Houlihan+Lokey+%28HLI%29+to+Market+Perform/27486728.html"
     }
    ]
   },
   {
-   "id": "7ef46f9ffcc8b1b438ca",
-   "headline": "Annapolis-based Hats in the Belfry files for Chapter 11 bankruptcy",
-   "summary": "Annapolis-based luxury hat retailer Hats in the Belfry filed for Chapter 11 bankruptcy on Dec. 7, listing about $1.9 million in liabilities against just over $1 million in assets as of Oct. 31.",
+   "id": "a31bf587a3139815e23b",
+   "headline": "Reservoir Media Confirms $1.2 Billion Take-Private Deal Following Months-Long Review Process",
+   "summary": "Reservoir Media agreed to a $1.2 billion take-private acquisition at $11.75 per share, backed by existing major holders, Ares funds, and Truist Securities, with completion expected in early 2027.",
    "facts": [
-    "Annapolis-based luxury hat retailer Hats in the Belfry filed for Chapter 11 bankruptcy on Dec. 7, listing about $1.9 million in liabilities against just over $1 million in assets as of Oct. 31."
+    "Reservoir Media agreed to a $1.2 billion take-private acquisition at $11.75 per share, backed by existing major holders, Ares funds, and Truist Securities, with completion expected in early 2027."
    ],
    "connections": [
-    "It highlights how persistent retail distress impacts credit risk and restructuring activity for small, localized corporate borrowers."
+    "It highlights private equity-style deal-making funded by Ares debt and equity commitments amid public market valuation disconnects in music IP."
    ],
    "slot": "credit",
    "date": "2026-12-16",
-   "published": "2026-12-16T19:53:00.000Z",
+   "published": "2026-12-17T01:05:41.000Z",
    "tags": [
-    "distressed"
+    "lbo"
    ],
-   "feed": "Restructuring",
+   "feed": "LBOs",
    "sources": [
     {
-     "name": "WBAL-TV",
-     "url": "https://www.wbaltv.com/article/annapolis-hats-in-the-belfry-chapter-11-bankruptcy/74723945"
+     "name": "Digital Music News",
+     "url": "https://www.digitalmusicnews.com/2026/12/16/reservoir-media-take-private-deal/"
     }
    ]
   },
   {
-   "id": "a8d371a4ee0d060bd3ef",
-   "headline": "EMEA & APAC Private Market Insights",
-   "summary": "PitchBook's EMEA and APAC market insights page indexes regional private market reports and articles, such as European private credit and leveraged loan outlooks for 2027, highlighting shifts in lender strategies and deal flow.",
+   "id": "169dc9c10a79ef55be92",
+   "headline": "6 Firms Guide $1.2B Reservoir Media Take-Private Deal",
+   "summary": "Independent music company Reservoir Media agreed to be acquired by Wesbild and Richmond Hill Investment Co. in a $1.2 billion take-private transaction involving six law firms.",
    "facts": [
-    "PitchBook's EMEA and APAC market insights page indexes regional private market reports and articles, such as European private credit and leveraged loan outlooks for 2027, highlighting shifts in lender strategies and deal flow."
+    "Independent music company Reservoir Media agreed to be acquired by Wesbild and Richmond Hill Investment Co. in a $1.2 billion take-private transaction involving six law firms."
    ],
    "connections": [
-    "It matters because changing lender caution and interest rate environments directly dictate credit market terms and deal-making viability."
+    "This deal highlights active private equity and M&A deal-making in the specialty asset and entertainment sectors despite complex legal structures."
    ],
    "slot": "credit",
    "date": "2026-12-16",
-   "published": "2026-12-16T13:00:58.000Z",
+   "published": "2026-12-16T22:44:36.000Z",
+   "tags": [
+    "lbo"
+   ],
+   "feed": "LBOs",
+   "sources": [
+    {
+     "name": "Law360",
+     "url": "https://www.law360.com/articles/2567916/6-firms-guide-1-2b-reservoir-media-take-private-deal"
+    }
+   ]
+  },
+  {
+   "id": "7c5206d775686d12a849",
+   "headline": "Private Credit Funds: Trips and Traps",
+   "summary": "Akin’s video series outlines structuring, economic, and operational considerations for private credit funds, highlighting common pitfalls across four distinct lifecycle topics.",
+   "facts": [
+    "Akin’s video series outlines structuring, economic, and operational considerations for private credit funds, highlighting common pitfalls across four distinct lifecycle topics."
+   ],
+   "connections": [
+    "It matters for deal-making because private credit structures differ from private equity, requiring careful planning to avoid pitfalls in leverage and valuations."
+   ],
+   "slot": "credit",
+   "date": "2026-12-16",
+   "published": "2026-12-16T21:12:05.000Z",
    "tags": [
     "private-credit"
    ],
-   "feed": "PitchBook News",
+   "feed": "Private credit",
    "sources": [
     {
-     "name": "PitchBook",
-     "url": "https://pitchbook.com/news/emea-apac-market-insights?p=673"
+     "name": "Akin Gump Strauss Hauer & Feld LLP",
+     "url": "https://www.akingump.com/en/insights/alerts/private-credit-funds-trips-and-traps"
     }
    ]
   },
   {
-   "id": "75ce8a76a76a46243357",
-   "headline": "Pebblebrook Hotel Trust (PEB) Repays $350M in Notes, Cuts Net Debt by $260M",
-   "summary": "Pebblebrook Hotel Trust repaid $350 million of 1.75% Convertible Senior Notes using cash on hand and $90 million from a term loan, reducing net outstanding debt by $260 million.",
+   "id": "f371e226ebf4e4e94d15",
+   "headline": "Direct lending’s share of Europe’s leveraged debt market doubles",
+   "summary": "In Europe's third quarter of 2026, direct lending's share of the leveraged debt market more than doubled to 22%, driven by a significant decline in syndicated leveraged loans and high-yield bonds.",
    "facts": [
-    "Pebblebrook Hotel Trust repaid $350 million of 1.75% Convertible Senior Notes using cash on hand and $90 million from a term loan, reducing net outstanding debt by $260 million."
+    "In Europe's third quarter of 2026, direct lending's share of the leveraged debt market more than doubled to 22%, driven by a significant decline in syndicated leveraged loans and high-yield bonds."
    ],
    "connections": [
-    "This deleveraging event successfully executes the company's previously announced funding plan, improving its balance sheet profile."
+    "It highlights private credit capturing market share amid a broader 42.5% drop in total quarterly European leveraged debt issuance."
    ],
    "slot": "credit",
    "date": "2026-12-16",
-   "published": "2026-12-16T12:00:00.000Z",
+   "published": "2026-12-16T12:12:19.000Z",
    "tags": [
-    "refi"
+    "lev-loans"
    ],
-   "feed": "Refinancing",
+   "feed": "Leveraged loans",
    "sources": [
     {
-     "name": "TradingView",
-     "url": "https://www.tradingview.com/news/tradingview:fd9d556b3dadd:0-pebblebrook-hotel-trust-peb-repays-350m-in-notes-cuts-net-debt-by-260m/"
-    }
-   ]
-  },
-  {
-   "id": "e0da079979f68e0ce5f4",
-   "headline": "The Federal Reserve Plans to Hike Interest Rates Again. What Does That Mean for the Crypto Market in 2027?",
-   "summary": "The Fed raised the federal funds rate to 4%-4.25% and signaled two more hikes in 2027, which typically headwind crypto's speculative demand and expensive leverage.",
-   "facts": [
-    "The Fed raised the federal funds rate to 4%-4.25% and signaled two more hikes in 2027, which typically headwind crypto's speculative demand and expensive leverage."
-   ],
-   "connections": [
-    "Higher risk-free rates make fixed-income alternatives more attractive and increase borrowing costs, dampening leveraged trading and risk-taking."
-   ],
-   "slot": "rates",
-   "date": "2026-12-16",
-   "published": "2026-12-16T17:00:02.000Z",
-   "tags": [
-    "fed"
-   ],
-   "feed": "Federal Reserve",
-   "sources": [
-    {
-     "url": "https://www.fool.com/investing/2026/12/16/the-federal-reserve-plans-to-hike-interest-rates-again-what-does-that-mean-for-the-crypto-market-in-2027/",
-     "name": "The Motley Fool"
+     "name": "Alternative Credit Investor",
+     "url": "https://alternativecreditinvestor.com/2026/12/16/direct-lendings-share-of-europes-leveraged-debt-market-doubles/"
     }
    ]
   }
  ],
  "quote": {
-  "date": "2026-12-16",
-  "quote": "No longer talk at all about the kind of man that a good man ought to be, but be such.",
-  "author": "Marcus Aurelius",
-  "source": "Meditations X.16, George Long translation (1862)",
-  "theme": "Be it, don't discuss it"
+  "date": "2026-12-17",
+  "quote": "Begin at once to live, and count each separate day as a separate life.",
+  "author": "Seneca",
+  "source": "Moral Letters to Lucilius, Letter 101, Richard M. Gummere translation",
+  "theme": "Live today fully"
  }
 }
