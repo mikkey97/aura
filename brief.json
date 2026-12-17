@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "generatedAt": "2026-12-17T16:15:22.843Z",
+ "generatedAt": "2026-12-17T17:52:21.380Z",
  "databaseSaved": true,
  "stories": [
   {
@@ -11,7 +11,7 @@
    "connections": [],
    "slot": "slok",
    "date": "2026-12-17",
-   "published": "2026-12-17T16:14:21.164Z",
+   "published": "2026-12-17T17:51:50.385Z",
    "tags": [
     "rates"
    ],
@@ -26,22 +26,138 @@
   {
    "id": "c5825b47a1dfe67cb2e1",
    "headline": "The housing market doesn't look ready to thaw...",
-   "summary": "SKIP",
-   "facts": [
-    "SKIP"
-   ],
-   "connections": [
-    "SKIP"
-   ],
+   "summary": "",
+   "facts": [],
+   "connections": [],
    "slot": "brew",
    "date": "2026-12-17",
-   "published": "2026-12-17T16:14:21.593Z",
+   "published": "2026-12-17T17:51:51.123Z",
    "tags": [],
    "feed": "Morning Brew",
    "sources": [
     {
      "name": "Morning Brew",
      "url": "https://www.morningbrew.com/issues/latest"
+    }
+   ]
+  },
+  {
+   "id": "2ca714c24644d7627351",
+   "headline": "Fed 'loosened tremendously' the same week it raised rates, and inflation is 'baked in the cake' – Steve Hanke",
+   "summary": "Economist Steve Hanke argues that despite a 25-basis-point Fed rate hike, simultaneous banking regulation cuts lowering capital requirements by up to 7.9% effectively loosened monetary policy, fueling a 7.3% rise in broad money supply.",
+   "facts": [
+    "Economist Steve Hanke argues that despite a 25-basis-point Fed rate hike, simultaneous banking regulation cuts lowering capital requirements by up to 7.9% effectively loosened monetary policy, fueling a 7.3% rise in broad money supply."
+   ],
+   "connections": [
+    "It highlights how bank capital rules can override traditional interest rate hikes, signaling persistent inflationary pressures and credit growth."
+   ],
+   "slot": "rates",
+   "date": "2026-12-17",
+   "published": "2026-12-17T15:18:41.000Z",
+   "tags": [
+    "fed"
+   ],
+   "feed": "Federal Reserve",
+   "sources": [
+    {
+     "name": "Kitco",
+     "url": "https://www.kitco.com/news/article/2026-12-17/fed-loosened-tremendously-same-week-it-raised-rates-and-inflation-baked"
+    }
+   ]
+  },
+  {
+   "id": "ee1b1dee59f9f23345fa",
+   "headline": "Leveraged loan issuer earnings soar 13% in Q3 ahead of Q4 sentiment check",
+   "summary": "US leveraged loan issuer EBITDA grew 13% year-over-year in Q3, driven by a 9% rise in revenue. Average leverage decreased to 4.78x, and interest coverage improved to 4.96x.",
+   "facts": [
+    "US leveraged loan issuer EBITDA grew 13% year-over-year in Q3, driven by a 9% rise in revenue. Average leverage decreased to 4.78x, and interest coverage improved to 4.96x."
+   ],
+   "connections": [
+    "This signals stronger credit health and lower default risk in credit markets heading into the fourth quarter."
+   ],
+   "slot": "credit",
+   "date": "2026-12-17",
+   "published": "2026-12-17T16:30:26.000Z",
+   "tags": [
+    "lev-loans"
+   ],
+   "feed": "Leveraged loans",
+   "sources": [
+    {
+     "name": "PitchBook",
+     "url": "https://pitchbook.com/news/articles/leveraged-loan-issuer-earnings-soar-13-in-q3-ahead-of-q4-sentiment-check"
+    }
+   ]
+  },
+  {
+   "id": "09e44fa1ed27eab5fccd",
+   "headline": "Capital is returning to Asia, but is confidence?",
+   "summary": "APAC private markets showed growth with PE/VC deal values up nearly 25% and capital raised up 10%, but gains concentrated heavily in a few large funds, AI investments, and public listings.",
+   "facts": [
+    "APAC private markets showed growth with PE/VC deal values up nearly 25% and capital raised up 10%, but gains concentrated heavily in a few large funds, AI investments, and public listings."
+   ],
+   "connections": [
+    "Deal-making recovery is uneven and heavily reliant on a few mega-transactions rather than broad-based capital circulation."
+   ],
+   "slot": "credit",
+   "date": "2026-12-17",
+   "published": "2026-12-17T16:15:55.000Z",
+   "tags": [
+    "private-credit"
+   ],
+   "feed": "PitchBook News",
+   "sources": [
+    {
+     "name": "PitchBook",
+     "url": "https://pitchbook.com/news/articles/capital-is-returning-to-asia-but-is-confidence"
+    }
+   ]
+  },
+  {
+   "id": "071cce8844a939e990e6",
+   "headline": "Optimum files for Chapter 11 bankruptcy as it seeks to cut billions in debt",
+   "summary": "Optimum and subsidiaries filed for prepackaged Chapter 11 bankruptcy in Texas to slash funded debt from $25.3 billion to $7.4 billion. The plan has support from over two-thirds of CSC Holdings' debt holders and 65% of shareholders.",
+   "facts": [
+    "Optimum and subsidiaries filed for prepackaged Chapter 11 bankruptcy in Texas to slash funded debt from $25.3 billion to $7.4 billion. The plan has support from over two-thirds of CSC Holdings' debt holders and 65% of shareholders."
+   ],
+   "connections": [
+    "This massive debt restructuring highlights corporate deleveraging in credit markets, resolving multi-billion dollar liabilities, lender litigation, and antitrust disputes while keeping operations running."
+   ],
+   "slot": "credit",
+   "date": "2026-12-17",
+   "published": "2026-12-17T15:12:00.000Z",
+   "tags": [
+    "distressed"
+   ],
+   "feed": "Restructuring",
+   "sources": [
+    {
+     "name": "KALB | News Channel 5",
+     "url": "https://www.kalb.com/2026/12/17/optimum-files-chapter-11-bankruptcy-it-seeks-cut-billions-debt/"
+    }
+   ]
+  },
+  {
+   "id": "b8434d852a71beaa82a3",
+   "headline": "Warburg Pincus and founding family launch $740m OrbusNeich…",
+   "summary": "Warburg Pincus and OrbusNeich's founding family launched a $740m take-private bid for the Hong Kong-listed medical device maker at HKD7 per share, an 84.2% premium. Warburg Pincus will invest $530m.",
+   "facts": [
+    "Warburg Pincus and OrbusNeich's founding family launched a $740m take-private bid for the Hong Kong-listed medical device maker at HKD7 per share, an 84.2% premium. Warburg Pincus will invest $530m."
+   ],
+   "connections": [
+    "This transaction highlights private equity deal-making activity and capital deployment in Asian public-to-private takeovers."
+   ],
+   "slot": "credit",
+   "date": "2026-12-17",
+   "published": "2026-12-17T10:23:10.000Z",
+   "tags": [
+    "lbo"
+   ],
+   "feed": "LBOs",
+   "sources": [
+    {
+     "name": "Private Equity Wire",
+     "url": "https://privateequitywire.com/news/warburg-pincus-and-founding-family-launch-740m-orbusneich-take-private-bid"
     }
    ]
   },
@@ -64,128 +180,8 @@
    "feed": "Restructuring",
    "sources": [
     {
-     "name": "Variety",
-     "url": "https://variety.com/2026/tv/news/optimum-chapter-11-bankruptcy-customers-service-pricing-1236977873/"
-    }
-   ]
-  },
-  {
-   "id": "748b613845e78ace7f06",
-   "headline": "A financial crisis in waiting? Here’s how the private credit market works.",
-   "summary": "The Boston Globe reports that the US private credit market has surged to over $2 trillion, driven by institutional investors seeking higher yields. However, rising defaults, software industry write-downs, and increased use of payment-in-kind loans are raising systemic risk concerns.",
-   "facts": [
-    "The Boston Globe reports that the US private credit market has surged to over $2 trillion, driven by institutional investors seeking higher yields. However, rising defaults, software industry write-downs, and increased use of payment-in-kind loans are raising systemic risk concerns."
-   ],
-   "connections": [
-    "This matters because hidden distress and rising default rates in a major, less-regulated lending sector could trigger a broader financial crisis."
-   ],
-   "slot": "credit",
-   "date": "2026-12-17",
-   "published": "2026-12-17T14:06:38.000Z",
-   "tags": [
-    "private-credit"
-   ],
-   "feed": "Private credit",
-   "sources": [
-    {
-     "name": "The Boston Globe",
-     "url": "https://www.bostonglobe.com/2026/12/17/business/private-credit/"
-    }
-   ]
-  },
-  {
-   "id": "9fb83db47f0db5a420e7",
-   "headline": "Asset Management Firm Intervenes in Chapter 11 Partnership Dispute",
-   "summary": "An asset management firm and private investment firm are intervening in a Chapter 11 bankruptcy dispute in Texas regarding which agreements govern real estate development partnerships, where opposing sides claim either a 99% limited partner interest or interests via a trust.",
-   "facts": [
-    "An asset management firm and private investment firm are intervening in a Chapter 11 bankruptcy dispute in Texas regarding which agreements govern real estate development partnerships, where opposing sides claim either a 99% limited partner interest or interests via a trust."
-   ],
-   "connections": [
-    "This highlights complex creditor and ownership disputes in bankruptcy restructuring, directly impacting deal-making, private equity governance, and distressed real estate asset valuations."
-   ],
-   "slot": "credit",
-   "date": "2026-12-17",
-   "published": "2026-12-17T14:00:47.000Z",
-   "tags": [
-    "distressed"
-   ],
-   "feed": "Restructuring",
-   "sources": [
-    {
-     "name": "Faegre Drinker Biddle & Reath LLP",
-     "url": "https://www.faegredrinker.com/en/services/experience/2026/12/asset-management-firm-intervenes-in-chapter-11-partnership-dispute"
-    }
-   ]
-  },
-  {
-   "id": "858086c68b433f919be0",
-   "headline": "Treasury yields rise for a second day as stocks recover and oil climbs",
-   "summary": "U.S. Treasury yields rose for a second day alongside equities and oil, with the 10-year note up 8 basis points to 4.975% and the 2-year note up over 7 basis points to 4.975%.",
-   "facts": [
-    "U.S. Treasury yields rose for a second day alongside equities and oil, with the 10-year note up 8 basis points to 4.975% and the 2-year note up over 7 basis points to 4.975%."
-   ],
-   "connections": [
-    "It highlights rising borrowing costs and anticipated Federal Reserve rate hikes driven by hotter-than-expected import inflation and geopolitical oil shocks."
-   ],
-   "slot": "rates",
-   "date": "2026-12-17",
-   "published": "2026-12-17T09:59:56.000Z",
-   "tags": [
-    "treasuries"
-   ],
-   "feed": "Treasury yields",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html"
-    }
-   ]
-  },
-  {
-   "id": "4c631cf3259c6ba10d81",
-   "headline": "Federal Reserve raises interest rates for the 1st time since 2023",
-   "summary": "The Federal Reserve raised its benchmark interest rate by a quarter-point to 3.75%–4.00% to combat inflation driven by the Iran war, marking its first hike since July 2023.",
-   "facts": [
-    "The Federal Reserve raised its benchmark interest rate by a quarter-point to 3.75%–4.00% to combat inflation driven by the Iran war, marking its first hike since July 2023."
-   ],
-   "connections": [
-    "Higher rates increase borrowing costs and corporate credit expenses, triggering a negative market reaction with major stock indexes closing lower."
-   ],
-   "slot": "rates",
-   "date": "2026-12-16",
-   "published": "2026-12-16T06:23:37.000Z",
-   "tags": [
-    "fed"
-   ],
-   "feed": "Federal Reserve",
-   "sources": [
-    {
-     "name": "ABC News - Breaking News, Latest News and Videos",
-     "url": "https://abcnews.com/Business/federal-reserve-expected-raise-interest-rates-time-2023/story?id=136457761"
-    }
-   ]
-  },
-  {
-   "id": "b0a2352ccb9b3222d23a",
-   "headline": "Treasury yields rise as stocks recover and oil climbs",
-   "summary": "U.S. Treasury yields rose on Thursday morning, with the 10-year note up 5 basis points to 4.943%, the 2-year yield up 3 basis points to 4.746%, and the 30-year yield up 4 basis points to 5.301%, alongside rebounding stocks and higher oil prices.",
-   "facts": [
-    "U.S. Treasury yields rose on Thursday morning, with the 10-year note up 5 basis points to 4.943%, the 2-year yield up 3 basis points to 4.746%, and the 30-year yield up 4 basis points to 5.301%, alongside rebounding stocks and higher oil prices."
-   ],
-   "connections": [
-    "This matters because higher yields increase borrowing costs for mortgages, auto loans, and credit card debt while markets digest persistent inflationary pressures ahead of the Fed's PCE index."
-   ],
-   "slot": "rates",
-   "date": "2026-12-17",
-   "published": "2026-12-17T09:59:56.000Z",
-   "tags": [
-    "treasuries"
-   ],
-   "feed": "Treasury yields",
-   "sources": [
-    {
-     "url": "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html",
-     "name": "CNBC"
+     "url": "https://variety.com/2026/tv/news/optimum-chapter-11-bankruptcy-customers-service-pricing-1236977873/",
+     "name": "Variety"
     }
    ]
   }
