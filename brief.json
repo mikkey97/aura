@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "generatedAt": "2026-12-18T16:05:48.028Z",
+ "generatedAt": "2026-12-18T17:37:53.904Z",
  "databaseSaved": true,
  "stories": [
   {
@@ -11,7 +11,7 @@
    "connections": [],
    "slot": "slok",
    "date": "2026-12-18",
-   "published": "2026-12-18T16:02:34.018Z",
+   "published": "2026-12-18T17:37:02.445Z",
    "tags": [
     "rates"
    ],
@@ -31,13 +31,85 @@
    "connections": [],
    "slot": "brew",
    "date": "2026-12-18",
-   "published": "2026-12-18T16:02:34.392Z",
+   "published": "2026-12-18T17:37:02.909Z",
    "tags": [],
    "feed": "Morning Brew",
    "sources": [
     {
      "name": "Morning Brew",
      "url": "https://www.morningbrew.com/issues/latest"
+    }
+   ]
+  },
+  {
+   "id": "70c44d95c906b0a79877",
+   "headline": "European private credit stages patchy recovery as auctions stall",
+   "summary": "European private credit experienced an uneven recovery in 2026, with new-deal activity remaining 15% to 20% below 2025 levels. Stalled auctions, valuation mismatches, and AI-related disruption risks in software hampered broader deal flow.",
+   "facts": [
+    "European private credit experienced an uneven recovery in 2026, with new-deal activity remaining 15% to 20% below 2025 levels. Stalled auctions, valuation mismatches, and AI-related disruption risks in software hampered broader deal flow."
+   ],
+   "connections": [
+    "It highlights how macroeconomic uncertainty, AI risk reassessment, and shifting lender appetite directly impact private market credit underwriting, deal timelines, and debt pricing."
+   ],
+   "slot": "credit",
+   "date": "2026-12-18",
+   "published": "2026-12-18T16:18:48.000Z",
+   "tags": [
+    "private-credit"
+   ],
+   "feed": "PitchBook News",
+   "sources": [
+    {
+     "name": "PitchBook",
+     "url": "https://pitchbook.com/news/articles/european-private-credit-stages-patchy-recovery-as-auctions-stall"
+    }
+   ]
+  },
+  {
+   "id": "19da6458d0ef6f27041c",
+   "headline": "Be Like a Duck: Looking Back and Ahead on Private Credit",
+   "summary": "Private credit faced a stress test in 2026 amid rising defaults, software selloffs, and redemption pressures in evergreen vehicles, proving that higher capital costs separate resilient businesses from weaker ones.",
+   "facts": [
+    "Private credit faced a stress test in 2026 amid rising defaults, software selloffs, and redemption pressures in evergreen vehicles, proving that higher capital costs separate resilient businesses from weaker ones."
+   ],
+   "connections": [
+    "It highlights how normal credit cycles and higher interest rates reward disciplined portfolio construction and risk management in private lending."
+   ],
+   "slot": "credit",
+   "date": "2026-12-18",
+   "published": "2026-12-18T15:15:11.000Z",
+   "tags": [
+    "private-credit"
+   ],
+   "feed": "Private credit",
+   "sources": [
+    {
+     "name": "KKR: A Leading Global Investment Firm",
+     "url": "https://www.kkr.com/insights/looking-back-ahead-private-credit"
+    }
+   ]
+  },
+  {
+   "id": "92b06daead3301d92284",
+   "headline": "Apollo Global Management (NYSE: APO) Sees $1.8 Trillion Financing Gap As The Real Constraint On AI's 2027 Buildout",
+   "summary": "Apollo Global Management reports a $1.8 trillion external financing gap for AI infrastructure through 2028, as capital demands exceed internal cash flows and traditional public credit limits.",
+   "facts": [
+    "Apollo Global Management reports a $1.8 trillion external financing gap for AI infrastructure through 2028, as capital demands exceed internal cash flows and traditional public credit limits."
+   ],
+   "connections": [
+    "This massive funding shortfall forces private credit markets to step in, creating lucrative, asset-backed lending opportunities outside traditional public debt limits."
+   ],
+   "slot": "credit",
+   "date": "2026-12-17",
+   "published": "2026-12-17T23:34:00.000Z",
+   "tags": [
+    "lev-loans"
+   ],
+   "feed": "Leveraged loans",
+   "sources": [
+    {
+     "name": "Foreign Policy Journal",
+     "url": "https://www.foreignpolicyjournal.com/2026/12/17/apollo-global-management-nyse-apo-sees-1-8-trillion-financing-gap-as-the-real-constraint-on-ais-2027-buildout/"
     }
    ]
   },
@@ -60,8 +132,8 @@
    "feed": "Federal Reserve",
    "sources": [
     {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
+     "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+     "name": "CNBC"
     }
    ]
   },
@@ -84,8 +156,8 @@
    "feed": "CLOs",
    "sources": [
     {
-     "name": "citybiz",
-     "url": "https://www.citybiz.co/article/949150/goldentree-asset-management-closes-e632-million-clo-bringing-glm-issuance-to-nearly-24-billion/"
+     "url": "https://www.citybiz.co/article/949150/goldentree-asset-management-closes-e632-million-clo-bringing-glm-issuance-to-nearly-24-billion/",
+     "name": "citybiz"
     }
    ]
   },
@@ -108,80 +180,8 @@
    "feed": "High-yield bonds",
    "sources": [
     {
-     "name": "UBS",
-     "url": "https://www.ubs.com/sg/en/wealthmanagement/insights/marketnews/article.4146459.html"
-    }
-   ]
-  },
-  {
-   "id": "4cf6658563e73e32d2c3",
-   "headline": "Optimum files for Chapter 11 bankruptcy in effort to cut $18bn debt",
-   "summary": "US telecoms firm Optimum filed for a prepackaged Chapter 11 bankruptcy to reduce its $25 billion debt down to $7.4 billion through a restructuring agreement with creditors.",
-   "facts": [
-    "US telecoms firm Optimum filed for a prepackaged Chapter 11 bankruptcy to reduce its $25 billion debt down to $7.4 billion through a restructuring agreement with creditors."
-   ],
-   "connections": [
-    "This major debt-for-equity swap highlights credit risk management and distressed restructuring dynamics involving top asset managers like BlackRock and Apollo."
-   ],
-   "slot": "credit",
-   "date": "2026-12-18",
-   "published": "2026-12-18T14:05:15.000Z",
-   "tags": [
-    "distressed"
-   ],
-   "feed": "Restructuring",
-   "sources": [
-    {
-     "name": "Data Center Dynamics",
-     "url": "https://www.datacenterdynamics.com/en/news/optimum-files-for-chapter-11-bankruptcy-in-effort-to-cut-18bn-debt/"
-    }
-   ]
-  },
-  {
-   "id": "725a28798686312db9da",
-   "headline": "Enviri Refinances $340 Million Term Loan and Secures $160 Million Revolver",
-   "summary": "Enviri amended its credit agreement to refinance a $340 million term loan and establish a new $160 million revolving credit facility, both maturing in December 2031, while retaining $21.888 million in existing revolving commitments maturing in September 2029.",
-   "facts": [
-    "Enviri amended its credit agreement to refinance a $340 million term loan and establish a new $160 million revolving credit facility, both maturing in December 2031, while retaining $21.888 million in existing revolving commitments maturing in September 2029."
-   ],
-   "connections": [
-    "This transaction extends the company's debt maturity profile by three years and maintains crucial access to revolving credit liquidity."
-   ],
-   "slot": "credit",
-   "date": "2026-12-18",
-   "published": "2026-12-18T13:21:24.000Z",
-   "tags": [
-    "refi"
-   ],
-   "feed": "Refinancing",
-   "sources": [
-    {
-     "name": "TradingView",
-     "url": "https://www.tradingview.com/news/tradingview:e9a3857df4ee3:0-enviri-refinances-340-million-term-loan-and-secures-160-million-revolver/"
-    }
-   ]
-  },
-  {
-   "id": "940b9fa0102f87ece97a",
-   "headline": "Enviri Corporation Completes Refinancing of Senior Secured Credit Facility",
-   "summary": "Enviri Corporation completed a $522 million senior secured credit facility refinancing, consisting of a $340 million term loan and a $182 million revolver maturing in December 2031.",
-   "facts": [
-    "Enviri Corporation completed a $522 million senior secured credit facility refinancing, consisting of a $340 million term loan and a $182 million revolver maturing in December 2031."
-   ],
-   "connections": [
-    "It highlights how corporate borrowers successfully extend debt maturities and maintain credit spreads in current debt markets."
-   ],
-   "slot": "credit",
-   "date": "2026-12-18",
-   "published": "2026-12-18T13:00:00.000Z",
-   "tags": [
-    "refi"
-   ],
-   "feed": "Refinancing",
-   "sources": [
-    {
-     "name": "GlobeNewswire",
-     "url": "https://www.globenewswire.com/news-release/2026/12/18/3424331/625/en/enviri-corporation-completes-refinancing-of-senior-secured-credit-facility.html"
+     "url": "https://www.ubs.com/sg/en/wealthmanagement/insights/marketnews/article.4146459.html",
+     "name": "UBS"
     }
    ]
   }
@@ -195,11 +195,39 @@
  },
  "latest": [
   {
-   "headline": "Optimum’s $25 billion Chapter 11 puts the pain on lenders, not the contractors who build its network",
-   "source": "Wireless Estimator",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQkUzRVdDS0d3c09NSm5GSWt5UGl3VE0wclhNUUE5dkNYUThZdUlORUFzUzRDVWVxbzRxMENXd2VJYVVwYkZlLVdEQjB1RXBJVlJEZENuczNmLXRkY1U3VDZCOXZlNkUzZ1RaVXVaUGZXLXExVzJRVXd0OHJBMVgxNVhVeVpIX1p6OHdHeU5WU1B1Z3BSZlg1andReG9Ydkp0MUcwcjItdm00cUxNdGJ4MDlhZjlPQ2Ixc2tVVEhfWXhycmx3YlJ5NjI1bEVaUkRzR2VHUDl4U3JFZw?oc=5",
-   "published": "2026-12-18T15:30:48.000Z",
+   "headline": "Brazil's Raizen to complete debt restructuring, advances splitting business",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPb3JfblFNYXg2dndUYUlfNm1Mdk5HT2d2X3hkME8wNkx0aEh0dXc3eVUwSVBIdFFvYVhWM3hlTWRJUzVnQldXWld5dHlwOWJ3aW5NcVpNYl9jS1BXRDA4ZmdOQ1lURUpiYnN2S0tpWVF3Q2JOYWxReTJURTZiUERDcldSSG1YLWZBSnAtQlVULUFTZzVWcS00NENqRWVCWGhWbHRQREhDbkhoeVA4ZHctekJLZzlqTmNtU05fREhuSV9iZw?oc=5",
+   "published": "2026-12-18T16:34:15.000Z",
    "feed": "Restructuring"
+  },
+  {
+   "headline": "BMBL: Bumble amends SC 13E-3 going-private filing for take-private deal",
+   "source": "Quantisnow",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRXBmdkxCZ0RJaHVHY05pazVYZ3pFbE5GMUFRejdXc1EzSnlHbVRtTnNLbVBzczRBZDVEbGpsS0ZxSkV0N2NKXzRWaDVYZDhCTzgyQjFnUlRqQWY4T09CNG80RndvRlVvS3N5MEZtNVhwM1JxU1BpeWx5YUVCMUJhX04yQmdGZmRMTHNPMlZGbw?oc=5",
+   "published": "2026-12-18T16:20:49.000Z",
+   "feed": "LBOs"
+  },
+  {
+   "headline": "European private credit stages patchy recovery as auctions stall",
+   "source": "PitchBook",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZmlJdFNFOUhwMHRLV3QzMVFtemRBeVdhOE10Uk5wWnhwWjhQY3pIemI4NzVrTlVCN2gtN09vWXVvV1l6TEJLMVNRdzQxLTR4VnZvTzhEYVI1S3VpRmhUSUZQUzNCRGRhV2ZsbWp0UEZCempQLTBubmlTTVpyZjFQNjZhWHltNkp5T0xMdlVQMGlEZ290bm9ETmdidWp5WnB4VUE?oc=5",
+   "published": "2026-12-18T16:18:48.000Z",
+   "feed": "PitchBook News"
+  },
+  {
+   "headline": "Veritone Refinancing Pushes Debt Maturity To 2028.",
+   "source": "https://www.podcastnewsdaily.com/",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMFhnUWdWb1NaTUVKVi16YkNhb2l3LVotOElNLVhma3BEOXhST0pqNDJkV0NpQUJTY3QtdVhOOUlkVWxTTndxdnExTjJlOTBwLXRGb1JMU19LclcwOXZnS0lEYzdqVThsbF8wbDhtZWNRcl9LaWxGeVZTQ0hoalFBNTJScWVDbWZmVW9VRjBQRFo4ME5MZ1NFOWNoWmgwZmlLMDZXODRoclMzNWNPOTQ5NUpJOVZWRWNNODRXUS0zNGhpeHoxWmZBZll1VnQyV0h4bkVF?oc=5",
+   "published": "2026-12-18T16:15:00.000Z",
+   "feed": "Refinancing"
+  },
+  {
+   "headline": "Be Like a Duck: Looking Back and Ahead on Private Credit",
+   "source": "KKR: A Leading Global Investment Firm",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OaTJqNFBEMF9RZmVkS25mRDVKRG5vc1BHNU04dURFOHNPOUpxeldsUEJvcFFZZkxZTmc0SzFQM1pyZElSampPTVVtdjB2bFFLMG5TVDhfb0FHS2dPT3lpNUQwYmJ4dkh6cFgyR2xOOA?oc=5",
+   "published": "2026-12-18T15:15:11.000Z",
+   "feed": "Private credit"
   },
   {
    "headline": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
@@ -230,6 +258,13 @@
    "feed": "High-yield bonds"
   },
   {
+   "headline": "Treasury Yield Curve Flattens as Markets React to Inflation, Fed Hike",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN0w2Zmg5RlE0Q2lzZlZVaFJ0XzNmVFFZWnM2aFA3dE5nU1pSanpLS1hURGExMGNtbEVRT1oweGlzN3NZVWN3bUlYMFBvZFVpSzZncDRnWW5JZk1SU2RSc3laVTZ6QTZTVHREMnJ5Rl9zU3NiYjhNdXRnaE9aQ0tQYzVMOTVlLVBCZ3U1a19TS1V1Y3pJa2tvelJOVERVMGhpdC1FVkgwZkpLM0FNQlhTWXE4c1VZUVVtYmp3UFYwVmQ?oc=5",
+   "published": "2026-12-18T14:40:28.000Z",
+   "feed": "Treasury yields"
+  },
+  {
    "headline": "Optimum files for Chapter 11 bankruptcy in effort to cut $18bn debt",
    "source": "Data Center Dynamics",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRk1ZVzFyQkZGd3R6WE12bXB0LXdVemM1TER4UFV0YjNFUlVVbG1YODZxMThUWTNzMTB4UTRNcFhjZlJuOXFPbzVpWGpWQlZYZVZPamhldFI5Ti05NTFZTlJUSWxMMjZsbzJFVFhqOUM5VnNIQTQ0TTl3ck1TdnFpcUJTUDZJaUlGMk1tZWhtdHZ5SUdQblBReGhraVU0U1o0Q25rZ2RMM3ZZTTlEZzV3?oc=5",
@@ -244,25 +279,11 @@
    "feed": "Refinancing"
   },
   {
-   "headline": "Enviri Corporation Completes Refinancing of Senior Secured Credit Facility",
-   "source": "GlobeNewswire",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcWJwdXd4LVFvbDVzVUdQbWxTdHQtRVYtV1NUVlBaZm13LTB4YkFPVDZGemlEZkFCUElVa3BUN1hLX1Y2VktuQm9SN0tpNXYtQUozWUdVTE1XTUN6MUZ1c0FNVjhZZmNvTnpkNEZXZWQ1b21rLTR2X3RnSDIwM2VqSmhrdTlDZWlxQlJNOF95MEV3R1l2Q21xeWFSMjU4ZEI1bkZ2M0lvQ28xdDQ0Uk15Q21yeDB5dWNpaWRIR3dRcjRxMmpVYXdZTHZkTUtMUTUtVXAxdnRsWFk1UjdoVk1UaEpR?oc=5",
-   "published": "2026-12-18T13:00:00.000Z",
-   "feed": "Refinancing"
-  },
-  {
    "headline": "Global central banks enter 2027 at different hike speeds",
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmZVdGhyQU9rUE94RkZRdjRaUGQ4MjRwSFlfcmVOMU82S24wVHdOTGRIbXc2YzY5T2gyRGhxd0JhejBaakJYUWE4elRaM2NoNzltUjhadXBIdnNrVDQ0NVFHenpBbkk0alZCMXRvUm9iUlpXcXlfOEtzRWIway1jLXAxbktsaUdQNlN1eF9vNW55T045X0tob1RlbTlDcXhNSGprVjUteEFpTTFCM0g4TllHM1dydw?oc=5",
    "published": "2026-12-18T12:44:34.000Z",
    "feed": "Federal Reserve"
-  },
-  {
-   "headline": "VIAM to buy Tanarra’s Australian private credit arm",
-   "source": "Alternative Credit Investor",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORm81cENlc2RhT2x2SDBIT1BkMEZuU2V0UTFYYkJoT1ZPSzE2cjhsLWtONFMzdmh0NFNQaXdUSlZHeURORmRUQTdsVmxqdUdMUmpxOUVTT215eUJlZTFWNi1kdXRnUGNwbjBpM1MyRzJnUEJES2RHY0doTVBCUDlVMzl4RV9jckRZOG5VOVRicEliMzgzYXN6VUoxdE5PdC1PX0E?oc=5",
-   "published": "2026-12-18T12:34:46.000Z",
-   "feed": "Private credit"
   },
   {
    "headline": "Deutsche Bank Upgrades Houlihan Lokey to Buy From Hold, Price Target is $160",
@@ -272,39 +293,18 @@
    "feed": "Houlihan Lokey"
   },
   {
-   "headline": "Banks Can Handle a Private Credit Shock. Business Lending Not so Much",
-   "source": "C.D. Howe Institute",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNmZ6SUVELUNxcHV2MXF3ZjNfMEFCZmZLNXpaTlUxdVFTVUl6c0lVbEpXa255UnZlakt3SmU0RUYtbmRLcTROY2JxYVctWWtpRjVud3NXdE9FQnFITHN6Y0Y4NmdkWVdzalZ3UE8wUjc0SkdXMVNza21LbHlmLVlINW9lMFZuWFBkQ29JVDFLMUpXcEpqc1J4OEFRRDRNdG9qYUE?oc=5",
-   "published": "2026-12-18T11:00:37.000Z",
-   "feed": "Private credit"
+   "headline": "Lutnick’s defense",
+   "source": "Morning Brew",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MWmFnQ1RWSi02TGZ2ZEtRa0tCOHVPcjhwMjktSllUTjlhTzFNMUpmZnB3R0x1T2sxVU9UZXFGX1BQVF83RnRvRjdjdzlSaXBLOTdZVXdRMzBqdFZIbzNsMg?oc=5",
+   "published": "2026-12-18T11:25:11.000Z",
+   "feed": "Morning Brew"
   },
   {
-   "headline": "Private Credit Defaults Ease, but Fitch Sees Little Relief in 2027",
-   "source": "Global Finance Magazine",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQl9nNFhONzZRTU1DVkdNa1U2VFFTdXA2Ukd0NG52R2Zzdll1VVZicVhjcEx2eTFhS0JDdTBxaURBZXY2YjZhVFdfY3BkZWl6UHFDNkRXWjBGdVpjUjdlMVJfMVdhOUVZWWFzYTFUNm5tV0hVVW55XzZKX3Y1cnF2cWtzUlRmanc1X1VBWWx2cE9kVGJMeV9fa1pRdk45S3lN?oc=5",
-   "published": "2026-12-18T11:00:00.000Z",
-   "feed": "Private credit"
-  },
-  {
-   "headline": "AirBaltic wins more time to secure rescue funding under Chapter 11",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNzJyaS1OZ0JVaXlIUEw0dFFEMl9ScmY4aVh5ZktoQlh6V01lNWRYcFJ1aVU3TVpJY0ZDSUFxQ3MxajNuUzlCLTVsWmhJZWxGdTdBTzA5cDYxTkZQRVk5NklYcnZRdEhYTUoxVEFuWTY2RUt4cTluMklpVTFUYVo5RFZ5VHlGdXd5RUhlUmtpcHRsTHN3U3ZiWUI5aGVfWm9adVBYMmw3NHFmVGVuWHA1RnM3bmEyelU?oc=5",
-   "published": "2026-12-18T10:30:04.000Z",
+   "headline": "Optimum Files for Chapter 11 With Deal to Cut Debt by $17.9B",
+   "source": "Inside Towers",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSmRPT3BjOXZuV2pEU2tZR2JkUFROX2x5QVNqU185QlU0OEtySEd3YllXR3lscGRkVUI2ZjMxR3lYVGhnbjRLcGZyUi05LWw1Y0tJRkdEdExTSFgtTFVXMlJhaV83X2V3UTc3Qk14X21fR09janN5S0NOZDkyeWdMSDdlSlVYUm5KaG43Qmd3?oc=5",
+   "published": "2026-12-18T11:02:00.000Z",
    "feed": "Restructuring"
-  },
-  {
-   "headline": "Treasury yields are little changed as 10-year hovers under 5%",
-   "source": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xeG1YR3FfWTJncmYtX3o4TGItamdQdWlHZmRSNFQzR0RwbWtWRVZ2Z3FsVnFnVXhwOEVpY3VEN2lFYWNIa19SUGh3TmdHNk5aRVpnV0JrZVpmbXNlZ0tPMUl0czFfTGJPVUdsX295NNIBdEFVX3lxTE9IZFNqYTJYQWFGalFiVlhKd1RvekpSZmRQZ1IxRHlBbWJITUJTNFNZcVpCRTNaZUJHLVBmTmpMQW1teFVMeGlscE9FeE1RYU9BcHJtYnFZNVU2aThyVUlRaFczZlBpZnVNUWFIanozTGx1bEZn?oc=5",
-   "published": "2026-12-18T10:24:07.000Z",
-   "feed": "Treasury yields"
-  },
-  {
-   "headline": "SaaSpocalypse Risk Returns as Huge Debt Wall Meets Higher Rates",
-   "source": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSGFIb3dGZEFxVWFKdzQtWm10Z3V4MU1GRTZ3YUI1b3FMS05ISVFoSTFZdnlqZlQ0bkphVmtHNkxjUFlQSmRfMm9iRTFGcXV2dklzOGhXTFBKOFY4ZEEwalhkbHp5ODJoQWR5TVZxZU1YNHp3ckp3U1JiY2NRNFNIOHV4TkZfb29RNGZEb1RlZHhGbWNTT3V2V25vRDNMQ2NRRk5TWG9wMTVEOW02c0FlMjAwTno?oc=5",
-   "published": "2026-12-18T10:00:00.000Z",
-   "feed": "Leveraged loans"
   }
  ]
 }
