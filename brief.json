@@ -1,17 +1,17 @@
 {
  "date": "2026-12-18",
- "generatedAt": "2026-12-18T11:08:15.008Z",
+ "generatedAt": "2026-12-18T13:05:42.798Z",
  "databaseSaved": true,
  "stories": [
   {
-   "id": "3e44727ec8f37fdd2cee",
-   "headline": "Where To Look for Signs of an AI Bubble",
-   "summary": "There are two AI bubble risks playing out in parallel, one in the real economy and one in asset prices. Subscribe for daily updates.",
+   "id": "2c2c646ce2a03c013f88",
+   "headline": "Key Topics for Investors in Europe 2027",
+   "summary": "For most of the past two decades, Europe’s challenge has been too little investment. Subscribe for daily updates.",
    "facts": [],
    "connections": [],
    "slot": "slok",
    "date": "2026-12-18",
-   "published": "2026-12-18T11:02:19.306Z",
+   "published": "2026-12-18T12:59:44.984Z",
    "tags": [
     "rates"
    ],
@@ -19,7 +19,7 @@
    "sources": [
     {
      "name": "Apollo · The Daily Spark",
-     "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/where-to-look-for-signs-of-an-ai-bubble"
+     "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/Key-Topics-for-Investors-in-Europe-2027"
     }
    ]
   },
@@ -31,13 +31,157 @@
    "connections": [],
    "slot": "brew",
    "date": "2026-12-18",
-   "published": "2026-12-18T11:02:19.929Z",
+   "published": "2026-12-18T12:59:45.283Z",
    "tags": [],
    "feed": "Morning Brew",
    "sources": [
     {
      "name": "Morning Brew",
      "url": "https://www.morningbrew.com/issues/latest"
+    }
+   ]
+  },
+  {
+   "id": "e3dd283a884856f20f3d",
+   "headline": "VIAM to buy Tanarra’s Australian private credit arm",
+   "summary": "Hong Kong-based VI Asset Management agreed to buy Tanarra Credit Partners, the private credit arm of Australian alternatives firm Tanarra Capital, which manages an $11bn asset portfolio. The deal is expected to close in late 2026 or early 2027.",
+   "facts": [
+    "Hong Kong-based VI Asset Management agreed to buy Tanarra Credit Partners, the private credit arm of Australian alternatives firm Tanarra Capital, which manages an $11bn asset portfolio. The deal is expected to close in late 2026 or early 2027."
+   ],
+   "connections": [
+    "It highlights cross-border M&A activity in private credit amid regulatory tightening and real estate stress in Australia's lending market."
+   ],
+   "slot": "credit",
+   "date": "2026-12-18",
+   "published": "2026-12-18T11:38:46.000Z",
+   "tags": [
+    "private-credit"
+   ],
+   "feed": "Private credit",
+   "sources": [
+    {
+     "name": "Alternative Credit Investor",
+     "url": "https://alternativecreditinvestor.com/2026/12/18/viam-to-buy-tanarras-australian-private-credit-arm/"
+    }
+   ]
+  },
+  {
+   "id": "a9d07280a7f911669aef",
+   "headline": "airBaltic clears major hurdles in Chapter 11 restructuring",
+   "summary": "airBaltic secured US Bankruptcy Court approval for its Chapter 11 restructuring, including lender priming supported by 76.4% of bondholders, a €175 million Latvian state guarantee for DIP financing, and extended deadlines through mid-2027.",
+   "facts": [
+    "airBaltic secured US Bankruptcy Court approval for its Chapter 11 restructuring, including lender priming supported by 76.4% of bondholders, a €175 million Latvian state guarantee for DIP financing, and extended deadlines through mid-2027."
+   ],
+   "connections": [
+    "It illustrates distress financing techniques like DIP loans and priming liens, and sovereign-backed debt guarantees in cross-border airline restructurings."
+   ],
+   "slot": "credit",
+   "date": "2026-12-18",
+   "published": "2026-12-18T11:25:47.000Z",
+   "tags": [
+    "distressed"
+   ],
+   "feed": "Restructuring",
+   "sources": [
+    {
+     "name": "AviTrader Aviation News",
+     "url": "https://avitrader.com/2026/12/18/airbaltic-clears-major-hurdles-in-chapter-11-restructuring/"
+    }
+   ]
+  },
+  {
+   "id": "bc515c5ebeeb08cc19a8",
+   "headline": "Optimum Files for Chapter 11 With Deal to Cut Debt by $17.9B",
+   "summary": "Optimum Communications (formerly Altice USA) filed for Chapter 11 bankruptcy with a prepackaged plan to slash its funded debt by $17.9 billion, reducing it from $25.3 billion to $7.4 billion.",
+   "facts": [
+    "Optimum Communications (formerly Altice USA) filed for Chapter 11 bankruptcy with a prepackaged plan to slash its funded debt by $17.9 billion, reducing it from $25.3 billion to $7.4 billion."
+   ],
+   "connections": [
+    "This massive debt restructuring highlights credit market pressures in the digital infrastructure sector as traditional cable operators face intense competition from fiber and 5G providers."
+   ],
+   "slot": "credit",
+   "date": "2026-12-18",
+   "published": "2026-12-18T11:02:00.000Z",
+   "tags": [
+    "distressed"
+   ],
+   "feed": "Restructuring",
+   "sources": [
+    {
+     "name": "Inside Towers",
+     "url": "https://insidetowers.com/optimum-files-for-chapter-11-with-deal-to-cut-debt-by-17-9b/"
+    }
+   ]
+  },
+  {
+   "id": "52579c50040524a1c36b",
+   "headline": "African governments face highest short-term debt refinancing risk since 2020",
+   "summary": "African governments face their highest refinancing risk since 2020, with 31 percent of debt due within a year after raising nearly $500 billion largely via short-term domestic instruments.",
+   "facts": [
+    "African governments face their highest refinancing risk since 2020, with 31 percent of debt due within a year after raising nearly $500 billion largely via short-term domestic instruments."
+   ],
+   "connections": [
+    "Rising interest rates or tightening liquidity would make rolling over this frequent short-term debt significantly more expensive for governments."
+   ],
+   "slot": "credit",
+   "date": "2026-12-18",
+   "published": "2026-12-18T10:55:59.000Z",
+   "tags": [
+    "refi"
+   ],
+   "feed": "Refinancing",
+   "sources": [
+    {
+     "name": "Business News Nigeria",
+     "url": "https://businessday.ng/africa/article/african-governments-face-highest-short-term-debt-refinancing-risk-since-2020/"
+    }
+   ]
+  },
+  {
+   "id": "4e968c485521fe880f67",
+   "headline": "Credit Risks Grow Amid AI Boom...CLOs Set '15% Cap' on AI Loans [fn Market Watch]",
+   "summary": "Amid heavy AI investment, credit markets are managing potential slowdown risks by implementing a 15% cap on AI-related loans within collateralized loan obligations (CLOs).",
+   "facts": [
+    "Amid heavy AI investment, credit markets are managing potential slowdown risks by implementing a 15% cap on AI-related loans within collateralized loan obligations (CLOs)."
+   ],
+   "connections": [
+    "This cap directly impacts credit availability and risk management for leveraged financing in the booming tech sector."
+   ],
+   "slot": "credit",
+   "date": "2026-12-18",
+   "published": "2026-12-18T08:05:55.000Z",
+   "tags": [
+    "clo"
+   ],
+   "feed": "CLOs",
+   "sources": [
+    {
+     "name": "파이낸셜뉴스",
+     "url": "https://en.fnnews.com/news/202612181533268833"
+    }
+   ]
+  },
+  {
+   "id": "1a18794fb3f61bdd4372",
+   "headline": "‘In the high-yield market, it’s better to focus on short maturities’",
+   "summary": "With central bank rate hikes priced in, fixed-income managers favor short-maturity European high-yield bonds. A BB-rated global strategy yields about 1.5% over 12-month BoTs, while default rates are expected around 3% in 2027.",
+   "facts": [
+    "With central bank rate hikes priced in, fixed-income managers favor short-maturity European high-yield bonds. A BB-rated global strategy yields about 1.5% over 12-month BoTs, while default rates are expected around 3% in 2027."
+   ],
+   "connections": [
+    "It highlights how investors use short-duration credit strategies and selective issuer analysis to capture attractive yields while mitigating refinancing and volatility risks."
+   ],
+   "slot": "credit",
+   "date": "2026-12-18",
+   "published": "2026-12-18T08:02:57.000Z",
+   "tags": [
+    "hy"
+   ],
+   "feed": "High-yield bonds",
+   "sources": [
+    {
+     "name": "Il Sole 24 ORE",
+     "url": "https://en.ilsole24ore.com/art/in-the-high-yield-sector-its-best-to-focus-on-short-maturities-AJ4W0UfC"
     }
    ]
   }
@@ -48,5 +192,119 @@
   "author": "Marcus Aurelius",
   "source": "Meditations VI.6, George Long translation (1862)",
   "theme": "Don't match their worst"
- }
+ },
+ "latest": [
+  {
+   "headline": "CVC Lines Up A Take-Private Bid For Verisure",
+   "source": "Finimize",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zY2R0YmpYRXN1QWVWdVlBalA3UVVWWkl0cGl2Sm1kQ2dPR2Nfdy05Y05NNW43bl9INHFFeUVPME9lREdZY2Y2b0ZNUmx3UTlQYy1yeGZ2emFuQjg2aEk5NUVTeS1oREFHQjIxS0hhSms0UUFTVGRnTl85SGZ3Zw?oc=5",
+   "published": "2026-12-18T12:05:15.000Z",
+   "feed": "LBOs"
+  },
+  {
+   "headline": "Global central banks enter 2027 at different hike speeds",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmZVdGhyQU9rUE94RkZRdjRaUGQ4MjRwSFlfcmVOMU82S24wVHdOTGRIbXc2YzY5T2gyRGhxd0JhejBaakJYUWE4elRaM2NoNzltUjhadXBIdnNrVDQ0NVFHenpBbkk0alZCMXRvUm9iUlpXcXlfOEtzRWIway1jLXAxbktsaUdQNlN1eF9vNW55T045X0tob1RlbTlDcXhNSGprVjUteEFpTTFCM0g4TllHM1dydw?oc=5",
+   "published": "2026-12-18T11:45:54.000Z",
+   "feed": "Federal Reserve"
+  },
+  {
+   "headline": "VIAM to buy Tanarra’s Australian private credit arm",
+   "source": "Alternative Credit Investor",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORm81cENlc2RhT2x2SDBIT1BkMEZuU2V0UTFYYkJoT1ZPSzE2cjhsLWtONFMzdmh0NFNQaXdUSlZHeURORmRUQTdsVmxqdUdMUmpxOUVTT215eUJlZTFWNi1kdXRnUGNwbjBpM1MyRzJnUEJES2RHY0doTVBCUDlVMzl4RV9jckRZOG5VOVRicEliMzgzYXN6VUoxdE5PdC1PX0E?oc=5",
+   "published": "2026-12-18T11:38:46.000Z",
+   "feed": "Private credit"
+  },
+  {
+   "headline": "Deutsche Bank Upgrades Houlihan Lokey to Buy From Hold, Price Target is $160",
+   "source": "marketscreener.com",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORWR0dzBsUEQtZTdWUi1VM3JranpCZVp4b1VzbUZNTk1qVUVnTU92akN3T3RGNXByWE1seHktcGxkdDYwTGZFQmd5S0hMRVAtNURLd3VFbWFRbGVERkZacTFxTTRMR1FtY2tBRlRZMDdXbTFFanNwN2FmUE1Ec1N2aWxMckFxNGJrS0dTdEF2SFpqcGRDd1dRZENmRnRhYUtNem9uSzN2ZEo4TXk3eFBGcWtvR1p2ZHRQb1NrMmpFRDRDTjk2dHc?oc=5",
+   "published": "2026-12-18T11:36:16.000Z",
+   "feed": "Houlihan Lokey"
+  },
+  {
+   "headline": "airBaltic clears major hurdles in Chapter 11 restructuring",
+   "source": "AviTrader Aviation News",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeldOX0pfblNmZndvaGpLa0tFcGQ3ZjJFQjRRWjBEYXcxMndtZUJUM3dDVDVPX1ZwTl92VE96RVVZN2l6ZjFrRTZZVGNtVUUxZWcteW8wZE9SYjR4cXNDeUQ3SHIyYmNoVEY0RWtjekg3clYxU1NMNElMQW55ZmUxLWFuOGN6LUNjT2p3YTJRWW8zQzRqeEFR?oc=5",
+   "published": "2026-12-18T11:25:47.000Z",
+   "feed": "Restructuring"
+  },
+  {
+   "headline": "Optimum Files for Chapter 11 With Deal to Cut Debt by $17.9B",
+   "source": "Inside Towers",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSmRPT3BjOXZuV2pEU2tZR2JkUFROX2x5QVNqU185QlU0OEtySEd3YllXR3lscGRkVUI2ZjMxR3lYVGhnbjRLcGZyUi05LWw1Y0tJRkdEdExTSFgtTFVXMlJhaV83X2V3UTc3Qk14X21fR09janN5S0NOZDkyeWdMSDdlSlVYUm5KaG43Qmd3?oc=5",
+   "published": "2026-12-18T11:02:00.000Z",
+   "feed": "Restructuring"
+  },
+  {
+   "headline": "The Fed’s Dot Plot Muddles the Message on Inflation",
+   "source": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN2hsYWVKSEdGOW9xMjg2Wm9jQWVncEw1X21pcUVkU0NmU3VtZGdPQkRoOHVsWUEwckhpMjFQcWFnbkFvT2dsdU41M2RRZjdjRzF3ZkNoeHpLOGgxWWxXcUNFb1BReS1DTzhTM3F6VHNXNTVRelRhRnJXSnZ1S2trbTQ0Ym5IN3hOUHZMRnBZbjAzR0p1b24wTW1CMFVXX1JyanRSTmJvYVFyNEtDV2ZGcTJSVQ?oc=5",
+   "published": "2026-12-18T11:00:12.000Z",
+   "feed": "Federal Reserve"
+  },
+  {
+   "headline": "African governments face highest short-term debt refinancing risk since 2020",
+   "source": "Business News Nigeria",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb0hKRHYyUjRxdVVDN2w2aWNkTUNqZUVVd3ZIN1QtY2RUODQ5YlljcC1aNENNOEdhOVB0aEV2WnlZMjZSZTZZNURhTnlwQ0puVFNUVFl0cGxGOWpaNjRyeXV2akRlMjJmcTR4SzMxc2N6aVFqdjBRbWlYMWJ1d2dqdDg0cHUtNmlTSnlJcXRubmVZUGN5dXo5MXBFNTZNOEFXWXR2dXdaUEhZNkdZeVJ3Qlh6SDItdw?oc=5",
+   "published": "2026-12-18T10:55:59.000Z",
+   "feed": "Refinancing"
+  },
+  {
+   "headline": "AirBaltic wins more time to secure rescue funding under Chapter 11",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNzJyaS1OZ0JVaXlIUEw0dFFEMl9ScmY4aVh5ZktoQlh6V01lNWRYcFJ1aVU3TVpJY0ZDSUFxQ3MxajNuUzlCLTVsWmhJZWxGdTdBTzA5cDYxTkZQRVk5NklYcnZRdEhYTUoxVEFuWTY2RUt4cTluMklpVTFUYVo5RFZ5VHlGdXd5RUhlUmtpcHRsTHN3U3ZiWUI5aGVfWm9adVBYMmw3NHFmVGVuWHA1RnM3bmEyelU?oc=5",
+   "published": "2026-12-18T10:30:04.000Z",
+   "feed": "Restructuring"
+  },
+  {
+   "headline": "Treasury yields are little changed as 10-year hovers under 5%",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xeG1YR3FfWTJncmYtX3o4TGItamdQdWlHZmRSNFQzR0RwbWtWRVZ2Z3FsVnFnVXhwOEVpY3VEN2lFYWNIa19SUGh3TmdHNk5aRVpnV0JrZVpmbXNlZ0tPMUl0czFfTGJPVUdsX295NNIBdEFVX3lxTE9IZFNqYTJYQWFGalFiVlhKd1RvekpSZmRQZ1IxRHlBbWJITUJTNFNZcVpCRTNaZUJHLVBmTmpMQW1teFVMeGlscE9FeE1RYU9BcHJtYnFZNVU2aThyVUlRaFczZlBpZnVNUWFIanozTGx1bEZn?oc=5",
+   "published": "2026-12-18T10:24:07.000Z",
+   "feed": "Treasury yields"
+  },
+  {
+   "headline": "SaaSpocalypse Risk Returns as Huge Debt Wall Meets Higher Rates",
+   "source": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSGFIb3dGZEFxVWFKdzQtWm10Z3V4MU1GRTZ3YUI1b3FMS05ISVFoSTFZdnlqZlQ0bkphVmtHNkxjUFlQSmRfMm9iRTFGcXV2dklzOGhXTFBKOFY4ZEEwalhkbHp5ODJoQWR5TVZxZU1YNHp3ckp3U1JiY2NRNFNIOHV4TkZfb29RNGZEb1RlZHhGbWNTT3V2V25vRDNMQ2NRRk5TWG9wMTVEOW02c0FlMjAwTno?oc=5",
+   "published": "2026-12-18T10:00:00.000Z",
+   "feed": "Leveraged loans"
+  },
+  {
+   "headline": "U.S. Treasury Yields Little Changed, European Bond Yields Fall",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeXZyY1k5YnZLQkNYX0dsU0hkbTg4amlWQTFGbWtrSm1SeTlKbzF2T2FvNThHVFk1RVZOb045ZC16RFkxVGd4UmswaDcxQUZYdHliQUtQenRGYzU0SXQzX1dQN1phSUtwallSVHV2Y2NCQlplVlB5VVdHeTJ0ZUtwX0p0N3kteW5VRXMzS0gtZnZsanlqMV9rTllwMVBBeFNjVG1mRUY4VG9ucTA?oc=5",
+   "published": "2026-12-18T09:59:00.000Z",
+   "feed": "Treasury yields"
+  },
+  {
+   "headline": "Trump is 'disappointed' in Fed Chairman Warsh 'so far'",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd1FrQ3RvYi01LXFyTlloRHRfTXNvUHI1cHU1YmdhYTRwS2k1YnFhMkVsaGpUSTVZd2ZfVzRfdW1EaVpjQU9XZ1ZUT0R0MGI2ajVBRXRpUjB3aUU0N0Jtc1Y2ck9fYTVNbnl0WWlMY2hSeWowZWRVcWZMWjdlRjMzQ2c5R0RzY2ExcS1MR2lXeFN4QkhBV3E3blJkc2x1Y0REUU5OSGF0Q3R5dUF6TEhaazFxbnQ?oc=5",
+   "published": "2026-12-18T09:24:27.000Z",
+   "feed": "Federal Reserve"
+  },
+  {
+   "headline": "The Takeaway: A Q&A With Christian Keller on Navigating the New European Private Equity Market",
+   "source": "Houlihan Lokey",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTkliX1J3ckJFNjZ5SWVDbzdCbGF0SjdWeWQzRzJsd3hWcTJ4WkpKUmROYVVlXzJEYXBIVXl2ZEt1Rm1hMUY0eFNoVnJGRHkwS0xMWVFrb3NReDlsTGR1TTdrUXNKbmhMRl9FUlQ3QnRmWTFFUFBEdG4xQlhIQ0c5d0R3eTRwcTMtbVBTaXNHVzJxMkdOWUVBNXZrcV83cEV4WVlfOU9qd01qNmd0dk9HUUlLZlVUS0h1U0g4SlRCWkJUSnpSWHFTR0xB?oc=5",
+   "published": "2026-12-18T08:50:18.000Z",
+   "feed": "Houlihan Lokey"
+  },
+  {
+   "headline": "Credit Risks Grow Amid AI Boom...CLOs Set '15% Cap' on AI Loans [fn Market Watch]",
+   "source": "파이낸셜뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtakdQbFpLUlBCamhxMmt5SHpGNUdhMmFOV1MtRzVPUUwyaG1nRVZOY3ZEZ3JGRWIwMTZQLXVBZ09ubFpCYXVOODA5ME9paDRuUmExemo5U1o?oc=5",
+   "published": "2026-12-18T08:05:55.000Z",
+   "feed": "CLOs"
+  },
+  {
+   "headline": "‘In the high-yield market, it’s better to focus on short maturities’",
+   "source": "Il Sole 24 ORE",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSEZrOFZsWWMwSmFIZTBGc1dBZTdwbU9Iak92NHg1N01mRzhXZklXWTI3dTRpWTVWcDNTSzJEN25VYnpyR0Q3YjNiNlZCVEJpT1diWlhYTVZTek50Z29KMkFrZkE1R2JLUnhqc2ZjdFpobVJIcWh1ZkpCVHM2b1VfVnVSSm43bHU4V2NlZVd5MjdvTGVwZEdwdFpFaXdpdGJiTlUtbg?oc=5",
+   "published": "2026-12-18T08:02:57.000Z",
+   "feed": "High-yield bonds"
+  }
+ ]
 }
