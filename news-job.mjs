@@ -215,7 +215,7 @@ async function main() {
   }
 
   // 2) Google News searches
-  const seen = new Set(); const saved = [];
+  const seen = new Set(); const saved = []; const latest = [];   // latest: public headlines for brief.json (phone widget)
   for (const s of CFG.searches || []) {
     try {
       const items = parseRss(await getText(gnews(s.q))).filter(x => fresh(x.published));
@@ -230,6 +230,7 @@ async function main() {
           date: dateET(pub), published: pub.toISOString(), tags: s.tag ? [s.tag] : [], feed: s.name,
           sources: [{ name: it.publisher || s.name, url: it.url }], auto: true, added: todayET };
         if (await createDoc('stories/' + id, story)) { saved.push({ id, t: pub.getTime(), slot: story.slot, story }); }
+        latest.push({ headline: story.headline.slice(0, 160), source: story.sources[0].name || s.name, url: it.url, published: story.published, feed: s.name });
         n++;
       }
       console.log(`Search "${s.name}": ${items.length} recent, ${n} kept`);
@@ -321,7 +322,8 @@ async function main() {
       date: k.date, published: k.published, tags: k.tags || [], feed: k.feed, sources: (k.sources || []).filter(x => x && x.url).slice(0, 3) });
     const cards = storyIds.filter(id => cardData[id] && !cardData[id].fromAlert).map(id => ({ id, ...pick2(cardData[id]) }));
     if (cards.length) {
-      writeFileSync(new URL('./brief.json', import.meta.url), JSON.stringify({ date: todayET, generatedAt: new Date().toISOString(), databaseSaved: !DBDOWN, stories: cards, quote: fileQuote }, null, 1) + '\n');
+      writeFileSync(new URL('./brief.json', import.meta.url), JSON.stringify({ date: todayET, generatedAt: new Date().toISOString(), databaseSaved: !DBDOWN, stories: cards, quote: fileQuote,
+        latest: latest.sort((a, b) => (b.published || '').localeCompare(a.published || '')).slice(0, 16) }, null, 1) + '\n');
       console.log(`brief.json: ${cards.length} stories`);
     }
   } catch (e) { console.warn('brief.json failed:', e.message); }
