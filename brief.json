@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "generatedAt": "2026-12-19T15:20:40.659Z",
+ "generatedAt": "2026-12-19T16:53:05.037Z",
  "databaseSaved": true,
  "stories": [
   {
@@ -11,7 +11,7 @@
    "connections": [],
    "slot": "slok",
    "date": "2026-12-19",
-   "published": "2026-12-19T15:20:32.252Z",
+   "published": "2026-12-19T16:53:00.892Z",
    "tags": [
     "rates"
    ],
@@ -26,22 +26,42 @@
   {
    "id": "c5825b47a1dfe67cb2e1",
    "headline": "An analyst thinks ‘Doomsday’ may hurt Disney's stock...",
-   "summary": "An analyst warns that an event called \"Doomsday\" may negatively impact Disney's stock, though specific financial figures are not provided in the text.",
-   "facts": [
-    "An analyst warns that an event called \"Doomsday\" may negatively impact Disney's stock, though specific financial figures are not provided in the text."
-   ],
-   "connections": [
-    "This analyst warning matters for credit markets because potential equity valuation drops can impact corporate borrowing terms and credit ratings."
-   ],
+   "summary": "",
+   "facts": [],
+   "connections": [],
    "slot": "brew",
    "date": "2026-12-19",
-   "published": "2026-12-19T15:20:32.698Z",
+   "published": "2026-12-19T16:53:01.199Z",
    "tags": [],
    "feed": "Morning Brew",
    "sources": [
     {
      "name": "Morning Brew",
      "url": "https://www.morningbrew.com/issues/latest"
+    }
+   ]
+  },
+  {
+   "id": "216ee9aad729f8831da2",
+   "headline": "SLRC: 12% Yield From A Misunderstood Corner Of Private Credit (NASDAQ:SLRC)",
+   "summary": "SLR Investment Corp. (SLRC) reports a $0.33 quarterly NII covering its reduced $0.31 distribution, offering a 12% yield via asset-based lending (ABL).",
+   "facts": [
+    "SLR Investment Corp. (SLRC) reports a $0.33 quarterly NII covering its reduced $0.31 distribution, offering a 12% yield via asset-based lending (ABL)."
+   ],
+   "connections": [
+    "It highlights how asset-based lending within private credit provides high yields backed by borrower assets."
+   ],
+   "slot": "credit",
+   "date": "2026-12-19",
+   "published": "2026-12-19T15:30:00.000Z",
+   "tags": [
+    "private-credit"
+   ],
+   "feed": "Private credit",
+   "sources": [
+    {
+     "name": "Seeking Alpha",
+     "url": "https://seekingalpha.com/article/4978884-slrc-12-percent-yield-from-a-misunderstood-corner-of-private-credit"
     }
    ]
   },
@@ -64,8 +84,8 @@
    "feed": "Restructuring",
    "sources": [
     {
-     "name": "TheStreet",
-     "url": "https://www.thestreet.com/restaurants/johnny-doughnuts-chain-files-for-chapter-11-bankruptcy"
+     "url": "https://www.thestreet.com/restaurants/johnny-doughnuts-chain-files-for-chapter-11-bankruptcy",
+     "name": "TheStreet"
     }
    ]
   },
@@ -88,8 +108,8 @@
    "feed": "Refinancing",
    "sources": [
     {
-     "name": "WBOC TV",
-     "url": "https://www.wboc.com/online_features/press_releases/moodys-affirms-ecopetrols-global-and-standalone-credit-ratings-at-ba2-and-b1-respectively/article_d4f50dc9-1db5-5b1f-884f-345f15bb7dc1.html"
+     "url": "https://www.wboc.com/online_features/press_releases/moodys-affirms-ecopetrols-global-and-standalone-credit-ratings-at-ba2-and-b1-respectively/article_d4f50dc9-1db5-5b1f-884f-345f15bb7dc1.html",
+     "name": "WBOC TV"
     }
    ]
   },
@@ -112,8 +132,8 @@
    "feed": "Leveraged loans",
    "sources": [
     {
-     "name": "www.tokenpost.com",
-     "url": "https://www.tokenpost.com/news/business/78249"
+     "url": "https://www.tokenpost.com/news/business/78249",
+     "name": "www.tokenpost.com"
     }
    ]
   },
@@ -160,30 +180,6 @@
      "name": "BigGo Finance"
     }
    ]
-  },
-  {
-   "id": "bb67c12ca80f55d520de",
-   "headline": "BX Liquidation, Inc. Announces Chapter 11 Plan Effectiveness on December 17, 2026",
-   "summary": "BX Liquidation, Inc. enacted its Chapter 11 plan on December 17, 2026, canceling all 31,305,499 common shares with an estimated 0% recovery for equity holders. The insolvent debtor held $24.1 million in assets and $69.0 million in liabilities.",
-   "facts": [
-    "BX Liquidation, Inc. enacted its Chapter 11 plan on December 17, 2026, canceling all 31,305,499 common shares with an estimated 0% recovery for equity holders. The insolvent debtor held $24.1 million in assets and $69.0 million in liabilities."
-   ],
-   "connections": [
-    "It highlights credit market risk recovery mechanics, showcasing how total liabilities vastly exceed assets, resulting in complete equity wipeout during corporate liquidation."
-   ],
-   "slot": "credit",
-   "date": "2026-12-18",
-   "published": "2026-12-18T22:28:00.000Z",
-   "tags": [
-    "distressed"
-   ],
-   "feed": "Restructuring",
-   "sources": [
-    {
-     "url": "https://www.nasdaq.com/articles/bx-liquidation-inc-announces-chapter-11-plan-effectiveness-december-17-2026",
-     "name": "Nasdaq"
-    }
-   ]
   }
  ],
  "quote": {
@@ -194,6 +190,13 @@
   "theme": "Stay teachable"
  },
  "latest": [
+  {
+   "headline": "SLRC: 12% Yield From A Misunderstood Corner Of Private Credit (NASDAQ:SLRC)",
+   "source": "Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUDJyQmRETDlfYkc5YW5GOGZFS21hUmNNbnhIejlzdm91TVVmdE1jeklmZGU2WEFFeUx3LXM1WmpWSTNkdVh5eE90VE9wd1JiYmVoT3BPOXlaeW1kWk5FS2FrdnRwVTF4VXRkdzByajlqaXJPQjRDTzQ0ZkdNU091YUI0eXVrNWlUaDlubzktaTVSWXNudWhjMF8xUmZPbkxzc0lUQjRlY1QwcGtv?oc=5",
+   "published": "2026-12-19T15:30:00.000Z",
+   "feed": "Private credit"
+  },
   {
    "headline": "Favorite doughnut chain closes shops, files Chapter 11 bankruptcy",
    "source": "TheStreet",
@@ -244,11 +247,11 @@
    "feed": "PitchBook News"
   },
   {
-   "headline": "Beyond the Headlines: A Fresh Look at Direct Lending",
-   "source": "Morgan Stanley",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVTUtS3JRYm4zbmdONTlONS10bWZTbTR4MkUxYzRpWlVFNEdWUVFtMmxMajE1NHdVbzNZMjMzdEZuV2F2VUhwMU5NWFZ0c2syRXBsRllvODNldUtJU2E2OWNLVHQ0NlFmRUJGVUxwczVudF9YcTNOM1p4MmM2d2pfTXFLMU5kNGU1MzBHQ3pMQWY0a2N1clE4cW44bVJvLUZQUnl6SFdLbzAtQ2M4YTJCcUZXVjY2TVZoRUhPeFg2aTdHeDQ?oc=5",
-   "published": "2026-12-19T00:13:06.000Z",
-   "feed": "Private credit"
+   "headline": "Trump suggests he wants to try again to fire Fed’s Cook, citing interest rates",
+   "source": "Politico",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORC1yZEx1M05kX0ZkcGtFWHQ2c2dsVWx0RXRBS1BNbk1RYVlnLXRIUzY0dDMwT3A2eFVNelphMmZ2NE9wX3VUMDg1b2M1ZW1SNU9iaktEeUxNT243TXZQZEdiSDctenRRVkZGbV9lTFVDazNaTVpRTURMQ0o0ZV9ndGFITjRjeFZFZ0txUQ?oc=5",
+   "published": "2026-12-19T00:15:00.000Z",
+   "feed": "Federal Reserve"
   },
   {
    "headline": "Treasury Yields Snapshot: December 18, 2026",
@@ -298,13 +301,6 @@
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaDlmSTFpSHFOY2xiY2tnM1hacXlBbWFXcmJXRl9Vay1BUGp6WHVZVjEzbWZoWXN2SU9DdnpKNVVEZmlaQl8tSDJrMWxZN0ZBT0JIUVh5Nm1kYTNDTUZ6RjNNT3JBNW02THRYMzZ2Q1hZTE5Ea1lVVEtySmdtWkZxeGx6aFFDaWg0Z01LSU5Zb3ZNN05LOE1xWHBhNFhoVjRBTVZxME5IUzZoZDhQa1A3bA?oc=5",
    "published": "2026-12-18T21:20:49.000Z",
    "feed": "LBOs"
-  },
-  {
-   "headline": "Filing Alert: Old Master Products Chapter 11",
-   "source": "Bondoro",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE40Z1VfdUNZbTBpZGhZR3l4Y20xdGN5TDZZRDZiTjJpS1dzTS15SEMtU3RvWGZkUEJfMTZRRGc4ZkRGVjA2MXhPM3JFVXQzY082R0VEblJSd2dheExyM0JUMGNldw?oc=5",
-   "published": "2026-12-18T21:07:22.000Z",
-   "feed": "Restructuring"
   }
  ]
 }
