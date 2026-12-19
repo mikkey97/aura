@@ -1,6 +1,6 @@
 {
- "date": "2026-12-18",
- "generatedAt": "2026-12-18T17:37:53.904Z",
+ "date": "2026-12-19",
+ "generatedAt": "2026-12-19T11:02:28.952Z",
  "databaseSaved": true,
  "stories": [
   {
@@ -10,8 +10,8 @@
    "facts": [],
    "connections": [],
    "slot": "slok",
-   "date": "2026-12-18",
-   "published": "2026-12-18T17:37:02.445Z",
+   "date": "2026-12-19",
+   "published": "2026-12-19T11:01:04.081Z",
    "tags": [
     "rates"
    ],
@@ -25,13 +25,17 @@
   },
   {
    "id": "c5825b47a1dfe67cb2e1",
-   "headline": "Commerce Secretary grilled by Senate over Nvidia scandal...",
-   "summary": "",
-   "facts": [],
-   "connections": [],
+   "headline": "An analyst thinks ‘Doomsday’ may hurt Disney's stock...",
+   "summary": "SKIP",
+   "facts": [
+    "SKIP"
+   ],
+   "connections": [
+    "SKIP"
+   ],
    "slot": "brew",
-   "date": "2026-12-18",
-   "published": "2026-12-18T17:37:02.909Z",
+   "date": "2026-12-19",
+   "published": "2026-12-19T11:01:04.509Z",
    "tags": [],
    "feed": "Morning Brew",
    "sources": [
@@ -42,269 +46,269 @@
    ]
   },
   {
-   "id": "70c44d95c906b0a79877",
-   "headline": "European private credit stages patchy recovery as auctions stall",
-   "summary": "European private credit experienced an uneven recovery in 2026, with new-deal activity remaining 15% to 20% below 2025 levels. Stalled auctions, valuation mismatches, and AI-related disruption risks in software hampered broader deal flow.",
+   "id": "0dba7a17764ea08194fa",
+   "headline": "Same US Recession, Priced at 46% by Stocks and Just 15% by Junk Bonds — JPMorgan Says One Side Must Be Wrong",
+   "summary": "JPMorgan reports a valuation disconnect: cyclical stocks price in a 46% U.S. recession probability, while junk bonds price in only 15%, implying one asset class is wrong.",
    "facts": [
-    "European private credit experienced an uneven recovery in 2026, with new-deal activity remaining 15% to 20% below 2025 levels. Stalled auctions, valuation mismatches, and AI-related disruption risks in software hampered broader deal flow."
+    "JPMorgan reports a valuation disconnect: cyclical stocks price in a 46% U.S. recession probability, while junk bonds price in only 15%, implying one asset class is wrong."
    ],
    "connections": [
-    "It highlights how macroeconomic uncertainty, AI risk reassessment, and shifting lender appetite directly impact private market credit underwriting, deal timelines, and debt pricing."
+    "This divergence signals that either equity markets will fall further or credit spreads must widen significantly."
    ],
    "slot": "credit",
-   "date": "2026-12-18",
-   "published": "2026-12-18T16:18:48.000Z",
-   "tags": [
-    "private-credit"
-   ],
-   "feed": "PitchBook News",
-   "sources": [
-    {
-     "name": "PitchBook",
-     "url": "https://pitchbook.com/news/articles/european-private-credit-stages-patchy-recovery-as-auctions-stall"
-    }
-   ]
-  },
-  {
-   "id": "19da6458d0ef6f27041c",
-   "headline": "Be Like a Duck: Looking Back and Ahead on Private Credit",
-   "summary": "Private credit faced a stress test in 2026 amid rising defaults, software selloffs, and redemption pressures in evergreen vehicles, proving that higher capital costs separate resilient businesses from weaker ones.",
-   "facts": [
-    "Private credit faced a stress test in 2026 amid rising defaults, software selloffs, and redemption pressures in evergreen vehicles, proving that higher capital costs separate resilient businesses from weaker ones."
-   ],
-   "connections": [
-    "It highlights how normal credit cycles and higher interest rates reward disciplined portfolio construction and risk management in private lending."
-   ],
-   "slot": "credit",
-   "date": "2026-12-18",
-   "published": "2026-12-18T15:15:11.000Z",
-   "tags": [
-    "private-credit"
-   ],
-   "feed": "Private credit",
-   "sources": [
-    {
-     "name": "KKR: A Leading Global Investment Firm",
-     "url": "https://www.kkr.com/insights/looking-back-ahead-private-credit"
-    }
-   ]
-  },
-  {
-   "id": "92b06daead3301d92284",
-   "headline": "Apollo Global Management (NYSE: APO) Sees $1.8 Trillion Financing Gap As The Real Constraint On AI's 2027 Buildout",
-   "summary": "Apollo Global Management reports a $1.8 trillion external financing gap for AI infrastructure through 2028, as capital demands exceed internal cash flows and traditional public credit limits.",
-   "facts": [
-    "Apollo Global Management reports a $1.8 trillion external financing gap for AI infrastructure through 2028, as capital demands exceed internal cash flows and traditional public credit limits."
-   ],
-   "connections": [
-    "This massive funding shortfall forces private credit markets to step in, creating lucrative, asset-backed lending opportunities outside traditional public debt limits."
-   ],
-   "slot": "credit",
-   "date": "2026-12-17",
-   "published": "2026-12-17T23:34:00.000Z",
-   "tags": [
-    "lev-loans"
-   ],
-   "feed": "Leveraged loans",
-   "sources": [
-    {
-     "name": "Foreign Policy Journal",
-     "url": "https://www.foreignpolicyjournal.com/2026/12/17/apollo-global-management-nyse-apo-sees-1-8-trillion-financing-gap-as-the-real-constraint-on-ais-2027-buildout/"
-    }
-   ]
-  },
-  {
-   "id": "9be7faebe893cf38f381",
-   "headline": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-   "summary": "Under new Fed Chairman Kevin Warsh, the Federal Reserve is rethinking or potentially abolishing the \"dot plot\" interest-rate projection grid introduced in 2012, as officials argue it is a distraction that ties policymakers' hands.",
-   "facts": [
-    "Under new Fed Chairman Kevin Warsh, the Federal Reserve is rethinking or potentially abolishing the \"dot plot\" interest-rate projection grid introduced in 2012, as officials argue it is a distraction that ties policymakers' hands."
-   ],
-   "connections": [
-    "Removing this key market guide increases uncertainty for interest rates, forcing investors to rely more heavily on press conferences and public speeches."
-   ],
-   "slot": "rates",
-   "date": "2026-12-18",
-   "published": "2026-12-18T15:02:49.000Z",
-   "tags": [
-    "fed"
-   ],
-   "feed": "Federal Reserve",
-   "sources": [
-    {
-     "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-     "name": "CNBC"
-    }
-   ]
-  },
-  {
-   "id": "bf907fe2249557e60746",
-   "headline": "GoldenTree Asset Management Closes €632 Million CLO, Bringing GLM Issuance to Nearly $24 Billion",
-   "summary": "GoldenTree Asset Management closed a €632 million European CLO, GLM EUR CLO 10, bringing its total GLM issuance to nearly $24 billion across 41 transactions.",
-   "facts": [
-    "GoldenTree Asset Management closed a €632 million European CLO, GLM EUR CLO 10, bringing its total GLM issuance to nearly $24 billion across 41 transactions."
-   ],
-   "connections": [
-    "It highlights strong institutional demand and liquidity in the European leveraged loan and structured credit markets."
-   ],
-   "slot": "credit",
-   "date": "2026-12-18",
-   "published": "2026-12-18T15:00:54.000Z",
-   "tags": [
-    "clo"
-   ],
-   "feed": "CLOs",
-   "sources": [
-    {
-     "url": "https://www.citybiz.co/article/949150/goldentree-asset-management-closes-e632-million-clo-bringing-glm-issuance-to-nearly-24-billion/",
-     "name": "citybiz"
-    }
-   ]
-  },
-  {
-   "id": "b15ab238fd953f84fd33",
-   "headline": "Rebalance into fixed income",
-   "summary": "UBS recommends rebalancing into two- to ten-year bonds, citing yields of 7.4% in EM sovereigns, 7.2% in EM corporates, and 8.9% in US high yield alongside a projected 2% default rate.",
-   "facts": [
-    "UBS recommends rebalancing into two- to ten-year bonds, citing yields of 7.4% in EM sovereigns, 7.2% in EM corporates, and 8.9% in US high yield alongside a projected 2% default rate."
-   ],
-   "connections": [
-    "Peaking Treasury yields and light near-term maturities stabilize credit markets, providing investors with strong carry and downside portfolio protection."
-   ],
-   "slot": "credit",
-   "date": "2026-12-18",
-   "published": "2026-12-18T14:46:57.000Z",
+   "date": "2026-12-19",
+   "published": "2026-12-19T09:35:00.000Z",
    "tags": [
     "hy"
    ],
    "feed": "High-yield bonds",
    "sources": [
     {
-     "url": "https://www.ubs.com/sg/en/wealthmanagement/insights/marketnews/article.4146459.html",
-     "name": "UBS"
+     "name": "BigGo Finance",
+     "url": "https://finance.biggo.com/news/05c18880-9606-44a5-b274-eb86b0b137c0"
+    }
+   ]
+  },
+  {
+   "id": "bb67c12ca80f55d520de",
+   "headline": "BX Liquidation, Inc. Announces Chapter 11 Plan Effectiveness on December 17, 2026",
+   "summary": "BX Liquidation, Inc. enacted its Chapter 11 plan on December 17, 2026, canceling all 31,305,499 common shares with an estimated 0% recovery for equity holders. The insolvent debtor held $24.1 million in assets and $69.0 million in liabilities.",
+   "facts": [
+    "BX Liquidation, Inc. enacted its Chapter 11 plan on December 17, 2026, canceling all 31,305,499 common shares with an estimated 0% recovery for equity holders. The insolvent debtor held $24.1 million in assets and $69.0 million in liabilities."
+   ],
+   "connections": [
+    "It highlights credit market risk recovery mechanics, showcasing how total liabilities vastly exceed assets, resulting in complete equity wipeout during corporate liquidation."
+   ],
+   "slot": "credit",
+   "date": "2026-12-18",
+   "published": "2026-12-18T22:28:00.000Z",
+   "tags": [
+    "distressed"
+   ],
+   "feed": "Restructuring",
+   "sources": [
+    {
+     "name": "Nasdaq",
+     "url": "https://www.nasdaq.com/articles/bx-liquidation-inc-announces-chapter-11-plan-effectiveness-december-17-2026"
+    }
+   ]
+  },
+  {
+   "id": "342bd072a9b020db5140",
+   "headline": "Bumble taps $300 million private credit loan for take-private - Bloomberg News",
+   "summary": "Bumble is reportedly securing a $300 million private credit loan to fund a take-private transaction, according to Bloomberg News.",
+   "facts": [
+    "Bumble is reportedly securing a $300 million private credit loan to fund a take-private transaction, according to Bloomberg News."
+   ],
+   "connections": [
+    "This highlights the ongoing role of private credit in facilitating leveraged buyouts and take-private deals outside traditional syndicated loan markets."
+   ],
+   "slot": "credit",
+   "date": "2026-12-18",
+   "published": "2026-12-18T21:34:10.000Z",
+   "tags": [
+    "lbo"
+   ],
+   "feed": "LBOs",
+   "sources": [
+    {
+     "name": "TradingView",
+     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47T1JJ:0-bumble-taps-300-million-private-credit-loan-for-take-private-bloomberg-news/"
+    }
+   ]
+  },
+  {
+   "id": "091f947a35b8f172a120",
+   "headline": "Filing Alert: Old Master Products Chapter 11",
+   "summary": "Old Master Products, Inc., a hardwood flooring distributor based in Van Nuys, California, filed for Chapter 11 bankruptcy on December 17 in the Central District of California, reporting assets and liabilities between $10 million and $50 million.",
+   "facts": [
+    "Old Master Products, Inc., a hardwood flooring distributor based in Van Nuys, California, filed for Chapter 11 bankruptcy on December 17 in the Central District of California, reporting assets and liabilities between $10 million and $50 million."
+   ],
+   "connections": [
+    "This case matters for credit markets because it involves mid-sized distressed debt and potential recovery distributions for unsecured creditors."
+   ],
+   "slot": "credit",
+   "date": "2026-12-18",
+   "published": "2026-12-18T21:07:22.000Z",
+   "tags": [
+    "distressed"
+   ],
+   "feed": "Restructuring",
+   "sources": [
+    {
+     "name": "Bondoro",
+     "url": "https://bondoro.com/old-master-products-filing-alert/"
+    }
+   ]
+  },
+  {
+   "id": "43022fc1d0e0e87234f0",
+   "headline": "CBO sees higher inflation, more rate hikes and almost jobless growth in 2027",
+   "summary": "The CBO forecasts 2027 U.S. GDP growth of 2.2% with sticky PCE inflation of 2.4%, pushing the Fed to raise rates to 4.5% by mid-2027 while 10-year Treasury yields hold near 5%.",
+   "facts": [
+    "The CBO forecasts 2027 U.S. GDP growth of 2.2% with sticky PCE inflation of 2.4%, pushing the Fed to raise rates to 4.5% by mid-2027 while 10-year Treasury yields hold near 5%."
+   ],
+   "connections": [
+    "Higher-than-expected rates and elevated benchmark yields will increase borrowing costs for mortgages and corporate loans, directly impacting valuation and deal-making."
+   ],
+   "slot": "rates",
+   "date": "2026-12-18",
+   "published": "2026-12-18T21:07:00.000Z",
+   "tags": [
+    "inflation"
+   ],
+   "feed": "Inflation",
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/12/18/cbo-economic-forecast-2027-inflation-fed-rate-hikes-labor-force/"
+    }
+   ]
+  },
+  {
+   "id": "a441b70342ea30bbe965",
+   "headline": "Q4 US Leveraged Loan Wrap: M&A offers silver lining as dealmaking slows",
+   "summary": "US leveraged loan activity fell to a three-year low of $741 billion in 2026, with Q4 institutional volume dropping to $81.2 billion, though M&A/LBO financings rose to $169 billion.",
+   "facts": [
+    "US leveraged loan activity fell to a three-year low of $741 billion in 2026, with Q4 institutional volume dropping to $81.2 billion, though M&A/LBO financings rose to $169 billion."
+   ],
+   "connections": [
+    "Widening spreads, higher base rates, and nearly $300 billion in upcoming maturities make future debt refinancing increasingly expensive for credit markets."
+   ],
+   "slot": "credit",
+   "date": "2026-12-18",
+   "published": "2026-12-18T21:02:59.000Z",
+   "tags": [
+    "lev-loans"
+   ],
+   "feed": "Leveraged loans",
+   "sources": [
+    {
+     "name": "PitchBook",
+     "url": "https://pitchbook.com/news/articles/q4-us-leveraged-loan-wrap-m-a-offers-silver-lining-as-dealmaking-slows"
     }
    ]
   }
  ],
  "quote": {
-  "date": "2026-12-18",
-  "quote": "The best way of avenging thyself is not to become like the wrong doer.",
-  "author": "Marcus Aurelius",
-  "source": "Meditations VI.6, George Long translation (1862)",
-  "theme": "Don't match their worst"
+  "date": "2026-12-19",
+  "quote": "It is impossible for a man to learn what he thinks that he already knows.",
+  "author": "Epictetus",
+  "source": "Discourses II.17, George Long translation (1877)",
+  "theme": "Stay teachable"
  },
  "latest": [
   {
-   "headline": "Brazil's Raizen to complete debt restructuring, advances splitting business",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPb3JfblFNYXg2dndUYUlfNm1Mdk5HT2d2X3hkME8wNkx0aEh0dXc3eVUwSVBIdFFvYVhWM3hlTWRJUzVnQldXWld5dHlwOWJ3aW5NcVpNYl9jS1BXRDA4ZmdOQ1lURUpiYnN2S0tpWVF3Q2JOYWxReTJURTZiUERDcldSSG1YLWZBSnAtQlVULUFTZzVWcS00NENqRWVCWGhWbHRQREhDbkhoeVA4ZHctekJLZzlqTmNtU05fREhuSV9iZw?oc=5",
-   "published": "2026-12-18T16:34:15.000Z",
-   "feed": "Restructuring"
-  },
-  {
-   "headline": "BMBL: Bumble amends SC 13E-3 going-private filing for take-private deal",
-   "source": "Quantisnow",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRXBmdkxCZ0RJaHVHY05pazVYZ3pFbE5GMUFRejdXc1EzSnlHbVRtTnNLbVBzczRBZDVEbGpsS0ZxSkV0N2NKXzRWaDVYZDhCTzgyQjFnUlRqQWY4T09CNG80RndvRlVvS3N5MEZtNVhwM1JxU1BpeWx5YUVCMUJhX04yQmdGZmRMTHNPMlZGbw?oc=5",
-   "published": "2026-12-18T16:20:49.000Z",
-   "feed": "LBOs"
-  },
-  {
-   "headline": "European private credit stages patchy recovery as auctions stall",
-   "source": "PitchBook",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZmlJdFNFOUhwMHRLV3QzMVFtemRBeVdhOE10Uk5wWnhwWjhQY3pIemI4NzVrTlVCN2gtN09vWXVvV1l6TEJLMVNRdzQxLTR4VnZvTzhEYVI1S3VpRmhUSUZQUzNCRGRhV2ZsbWp0UEZCempQLTBubmlTTVpyZjFQNjZhWHltNkp5T0xMdlVQMGlEZ290bm9ETmdidWp5WnB4VUE?oc=5",
-   "published": "2026-12-18T16:18:48.000Z",
-   "feed": "PitchBook News"
-  },
-  {
-   "headline": "Veritone Refinancing Pushes Debt Maturity To 2028.",
-   "source": "https://www.podcastnewsdaily.com/",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMFhnUWdWb1NaTUVKVi16YkNhb2l3LVotOElNLVhma3BEOXhST0pqNDJkV0NpQUJTY3QtdVhOOUlkVWxTTndxdnExTjJlOTBwLXRGb1JMU19LclcwOXZnS0lEYzdqVThsbF8wbDhtZWNRcl9LaWxGeVZTQ0hoalFBNTJScWVDbWZmVW9VRjBQRFo4ME5MZ1NFOWNoWmgwZmlLMDZXODRoclMzNWNPOTQ5NUpJOVZWRWNNODRXUS0zNGhpeHoxWmZBZll1VnQyV0h4bkVF?oc=5",
-   "published": "2026-12-18T16:15:00.000Z",
-   "feed": "Refinancing"
-  },
-  {
-   "headline": "Be Like a Duck: Looking Back and Ahead on Private Credit",
-   "source": "KKR: A Leading Global Investment Firm",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OaTJqNFBEMF9RZmVkS25mRDVKRG5vc1BHNU04dURFOHNPOUpxeldsUEJvcFFZZkxZTmc0SzFQM1pyZElSampPTVVtdjB2bFFLMG5TVDhfb0FHS2dPT3lpNUQwYmJ4dkh6cFgyR2xOOA?oc=5",
-   "published": "2026-12-18T15:15:11.000Z",
-   "feed": "Private credit"
-  },
-  {
-   "headline": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-   "source": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdmRJaW9UUG41RjV1eGVILVQ4UlU2Y1F4ZmNYQVNTbE94dzNsZnJsbGI1d2sxREt3QklGeGJzRDExZlhBOWdlUlhKZlY5eE9mc3ZMa3U2dm5RaWFnXzlZMGtpd0xYOHRFQXRBcXppUExSZWhzVDlCSzRQVWZ6SW1VaTVlek1kcmvSAYwBQVVfeXFMUDBpeFB3bExJMGk0bm1PNkpTZERzQ0lxRHJLdnRjMFlUeFRzczBRNlFhUjRXQ001WVFKUEtnTGt3R0p4ejJCT2VJMkF5N01EYVJ3TjRMYmwwZUNCdm9jazZGWkczcW42TTNKR0FQcm0wN1NJeDByNGRNQnBIeGZaY1NSOGh5a3NsQUU1MVg?oc=5",
-   "published": "2026-12-18T15:02:49.000Z",
-   "feed": "Federal Reserve"
-  },
-  {
-   "headline": "GoldenTree Asset Management Closes €632 Million CLO, Bringing GLM Issuance to Nearly $24 Billion",
-   "source": "citybiz",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQV3BoQ05vdlJ0clhWRmxKM21Xc1VEYkhhUzZWOWNDN0luSlFQWHlaVmNZZ1BycGFjeUdNZjlCVGN2NlgyX3pzSWVtVWpma2NHUDNsQ0UzV3ZEa0pYZUs3WVVKREQ0WGwtTmJ0WmlsQUVjN05pYUd3SGM3aHlvQjJobUdGNXRwMUx6NmtkSkpmOWVKcmdfSWVPZmVjc09qdkI5dzRoaFJOMU1PT08ydGQ4MEt0aW9yUGsyQTBBbFY0QTg0MHRKTkJpLTdsTF9aUQ?oc=5",
-   "published": "2026-12-18T15:00:54.000Z",
-   "feed": "CLOs"
-  },
-  {
-   "headline": "Federal Reserve Bank of Atlanta at risk of losing vote on interest rates",
-   "source": "95.5 WSB",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUm53c0Q4VHBtQWMtbmQ0OTUybk80U1Y3dGZXLWFIVnRpajZFa0d6WnVQWHlyQ3A0dUxtSFBKVG1BLVFVUDNJVG1uWF9na1Rtb1B4Q1h3QWY5aXBDbWJBd0tsbl9zUURuQkxEa1VqMko1UWhzTXpOVWJHbTg4bV93SWRIUHhfTWdZcXRVeks5bGFDcjgzUXNpeEpEUnpDREJlLVhRNUJPaDZxcklKLTFPZHRSVlN5NndZWmNYVjRjZVHSAdQBQVVfeXFMUFZpZUcwOVpjbmNZMFZibkdYc0RTdmZjNmZCNHd2UnE1cEFNcHNQVmR3eGlvUGlKVXRkMHNHZEx0Z1FXaklIOWhqaEk2Q3JfaVFOUEdiY2ZxTzRyQXc5OXVneUxUS0NOYkFZQ1BPN3hJRl9CUmlRdmVmQU4zNVZaVm9pVW5oNUtDX3lkVVF6Rkh5LW9fZWROUGoyaWdOYWQ3OER1Y0I2Ry10Q0hHbU9LdGZGLXIycmJLdV9jcVhoMHZ1a0VpUXVmamZtTHFOMjROcmVxaGg?oc=5",
-   "published": "2026-12-18T14:56:54.000Z",
-   "feed": "Federal Reserve"
-  },
-  {
-   "headline": "Rebalance into fixed income",
-   "source": "UBS",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdnE1M3k2SDBUbVFJSnY1WWtBTjlFeXFXWTk4WmtPdi1sZzVMRTAzcENpMmx2cUt0UWR3ZVo5RF9kWkpRTUk5V2ExZG5HMmZZYmJJLTJ2Ny16c0ZXTzdUMEZ5c1cya05rMDNlUTJGMmtIY3V3RlFBOHZ2QXlhOGdRT1piT0UzZ0NQTGN3?oc=5",
-   "published": "2026-12-18T14:46:57.000Z",
+   "headline": "Same US Recession, Priced at 46% by Stocks and Just 15% by Junk Bonds — JPMorgan Says One Side Must Be Wrong",
+   "source": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0ZmdJellkTmJHblY5SURYLWlfVUJQdWt1UXIyVEs0WnpQdmd6OWh0bWNVN2V1Y2RzQWl6YjFubEFWYWVwd2ctS2J4czA1TFh0Z0VvNFlmeWRMLU1aZ2p2aWs1YzFPYm8zcXZ3VHM2WHF1dGQyT2c?oc=5",
+   "published": "2026-12-19T09:35:00.000Z",
    "feed": "High-yield bonds"
   },
   {
-   "headline": "Treasury Yield Curve Flattens as Markets React to Inflation, Fed Hike",
-   "source": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN0w2Zmg5RlE0Q2lzZlZVaFJ0XzNmVFFZWnM2aFA3dE5nU1pSanpLS1hURGExMGNtbEVRT1oweGlzN3NZVWN3bUlYMFBvZFVpSzZncDRnWW5JZk1SU2RSc3laVTZ6QTZTVHREMnJ5Rl9zU3NiYjhNdXRnaE9aQ0tQYzVMOTVlLVBCZ3U1a19TS1V1Y3pJa2tvelJOVERVMGhpdC1FVkgwZkpLM0FNQlhTWXE4c1VZUVVtYmp3UFYwVmQ?oc=5",
-   "published": "2026-12-18T14:40:28.000Z",
-   "feed": "Treasury yields"
+   "headline": "SpaceX's $32 Billion in New Debt Comes With a Costly Surprise",
+   "source": "The Globe and Mail",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNERKLXN6cHRlR3FBWmZjdFJUQ1lyMzd2UEwxV21QZ2dRWGRhRnpwdk5FYmdWX2RlcHVudnRtUHRsRDlDUW5qcUxWV3RlYl9hYkw2b29LaEdDN08zSEhHMVVxOWo1VzUxcnNpRmpMTVNEZnpORjAzM1lnQmNJNnZUajNOYk5BbE9zT2RlNFk4dDA3SHFMSFBGUmcyNEhDZHFodGdlVUtoeUt2amNYMmtTOXV2U0tVZWdDRzhsWXd3VjBtOE9mSmUxR25TTEwyWXFxdEE3akhRd2x6M05md2JzTQ?oc=5",
+   "published": "2026-12-19T07:58:34.000Z",
+   "feed": "High-yield bonds"
   },
   {
-   "headline": "Optimum files for Chapter 11 bankruptcy in effort to cut $18bn debt",
-   "source": "Data Center Dynamics",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRk1ZVzFyQkZGd3R6WE12bXB0LXdVemM1TER4UFV0YjNFUlVVbG1YODZxMThUWTNzMTB4UTRNcFhjZlJuOXFPbzVpWGpWQlZYZVZPamhldFI5Ti05NTFZTlJUSWxMMjZsbzJFVFhqOUM5VnNIQTQ0TTl3ck1TdnFpcUJTUDZJaUlGMk1tZWhtdHZ5SUdQblBReGhraVU0U1o0Q25rZ2RMM3ZZTTlEZzV3?oc=5",
-   "published": "2026-12-18T14:05:15.000Z",
-   "feed": "Restructuring"
-  },
-  {
-   "headline": "Enviri Refinances $340 Million Term Loan and Secures $160 Million Revolver",
-   "source": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQczFfNnl1aGo3ZTdaMGZiNUFsUmtoV3JLZXZuWVUwVnU3VWdyNTFRejN1bWtrTjNPTGpRUGpoWmszOEtBdURuVDh3OWcyeGFYalJ0SEhVY1o1TE1LSXJqaHVEUTdSdFBmYzF1aFlDU3NrSGV0WlNIOXFlQjRmTDVTU0xzVHRRNkhaU3VvM19HRi1wT0lMalkxU3pNUVBMTUdlZ3NwZlM0VjZHemsyY2xvb3Ayc3VEaWhPNVdMcmJKa1EybEZIMTFhY1lvUDcwUDA?oc=5",
-   "published": "2026-12-18T13:21:24.000Z",
-   "feed": "Refinancing"
-  },
-  {
-   "headline": "Global central banks enter 2027 at different hike speeds",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmZVdGhyQU9rUE94RkZRdjRaUGQ4MjRwSFlfcmVOMU82S24wVHdOTGRIbXc2YzY5T2gyRGhxd0JhejBaakJYUWE4elRaM2NoNzltUjhadXBIdnNrVDQ0NVFHenpBbkk0alZCMXRvUm9iUlpXcXlfOEtzRWIway1jLXAxbktsaUdQNlN1eF9vNW55T045X0tob1RlbTlDcXhNSGprVjUteEFpTTFCM0g4TllHM1dydw?oc=5",
-   "published": "2026-12-18T12:44:34.000Z",
-   "feed": "Federal Reserve"
-  },
-  {
-   "headline": "Deutsche Bank Upgrades Houlihan Lokey to Buy From Hold, Price Target is $160",
-   "source": "marketscreener.com",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORWR0dzBsUEQtZTdWUi1VM3JranpCZVp4b1VzbUZNTk1qVUVnTU92akN3T3RGNXByWE1seHktcGxkdDYwTGZFQmd5S0hMRVAtNURLd3VFbWFRbGVERkZacTFxTTRMR1FtY2tBRlRZMDdXbTFFanNwN2FmUE1Ec1N2aWxMckFxNGJrS0dTdEF2SFpqcGRDd1dRZENmRnRhYUtNem9uSzN2ZEo4TXk3eFBGcWtvR1p2ZHRQb1NrMmpFRDRDTjk2dHc?oc=5",
-   "published": "2026-12-18T11:36:16.000Z",
-   "feed": "Houlihan Lokey"
-  },
-  {
-   "headline": "Lutnick’s defense",
+   "headline": "Is ‘Doomsday’ so bad that it will hurt Disney’s stock?",
    "source": "Morning Brew",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MWmFnQ1RWSi02TGZ2ZEtRa0tCOHVPcjhwMjktSllUTjlhTzFNMUpmZnB3R0x1T2sxVU9UZXFGX1BQVF83RnRvRjdjdzlSaXBLOTdZVXdRMzBqdFZIbzNsMg?oc=5",
-   "published": "2026-12-18T11:25:11.000Z",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMFhVZWFkUDdnblNnQVdQTjlDbWNuVXRUaUNtSjBXakx5TkRuWFhiZjkxeDIwNEkwUmlUMU92em9pc0kybVhGQ1hkR1B3OUxMUlY1bnBNZkVSQWdVekJjbktxdzJsVWREbUtJU0stODBoaEJabkFmd2loeVVtWGhtaldKcmQyZEppaHVUZHFVSQ?oc=5",
+   "published": "2026-12-19T05:04:00.000Z",
    "feed": "Morning Brew"
   },
   {
-   "headline": "Optimum Files for Chapter 11 With Deal to Cut Debt by $17.9B",
-   "source": "Inside Towers",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSmRPT3BjOXZuV2pEU2tZR2JkUFROX2x5QVNqU185QlU0OEtySEd3YllXR3lscGRkVUI2ZjMxR3lYVGhnbjRLcGZyUi05LWw1Y0tJRkdEdExTSFgtTFVXMlJhaV83X2V3UTc3Qk14X21fR09janN5S0NOZDkyeWdMSDdlSlVYUm5KaG43Qmd3?oc=5",
-   "published": "2026-12-18T11:02:00.000Z",
+   "headline": "Distressed Debt Markets & Recovery Trends",
+   "source": "PitchBook",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14QmtBWEJBc3d3ZGNHUHpoalVuekVQUEhqc2FrT0pjNnZ1bzZpYlBuWU5OMU83dUNVM3J1REk5bm9YXzIzQ0lxQjhQdWhWTWk3Q2t6TXBOaG1lS2c?oc=5",
+   "published": "2026-12-19T01:57:40.000Z",
+   "feed": "PitchBook News"
+  },
+  {
+   "headline": "Beyond the Headlines: A Fresh Look at Direct Lending",
+   "source": "Morgan Stanley",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVTUtS3JRYm4zbmdONTlONS10bWZTbTR4MkUxYzRpWlVFNEdWUVFtMmxMajE1NHdVbzNZMjMzdEZuV2F2VUhwMU5NWFZ0c2syRXBsRllvODNldUtJU2E2OWNLVHQ0NlFmRUJGVUxwczVudF9YcTNOM1p4MmM2d2pfTXFLMU5kNGU1MzBHQ3pMQWY0a2N1clE4cW44bVJvLUZQUnl6SFdLbzAtQ2M4YTJCcUZXVjY2TVZoRUhPeFg2aTdHeDQ?oc=5",
+   "published": "2026-12-19T00:13:06.000Z",
+   "feed": "Private credit"
+  },
+  {
+   "headline": "Treasury Yields Snapshot: December 18, 2026",
+   "source": "Advisor Perspectives",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRWcxR3Frd0JDaWNkNEpRZmNwYTI2MGFsWUdieUhUQWNWZnVZbk4tUW1Yb2duT3hZcXNTWkRoSTNPaTB0YXFkcVotX1AzdnVPRVp0SUdrYm0tcmJCVnpnSHlVUERDQWlYQk93Y2xWbWxWejlEOTNnTkJ5TnlPX2dLYjYyblBVSzIyQWFoRTNFMnBTcmMtMENBaVA5Um04RV9Ma3R4a01n?oc=5",
+   "published": "2026-12-19T00:09:58.000Z",
+   "feed": "Treasury yields"
+  },
+  {
+   "headline": "Q4 US CLO Wrap: Issuance loses steam after strong November",
+   "source": "PitchBook",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcy1kcXFDZE5Del9ySTA3TkJJUUtORVk1eEhyLTE2dXZBUEZkcExPV0ZseVJlcGFGRExhaVdJcERkNlZfeThKM1ptWl9iWHdvQk9LRHhsWVdPaUlPQ0E0elc4aHhEX21YU0RuLWNwY0tJY2diM0FaX2xQc3E1SUpfb05Iei1BTFNlVC1IR0hINGh1RENURFVPTQ?oc=5",
+   "published": "2026-12-18T22:47:49.000Z",
+   "feed": "PitchBook News"
+  },
+  {
+   "headline": "Gold Forecast: Gold Loses $3500 as Tariff Fears and Inflation Revive Rate Concerns",
+   "source": "Forex.com",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOODB3cUpwRmVIYWhGRUhCbVdhejZGaXF3MHB4OHpSNEdsU24yeGxLSWNzdDAyNDZrak5UdkxBOXVDM3QxVkcySzk4WmpvU2lpekRLT3RFT2VFRXA3d1FwMWRsTU1OWURJS29BVTV2STFsaW90LTU1LWpfRzBqVXk1dVdjY1FodUdkeVIyY0g4eTd1empYRlVzeEl1UEMzLXZRWENTWlYyb2paa0dMN0JsX0tkY0hoNU9pR25VNGlBbUlGQ0Nsa2c?oc=5",
+   "published": "2026-12-18T22:34:23.000Z",
+   "feed": "Inflation"
+  },
+  {
+   "headline": "BX Liquidation, Inc. Announces Chapter 11 Plan Effectiveness on December 17, 2026",
+   "source": "Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcEJsUlJGejVqeExBeGRfejQwd0VCNUQ4b08yWFJva2xaZ2pfQ0Z1NHRES0tYOUJvNUxkZER2YXpZT2JFUEJob2ozRTRZMm5uRzhKQXQ5SXFSd0NHS2Izdl9aUjVsVjNCTGxQZ0JDSzdvUzE3Q0ZvcHhkMTVBYlJOUnFSWDdyN1pLLWxGcmpnVXB1LTFGQ0YwWFFpdVNaR25Fa0JoY3VqWWFaWmc?oc=5",
+   "published": "2026-12-18T22:28:00.000Z",
    "feed": "Restructuring"
+  },
+  {
+   "headline": "Bumble taps $300 million private credit loan for take-private - Bloomberg News",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORHM1Nl9RXzFxVDJjLTdvWlN5ZDlxeUNweGthVHl5NUdCYXlTTzAtYnFSemFOZE56bGZmb0ZpVTF1WC1idU1MbS02VUhEX29tV1lBMGt1VnpXQzRac2wtbzc5RHdrSkpSNkJRaTBONHdqVkNFZVlmLVd2cFd5SVhYcXY5QXdCMU5nUVBsYjFxdnM3aDF6LVE3U0hhZDE5bU5vd1pVczRnQVNSZmpESjdySGxJam1FY2lVNnhBa1U5dmwwOUFJV0RaRFJRV3BwTnJGVUVWX3ByOTBfOF9ZQUE?oc=5",
+   "published": "2026-12-18T21:34:10.000Z",
+   "feed": "LBOs"
+  },
+  {
+   "headline": "U.S. Treasury Yields Little Changed, European Bond Yields Fall",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeXZyY1k5YnZLQkNYX0dsU0hkbTg4amlWQTFGbWtrSm1SeTlKbzF2T2FvNThHVFk1RVZOb045ZC16RFkxVGd4UmswaDcxQUZYdHliQUtQenRGYzU0SXQzX1dQN1phSUtwallSVHV2Y2NCQlplVlB5VVdHeTJ0ZUtwX0p0N3kteW5VRXMzS0gtZnZsanlqMV9rTllwMVBBeFNjVG1mRUY4VG9ucTA?oc=5",
+   "published": "2026-12-18T21:34:00.000Z",
+   "feed": "Treasury yields"
+  },
+  {
+   "headline": "Bumble Taps $300 Million Private Credit Loan for Take-Private",
+   "source": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaDlmSTFpSHFOY2xiY2tnM1hacXlBbWFXcmJXRl9Vay1BUGp6WHVZVjEzbWZoWXN2SU9DdnpKNVVEZmlaQl8tSDJrMWxZN0ZBT0JIUVh5Nm1kYTNDTUZ6RjNNT3JBNW02THRYMzZ2Q1hZTE5Ea1lVVEtySmdtWkZxeGx6aFFDaWg0Z01LSU5Zb3ZNN05LOE1xWHBhNFhoVjRBTVZxME5IUzZoZDhQa1A3bA?oc=5",
+   "published": "2026-12-18T21:20:49.000Z",
+   "feed": "LBOs"
+  },
+  {
+   "headline": "Filing Alert: Old Master Products Chapter 11",
+   "source": "Bondoro",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE40Z1VfdUNZbTBpZGhZR3l4Y20xdGN5TDZZRDZiTjJpS1dzTS15SEMtU3RvWGZkUEJfMTZRRGc4ZkRGVjA2MXhPM3JFVXQzY082R0VEblJSd2dheExyM0JUMGNldw?oc=5",
+   "published": "2026-12-18T21:07:22.000Z",
+   "feed": "Restructuring"
+  },
+  {
+   "headline": "CBO sees higher inflation, more rate hikes and almost jobless growth in 2027",
+   "source": "Fortune",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMTZKRzZtWEx6SERjY2JaQzhCWjU0V1NiNk1YdDZGbnljWElyZ3FYM09hWDg1MS02RW9tWlhzSUdCVjVqRks4YkJvcEpXRmZFUzhaTHA4SzFDNlh2RkZPcUl1bXZHMnIwUGlHOHdMck1MdHhSeXl6TW5PZmphcENYNnM4N0VrLWdvS2VSZmhUUkFNU3pJWWE3eGV1cw?oc=5",
+   "published": "2026-12-18T21:07:00.000Z",
+   "feed": "Inflation"
+  },
+  {
+   "headline": "Q4 US Leveraged Loan Wrap: M&A offers silver lining as dealmaking slows",
+   "source": "PitchBook",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRlliZGlEeFBTVXhfM3djTGlpQkFoT3VUVUJIZFUtaFdKbGtnS2FnbHlZTFZmeF9BRWtoUTBlNXkydzBLbU5RazVsNnlzbHVFZjV6czRLamJiclltaEY5MkhacXZjbzRYUjFSVWJ2WGxHUGRZLXJUS3gxNHNHc3B6YkpGQ21icnd2b3N0dm0zRnNXOXRWaE00N2JCNm90b0o2bE5kdVZ1eWxpdw?oc=5",
+   "published": "2026-12-18T21:02:59.000Z",
+   "feed": "Leveraged loans"
+  },
+  {
+   "headline": "BMO Capital Maintains Houlihan Lokey(HLI.US) With Buy Rating, Cuts Target Price to $150",
+   "source": "Moomoo",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQkRIS1lYOW5KcDdMUkN0NHJsOTlZLXpHOC1fNFpEVkVXQ3F1bkJGOWdDOVYwcUEyRWN2S2w4eEVMQURsZ1RndnhUWXlQZEt0SEkwYlpOUDJjRG5MSDFJU3E3NmZIZkdiSmZRaGJINW9ZVXVpX3BSaE05WVB2Q0c2NW1aeXhYNFNsdFBBbHREX0txUU9iaDY4WWxxdmt0NUZLbHJwUjhnMDNHZEE?oc=5",
+   "published": "2026-12-18T20:31:54.000Z",
+   "feed": "Houlihan Lokey"
   }
  ]
 }
