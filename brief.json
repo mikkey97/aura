@@ -1,17 +1,17 @@
 {
  "date": "2026-12-19",
- "generatedAt": "2026-12-19T11:02:28.952Z",
+ "generatedAt": "2026-12-19T15:20:40.659Z",
  "databaseSaved": true,
  "stories": [
   {
-   "id": "2c2c646ce2a03c013f88",
-   "headline": "Key Topics for Investors in Europe 2027",
-   "summary": "For most of the past two decades, Europe’s challenge has been too little investment. Subscribe for daily updates.",
+   "id": "28d999823d4e48cd01f8",
+   "headline": "US Retirement Savings Are Not Diversified",
+   "summary": "About 60% of the US adult population have a retirement account such as a 401(k) or IRA, and equities account for 75% of 401(k) assets, see chart below. Subscribe for daily updates.",
    "facts": [],
    "connections": [],
    "slot": "slok",
    "date": "2026-12-19",
-   "published": "2026-12-19T11:01:04.081Z",
+   "published": "2026-12-19T15:20:32.252Z",
    "tags": [
     "rates"
    ],
@@ -19,29 +19,121 @@
    "sources": [
     {
      "name": "Apollo · The Daily Spark",
-     "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/Key-Topics-for-Investors-in-Europe-2027"
+     "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/US-retirement-savings-are-not-diversified"
     }
    ]
   },
   {
    "id": "c5825b47a1dfe67cb2e1",
    "headline": "An analyst thinks ‘Doomsday’ may hurt Disney's stock...",
-   "summary": "SKIP",
+   "summary": "An analyst warns that an event called \"Doomsday\" may negatively impact Disney's stock, though specific financial figures are not provided in the text.",
    "facts": [
-    "SKIP"
+    "An analyst warns that an event called \"Doomsday\" may negatively impact Disney's stock, though specific financial figures are not provided in the text."
    ],
    "connections": [
-    "SKIP"
+    "This analyst warning matters for credit markets because potential equity valuation drops can impact corporate borrowing terms and credit ratings."
    ],
    "slot": "brew",
    "date": "2026-12-19",
-   "published": "2026-12-19T11:01:04.509Z",
+   "published": "2026-12-19T15:20:32.698Z",
    "tags": [],
    "feed": "Morning Brew",
    "sources": [
     {
      "name": "Morning Brew",
      "url": "https://www.morningbrew.com/issues/latest"
+    }
+   ]
+  },
+  {
+   "id": "fdead3d201684be7e135",
+   "headline": "Favorite doughnut chain closes shops, files Chapter 11 bankruptcy",
+   "summary": "Johnny Doughnuts closed four locations and filed for Chapter 11 bankruptcy, listing over $497,000 in assets and $3.7 million in debts after revenues fell to $3.3 million.",
+   "facts": [
+    "Johnny Doughnuts closed four locations and filed for Chapter 11 bankruptcy, listing over $497,000 in assets and $3.7 million in debts after revenues fell to $3.3 million."
+   ],
+   "connections": [
+    "Small business bankruptcies highlight operational stress and rising credit defaults, impacting commercial lenders and unsecured creditors in credit markets."
+   ],
+   "slot": "credit",
+   "date": "2026-12-19",
+   "published": "2026-12-19T13:17:00.000Z",
+   "tags": [
+    "distressed"
+   ],
+   "feed": "Restructuring",
+   "sources": [
+    {
+     "name": "TheStreet",
+     "url": "https://www.thestreet.com/restaurants/johnny-doughnuts-chain-files-for-chapter-11-bankruptcy"
+    }
+   ]
+  },
+  {
+   "id": "28522d5b7bf6621c142f",
+   "headline": "Moody's Affirms Ecopetrol's Global and Standalone Credit Ratings at Ba2 and b1, respectively",
+   "summary": "Moody's affirmed Ecopetrol's global credit rating at Ba2 and standalone BCA at b1, keeping a negative outlook due to Colombia's sovereign rating, government policies, and Fuel Price Stabilization Fund (FEPC) reimbursement uncertainties.",
+   "facts": [
+    "Moody's affirmed Ecopetrol's global credit rating at Ba2 and standalone BCA at b1, keeping a negative outlook due to Colombia's sovereign rating, government policies, and Fuel Price Stabilization Fund (FEPC) reimbursement uncertainties."
+   ],
+   "connections": [
+    "This matters for credit markets because Ecopetrol's 88.5% state ownership and strong sovereign linkages mean its borrowing costs and creditworthiness are constrained by Colombia's sovereign risk."
+   ],
+   "slot": "credit",
+   "date": "2026-12-18",
+   "published": "2026-12-18T22:21:00.000Z",
+   "tags": [
+    "refi"
+   ],
+   "feed": "Refinancing",
+   "sources": [
+    {
+     "name": "WBOC TV",
+     "url": "https://www.wboc.com/online_features/press_releases/moodys-affirms-ecopetrols-global-and-standalone-credit-ratings-at-ba2-and-b1-respectively/article_d4f50dc9-1db5-5b1f-884f-345f15bb7dc1.html"
+    }
+   ]
+  },
+  {
+   "id": "d4977803334ad9e2d0a7",
+   "headline": "Software Firms Face $270 Billion in Debt Maturities by 2030",
+   "summary": "Software and services firms face $270 billion in debt maturities by 2030, with over $100 billion due by the end of 2028 amid high borrowing costs.",
+   "facts": [
+    "Software and services firms face $270 billion in debt maturities by 2030, with over $100 billion due by the end of 2028 amid high borrowing costs."
+   ],
+   "connections": [
+    "Rising interest expenses and slowing earnings are forcing a difficult refinancing cycle and pressuring private equity-backed SaaS companies."
+   ],
+   "slot": "credit",
+   "date": "2026-12-18",
+   "published": "2026-12-18T13:41:26.000Z",
+   "tags": [
+    "lev-loans"
+   ],
+   "feed": "Leveraged loans",
+   "sources": [
+    {
+     "name": "www.tokenpost.com",
+     "url": "https://www.tokenpost.com/news/business/78249"
+    }
+   ]
+  },
+  {
+   "id": "2c2c646ce2a03c013f88",
+   "headline": "Key Topics for Investors in Europe 2027",
+   "summary": "For most of the past two decades, Europe’s challenge has been too little investment. Subscribe for daily updates.",
+   "facts": [],
+   "connections": [],
+   "slot": "slok",
+   "date": "2026-12-18",
+   "published": "2026-12-18T12:59:44.984Z",
+   "tags": [
+    "rates"
+   ],
+   "feed": "Torsten Slok (Apollo)",
+   "sources": [
+    {
+     "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/Key-Topics-for-Investors-in-Europe-2027",
+     "name": "Apollo · The Daily Spark"
     }
    ]
   },
@@ -64,8 +156,8 @@
    "feed": "High-yield bonds",
    "sources": [
     {
-     "name": "BigGo Finance",
-     "url": "https://finance.biggo.com/news/05c18880-9606-44a5-b274-eb86b0b137c0"
+     "url": "https://finance.biggo.com/news/05c18880-9606-44a5-b274-eb86b0b137c0",
+     "name": "BigGo Finance"
     }
    ]
   },
@@ -88,104 +180,8 @@
    "feed": "Restructuring",
    "sources": [
     {
-     "name": "Nasdaq",
-     "url": "https://www.nasdaq.com/articles/bx-liquidation-inc-announces-chapter-11-plan-effectiveness-december-17-2026"
-    }
-   ]
-  },
-  {
-   "id": "342bd072a9b020db5140",
-   "headline": "Bumble taps $300 million private credit loan for take-private - Bloomberg News",
-   "summary": "Bumble is reportedly securing a $300 million private credit loan to fund a take-private transaction, according to Bloomberg News.",
-   "facts": [
-    "Bumble is reportedly securing a $300 million private credit loan to fund a take-private transaction, according to Bloomberg News."
-   ],
-   "connections": [
-    "This highlights the ongoing role of private credit in facilitating leveraged buyouts and take-private deals outside traditional syndicated loan markets."
-   ],
-   "slot": "credit",
-   "date": "2026-12-18",
-   "published": "2026-12-18T21:34:10.000Z",
-   "tags": [
-    "lbo"
-   ],
-   "feed": "LBOs",
-   "sources": [
-    {
-     "name": "TradingView",
-     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47T1JJ:0-bumble-taps-300-million-private-credit-loan-for-take-private-bloomberg-news/"
-    }
-   ]
-  },
-  {
-   "id": "091f947a35b8f172a120",
-   "headline": "Filing Alert: Old Master Products Chapter 11",
-   "summary": "Old Master Products, Inc., a hardwood flooring distributor based in Van Nuys, California, filed for Chapter 11 bankruptcy on December 17 in the Central District of California, reporting assets and liabilities between $10 million and $50 million.",
-   "facts": [
-    "Old Master Products, Inc., a hardwood flooring distributor based in Van Nuys, California, filed for Chapter 11 bankruptcy on December 17 in the Central District of California, reporting assets and liabilities between $10 million and $50 million."
-   ],
-   "connections": [
-    "This case matters for credit markets because it involves mid-sized distressed debt and potential recovery distributions for unsecured creditors."
-   ],
-   "slot": "credit",
-   "date": "2026-12-18",
-   "published": "2026-12-18T21:07:22.000Z",
-   "tags": [
-    "distressed"
-   ],
-   "feed": "Restructuring",
-   "sources": [
-    {
-     "name": "Bondoro",
-     "url": "https://bondoro.com/old-master-products-filing-alert/"
-    }
-   ]
-  },
-  {
-   "id": "43022fc1d0e0e87234f0",
-   "headline": "CBO sees higher inflation, more rate hikes and almost jobless growth in 2027",
-   "summary": "The CBO forecasts 2027 U.S. GDP growth of 2.2% with sticky PCE inflation of 2.4%, pushing the Fed to raise rates to 4.5% by mid-2027 while 10-year Treasury yields hold near 5%.",
-   "facts": [
-    "The CBO forecasts 2027 U.S. GDP growth of 2.2% with sticky PCE inflation of 2.4%, pushing the Fed to raise rates to 4.5% by mid-2027 while 10-year Treasury yields hold near 5%."
-   ],
-   "connections": [
-    "Higher-than-expected rates and elevated benchmark yields will increase borrowing costs for mortgages and corporate loans, directly impacting valuation and deal-making."
-   ],
-   "slot": "rates",
-   "date": "2026-12-18",
-   "published": "2026-12-18T21:07:00.000Z",
-   "tags": [
-    "inflation"
-   ],
-   "feed": "Inflation",
-   "sources": [
-    {
-     "name": "Fortune",
-     "url": "https://fortune.com/2026/12/18/cbo-economic-forecast-2027-inflation-fed-rate-hikes-labor-force/"
-    }
-   ]
-  },
-  {
-   "id": "a441b70342ea30bbe965",
-   "headline": "Q4 US Leveraged Loan Wrap: M&A offers silver lining as dealmaking slows",
-   "summary": "US leveraged loan activity fell to a three-year low of $741 billion in 2026, with Q4 institutional volume dropping to $81.2 billion, though M&A/LBO financings rose to $169 billion.",
-   "facts": [
-    "US leveraged loan activity fell to a three-year low of $741 billion in 2026, with Q4 institutional volume dropping to $81.2 billion, though M&A/LBO financings rose to $169 billion."
-   ],
-   "connections": [
-    "Widening spreads, higher base rates, and nearly $300 billion in upcoming maturities make future debt refinancing increasingly expensive for credit markets."
-   ],
-   "slot": "credit",
-   "date": "2026-12-18",
-   "published": "2026-12-18T21:02:59.000Z",
-   "tags": [
-    "lev-loans"
-   ],
-   "feed": "Leveraged loans",
-   "sources": [
-    {
-     "name": "PitchBook",
-     "url": "https://pitchbook.com/news/articles/q4-us-leveraged-loan-wrap-m-a-offers-silver-lining-as-dealmaking-slows"
+     "url": "https://www.nasdaq.com/articles/bx-liquidation-inc-announces-chapter-11-plan-effectiveness-december-17-2026",
+     "name": "Nasdaq"
     }
    ]
   }
@@ -199,6 +195,20 @@
  },
  "latest": [
   {
+   "headline": "Favorite doughnut chain closes shops, files Chapter 11 bankruptcy",
+   "source": "TheStreet",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZHVJYzVEN1h1MHJpQnNZOVdfN3BVc2R1OERyOFVzUk4wR0FZT0VXSXU2RGZEcUg0OUZ2STZjU19naE9TOGNMVDhtR1gwekgwMzFLeFZSRUgzTEtPTlpHVzBkY3ZKRUNpNEdFMFFrM1k0Szcyb0xhWnM4VzlEUDhwZ2FFeTFZdjNna1UxMHd1QzhCblhkTnc4?oc=5",
+   "published": "2026-12-19T13:17:00.000Z",
+   "feed": "Restructuring"
+  },
+  {
+   "headline": "Houlihan Lokey, Inc. (HLI) Stock Forecasts",
+   "source": "Yahoo! Finance Canada",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeUd2OUNJdG5oV0prbUdyek56U0xwTVA5UkRNaW9TWk5SR1ZXZzdLNHNpTWlFeGpMcXVmeTNaU09wbU5rM0x0UWhTN21iNTdZYkhfNUtZUWxLM1RDRUpXajl4a0FhSU91RU80RHFsX0I3N0Z4X0VuMTNxLWNIbkVNbURqUjg2MDhzVW0tMW9JTlJuTkU?oc=5",
+   "published": "2026-12-19T12:58:05.000Z",
+   "feed": "Houlihan Lokey"
+  },
+  {
    "headline": "Same US Recession, Priced at 46% by Stocks and Just 15% by Junk Bonds — JPMorgan Says One Side Must Be Wrong",
    "source": "BigGo Finance",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0ZmdJellkTmJHblY5SURYLWlfVUJQdWt1UXIyVEs0WnpQdmd6OWh0bWNVN2V1Y2RzQWl6YjFubEFWYWVwd2ctS2J4czA1TFh0Z0VvNFlmeWRMLU1aZ2p2aWs1YzFPYm8zcXZ3VHM2WHF1dGQyT2c?oc=5",
@@ -211,6 +221,13 @@
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNERKLXN6cHRlR3FBWmZjdFJUQ1lyMzd2UEwxV21QZ2dRWGRhRnpwdk5FYmdWX2RlcHVudnRtUHRsRDlDUW5qcUxWV3RlYl9hYkw2b29LaEdDN08zSEhHMVVxOWo1VzUxcnNpRmpMTVNEZnpORjAzM1lnQmNJNnZUajNOYk5BbE9zT2RlNFk4dDA3SHFMSFBGUmcyNEhDZHFodGdlVUtoeUt2amNYMmtTOXV2U0tVZWdDRzhsWXd3VjBtOE9mSmUxR25TTEwyWXFxdEE3akhRd2x6M05md2JzTQ?oc=5",
    "published": "2026-12-19T07:58:34.000Z",
    "feed": "High-yield bonds"
+  },
+  {
+   "headline": "S&C Advises Pre-Petition Secured Lenders and DIP Lenders in BioXcel Chapter 11 Plan Confirmation",
+   "source": "Sullivan & Cromwell LLP",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONWM5djZCck54SUxkaHpGbFRMUFBzWHBYalJ5NjA5ZXRzM0hpQ25pQ2ExSGRURzFxbFpyeno3RGxvQ01ENGRyci1hQVRDSi1aVFZEOE5HWGxqUFFpYnNtRFVnZGo1b01pYVAySjh2MGVLeTR1V3lRNG9BZUVueHo0anUzUnZhUmRrbGpuMzBsZ1hWZ0w5bEswUnVhTlJUSWNvU3Y2M1Jral90ZzItemktdUpzMjQ2Qll5Z3FxVkI2bko1c0RMRlZzT1d2NnlFeW9tN3IwTnV3ZzBJTDZyZURNQlRTNUNPdldrNGVtaHAyUkNtV0g2?oc=5",
+   "published": "2026-12-19T07:26:37.000Z",
+   "feed": "Restructuring"
   },
   {
    "headline": "Is ‘Doomsday’ so bad that it will hurt Disney’s stock?",
@@ -255,11 +272,11 @@
    "feed": "Inflation"
   },
   {
-   "headline": "BX Liquidation, Inc. Announces Chapter 11 Plan Effectiveness on December 17, 2026",
-   "source": "Nasdaq",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcEJsUlJGejVqeExBeGRfejQwd0VCNUQ4b08yWFJva2xaZ2pfQ0Z1NHRES0tYOUJvNUxkZER2YXpZT2JFUEJob2ozRTRZMm5uRzhKQXQ5SXFSd0NHS2Izdl9aUjVsVjNCTGxQZ0JDSzdvUzE3Q0ZvcHhkMTVBYlJOUnFSWDdyN1pLLWxGcmpnVXB1LTFGQ0YwWFFpdVNaR25Fa0JoY3VqWWFaWmc?oc=5",
-   "published": "2026-12-18T22:28:00.000Z",
-   "feed": "Restructuring"
+   "headline": "Moody's Affirms Ecopetrol's Global and Standalone Credit Ratings at Ba2 and b1, respectively",
+   "source": "WBOC TV",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNRHh0a05KMGZfM2NydVRjdHI3Z3BFd2dEZWplamV5WjNyelJQU1luY0xlbG13S09YdUliVUUxdkNBSk1XS1dhb2dEQWZoOUJKTEZDZ0pfcDBZUEl0LTVBaUpVLVhfaXJuMl9KNkRuenVvaldhT2UyM1U0elBYbDhOYUZuYy11MUkxUEhLdHRBU2lhcmtUS24zUmd5NTZxRnc4S1hhbkcyMGZDa192Z1FHR01lb2dod1dDTHB4VVZHc1NFOHZUMXNsVWMybThMeGJWQ1BNR1ZCZG9ScUY2UXE2Y3VuVkVGbWJtX0FiR2htOVVyVmtWXzlvbmNWYXRpbkYxQktudGZBd0pCOWJqbzNvc1paNUhicUEtM1JF?oc=5",
+   "published": "2026-12-18T22:21:00.000Z",
+   "feed": "Refinancing"
   },
   {
    "headline": "Bumble taps $300 million private credit loan for take-private - Bloomberg News",
@@ -288,27 +305,6 @@
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE40Z1VfdUNZbTBpZGhZR3l4Y20xdGN5TDZZRDZiTjJpS1dzTS15SEMtU3RvWGZkUEJfMTZRRGc4ZkRGVjA2MXhPM3JFVXQzY082R0VEblJSd2dheExyM0JUMGNldw?oc=5",
    "published": "2026-12-18T21:07:22.000Z",
    "feed": "Restructuring"
-  },
-  {
-   "headline": "CBO sees higher inflation, more rate hikes and almost jobless growth in 2027",
-   "source": "Fortune",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMTZKRzZtWEx6SERjY2JaQzhCWjU0V1NiNk1YdDZGbnljWElyZ3FYM09hWDg1MS02RW9tWlhzSUdCVjVqRks4YkJvcEpXRmZFUzhaTHA4SzFDNlh2RkZPcUl1bXZHMnIwUGlHOHdMck1MdHhSeXl6TW5PZmphcENYNnM4N0VrLWdvS2VSZmhUUkFNU3pJWWE3eGV1cw?oc=5",
-   "published": "2026-12-18T21:07:00.000Z",
-   "feed": "Inflation"
-  },
-  {
-   "headline": "Q4 US Leveraged Loan Wrap: M&A offers silver lining as dealmaking slows",
-   "source": "PitchBook",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRlliZGlEeFBTVXhfM3djTGlpQkFoT3VUVUJIZFUtaFdKbGtnS2FnbHlZTFZmeF9BRWtoUTBlNXkydzBLbU5RazVsNnlzbHVFZjV6czRLamJiclltaEY5MkhacXZjbzRYUjFSVWJ2WGxHUGRZLXJUS3gxNHNHc3B6YkpGQ21icnd2b3N0dm0zRnNXOXRWaE00N2JCNm90b0o2bE5kdVZ1eWxpdw?oc=5",
-   "published": "2026-12-18T21:02:59.000Z",
-   "feed": "Leveraged loans"
-  },
-  {
-   "headline": "BMO Capital Maintains Houlihan Lokey(HLI.US) With Buy Rating, Cuts Target Price to $150",
-   "source": "Moomoo",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQkRIS1lYOW5KcDdMUkN0NHJsOTlZLXpHOC1fNFpEVkVXQ3F1bkJGOWdDOVYwcUEyRWN2S2w4eEVMQURsZ1RndnhUWXlQZEt0SEkwYlpOUDJjRG5MSDFJU3E3NmZIZkdiSmZRaGJINW9ZVXVpX3BSaE05WVB2Q0c2NW1aeXhYNFNsdFBBbHREX0txUU9iaDY4WWxxdmt0NUZLbHJwUjhnMDNHZEE?oc=5",
-   "published": "2026-12-18T20:31:54.000Z",
-   "feed": "Houlihan Lokey"
   }
  ]
 }
