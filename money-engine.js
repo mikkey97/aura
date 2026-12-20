@@ -726,6 +726,19 @@
       const raw = state.commitments.find(x => x.id === id);
       return { cs: txCs(state, txs, { put: { commitments: [{ ...raw, budget: view.total + amount }] } }), summary: amount > 0 ? `Moved ${Money.format(amount)} from Primary to ${view.name}` : `Moved ${Money.format(-amount)} from ${view.name} back to Primary` };
     },
+    /** Move money straight from one bucket to another. Primary and the available balance do not change. */
+    transferBucket(state, { fromId, toId, date, amount, note = '' }, L) {
+      const a = L.commitments.find(x => x.id === fromId), b = L.commitments.find(x => x.id === toId);
+      if (!a || !a.bucket || !b || !b.bucket) throw new FinError('Bucket not found');
+      if (fromId === toId) throw new FinError('Pick two different buckets');
+      if (a.status === 'closed' || b.status === 'closed') throw new FinError('Both buckets must be open');
+      if (!Number.isSafeInteger(amount) || amount <= 0) throw new FinError('Enter an amount');
+      if (amount > a.remaining) throw new FinError(`${a.name} only has ${Money.format(Math.max(a.remaining, 0))} left. Move that much or less.`);
+      const groupId = uid('grp'), d = note || `${a.name} → ${b.name}: ${Money.format(amount)}`;
+      const txs = [{ type: 'commit_change', date, commitmentId: fromId, amount: -amount, description: d, groupId }, { type: 'commit_change', date, commitmentId: toId, amount, description: d, groupId }];
+      const ra = state.commitments.find(x => x.id === fromId), rb = state.commitments.find(x => x.id === toId);
+      return { cs: txCs(state, txs, { put: { commitments: [{ ...ra, budget: a.total - amount }, { ...rb, budget: b.total + amount }] } }), summary: `Moved ${Money.format(amount)} from ${a.name} to ${b.name}` };
+    },
     /** Budget = the money in the bucket. Raising it moves money from Primary; lowering it sends money back. */
     editBucket(state, { id, name, budget, tripDate = null, notes, date }, L) {
       const c = state.commitments.find(x => x.id === id);
