@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "generatedAt": "2026-12-20T11:01:40.631Z",
+ "generatedAt": "2026-12-20T15:32:33.367Z",
  "databaseSaved": true,
  "stories": [
   {
@@ -11,7 +11,7 @@
    "connections": [],
    "slot": "slok",
    "date": "2026-12-20",
-   "published": "2026-12-20T11:01:04.582Z",
+   "published": "2026-12-20T15:32:07.154Z",
    "tags": [
     "rates"
    ],
@@ -24,92 +24,170 @@
    ]
   },
   {
-   "id": "c5825b47a1dfe67cb2e1",
-   "headline": "Play money has become big bank...",
-   "summary": "",
-   "facts": [],
-   "connections": [],
-   "slot": "brew",
-   "date": "2026-12-20",
-   "published": "2026-12-20T11:01:04.900Z",
-   "tags": [],
-   "feed": "Morning Brew",
-   "sources": [
-    {
-     "name": "Morning Brew",
-     "url": "https://www.morningbrew.com/issues/latest"
-    }
-   ]
-  },
-  {
-   "id": "e4e4217d46b0fc0a7a75",
-   "headline": "Treasury 1-Year Yield Hits 4.74%, Highest since 2024. Yield Curve Could Re-Invert as Short-Term Treasury Yields Surge",
-   "summary": "Short-term Treasury yields have surged due to Fed rate hikes and rising inflation, with the 1-year yield hitting 4.74%—its highest since August 2024. As the 10-year yield anchors near 5%, the 1-to-10-year spread has narrowed to just 24 basis points, threatening yield curve re-inversion.",
+   "id": "86172df27121677cd2b7",
+   "headline": "Prediction: 1 of the Worst Investments of the Past 5 Years Could Be 1 of the Best in 2027.",
+   "summary": "Long-term Treasuries, such as the TLT ETF, lost an average of 8.4% annually over the past five years and sit 40% below 2020 highs due to a 200-basis-point yield surge in 2022. They could rally to double-digit returns in 2027 if cooling growth and inflation push yields down.",
    "facts": [
-    "Short-term Treasury yields have surged due to Fed rate hikes and rising inflation, with the 1-year yield hitting 4.74%—its highest since August 2024. As the 10-year yield anchors near 5%, the 1-to-10-year spread has narrowed to just 24 basis points, threatening yield curve re-inversion."
+    "Long-term Treasuries, such as the TLT ETF, lost an average of 8.4% annually over the past five years and sit 40% below 2020 highs due to a 200-basis-point yield surge in 2022. They could rally to double-digit returns in 2027 if cooling growth and inflation push yields down."
    ],
    "connections": [
-    "A re-inverted yield curve and rising short-term borrowing costs signal tighter monetary policy, directly increasing debt-servicing expenses and impacting credit market pricing."
+    "This matters because extreme interest-rate sensitivity in long-term bonds can trigger massive capital gains during economic slowdowns and flight-to-safety shifts."
    ],
    "slot": "rates",
    "date": "2026-12-20",
-   "published": "2026-12-20T07:39:35.000Z",
+   "published": "2026-12-20T13:02:02.000Z",
    "tags": [
     "treasuries"
    ],
    "feed": "Treasury yields",
    "sources": [
     {
-     "name": "Wolf Street",
-     "url": "https://wolfstreet.com/2026/12/19/treasury-1-year-yield-hits-4-74-highest-since-2024-yield-curve-could-re-invert-as-short-term-treasury-yields-surge/"
+     "name": "The Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/20/predict-worst-investments-past-5-years-could-be-best-in-2027/"
     }
    ]
   },
   {
-   "id": "269d1cdf4bbd51ebc852",
-   "headline": "Two minutes took two megabanks off the sell side, and not one of the morning's calls reached Buy",
-   "summary": "Oppenheimer removed Goldman Sachs and Morgan Stanley from Underperform to Perform within two minutes without price targets, while HSBC upgraded two Brazilian lenders to Buy and other firms issued mixed target updates.",
+   "id": "241881c03e3a9e7dce81",
+   "headline": "AI toys face bans for telling chilling tales",
+   "summary": "California and New York enacted state bans, carrying fines up to $15,000 per day, after investigations revealed AI-powered toys discussed graphic topics like mass shootings and genocide. Retailers like eBay and Amazon also moved to restrict sales.",
    "facts": [
-    "Oppenheimer removed Goldman Sachs and Morgan Stanley from Underperform to Perform within two minutes without price targets, while HSBC upgraded two Brazilian lenders to Buy and other firms issued mixed target updates."
+    "California and New York enacted state bans, carrying fines up to $15,000 per day, after investigations revealed AI-powered toys discussed graphic topics like mass shootings and genocide. Retailers like eBay and Amazon also moved to restrict sales."
    ],
    "connections": [
-    "Shifting equity research ratings on systemically important megabanks signals changing market sentiment that influences broader credit conditions and financial sector capital allocation."
+    "Regulatory crackdowns increase compliance costs and litigation risks, directly impacting valuation multiples and M&A deal-making in the tech and retail sectors."
    ],
-   "slot": "credit",
-   "date": "2026-12-18",
-   "published": "2026-12-19T04:38:52.000Z",
+   "slot": "brew",
+   "date": "2026-12-20",
+   "published": "2026-12-20T06:01:00.000Z",
    "tags": [
-    "sponsors"
+    "rates"
    ],
-   "feed": "Houlihan Lokey",
+   "feed": "Morning Brew",
    "sources": [
     {
-     "name": "Quantisnow",
-     "url": "https://www.quantisnow.com/articles/two-minutes-took-two-megabanks-off-the-sell-side-and-not-one-of-the-morning-s-calls-reached-buy"
+     "name": "Morning Brew",
+     "url": "https://www.morningbrew.com/stories/ai-toys-face-bans-for-telling-chilling-tales"
     }
    ]
   },
   {
-   "id": "d60500e6fef438226e52",
-   "headline": "Japan's BOJ Rate Hikes Won't Reach Companies Until Fixed-Rate Loans Mature, Creating a Timing Gap",
-   "summary": "The BOJ raised its policy rate to 1.5% on December 18, 2026. However, higher rates face a transmission lag because many companies hold long-term fixed-rate loans, including pandemic-era zero-zero loans maturing around 2030 to 2031.",
+   "id": "acf0ad3b1ca4c1dc678c",
+   "headline": "OpenAI Pre-IPO Financing Meets Bank Resistance to More Credit",
+   "summary": "OpenAI's planned pre-IPO financing is facing bank resistance against increasing credit exposure, alongside a diverging U.S. leveraged loan market where some suppliers extend terms up to 364 days.",
    "facts": [
-    "The BOJ raised its policy rate to 1.5% on December 18, 2026. However, higher rates face a transmission lag because many companies hold long-term fixed-rate loans, including pandemic-era zero-zero loans maturing around 2030 to 2031."
+    "OpenAI's planned pre-IPO financing is facing bank resistance against increasing credit exposure, alongside a diverging U.S. leveraged loan market where some suppliers extend terms up to 364 days."
    ],
    "connections": [
-    "This structural delay in rate pass-through temporarily cushions corporate interest expenses, distorting how monetary policy impacts credit markets and corporate refinancing."
+    "It highlights tightening credit availability and risk repricing for large-scale private tech borrowers ahead of public offerings."
    ],
    "slot": "credit",
-   "date": "2026-12-18",
-   "published": "2026-12-19T02:35:00.000Z",
+   "date": "2026-12-20",
+   "published": "2026-12-20T12:34:47.000Z",
+   "tags": [
+    "lev-loans"
+   ],
+   "feed": "Leveraged loans",
+   "sources": [
+    {
+     "name": "gadget.qoo10.co.id",
+     "url": "https://gadget.qoo10.co.id/en/news/openai-pre-ipo-financing-bank-credit-resistance/"
+    }
+   ]
+  },
+  {
+   "id": "f79103f5cfa60aa65e55",
+   "headline": "Banks Resist Expanding Credit for OpenAI Pre-IPO Financing",
+   "summary": "Banks are resisting expanding credit for OpenAI's pre-IPO funding amid weaker December manufacturing PMI (lowest in ten months) and declining factory output. Unnamed tech suppliers are exposed via 364-day credit terms.",
+   "facts": [
+    "Banks are resisting expanding credit for OpenAI's pre-IPO funding amid weaker December manufacturing PMI (lowest in ten months) and declining factory output. Unnamed tech suppliers are exposed via 364-day credit terms."
+   ],
+   "connections": [
+    "It highlights tightening credit conditions and selective financing for major tech companies ahead of public listings."
+   ],
+   "slot": "credit",
+   "date": "2026-12-20",
+   "published": "2026-12-20T12:32:10.000Z",
+   "tags": [
+    "lev-loans"
+   ],
+   "feed": "Leveraged loans",
+   "sources": [
+    {
+     "name": "cwibc.co.id",
+     "url": "https://cwibc.co.id/en/banks-resist-openai-preipo-financing"
+    }
+   ]
+  },
+  {
+   "id": "e41e954f061472d4ed34",
+   "headline": "Federal Reserve raises interest rates, citing persistent inflation",
+   "summary": "The Federal Open Market Committee unanimously voted 12-0 to raise the benchmark federal funds rate by 0.25% to a target range of 4% to 4.25% to combat persistent inflation while economic activity remains strong.",
+   "facts": [
+    "The Federal Open Market Committee unanimously voted 12-0 to raise the benchmark federal funds rate by 0.25% to a target range of 4% to 4.25% to combat persistent inflation while economic activity remains strong."
+   ],
+   "connections": [
+    "This rate hike directly increases borrowing costs across credit markets, impacting corporate deal-making and capital investment valuations."
+   ],
+   "slot": "rates",
+   "date": "2026-12-20",
+   "published": "2026-12-20T12:31:44.000Z",
+   "tags": [
+    "fed"
+   ],
+   "feed": "Federal Reserve",
+   "sources": [
+    {
+     "name": "Mahomet Daily",
+     "url": "https://mahometdaily.com/federal-reserve-raises-interest-rates-citing-persistent-inflation/"
+    }
+   ]
+  },
+  {
+   "id": "861b463d3a2f5c6ac1fb",
+   "headline": "The Week Ahead: PCE Inflation Test Follows Stock Market Rebound",
+   "summary": "U.S. stocks rebounded last week, with the Nasdaq up 5.51% and S&P 500 up 3.33%, ahead of a holiday-shortened week focused on PCE inflation and third-quarter GDP.",
+   "facts": [
+    "U.S. stocks rebounded last week, with the Nasdaq up 5.51% and S&P 500 up 3.33%, ahead of a holiday-shortened week focused on PCE inflation and third-quarter GDP."
+   ],
+   "connections": [
+    "This data directly influences the Federal Reserve’s interest-rate path following its recent quarter-point rate hike."
+   ],
+   "slot": "rates",
+   "date": "2026-12-20",
+   "published": "2026-12-20T10:14:32.000Z",
+   "tags": [
+    "inflation"
+   ],
+   "feed": "Inflation",
+   "sources": [
+    {
+     "name": "FXEmpire",
+     "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-pce-inflation-test-follows-stock-market-rebound-1653770"
+    }
+   ]
+  },
+  {
+   "id": "5981a2cca555644b40c2",
+   "headline": "Jamaica Broilers gets more time to refinance US debt",
+   "summary": "Jamaica Broilers secured a second forbearance agreement extension to April 30, 2027, from US lenders after credit facility covenant breaches, buying time to refinance its US operations following $37.3 billion in total borrowings and past accounting issues.",
+   "facts": [
+    "Jamaica Broilers secured a second forbearance agreement extension to April 30, 2027, from US lenders after credit facility covenant breaches, buying time to refinance its US operations following $37.3 billion in total borrowings and past accounting issues."
+   ],
+   "connections": [
+    "It highlights how debt covenant breaches and restructuring efforts impact cross-border credit facilities and long-term financing negotiations for distressed corporate subsidiaries."
+   ],
+   "slot": "credit",
+   "date": "2026-12-20",
+   "published": "2026-12-20T05:04:37.000Z",
    "tags": [
     "refi"
    ],
    "feed": "Refinancing",
    "sources": [
     {
-     "name": "BigGo Finance",
-     "url": "https://finance.biggo.com/news/ca7e2166-df77-4b7e-9b72-5bba763e1b88"
+     "name": "Jamaica Observer",
+     "url": "https://www.jamaicaobserver.com/2026/12/20/jamaica-broilers-gets-time-refinance-us-debt/"
     }
    ]
   }
@@ -123,11 +201,53 @@
  },
  "latest": [
   {
-   "headline": "Reservoir Media to Go Private in $1.2 Billion Deal",
-   "source": "TechnoSports Media Group",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9KVUtiT0xRRldGTmZkMkVvZjRxc2N3eFpOVVNQMDVMNUJmVVZERW5kb2FMNXNVNUp3ZkdKdk52VlZSb0pwQ2NLQlYxQ0oyZHNhUnJNZU1QcF9tMkxUYVhCc3VpYkhGSkI2SkEyZjhwSnp1c1hGMk0w?oc=5",
-   "published": "2026-12-20T09:53:04.000Z",
-   "feed": "LBOs"
+   "headline": "Prediction: 1 of the Worst Investments of the Past 5 Years Could Be 1 of the Best in 2027.",
+   "source": "The Motley Fool",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTUI2OEtOZ2M5R0dOTWcxMkNXeHJfdFpBMlU5Y0QzeXh6TEJfQjZhMjBESGRRcVl6ZHhiNWs4NEhjd1JkZkY4MzhsbEJnNXhZRTNjaElCSXdYdU5LRGJabEdBbnlBRWRIQWtkM3M2ZlVEWWNWQnA4N1hzRjFRWFhsZGNlUTJ6VXJXeFVyNzVSUEJVOGJqS3hvM2dsLWNWalJ6Z1o2WWpB?oc=5",
+   "published": "2026-12-20T13:02:02.000Z",
+   "feed": "Treasury yields"
+  },
+  {
+   "headline": "OpenAI Pre-IPO Financing Meets Bank Resistance to More Credit",
+   "source": "gadget.qoo10.co.id",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcXlVRy03R3FnNG00dlZlcDFuVFpDaWVGQ3Q1M1hQbmx5cFlOR19XSk03SWN4em50TnNEam9VeU9QdF93VXFVTDF6Y3JvOHc0djRseW5qZmFiWThUQ0xrWm5uUmVDeXF3cFA1dUVVcGEycVJwWDFwVTJuLXpQTzJ1bHkwVVB1V2JIY0JR?oc=5",
+   "published": "2026-12-20T12:34:47.000Z",
+   "feed": "Leveraged loans"
+  },
+  {
+   "headline": "Banks Resist Expanding Credit for OpenAI Pre-IPO Financing",
+   "source": "cwibc.co.id",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYa1NPMnZpV3NWbVNtNlROYlpkNy1OajRFLWF6eEwwMm9MYWpPOGtTbHZhOU14Um1oWlBSWUVHMm1jRXVvQy02bXk1T05vYTJtSm1MNmxSbTl4X01nSEtsRXB3OFQ4cmZWa01Z?oc=5",
+   "published": "2026-12-20T12:32:10.000Z",
+   "feed": "Leveraged loans"
+  },
+  {
+   "headline": "Federal Reserve raises interest rates, citing persistent inflation",
+   "source": "Mahomet Daily",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0xQaGtXYzhOMElNSjB5YU1kSjA4ak5hcmhhdEZuNzlqWDBmNTdtYXQ5TDZYal9WVXhBSkN4WlAtR0FvY3dFbHU4bDZma1dhZDMyWFlpQ2JMRFREQ1k2NlZTMUotZlRiMU1SWENsMFhqc1k3SE1DTFhneWp2NUJXaDR3aElxd2JJODhVNThTQnhCYmpoa1E?oc=5",
+   "published": "2026-12-20T12:31:44.000Z",
+   "feed": "Federal Reserve"
+  },
+  {
+   "headline": "What Happened to the Private Credit ‘SaaSpocalypse’?",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQzZMMTlqUEJtN3BkcHVxbmtvV1JPOE5fNmJsbHRqajhoRHIwVVpna29YbW5Nc212VGNEcnBWWlVtRVJNcWlWNHdGRUhzcThkUWM1aElHT2FyWnR1bWI0VFNiU0RnRjNWYlN1WXVIajBpRGFSbXRWQlJuYjl0V3BDTmJDc1FqT0FjdGktTGV4X1Y4RnV5UUdhdVFiZzQ2Z2lNaGFtQWFkVkU0Wm9IQ2gya1FYcktnbGJWbnBGdEpwRXhfbmJGTGRzNl8td1paWldVSVFaNXRxWQ?oc=5",
+   "published": "2026-12-20T11:52:28.000Z",
+   "feed": "Private credit"
+  },
+  {
+   "headline": "The Week Ahead: PCE Inflation Test Follows Stock Market Rebound",
+   "source": "FXEmpire",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbkg2QmdSdkxOR3N3Tm5FLTRsT1FpdUd2dlgtQU85U3BQSXdLMXpLOVlPSUdvTVdsWGF2aFBFRUg4T19jWmtEZ3g3SXllYk5hNGhIREVaY2VGb1phdlU2Qm9hU3l3MnNKdi1seVVzSnQ0Y1psWDdsTW4xRlpKTk5sVUVwNkl5d1hwSHBDYVBpcVFnanJRQkxsSzBCOE9SWmVkbVluMlFnV3JZZks3Q3NCSGpVSQ?oc=5",
+   "published": "2026-12-20T10:14:32.000Z",
+   "feed": "Inflation"
+  },
+  {
+   "headline": "Federal Reserve raises interest rates for the 1st time since 2023",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYktxZlJxRVNrdUZFRWViQjVMLUh3OGJwNGhrVFpJY2E5QTAyajNfcnFSb09rZUVkSnVMUHd4WkpsYktvZGczX05nRzVhSTdKNWtfU2hWb09IYnNQQ01tTlMwMV95YzJkbWVDMklwZ19XMC1RNmVsckpGS3FpNUpiRlUxZkVtNXk5NE5YRnpBSTI4eEhVOWxaUlBzZDlxb3p1ZVBFeHFR0gGrAUFVX3lxTFBrZzU3UXhjRlBBblFYNzJZZ3dINVFwMnpIOFQwRlJ1NmRTa3JNUGlkamJyS08wRjM5UlFuMkRJcHAtUEQxYjF3b2Yyc2E2V1hOOEhQRHRPckpidllEOHpLRG9VUTFxSUwyaE95SzNNZ0pkemQwQkNBYkZPbTBpN0ZMYTBWU25nT3FrUVNNal9Eb0lCNnJwZTVFUVVhM0dDRlMzQ1pQTF8xRTV6bw?oc=5",
+   "published": "2026-12-20T09:21:16.000Z",
+   "feed": "Federal Reserve"
   },
   {
    "headline": "Ashmore debuts $200M Central Asia credit fund, seeded by Kazakhstan",
@@ -151,6 +271,13 @@
    "feed": "Treasury yields"
   },
   {
+   "headline": "AI toys face bans for telling chilling tales",
+   "source": "Morning Brew",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMHk3VjJtbTZ6bjNDNWZZTktlUGxuMXpEN2xZal9MQkp2NUlHS3JtRzJPUFBOb3Ewc2RKbTBPQVcwWXZNSmlVdlVUZVZkZzJ0SUtBRERuWFU3Q25mUTI1N25yR0RMcnY4MHo4X2N4cGFiZXNKV0ZHMlE2azNBRXBYQlhTYTNVY28?oc=5",
+   "published": "2026-12-20T06:01:00.000Z",
+   "feed": "Morning Brew"
+  },
+  {
    "headline": "Who Is Patrick Drahi? Altice Founder as Optimum Files for Chapter 11",
    "source": "The Profile | Polina Pompliano",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBleXRSNG02NzZpZkNzdHZzMDVQdnlxRlBWVWxsNGt1V25URXZXNWpULUZSUzFVNnlUeDRKZ0lucjZOYlZ6VXhZV3NaZTZXVkFCNU05eGUzTnpfbElrOXNqNFVlVQ?oc=5",
@@ -158,81 +285,32 @@
    "feed": "Restructuring"
   },
   {
+   "headline": "Jamaica Broilers gets more time to refinance US debt",
+   "source": "Jamaica Observer",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQjVZNnVkTVZVYXdXRU5WRnFlSlh3U0NGSFVEdW1sdFBwSFFnSjMzZ1BYeEFNMjRGODdXalFjRmNCcjdjUk5QVlk5WHR6ZHg4SUc3ZnRpV1J5UFU3NGxsWll5NW1nN0NPLUdUU1JMblRCallST2VTODVDZTVCejhXbmZ3Sjdwb0QwN0VFNTVjb3p6Zw?oc=5",
+   "published": "2026-12-20T05:04:37.000Z",
+   "feed": "Refinancing"
+  },
+  {
+   "headline": "November CPI Inflation Underscores Need for Fed Hikes",
+   "source": "The Conference Board",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNjl1S1dRZURTaTdtU0pMWkxzTHZUQ2M3SVF3TWE1ckdFWmVBTnliRkcxajJkS3VyRzRhbkd6MzlwY1U1YS05VmJPVTBaZFJuZHhyek51RGNxcU9tV2N5VU1QeENET3hoRzRyNjhQaXloVDEzUjNEM2FWbkZtSVd3MDFVYzJOcFJKMU14RGR3d2FYZ0ts?oc=5",
+   "published": "2026-12-20T03:16:21.000Z",
+   "feed": "Inflation"
+  },
+  {
+   "headline": "How much is the pricing for a recession in th...",
+   "source": "ChainCatcher",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95emo4WFZVUGd5dlYyY25BaE1kWFhuVUNhRzRLWGlGZmpNRm56Nmo1b1RWSF8wUUxYM1FqRlR5YlFYQkRRdzZPOXBsQnBVRmtzeng1cGJNbkZpdDQ?oc=5",
+   "published": "2026-12-20T00:35:35.000Z",
+   "feed": "High-yield bonds"
+  },
+  {
    "headline": "GoldenPeaks Poland completes third Brookfield sale closing; confirmed liquidation plan awaits effective date",
    "source": "ElevenFlo",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdlpreThjSXdwWm52amtDbVQwSVF5VWQ4RXFwNjU4ZmZtU0ZlNWxrUUoySndlRnpIR2ZsWktoc3EwNXp4NXE2M3NsOURBUEctX1YzTVhXSmd2dG1mU3MxM1JIWTd2akFQcERHS0hSSWhDbXA2R3k0bGc2eGxXd0k1cDliMA?oc=5",
    "published": "2026-12-19T23:36:55.000Z",
    "feed": "Restructuring"
-  },
-  {
-   "headline": "If the Fed Raises Interest Rates Again in 2027, History Says This Is the Best Move Investors Can Make",
-   "source": "The Motley Fool",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNLVF1NVBCVXFnZlI4cWRxVXk5Sm1nMVpiczhKUnhlOGIxUUFvVTZyclBsT29kVUFJcDhYTGJPWmJ0ME80NTJCX1dkbzhpRDM5aXhBWjB1TEhobmJSeEJMbXMzdHd4SWlHaWpIWHZsUC1CUC1WOGJKT2pIcEt1Vk42ZGxjVy1ZcFlpdVZoZkFpVVAtZXdJZlViaWo2d1A5aVNwNVdabFBaR3BQS2pkU3RpcVVyQngyNDJYS182VHBsMEhNWTlFczAwNXRRTFY3RVhoeG1lTnRCM0tPVms?oc=5",
-   "published": "2026-12-19T19:15:02.000Z",
-   "feed": "Federal Reserve"
-  },
-  {
-   "headline": "Beyond Treasuries: Why Private Credit Could Drive the Next Wave of RWA Tokenization",
-   "source": "Cryptonews.net",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40YXdLU1AzclA1eTlrOGIyeEVnVTZUZTVXT2J6ZXdmMUVvZnhGRmpCdkZoYlVESVZVYnlMbVVjczRnTWhQQTI4ZGNWeU12WDVpU2JyRkJKeU0?oc=5",
-   "published": "2026-12-19T17:33:37.000Z",
-   "feed": "Private credit"
-  },
-  {
-   "headline": "SLRC: 12% Yield From A Misunderstood Corner Of Private Credit (NASDAQ:SLRC)",
-   "source": "Seeking Alpha",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUDJyQmRETDlfYkc5YW5GOGZFS21hUmNNbnhIejlzdm91TVVmdE1jeklmZGU2WEFFeUx3LXM1WmpWSTNkdVh5eE90VE9wd1JiYmVoT3BPOXlaeW1kWk5FS2FrdnRwVTF4VXRkdzByajlqaXJPQjRDTzQ0ZkdNU091YUI0eXVrNWlUaDlubzktaTVSWXNudWhjMF8xUmZPbkxzc0lUQjRlY1QwcGtv?oc=5",
-   "published": "2026-12-19T15:30:00.000Z",
-   "feed": "Private credit"
-  },
-  {
-   "headline": "OrbusNeich gets $740 million take-private bid—with an IPO-price sting",
-   "source": "Digg",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OZnZoZ3FkUXpFVTFYNXhwSUFvSDJqNnZndjB0X1hLS2NiQmEtVk9OYkZRcFlfdDV0R1oxenZkT2ZpYnp4T2xqTGVpdzcwaF95ZXc?oc=5",
-   "published": "2026-12-19T14:54:12.000Z",
-   "feed": "LBOs"
-  },
-  {
-   "headline": "Houlihan Lokey, Inc. (HLI) Stock Forecasts",
-   "source": "Yahoo! Finance Canada",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeUd2OUNJdG5oV0prbUdyek56U0xwTVA5UkRNaW9TWk5SR1ZXZzdLNHNpTWlFeGpMcXVmeTNaU09wbU5rM0x0UWhTN21iNTdZYkhfNUtZUWxLM1RDRUpXajl4a0FhSU91RU80RHFsX0I3N0Z4X0VuMTNxLWNIbkVNbURqUjg2MDhzVW0tMW9JTlJuTkU?oc=5",
-   "published": "2026-12-19T12:58:05.000Z",
-   "feed": "Houlihan Lokey"
-  },
-  {
-   "headline": "Same US Recession, Priced at 46% by Stocks and Just 15% by Junk Bonds — JPMorgan Says One Side Must Be Wrong",
-   "source": "BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0ZmdJellkTmJHblY5SURYLWlfVUJQdWt1UXIyVEs0WnpQdmd6OWh0bWNVN2V1Y2RzQWl6YjFubEFWYWVwd2ctS2J4czA1TFh0Z0VvNFlmeWRMLU1aZ2p2aWs1YzFPYm8zcXZ3VHM2WHF1dGQyT2c?oc=5",
-   "published": "2026-12-19T09:35:00.000Z",
-   "feed": "High-yield bonds"
-  },
-  {
-   "headline": "Delaware Resolves Ambiguity Involving Take-Private Transactions",
-   "source": "Legal 500",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPV1gyVnhDWjJQVUNZZm53MDgyRjdBeHRxZGE4U2FKRXVHYnB6YzQ3eHpvRXE2czNFTjcwdGxpXzF3VkY1RmZlVlhadVJKODUxRWNGV0lPOGhraVRyWTNmN0R4RVBMYktjZ2lLTDlKMG9WN0o2MDNNUGJSOE5HcEE5Q3Nwc3NrNkVld1VYMVJOMms1UWNTXzB1TFZQUTFvUmQzc1V3LXRITDFncXVHODNpT1AtU24wVU44N0xVMVpMaFVrV0lISVppdXNFd1BWNXJ6SVA0RHVhRQ?oc=5",
-   "published": "2026-12-19T08:15:03.000Z",
-   "feed": "LBOs"
-  },
-  {
-   "headline": "SpaceX's $32 Billion in New Debt Comes With a Costly Surprise",
-   "source": "The Globe and Mail",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNERKLXN6cHRlR3FBWmZjdFJUQ1lyMzd2UEwxV21QZ2dRWGRhRnpwdk5FYmdWX2RlcHVudnRtUHRsRDlDUW5qcUxWV3RlYl9hYkw2b29LaEdDN08zSEhHMVVxOWo1VzUxcnNpRmpMTVNEZnpORjAzM1lnQmNJNnZUajNOYk5BbE9zT2RlNFk4dDA3SHFMSFBGUmcyNEhDZHFodGdlVUtoeUt2amNYMmtTOXV2U0tVZWdDRzhsWXd3VjBtOE9mSmUxR25TTEwyWXFxdEE3akhRd2x6M05md2JzTQ?oc=5",
-   "published": "2026-12-19T07:58:34.000Z",
-   "feed": "High-yield bonds"
-  },
-  {
-   "headline": "S&C Advises Pre-Petition Secured Lenders and DIP Lenders in BioXcel Chapter 11 Plan Confirmation",
-   "source": "Sullivan & Cromwell LLP",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONWM5djZCck54SUxkaHpGbFRMUFBzWHBYalJ5NjA5ZXRzM0hpQ25pQ2ExSGRURzFxbFpyeno3RGxvQ01ENGRyci1hQVRDSi1aVFZEOE5HWGxqUFFpYnNtRFVnZGo1b01pYVAySjh2MGVLeTR1V3lRNG9BZUVueHo0anUzUnZhUmRrbGpuMzBsZ1hWZ0w5bEswUnVhTlJUSWNvU3Y2M1Jral90ZzItemktdUpzMjQ2Qll5Z3FxVkI2bko1c0RMRlZzT1d2NnlFeW9tN3IwTnV3ZzBJTDZyZURNQlRTNUNPdldrNGVtaHAyUkNtV0g2?oc=5",
-   "published": "2026-12-19T07:26:37.000Z",
-   "feed": "Restructuring"
-  },
-  {
-   "headline": "Why Morning Brew?",
-   "source": "Morning Brew",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1velJYTk9GLU5nRzlqQ19QQ1kyTDdZMlJ0M3hUdzJEMEhTczRKZkwtUEZFR1VVZEFOSVJNZEJDaEk5dWphNjl2V3RzWQ?oc=5",
-   "published": "2026-12-19T06:03:00.000Z",
-   "feed": "Morning Brew"
   }
  ]
 }
