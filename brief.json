@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "generatedAt": "2026-12-20T15:32:33.367Z",
+ "generatedAt": "2026-12-20T17:07:43.611Z",
  "databaseSaved": true,
  "stories": [
   {
@@ -11,7 +11,7 @@
    "connections": [],
    "slot": "slok",
    "date": "2026-12-20",
-   "published": "2026-12-20T15:32:07.154Z",
+   "published": "2026-12-20T17:07:32.469Z",
    "tags": [
     "rates"
    ],
@@ -20,6 +20,72 @@
     {
      "name": "Apollo · The Daily Spark",
      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/japan-households-return-to-jgbs-as-interest-rates-rise"
+    }
+   ]
+  },
+  {
+   "id": "c5825b47a1dfe67cb2e1",
+   "headline": "Play money has become big bank...",
+   "summary": "",
+   "facts": [],
+   "connections": [],
+   "slot": "brew",
+   "date": "2026-12-20",
+   "published": "2026-12-20T17:07:32.799Z",
+   "tags": [],
+   "feed": "Morning Brew",
+   "sources": [
+    {
+     "name": "Morning Brew",
+     "url": "https://www.morningbrew.com/issues/latest"
+    }
+   ]
+  },
+  {
+   "id": "540c665fa2f8088078de",
+   "headline": "What Held Back Daedong, an Agricultural Machinery Maker with an 80-Year History?",
+   "summary": "Daedong applied for corporate rehabilitation and ARS due to severe liquidity issues, facing a Q3 operating loss of KRW 39.3 billion and short-term debt over KRW 850 billion against cash of KRW 55.7 billion.",
+   "facts": [
+    "Daedong applied for corporate rehabilitation and ARS due to severe liquidity issues, facing a Q3 operating loss of KRW 39.3 billion and short-term debt over KRW 850 billion against cash of KRW 55.7 billion."
+   ],
+   "connections": [
+    "It illustrates how rising interest rates, debt maturity concentration, and blocked refinancing can trigger sudden corporate distress despite strong early-year earnings."
+   ],
+   "slot": "credit",
+   "date": "2026-12-19",
+   "published": "2026-12-19T23:00:00.000Z",
+   "tags": [
+    "refi"
+   ],
+   "feed": "Refinancing",
+   "sources": [
+    {
+     "name": "아시아경제",
+     "url": "https://www.asiae.co.kr/en/article/2026121920341762994"
+    }
+   ]
+  },
+  {
+   "id": "e95266a0b29796c0c8ca",
+   "headline": "BILL Stock Hits Fresh 21-Month High On Report Of TPG Nearing Take-Private Deal",
+   "summary": "BILL stock hit a 21-month high after reports that private equity firm TPG is nearing a take-private deal at a premium. BILL had a market cap of about $4.8 billion prior to the surge.",
+   "facts": [
+    "BILL stock hit a 21-month high after reports that private equity firm TPG is nearing a take-private deal at a premium. BILL had a market cap of about $4.8 billion prior to the surge."
+   ],
+   "connections": [
+    "This highlights ongoing private equity interest in undervalued fintech firms facing growth slowdowns and pressure from activist investors."
+   ],
+   "slot": "credit",
+   "date": "2026-12-19",
+   "published": "2026-12-19T16:28:53.000Z",
+   "tags": [
+    "lbo"
+   ],
+   "feed": "LBOs",
+   "sources": [
+    {
+     "name": "Stocktwits",
+     "url": "https://stocktwits.com/news-articles/markets/equity/bill-stock-hits-fresh-21-month-high-on-report-of-tpg-nearing-take-private-deal/cNbOP7LR9h9"
     }
    ]
   },
@@ -42,8 +108,8 @@
    "feed": "Treasury yields",
    "sources": [
     {
-     "name": "The Motley Fool",
-     "url": "https://www.fool.com/investing/2026/12/20/predict-worst-investments-past-5-years-could-be-best-in-2027/"
+     "url": "https://www.fool.com/investing/2026/12/20/predict-worst-investments-past-5-years-could-be-best-in-2027/",
+     "name": "The Motley Fool"
     }
    ]
   },
@@ -66,8 +132,8 @@
    "feed": "Morning Brew",
    "sources": [
     {
-     "name": "Morning Brew",
-     "url": "https://www.morningbrew.com/stories/ai-toys-face-bans-for-telling-chilling-tales"
+     "url": "https://www.morningbrew.com/stories/ai-toys-face-bans-for-telling-chilling-tales",
+     "name": "Morning Brew"
     }
    ]
   },
@@ -90,8 +156,8 @@
    "feed": "Leveraged loans",
    "sources": [
     {
-     "name": "gadget.qoo10.co.id",
-     "url": "https://gadget.qoo10.co.id/en/news/openai-pre-ipo-financing-bank-credit-resistance/"
+     "url": "https://gadget.qoo10.co.id/en/news/openai-pre-ipo-financing-bank-credit-resistance/",
+     "name": "gadget.qoo10.co.id"
     }
    ]
   },
@@ -114,80 +180,8 @@
    "feed": "Leveraged loans",
    "sources": [
     {
-     "name": "cwibc.co.id",
-     "url": "https://cwibc.co.id/en/banks-resist-openai-preipo-financing"
-    }
-   ]
-  },
-  {
-   "id": "e41e954f061472d4ed34",
-   "headline": "Federal Reserve raises interest rates, citing persistent inflation",
-   "summary": "The Federal Open Market Committee unanimously voted 12-0 to raise the benchmark federal funds rate by 0.25% to a target range of 4% to 4.25% to combat persistent inflation while economic activity remains strong.",
-   "facts": [
-    "The Federal Open Market Committee unanimously voted 12-0 to raise the benchmark federal funds rate by 0.25% to a target range of 4% to 4.25% to combat persistent inflation while economic activity remains strong."
-   ],
-   "connections": [
-    "This rate hike directly increases borrowing costs across credit markets, impacting corporate deal-making and capital investment valuations."
-   ],
-   "slot": "rates",
-   "date": "2026-12-20",
-   "published": "2026-12-20T12:31:44.000Z",
-   "tags": [
-    "fed"
-   ],
-   "feed": "Federal Reserve",
-   "sources": [
-    {
-     "name": "Mahomet Daily",
-     "url": "https://mahometdaily.com/federal-reserve-raises-interest-rates-citing-persistent-inflation/"
-    }
-   ]
-  },
-  {
-   "id": "861b463d3a2f5c6ac1fb",
-   "headline": "The Week Ahead: PCE Inflation Test Follows Stock Market Rebound",
-   "summary": "U.S. stocks rebounded last week, with the Nasdaq up 5.51% and S&P 500 up 3.33%, ahead of a holiday-shortened week focused on PCE inflation and third-quarter GDP.",
-   "facts": [
-    "U.S. stocks rebounded last week, with the Nasdaq up 5.51% and S&P 500 up 3.33%, ahead of a holiday-shortened week focused on PCE inflation and third-quarter GDP."
-   ],
-   "connections": [
-    "This data directly influences the Federal Reserve’s interest-rate path following its recent quarter-point rate hike."
-   ],
-   "slot": "rates",
-   "date": "2026-12-20",
-   "published": "2026-12-20T10:14:32.000Z",
-   "tags": [
-    "inflation"
-   ],
-   "feed": "Inflation",
-   "sources": [
-    {
-     "name": "FXEmpire",
-     "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-pce-inflation-test-follows-stock-market-rebound-1653770"
-    }
-   ]
-  },
-  {
-   "id": "5981a2cca555644b40c2",
-   "headline": "Jamaica Broilers gets more time to refinance US debt",
-   "summary": "Jamaica Broilers secured a second forbearance agreement extension to April 30, 2027, from US lenders after credit facility covenant breaches, buying time to refinance its US operations following $37.3 billion in total borrowings and past accounting issues.",
-   "facts": [
-    "Jamaica Broilers secured a second forbearance agreement extension to April 30, 2027, from US lenders after credit facility covenant breaches, buying time to refinance its US operations following $37.3 billion in total borrowings and past accounting issues."
-   ],
-   "connections": [
-    "It highlights how debt covenant breaches and restructuring efforts impact cross-border credit facilities and long-term financing negotiations for distressed corporate subsidiaries."
-   ],
-   "slot": "credit",
-   "date": "2026-12-20",
-   "published": "2026-12-20T05:04:37.000Z",
-   "tags": [
-    "refi"
-   ],
-   "feed": "Refinancing",
-   "sources": [
-    {
-     "name": "Jamaica Observer",
-     "url": "https://www.jamaicaobserver.com/2026/12/20/jamaica-broilers-gets-time-refinance-us-debt/"
+     "url": "https://cwibc.co.id/en/banks-resist-openai-preipo-financing",
+     "name": "cwibc.co.id"
     }
    ]
   }
@@ -200,6 +194,13 @@
   "theme": "Dig within"
  },
  "latest": [
+  {
+   "headline": "The Week Ahead: PCE Inflation Test Follows Stock Market Rebound",
+   "source": "FXEmpire",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbkg2QmdSdkxOR3N3Tm5FLTRsT1FpdUd2dlgtQU85U3BQSXdLMXpLOVlPSUdvTVdsWGF2aFBFRUg4T19jWmtEZ3g3SXllYk5hNGhIREVaY2VGb1phdlU2Qm9hU3l3MnNKdi1seVVzSnQ0Y1psWDdsTW4xRlpKTk5sVUVwNkl5d1hwSHBDYVBpcVFnanJRQkxsSzBCOE9SWmVkbVluMlFnV3JZZks3Q3NCSGpVSQ?oc=5",
+   "published": "2026-12-20T16:16:21.000Z",
+   "feed": "Inflation"
+  },
   {
    "headline": "Prediction: 1 of the Worst Investments of the Past 5 Years Could Be 1 of the Best in 2027.",
    "source": "The Motley Fool",
@@ -234,13 +235,6 @@
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQzZMMTlqUEJtN3BkcHVxbmtvV1JPOE5fNmJsbHRqajhoRHIwVVpna29YbW5Nc212VGNEcnBWWlVtRVJNcWlWNHdGRUhzcThkUWM1aElHT2FyWnR1bWI0VFNiU0RnRjNWYlN1WXVIajBpRGFSbXRWQlJuYjl0V3BDTmJDc1FqT0FjdGktTGV4X1Y4RnV5UUdhdVFiZzQ2Z2lNaGFtQWFkVkU0Wm9IQ2gya1FYcktnbGJWbnBGdEpwRXhfbmJGTGRzNl8td1paWldVSVFaNXRxWQ?oc=5",
    "published": "2026-12-20T11:52:28.000Z",
    "feed": "Private credit"
-  },
-  {
-   "headline": "The Week Ahead: PCE Inflation Test Follows Stock Market Rebound",
-   "source": "FXEmpire",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbkg2QmdSdkxOR3N3Tm5FLTRsT1FpdUd2dlgtQU85U3BQSXdLMXpLOVlPSUdvTVdsWGF2aFBFRUg4T19jWmtEZ3g3SXllYk5hNGhIREVaY2VGb1phdlU2Qm9hU3l3MnNKdi1seVVzSnQ0Y1psWDdsTW4xRlpKTk5sVUVwNkl5d1hwSHBDYVBpcVFnanJRQkxsSzBCOE9SWmVkbVluMlFnV3JZZks3Q3NCSGpVSQ?oc=5",
-   "published": "2026-12-20T10:14:32.000Z",
-   "feed": "Inflation"
   },
   {
    "headline": "Federal Reserve raises interest rates for the 1st time since 2023",
@@ -285,13 +279,6 @@
    "feed": "Restructuring"
   },
   {
-   "headline": "Jamaica Broilers gets more time to refinance US debt",
-   "source": "Jamaica Observer",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQjVZNnVkTVZVYXdXRU5WRnFlSlh3U0NGSFVEdW1sdFBwSFFnSjMzZ1BYeEFNMjRGODdXalFjRmNCcjdjUk5QVlk5WHR6ZHg4SUc3ZnRpV1J5UFU3NGxsWll5NW1nN0NPLUdUU1JMblRCallST2VTODVDZTVCejhXbmZ3Sjdwb0QwN0VFNTVjb3p6Zw?oc=5",
-   "published": "2026-12-20T05:04:37.000Z",
-   "feed": "Refinancing"
-  },
-  {
    "headline": "November CPI Inflation Underscores Need for Fed Hikes",
    "source": "The Conference Board",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNjl1S1dRZURTaTdtU0pMWkxzTHZUQ2M3SVF3TWE1ckdFWmVBTnliRkcxajJkS3VyRzRhbkd6MzlwY1U1YS05VmJPVTBaZFJuZHhyek51RGNxcU9tV2N5VU1QeENET3hoRzRyNjhQaXloVDEzUjNEM2FWbkZtSVd3MDFVYzJOcFJKMU14RGR3d2FYZ0ts?oc=5",
@@ -311,6 +298,13 @@
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdlpreThjSXdwWm52amtDbVQwSVF5VWQ4RXFwNjU4ZmZtU0ZlNWxrUUoySndlRnpIR2ZsWktoc3EwNXp4NXE2M3NsOURBUEctX1YzTVhXSmd2dG1mU3MxM1JIWTd2akFQcERHS0hSSWhDbXA2R3k0bGc2eGxXd0k1cDliMA?oc=5",
    "published": "2026-12-19T23:36:55.000Z",
    "feed": "Restructuring"
+  },
+  {
+   "headline": "What Held Back Daedong, an Agricultural Machinery Maker with an 80-Year History?",
+   "source": "아시아경제",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OZ1dURzhXRTRTNmJDWkl6MFdkeDZ2b2d2c2ViNmx1cUVyUHR3MVF3Rktfb2tOb1BWZTJQYkRHbktyTmVoMFBESHhYWkxlSk9qSDYyQmlNUmxqWFlCMWQzSnBjczY?oc=5",
+   "published": "2026-12-19T23:00:00.000Z",
+   "feed": "Refinancing"
   }
  ]
 }
