@@ -1056,10 +1056,36 @@ function BucketMoveForm({ prefill = {}, onClose }) {
   <//>`;
 }
 
+/** Move money between Primary and buckets, or from one bucket straight to another. */
+function BucketTransferForm({ prefill = {}, onClose }) {
+  const L = store.L;
+  const act = L.commitments.filter(c => c.bucket && c.status === 'active' && !c.removed);
+  const [from, setFrom] = useState(prefill.from || (act[0] ? act[0].id : 'primary'));
+  const [to, setTo] = useState(prefill.to || (act.find(c => c.id !== (prefill.from || (act[0] && act[0].id))) || {}).id || 'primary');
+  const [amount, setAmount] = useState('');
+  const [date, setDate] = useState(store.today());
+  const name = id => id === 'primary' ? 'Primary' : ((act.find(c => c.id === id) || {}).name || '');
+  const has = id => id === 'primary' ? L.primary : ((act.find(c => c.id === id) || {}).remaining || 0);
+  const opts = html`<option value="primary">Primary — ${fmt(L.primary)}</option>${act.map(c => html`<option value=${c.id}>${c.name} bucket — ${fmt(c.remaining)}</option>`)}`;
+  const build = () => {
+    const a = need(amount); if (a == null) return null;
+    if (from === to) throw new E.FinError('Pick two different places');
+    if (from === 'primary') return E.Commands.moveBucket(store.state, { id: to, date, amount: a }, L);
+    if (to === 'primary') return E.Commands.moveBucket(store.state, { id: from, date, amount: -a }, L);
+    return E.Commands.transferBucket(store.state, { fromId: from, toId: to, date, amount: a }, L);
+  };
+  return html`<${FormShell} title="Move money in Wealthfront" build=${build} onClose=${onClose} submitLabel="Move">
+    <${Field} label="From"><select value=${from} onChange=${e => setFrom(e.target.value)}>${opts}</select><//>
+    <${Field} label="To"><select value=${to} onChange=${e => setTo(e.target.value)}>${opts}</select><//>
+    <${Field} label="Amount" hint=${from === to ? 'Pick two different places.' : `Up to ${fmt(Math.max(has(from), 0))} from ${name(from)}. ${from !== 'primary' && to !== 'primary' ? 'Your available balance does not change.' : to === 'primary' ? 'Your available balance goes up by this much.' : 'Your available balance goes down by this much.'}`}><${MoneyInput} id="bt-amt" value=${amount} onInput=${setAmount} autofocus /><//>
+    <${Field} label="Date"><input type="date" value=${date} onInput=${e => setDate(e.target.value)} /><//>
+  <//>`;
+}
+
 const FORMS = {
   income: IncomeForm, expense: ExpenseForm, transfer: TransferForm, payCard: PayCardForm, balance: BalanceForm,
   commitAdd: CommitmentForm, commitEdit: CommitmentForm, commitPay: CommitPayForm, commitRelease: ReleaseForm,
-  bucketAdd: BucketForm, bucketEdit: BucketForm, bucketMove: BucketMoveForm,
+  bucketAdd: BucketForm, bucketEdit: BucketForm, bucketMove: BucketMoveForm, bucketTransfer: BucketTransferForm,
   debtAdd: DebtForm, debtEdit: DebtForm, debtSettle: SettleForm, reimburse: ReimburseForm, shared: SharedForm,
   goal: GoalForm, cardSettings: CardSettingsForm, pastSpending: PastSpendingForm, setup: SetupForm, txEdit: TxEditForm,
 };
@@ -1397,6 +1423,7 @@ function BucketCard({ c }) {
     </div>
     ${open ? html`<div class="actions">
       <button class="btn primary sm" onClick=${() => bus.openForm('expense', { commitmentId: c.id, categoryId: 'cat_travel', title: `Pay with ${c.name} bucket` })}>Pay with bucket</button>
+      <button class="btn sm" onClick=${() => bus.openForm('bucketTransfer', { from: c.id })}>Move money</button>
       <button class="btn sm" onClick=${() => bus.openForm('bucketEdit', { id: c.id })}>Edit budget</button>
       <button class="btn sm" onClick=${() => closeBucket(c)}>Close bucket</button>
     </div>` : null}
@@ -1418,7 +1445,7 @@ function BucketsSection() {
   const done = all.filter(c => c.status !== 'active');
   const inB = L.bucketReserved || 0;
   return html`<div style="display:grid;gap:12px">
-    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><div class="eyebrow">Savings buckets</div><button class="btn primary sm" onClick=${() => bus.openForm('bucketAdd')}>New bucket</button></div>
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><div class="eyebrow">Savings buckets</div><div style="display:flex;gap:6px">${act.length ? html`<button class="btn sm" onClick=${() => bus.openForm('bucketTransfer')}>Move money</button>` : null}<button class="btn primary sm" onClick=${() => bus.openForm('bucketAdd')}>New bucket</button></div></div>
     <div class="bk-split">
       <div class="r tot"><span>Wealthfront total</span><b class="num">${fmt(L.balances.wealthfront)}</b></div>
       <div class="r"><span>Primary</span><b class=${`num ${L.primary < 0 ? 'neg' : ''}`}>${fmt(L.primary)}</b></div>
