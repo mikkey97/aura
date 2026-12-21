@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "generatedAt": "2026-12-21T19:41:23.291Z",
+ "generatedAt": "2026-12-21T20:59:38.602Z",
  "databaseSaved": true,
  "stories": [
   {
@@ -11,7 +11,7 @@
    "connections": [],
    "slot": "slok",
    "date": "2026-12-21",
-   "published": "2026-12-21T19:39:22.803Z",
+   "published": "2026-12-21T20:59:23.351Z",
    "tags": [
     "rates"
    ],
@@ -31,13 +31,109 @@
    "connections": [],
    "slot": "brew",
    "date": "2026-12-21",
-   "published": "2026-12-21T19:39:24.191Z",
+   "published": "2026-12-21T20:59:23.883Z",
    "tags": [],
    "feed": "Morning Brew",
    "sources": [
     {
      "name": "Morning Brew",
      "url": "https://www.morningbrew.com/issues/latest"
+    }
+   ]
+  },
+  {
+   "id": "4c2e244b6318970dd692",
+   "headline": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+   "summary": "U.S. Treasury yields rose Monday, with the 10-year note surpassing 5% at 5.016% and the 30-year bond hitting 5.401%, ahead of a key inflation report and a holiday-shortened week.",
+   "facts": [
+    "U.S. Treasury yields rose Monday, with the 10-year note surpassing 5% at 5.016% and the 30-year bond hitting 5.401%, ahead of a key inflation report and a holiday-shortened week."
+   ],
+   "connections": [
+    "Rising yields and expectations of further Fed rate hikes increase borrowing costs, impacting credit markets and corporate deal-making."
+   ],
+   "slot": "rates",
+   "date": "2026-12-21",
+   "published": "2026-12-21T07:40:59.000Z",
+   "tags": [
+    "treasuries"
+   ],
+   "feed": "Treasury yields",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+    }
+   ]
+  },
+  {
+   "id": "021852dee691f07914f0",
+   "headline": "If all roads run through Nvidia, buckle up",
+   "summary": "Nvidia faces major risks heading into 2027, as VC deals involving the chipmaker hit 27.2% ($219.5B) of global VC value and backed data center financing platforms totaling over $500B.",
+   "facts": [
+    "Nvidia faces major risks heading into 2027, as VC deals involving the chipmaker hit 27.2% ($219.5B) of global VC value and backed data center financing platforms totaling over $500B."
+   ],
+   "connections": [
+    "It highlights systemic credit and tech valuation risks tied to massive AI infrastructure debt and circular dealmaking."
+   ],
+   "slot": "credit",
+   "date": "2026-12-21",
+   "published": "2026-12-21T20:21:49.000Z",
+   "tags": [
+    "private-credit"
+   ],
+   "feed": "PitchBook News",
+   "sources": [
+    {
+     "name": "PitchBook",
+     "url": "https://pitchbook.com/news/articles/nvidia-ai-ecosystem-risks-2027"
+    }
+   ]
+  },
+  {
+   "id": "55a774373fcb2b31debd",
+   "headline": "Caesarstone Enters Chapter 11 Bankruptcy",
+   "summary": "Caesarstone Ltd. and its U.S. subsidiaries filed for Chapter 11 bankruptcy in Delaware on Dec. 16 to pursue a company sale while securing up to $35 million in debtor-in-possession financing from Klirmark Opportunity Fund IV LP.",
+   "facts": [
+    "Caesarstone Ltd. and its U.S. subsidiaries filed for Chapter 11 bankruptcy in Delaware on Dec. 16 to pursue a company sale while securing up to $35 million in debtor-in-possession financing from Klirmark Opportunity Fund IV LP."
+   ],
+   "connections": [
+    "This highlights how catastrophic litigation risk and regulatory bans can trigger debt restructuring, equity wipeouts, and M&A activity in distressed credit markets."
+   ],
+   "slot": "credit",
+   "date": "2026-12-21",
+   "published": "2026-12-21T20:10:14.000Z",
+   "tags": [
+    "distressed"
+   ],
+   "feed": "Restructuring",
+   "sources": [
+    {
+     "name": "Qualified Remodeler",
+     "url": "https://www.qualifiedremodeler.com/caesarstone-enters-chapter-11-bankruptcy/"
+    }
+   ]
+  },
+  {
+   "id": "8909695f008e57745d73",
+   "headline": "How Oroville Hospital plans to exit Chapter 11 bankruptcy",
+   "summary": "Oroville Hospital and its bondholders filed a joint Chapter 11 restructuring plan to exit bankruptcy by March 31, 2027. The agreement includes up to $23 million in bondholder funding for capital improvements and operating liquidity.",
+   "facts": [
+    "Oroville Hospital and its bondholders filed a joint Chapter 11 restructuring plan to exit bankruptcy by March 31, 2027. The agreement includes up to $23 million in bondholder funding for capital improvements and operating liquidity."
+   ],
+   "connections": [
+    "It illustrates how distressed healthcare entities use debtor-creditor negotiations and capital injections to restructure debt and emerge as independent nonprofits."
+   ],
+   "slot": "credit",
+   "date": "2026-12-21",
+   "published": "2026-12-21T19:30:00.000Z",
+   "tags": [
+    "distressed"
+   ],
+   "feed": "Restructuring",
+   "sources": [
+    {
+     "name": "Action News Now",
+     "url": "https://www.actionnewsnow.com/news/top-stories/how-oroville-hospital-plans-to-exit-chapter-11-bankruptcy/article_71542a3f-d9b3-4634-a483-78f20f461625.html"
     }
    ]
   },
@@ -60,8 +156,8 @@
    "feed": "Inflation",
    "sources": [
     {
-     "name": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/21/pce-inflation-report-prices-may-have-stopped-rising-in-november-the-fed-might-hike-anyway/"
+     "url": "https://247wallst.com/investing/2026/12/21/pce-inflation-report-prices-may-have-stopped-rising-in-november-the-fed-might-hike-anyway/",
+     "name": "24/7 Wall St."
     }
    ]
   },
@@ -84,104 +180,8 @@
    "feed": "Treasury yields",
    "sources": [
     {
-     "name": "The Hill",
-     "url": "https://thehill.com/business/6295007-bond-yields-rise-inflation-data/"
-    }
-   ]
-  },
-  {
-   "id": "03dba54f69d48a121168",
-   "headline": "Nuveen Raises $541M for Its Largest CLO Equity Fund",
-   "summary": "Nuveen closed its third CLO equity fund at $541 million, its largest yet, attracting global institutional and wealth investors to buy controlling equity stakes in newly issued CLOs.",
-   "facts": [
-    "Nuveen closed its third CLO equity fund at $541 million, its largest yet, attracting global institutional and wealth investors to buy controlling equity stakes in newly issued CLOs."
-   ],
-   "connections": [
-    "It highlights how asset managers use dedicated equity funds to anchor new CLO deals amid market volatility and tight loan spreads."
-   ],
-   "slot": "credit",
-   "date": "2026-12-21",
-   "published": "2026-12-21T14:57:11.000Z",
-   "tags": [
-    "clo"
-   ],
-   "feed": "CLOs",
-   "sources": [
-    {
-     "name": "https://www.connectmoney.com/",
-     "url": "https://www.connectmoney.com/stories/nuveen-raises-541m-for-its-largest-clo-equity-fund/"
-    }
-   ]
-  },
-  {
-   "id": "bd452a926266b670cde9",
-   "headline": "Software ETFs to Buy as SaaSpocalypse Risk Returns Amid Rising Debt",
-   "summary": "U.S. software firms face $270 billion in debt maturing through 2030, driven by high interest rates and AI infrastructure crowding out weaker credits, with 44% of application software firms failing to cover interest.",
-   "facts": [
-    "U.S. software firms face $270 billion in debt maturing through 2030, driven by high interest rates and AI infrastructure crowding out weaker credits, with 44% of application software firms failing to cover interest."
-   ],
-   "connections": [
-    "High rates and massive AI borrowing restrict refinancing, turning software into a credit risk issue requiring diversification via ETFs."
-   ],
-   "slot": "credit",
-   "date": "2026-12-21",
-   "published": "2026-12-21T13:03:00.000Z",
-   "tags": [
-    "lev-loans"
-   ],
-   "feed": "Leveraged loans",
-   "sources": [
-    {
-     "name": "TradingView",
-     "url": "https://www.tradingview.com/news/zacks:703234195094b:0-software-etfs-to-buy-as-saaspocalypse-risk-returns-amid-rising-debt/"
-    }
-   ]
-  },
-  {
-   "id": "62eaecf50d3f9db1bf50",
-   "headline": "Corporate Growth Conference 2026: Q&A with Casella CEO Ned Coletta",
-   "summary": "Casella Waste Systems CEO Ned Coletta discussed the company's executive transition following a 50-year founder tenure, operational changes, and Northeast landfill capacity challenges at the 2026 Corporate Growth Conference.",
-   "facts": [
-    "Casella Waste Systems CEO Ned Coletta discussed the company's executive transition following a 50-year founder tenure, operational changes, and Northeast landfill capacity challenges at the 2026 Corporate Growth Conference."
-   ],
-   "connections": [
-    "This leadership transition and operational restructuring provide insights into corporate governance, succession planning, and strategic execution within the waste management sector."
-   ],
-   "slot": "credit",
-   "date": "2026-12-21",
-   "published": "2026-12-21T13:00:00.000Z",
-   "tags": [
-    "sponsors"
-   ],
-   "feed": "Houlihan Lokey",
-   "sources": [
-    {
-     "name": "Waste Today -",
-     "url": "https://www.wastetodaymagazine.com/news/corporate-growth-conference-2026-casella-ceo-ned-coletta-landfill-capacity-northeast/"
-    }
-   ]
-  },
-  {
-   "id": "488da34e6d134d2d3578",
-   "headline": "Exclusive / Federal Reserve completes review of bank exposure to private credit",
-   "summary": "The New York Fed concluded a review of roughly 20 major banks—including JPMorgan, Wells Fargo, Morgan Stanley, and Barclays—focusing on private credit exposure, loan valuations, and AI-related debt risks.",
-   "facts": [
-    "The New York Fed concluded a review of roughly 20 major banks—including JPMorgan, Wells Fargo, Morgan Stanley, and Barclays—focusing on private credit exposure, loan valuations, and AI-related debt risks."
-   ],
-   "connections": [
-    "It highlights regulatory scrutiny over systemic risk and asset valuations in private credit, directly impacting bank risk management and future lending activity."
-   ],
-   "slot": "credit",
-   "date": "2026-12-21",
-   "published": "2026-12-21T12:55:00.000Z",
-   "tags": [
-    "private-credit"
-   ],
-   "feed": "Private credit",
-   "sources": [
-    {
-     "name": "Semafor",
-     "url": "https://www.semafor.com/article/12/21/2026/federal-reserve-completes-review-of-bank-exposure-to-private-credit"
+     "url": "https://thehill.com/business/6295007-bond-yields-rise-inflation-data/",
+     "name": "The Hill"
     }
    ]
   }
@@ -195,18 +195,32 @@
  },
  "latest": [
   {
-   "headline": "Auburn-based Knee Deep Brewing files for bankruptcy, puts expansion plans on hold",
-   "source": "Sacramento Bee",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93ZThLbHB1WmFEVXB4TVVKSmNVT1BxVW1mNVBQSnRMMDZjNlZOZGVsejloa0k2UzJpbFV0TzJ6OTQzcmxrX1BuaW9YSGVrc21Oc0c2b1Fxc0NBUmJNUmI2bVlRNDBsaVJaMTJmQTNCem9CMXN4RkE?oc=5",
-   "published": "2026-12-21T19:12:54.000Z",
+   "headline": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTVrTHRHa014dG13al9odFAta1ZITGE2M3Ftd2EwZzh1TUxtNE9hS1I3a1lSWV9VLTdULXVOaU9vNnExZEwzSzJhTXRsYk5SRVo2TWh1anNPSmRiUWVhRzBRQ3hURDdaRFEyT1lBaUJaTFlUS05XOHhpYklSUHZOZnh3RWNBMndoVUdGcUlkT3FlS2tNN2JMQ2FTMF9Rd21pUjZRcGluSTMzV3VHcUNseVYzLXkzLXpVbUtUZjBpbWNwWU9veVNjZnZB?oc=5",
+   "published": "2026-12-21T20:35:27.000Z",
+   "feed": "Federal Reserve"
+  },
+  {
+   "headline": "If all roads run through Nvidia, buckle up",
+   "source": "PitchBook",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE45NDFyVGNFbVUzWTNkZXJBOXJ5NURjcEtqbjJRU0ZFUGhLMU1GZndwZTBudVA2NmVLakpJMnJIMzNEMmVURVZLYWptVXctbVlMQmVSMlJrcmhmX3pVdGlTemx4eVRQVnN1S2w3RzE4Ri01d1Nl?oc=5",
+   "published": "2026-12-21T20:21:49.000Z",
+   "feed": "PitchBook News"
+  },
+  {
+   "headline": "Caesarstone Enters Chapter 11 Bankruptcy",
+   "source": "Qualified Remodeler",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYmNCWURRZklVcnJoZjQ3ZDBmanpLazBicExQRmtRcXpVbGNyQ3hVVzFVT2JJbzdqYmxqVERZT0Q0RVVOTXR6QkZPQk5EYTlwUEdzZ0ZveWZUY3JaWkxHUURQaHZOTWtIVGQ0ckJpUmVpdE9sZmtMWnNPUkd3eG5wNmJR?oc=5",
+   "published": "2026-12-21T20:10:14.000Z",
    "feed": "Restructuring"
   },
   {
-   "headline": "Q4 2026 Oh, Capital: Where Canadian Defense Startups Stall",
-   "source": "PitchBook",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVFluam5naGU3Q1FBMHVQeVdMT1BiVXZMdmdzeEl2czNoSWo1Y2RsXzI2UFJWalF1eWJyNmZ5dURJdUl0Tll1ejRmamc4aUpRdVZoVHZHcDY3QmExRnpJeGxtWnZTaXBINDBZQmV2dTA2cS1OdmZjNnRhakJjdjBUOUcwczQtXzE2dWg3OU5kRzZ3RlU0RHc?oc=5",
-   "published": "2026-12-21T18:16:45.000Z",
-   "feed": "PitchBook News"
+   "headline": "How Oroville Hospital plans to exit Chapter 11 bankruptcy",
+   "source": "Action News Now",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQc1dtX3lHaVdCQWUwRkk1bGxULVdEUUIzMFIycjJaSVNoaXo5MDZkbHpVM1hRQklfSHpDUmpuajlYbnoybFBGUjZ3OVRiWE41S1ZYWDJIQ3VfT0NMb2Y2STdxVlJUcWNPNXltZGZQaDg3Q0RheFJXYnhVNWwyVG5ieDlOQVVmUWozRWhYVkgwcHp4VVF1MHU3WkdPSXJPYU1UeFV5b0xra24tcUtoQUJ1OFBUdE4ycXkyNDN1elFDdGMwR1RYanM5T3hlOGs5VWtJNVRuWERCOFdBR1JxTDBUSUhxZnlERTJ0a1E?oc=5",
+   "published": "2026-12-21T19:30:00.000Z",
+   "feed": "Restructuring"
   },
   {
    "headline": "PCE Inflation Report: Prices May Have Stopped Rising in November. The Fed Might Hike Anyway",
@@ -258,18 +272,18 @@
    "feed": "CLOs"
   },
   {
-   "headline": "Cornerstone plans Chapter 11, sees more challenges ahead for vinyl products",
-   "source": "Plastics News",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUTJqRnZ4TnVhQWZPN1oySXNQbVFGdEFNRWVIZ0ljbGlnd1VyUG5NckZpbU9mZXRCMXFac0xNSGZ5ZkRPeFBUWTh0OWJ4YkZTNThOQkd1X0c4VS1zYmJlcUhCYjEzUUJUOURzOFJEa0V3aFlITTE1VjNRdjlpNFFwUWlmNTRVX0FER0szUy1OemZBcloycEJ3MG1VSV8tMlh2Vm1R?oc=5",
-   "published": "2026-12-21T14:21:00.000Z",
-   "feed": "Restructuring"
-  },
-  {
    "headline": "How private credit toughed out its annus horribilis",
    "source": "The Economist",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQk1ZM3p5R3V6cXJONVhaS0Z4R1ZmQnBGTVZyeXJqQTlBMFJ1RWp6OG1BSVA1WW5xVEJnX2lYUE1kbUplLVBzU1l0OFpqLUtvR0dCaXY1YnJBZWREc3dVbXlpUElIVDBnS2d2RERlcWt5RzI3X2JZZnVhZWdyS2dJNmJGYm1INmpJRnNaTUVmWUEwUHdfOElucjlVUjlUOC1VTTIyOHlIVlNHUHlEQmlv?oc=5",
    "published": "2026-12-21T13:45:56.000Z",
    "feed": "Private credit"
+  },
+  {
+   "headline": "Journey Medical lands $65M Oaktree facility to refinance debt",
+   "source": "Dealroom",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdlExM2l3aWQ3dHFXSTV6TUhJWms0enZzeW9XQng3Mm1UcTQ3YlZRTERFWUswYWI2bVcxS0xIRUxTazZQWEo0N2gzS3pUSy04ZHBrTkI2VkM2Sk9rbG52eFJtNnpCNFY1Z3doMGNYSDFkT0xnWklYQjB6ZTdlOG9VaDd3RmxlMVgtUll1LUhkUTRQbHVRc1dIUlN3?oc=5",
+   "published": "2026-12-21T13:17:33.000Z",
+   "feed": "Refinancing"
   },
   {
    "headline": "Oportun Refinances Term Loans and Secures $50 Million Revolving Facility",
@@ -291,20 +305,6 @@
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbEpaN2ZpRENQSlJLOURmUzZsaTBhQXVOZUNPazJrODdQZVBYN01VUEM1UC1jQnlwXzMwdUlhUlNMcFBoQTNBamp0VGdSdkVsS3FfTEl0bTFUdnV5dVFtc0JmU2Qyc2hIN1BsYTJNNndESVZ3eXliaGFvU0dkakcxeGp4SWQ3eVp4Vy1tZmUyb2F1bkRMWHVCT3AxR3FZRE5QNVFrbkwwc1E2WGJMbUV4ZkFCb0xSeFN5N2JQUTNCTmVtd2s?oc=5",
    "published": "2026-12-21T13:00:00.000Z",
    "feed": "Houlihan Lokey"
-  },
-  {
-   "headline": "Exclusive / Federal Reserve completes review of bank exposure to private credit",
-   "source": "Semafor",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV3htbEpidTJLUER0SGltNTRsck1XWXdTcGEwbzVqNU9fQndPSlVPWUVtZGhtclRGaXlGRnRCRTZJZWkxUTJJMl9tWlB4RHBmeWE1Tmw1WFd4UG12UlRJMnVRZ05tU242eWMxbzlxUUowa2xGRDFuaXU0dUI1LUIxWEJSQXFjaGZOV2ZyVlZvTmItSFo0aktFanYxUmpPanNmanVqQWdBU0NtcmpPTmZr?oc=5",
-   "published": "2026-12-21T12:55:00.000Z",
-   "feed": "Private credit"
-  },
-  {
-   "headline": "Private Equity Fundraising & Capital Trends",
-   "source": "PitchBook",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE90UG81czNsWlplSlhab1AzTVM2amw4amhtY1FOa3NlYkh2SGR6UXJ4X2tzazhsSnRSb0pnSFdEeXZ6VXp1QWJ2U21wSG5GRTB3Y2d2eFJIYl9WZUhl?oc=5",
-   "published": "2026-12-21T12:35:32.000Z",
-   "feed": "PitchBook News"
   }
  ]
 }
