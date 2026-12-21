@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "generatedAt": "2026-12-21T11:02:06.930Z",
+ "generatedAt": "2026-12-21T19:41:23.291Z",
  "databaseSaved": true,
  "stories": [
   {
@@ -11,7 +11,7 @@
    "connections": [],
    "slot": "slok",
    "date": "2026-12-21",
-   "published": "2026-12-21T11:01:09.409Z",
+   "published": "2026-12-21T19:39:22.803Z",
    "tags": [
     "rates"
    ],
@@ -31,7 +31,7 @@
    "connections": [],
    "slot": "brew",
    "date": "2026-12-21",
-   "published": "2026-12-21T11:01:09.830Z",
+   "published": "2026-12-21T19:39:24.191Z",
    "tags": [],
    "feed": "Morning Brew",
    "sources": [
@@ -42,146 +42,146 @@
    ]
   },
   {
-   "id": "57c5a118be135468c49c",
-   "headline": "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027",
-   "summary": "Driven by stubborn inflation from oil shocks and AI data center demand, the Fed is expected to continue hiking rates in early 2027 from its current 4.00%-4.25% range before eventually pausing.",
+   "id": "d089fab72b8cd1cafff7",
+   "headline": "PCE Inflation Report: Prices May Have Stopped Rising in November. The Fed Might Hike Anyway",
+   "summary": "November headline PCE is forecast flat due to an 8.6% drop in gasoline, but annual headline PCE remains at 3.7% and core PCE is expected up 0.2% monthly (3.2%-3.3% yearly), well above the Fed's 2% goal.",
    "facts": [
-    "Driven by stubborn inflation from oil shocks and AI data center demand, the Fed is expected to continue hiking rates in early 2027 from its current 4.00%-4.25% range before eventually pausing."
+    "November headline PCE is forecast flat due to an 8.6% drop in gasoline, but annual headline PCE remains at 3.7% and core PCE is expected up 0.2% monthly (3.2%-3.3% yearly), well above the Fed's 2% goal."
    ],
    "connections": [
-    "This hawkish monetary policy increases borrowing costs, directly impacting fixed-income valuations, corporate credit pricing, and debt-financed deal-making."
+    "Persistent core inflation and strong 4.3% GDP growth keep an 83% market probability of a January rate hike, threatening to push 10-year Treasury yields toward 5% and pressure equity valuations."
    ],
    "slot": "rates",
    "date": "2026-12-21",
-   "published": "2026-12-21T09:40:41.000Z",
+   "published": "2026-12-21T17:43:00.000Z",
    "tags": [
-    "fed"
+    "inflation"
    ],
-   "feed": "Federal Reserve",
+   "feed": "Inflation",
    "sources": [
     {
-     "name": "Morningstar",
-     "url": "https://global.morningstar.com/en-nd/economy/interest-rate-hikes-cuts-or-pause-what-expect-us-fed-2027"
+     "name": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/21/pce-inflation-report-prices-may-have-stopped-rising-in-november-the-fed-might-hike-anyway/"
     }
    ]
   },
   {
-   "id": "1e88cd042ad5cd4eb81e",
-   "headline": "Middle Market Debt Weekly: Fed Signals More Hikes",
-   "summary": "Large corporate borrowers like Cleveland-Cliffs and Ingram Micro restructured multi-billion-dollar asset-based lending facilities, while the Fed signaled further rate hikes following a target range of 4% to 4-1/4% and rising core inflation.",
+   "id": "ed07a53671d640d0b2af",
+   "headline": "Bond yields rise to start Christmas week",
+   "summary": "U.S. Treasury bond yields ticked up ahead of the November personal consumption expenditures inflation report. The 10-year yield rose to roughly 5.01 percent, while the 30-year yield topped 5.4 percent.",
    "facts": [
-    "Large corporate borrowers like Cleveland-Cliffs and Ingram Micro restructured multi-billion-dollar asset-based lending facilities, while the Fed signaled further rate hikes following a target range of 4% to 4-1/4% and rising core inflation."
+    "U.S. Treasury bond yields ticked up ahead of the November personal consumption expenditures inflation report. The 10-year yield rose to roughly 5.01 percent, while the 30-year yield topped 5.4 percent."
    ],
    "connections": [
-    "Rising base rates and potential further hikes increase floating-rate borrowing costs, shifting focus to liquidity and fixed charge coverage."
+    "Higher benchmark yields increase borrowing costs across credit markets and directly influence corporate valuation models and deal-making terms."
    ],
-   "slot": "credit",
-   "date": "2026-12-20",
-   "published": "2026-12-21T02:32:35.000Z",
+   "slot": "rates",
+   "date": "2026-12-21",
+   "published": "2026-12-21T16:48:00.000Z",
    "tags": [
-    "refi"
+    "treasuries"
    ],
-   "feed": "Refinancing",
+   "feed": "Treasury yields",
    "sources": [
     {
-     "name": "ABF Journal",
-     "url": "https://www.abfjournal.com/middle-market-debt-weekly-fed-signals-more-hikes/"
+     "name": "The Hill",
+     "url": "https://thehill.com/business/6295007-bond-yields-rise-inflation-data/"
     }
    ]
   },
   {
-   "id": "b553af4bac0659286863",
-   "headline": "AI debt’s borrowers are changing: financing is shifting from the likes of Microsoft to junk-rated bitcoin miners paying 10%, while investment-grade AI debt has gone more than six weeks without a new issue",
-   "summary": "Total AI debt issuance hit $658 billion in 2024, but investment-grade issuance stalled for over six weeks. Financing has shifted to lower-rated borrowers, including a $5.25 billion junk bond at 10.25% by TeraWulf.",
+   "id": "03dba54f69d48a121168",
+   "headline": "Nuveen Raises $541M for Its Largest CLO Equity Fund",
+   "summary": "Nuveen closed its third CLO equity fund at $541 million, its largest yet, attracting global institutional and wealth investors to buy controlling equity stakes in newly issued CLOs.",
    "facts": [
-    "Total AI debt issuance hit $658 billion in 2024, but investment-grade issuance stalled for over six weeks. Financing has shifted to lower-rated borrowers, including a $5.25 billion junk bond at 10.25% by TeraWulf."
+    "Nuveen closed its third CLO equity fund at $541 million, its largest yet, attracting global institutional and wealth investors to buy controlling equity stakes in newly issued CLOs."
    ],
    "connections": [
-    "This shift reflects rising borrowing costs and credit spreads, indicating potential market saturation and risk repricing for the AI infrastructure buildout."
+    "It highlights how asset managers use dedicated equity funds to anchor new CLO deals amid market volatility and tight loan spreads."
    ],
    "slot": "credit",
-   "date": "2026-12-20",
-   "published": "2026-12-21T02:21:47.000Z",
+   "date": "2026-12-21",
+   "published": "2026-12-21T14:57:11.000Z",
+   "tags": [
+    "clo"
+   ],
+   "feed": "CLOs",
+   "sources": [
+    {
+     "name": "https://www.connectmoney.com/",
+     "url": "https://www.connectmoney.com/stories/nuveen-raises-541m-for-its-largest-clo-equity-fund/"
+    }
+   ]
+  },
+  {
+   "id": "bd452a926266b670cde9",
+   "headline": "Software ETFs to Buy as SaaSpocalypse Risk Returns Amid Rising Debt",
+   "summary": "U.S. software firms face $270 billion in debt maturing through 2030, driven by high interest rates and AI infrastructure crowding out weaker credits, with 44% of application software firms failing to cover interest.",
+   "facts": [
+    "U.S. software firms face $270 billion in debt maturing through 2030, driven by high interest rates and AI infrastructure crowding out weaker credits, with 44% of application software firms failing to cover interest."
+   ],
+   "connections": [
+    "High rates and massive AI borrowing restrict refinancing, turning software into a credit risk issue requiring diversification via ETFs."
+   ],
+   "slot": "credit",
+   "date": "2026-12-21",
+   "published": "2026-12-21T13:03:00.000Z",
    "tags": [
     "lev-loans"
    ],
    "feed": "Leveraged loans",
    "sources": [
     {
-     "name": "WEEX",
-     "url": "https://www.weex.com/news/detail/ai-debts-borrowers-are-changing-financing-is-shifting-from-the-likes-of-microsoft-to-junk-rated-bitcoin-miners-paying-10-while-investment-grade-ai-debt-has-gone-more-than-six-weeks-without-a-new-issue-iwrlk987x1jndwi5ohih14ep"
+     "name": "TradingView",
+     "url": "https://www.tradingview.com/news/zacks:703234195094b:0-software-etfs-to-buy-as-saaspocalypse-risk-returns-amid-rising-debt/"
     }
    ]
   },
   {
-   "id": "f2ecf0ab43f1682d55f9",
-   "headline": "3 Things to Know About Capstone's Fiscal Q2",
-   "summary": "Capstone Energy+ refinanced its Goldman Sachs note maturing December 7, 2026, without issuing dilutive securities. While parts and service revenue grew 11%, product revenue dropped $4.2 million, offsetting gains.",
+   "id": "62eaecf50d3f9db1bf50",
+   "headline": "Corporate Growth Conference 2026: Q&A with Casella CEO Ned Coletta",
+   "summary": "Casella Waste Systems CEO Ned Coletta discussed the company's executive transition following a 50-year founder tenure, operational changes, and Northeast landfill capacity challenges at the 2026 Corporate Growth Conference.",
    "facts": [
-    "Capstone Energy+ refinanced its Goldman Sachs note maturing December 7, 2026, without issuing dilutive securities. While parts and service revenue grew 11%, product revenue dropped $4.2 million, offsetting gains."
+    "Casella Waste Systems CEO Ned Coletta discussed the company's executive transition following a 50-year founder tenure, operational changes, and Northeast landfill capacity challenges at the 2026 Corporate Growth Conference."
    ],
    "connections": [
-    "Straight debt refinancing without equity dilution impacts credit risk and capital structure management in corporate finance."
+    "This leadership transition and operational restructuring provide insights into corporate governance, succession planning, and strategic execution within the waste management sector."
    ],
    "slot": "credit",
-   "date": "2026-12-20",
-   "published": "2026-12-20T23:58:41.000Z",
-   "tags": [
-    "refi"
-   ],
-   "feed": "Refinancing",
-   "sources": [
-    {
-     "name": "The Motley Fool",
-     "url": "https://www.fool.com/earnings/takeaways/2026/12/20/capstone-energy-3-key-takeaways-for-long-term-investors/"
-    }
-   ]
-  },
-  {
-   "id": "e441808e664ebd0c5d62",
-   "headline": "Eight American Hospitality Properties REIT hotel owners exit chapter 11; Fort Wayne stay hearing set for Jan. 11",
-   "summary": "Eight hotel-owning debtors holding roughly $83.15 million in direct mortgage debt exited Chapter 11 via an agreed order, while the main REIT retains about $89.29 million in disputed unsecured guaranty claims and eight debtors remain.",
-   "facts": [
-    "Eight hotel-owning debtors holding roughly $83.15 million in direct mortgage debt exited Chapter 11 via an agreed order, while the main REIT retains about $89.29 million in disputed unsecured guaranty claims and eight debtors remain."
-   ],
-   "connections": [
-    "It illustrates workout dynamics in commercial real estate credit, including lender-borrower negotiations, receiverships, and debt restructurings for distressed hospitality assets."
-   ],
-   "slot": "credit",
-   "date": "2026-12-20",
-   "published": "2026-12-20T20:05:15.000Z",
-   "tags": [
-    "distressed"
-   ],
-   "feed": "Restructuring",
-   "sources": [
-    {
-     "name": "ElevenFlo",
-     "url": "https://elevenflo.com/cases/american-hospitality-properties-reit-inc-20078/analysis"
-    }
-   ]
-  },
-  {
-   "id": "748a8fccedc9036413cc",
-   "headline": "CPE源峰 Acquires Swiss Brand Mammut in Full, Deal Reportedly Valued at Up to €500 Million",
-   "summary": "Chinese private equity firm CPE源峰 acquired Swiss outdoor brand Mammut from Jacobs Capital for an estimated valuation of up to €500 million.",
-   "facts": [
-    "Chinese private equity firm CPE源峰 acquired Swiss outdoor brand Mammut from Jacobs Capital for an estimated valuation of up to €500 million."
-   ],
-   "connections": [
-    "This cross-border LBO highlights active private equity deal-making and Chinese capital expansion into global consumer markets."
-   ],
-   "slot": "credit",
-   "date": "2026-12-20",
-   "published": "2026-12-20T14:56:26.000Z",
+   "date": "2026-12-21",
+   "published": "2026-12-21T13:00:00.000Z",
    "tags": [
     "sponsors"
    ],
    "feed": "Houlihan Lokey",
    "sources": [
     {
-     "name": "finance.biggo.com",
-     "url": "https://finance.biggo.com/news/0130bd9b-08e6-42e8-bf66-61f322c7ab4e"
+     "name": "Waste Today -",
+     "url": "https://www.wastetodaymagazine.com/news/corporate-growth-conference-2026-casella-ceo-ned-coletta-landfill-capacity-northeast/"
+    }
+   ]
+  },
+  {
+   "id": "488da34e6d134d2d3578",
+   "headline": "Exclusive / Federal Reserve completes review of bank exposure to private credit",
+   "summary": "The New York Fed concluded a review of roughly 20 major banks—including JPMorgan, Wells Fargo, Morgan Stanley, and Barclays—focusing on private credit exposure, loan valuations, and AI-related debt risks.",
+   "facts": [
+    "The New York Fed concluded a review of roughly 20 major banks—including JPMorgan, Wells Fargo, Morgan Stanley, and Barclays—focusing on private credit exposure, loan valuations, and AI-related debt risks."
+   ],
+   "connections": [
+    "It highlights regulatory scrutiny over systemic risk and asset valuations in private credit, directly impacting bank risk management and future lending activity."
+   ],
+   "slot": "credit",
+   "date": "2026-12-21",
+   "published": "2026-12-21T12:55:00.000Z",
+   "tags": [
+    "private-credit"
+   ],
+   "feed": "Private credit",
+   "sources": [
+    {
+     "name": "Semafor",
+     "url": "https://www.semafor.com/article/12/21/2026/federal-reserve-completes-review-of-bank-exposure-to-private-credit"
     }
    ]
   }
@@ -195,116 +195,116 @@
  },
  "latest": [
   {
-   "headline": "3 US Economic Events That Could Move Bitcoin Before Christmas",
-   "source": "BeInCrypto",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9IRGtqRWtfNGhkSl9JN3FlamFidDRLZ1BfSGljbEs3a0lieDZjajU5c2VsYkJJNG9Md2RrenA1Z1ctXy1pdGQtajJLQWN1eF9jUU9peUN3cWF1YkVHVzFNa2poZGFFa2FyQ2lOS0UtTzR4WGM?oc=5",
-   "published": "2026-12-21T10:22:57.000Z",
-   "feed": "Inflation"
-  },
-  {
-   "headline": "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027",
-   "source": "Morningstar",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVVRRR1BuMkZETXh5Zk83Qk14VzFHdmFzT001QWNhTHRsUVJ1cV9Ia2ZER1Q4WG9QQTNvX2g5RnZNZGFfcnkzTk95MWtQNGE1dTBmaVFaLTNYVVpMTFV4dnpxejZuS3dBeXd6a21sclkyMW9UR2ZnaGRDeU1SYm1zdV82Qk1wYUMxYlJ1clh0RzBfbmxrQlVqSGdHVWVWcHM0NXpqRQ?oc=5",
-   "published": "2026-12-21T09:40:41.000Z",
-   "feed": "Federal Reserve"
-  },
-  {
-   "headline": "Chapter 11 Lease Rejection: How Bankrupt Airlines Hand Back Jets",
-   "source": "MiGFlug",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMGc1ekdsREFQeHM1OW9iOFFUMUZrc2tOcDBIRmZlTkFYVVhIY3p3d1BMUWlJZDRTZU14c1NwSU5MSFdVTG5nSjFMNU42bTJDN3pLUnZoR25RSkcycFF0S1laRk9lSzhwWmVEaXA4RXo3UEpwOXpIUmlDSWJvcEF2U011NlZEcEFCcnkyQUpiTGRHNVZmSmZTUkFZZ1Nuc3c?oc=5",
-   "published": "2026-12-21T09:32:21.000Z",
+   "headline": "Auburn-based Knee Deep Brewing files for bankruptcy, puts expansion plans on hold",
+   "source": "Sacramento Bee",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93ZThLbHB1WmFEVXB4TVVKSmNVT1BxVW1mNVBQSnRMMDZjNlZOZGVsejloa0k2UzJpbFV0TzJ6OTQzcmxrX1BuaW9YSGVrc21Oc0c2b1Fxc0NBUmJNUmI2bVlRNDBsaVJaMTJmQTNCem9CMXN4RkE?oc=5",
+   "published": "2026-12-21T19:12:54.000Z",
    "feed": "Restructuring"
   },
   {
-   "headline": "Treasury yields hold steady as holiday-shortened week begins",
-   "source": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWEg5dC1LdEEyNFlQN1hYZzVMMk0teDJQdkIwbXkxOC1TRTNSZjhvX2NtamRIb01yaTJjY3k0NXE0RHBSRzdqc1BvYWZUTnJ0ODBvYU5DQUFXbjh6VmtObDZBcUYzRVdZdVJ5c2FjQ0hCUGFTOERpX3ZMOXJnUVZJTNIBhgFBVV95cUxPelJVVHpwaDUzV1lBODlveUJNNGhmT1RLUzhXMHN5RDRZeHJPdmVIZG5DdEw2T2hWSnV0VUhPbFliYkRVNHE0UVZ1NmdRNTZVQm9vZ1AzSTdfLVU2Q2xPWUdZYXJkVkZpU3JsYTJSWFZHRGlpTGNOUWxFVl81MndzWE5PcHh3dw?oc=5",
-   "published": "2026-12-21T07:40:59.000Z",
-   "feed": "Treasury yields"
+   "headline": "Q4 2026 Oh, Capital: Where Canadian Defense Startups Stall",
+   "source": "PitchBook",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVFluam5naGU3Q1FBMHVQeVdMT1BiVXZMdmdzeEl2czNoSWo1Y2RsXzI2UFJWalF1eWJyNmZ5dURJdUl0Tll1ejRmamc4aUpRdVZoVHZHcDY3QmExRnpJeGxtWnZTaXBINDBZQmV2dTA2cS1OdmZjNnRhakJjdjBUOUcwczQtXzE2dWg3OU5kRzZ3RlU0RHc?oc=5",
+   "published": "2026-12-21T18:16:45.000Z",
+   "feed": "PitchBook News"
   },
   {
-   "headline": "3 Stocks That Could Benefit If Short Term Treasury Yields Stay Near 5%",
-   "source": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ3U3R2psTmJWSkhwcG12TEZBLVozRC1CNHlObHd4eUV4ZVYzT1FIX1Z0eDVjczMybHhUc3pkV3RRVW12Tm5acFduNGxvRHUzTGNyc1ZtS2hVampWTWlNM3ctTFRSXy1LZ0MxaEhUZlJqUVNsOE1xNTc3OEFzNk9zY0huaU5rSlR2N1FPQ3VTc2F0bTVqX3diRw?oc=5",
-   "published": "2026-12-21T07:08:00.000Z",
-   "feed": "Treasury yields"
+   "headline": "PCE Inflation Report: Prices May Have Stopped Rising in November. The Fed Might Hike Anyway",
+   "source": "24/7 Wall St.",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONngzUWprZFVjSVBXWG1aS2NUN0Y1OTMzSnNDSkx1dWdnUmNsVk5qeEc4SHFnREJBbnFYLXZheWRLNTNIVUdScXNVSDRfY2pHck9LMFdNbzNYMGZLSWJDSGlDWk53Zm5UejJ6UmViQk5NMHpPd1NjSVRsbzBSdzlybkE0M0MzRFpGZ21QTk9SSnlwOUtwYXROeTZPeU02UHpOYU1HU0RVc2JLYlVRSzVvZF9ZbmFuMl9LcU0zMTkxSXZCUURrT3Z3Sk1MSnZQQQ?oc=5",
+   "published": "2026-12-21T17:43:00.000Z",
+   "feed": "Inflation"
   },
   {
-   "headline": "Gold holds steady as markets await inflation data for Fed rate clues",
+   "headline": "Why higher rates might pack less punch for corporate America",
+   "source": "Axios",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIZVIyYTVVV3lTU0t0alhTeXZCQnpwYUVKZ3Z2OHZXTWhUaHJodlRmRk11cWw0cjdTM01aTWdxWWI5TU5xTm9PZGd4cFpiS1VBQU9sdFJmSTRwdkF5aFhqTzVPTkNOc3MtUEpQVENMX1VCQjA?oc=5",
+   "published": "2026-12-21T17:12:50.000Z",
+   "feed": "Federal Reserve"
+  },
+  {
+   "headline": "Gold slips to near three-week low as rate-hike bets lift yields",
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5",
-   "published": "2026-12-21T06:17:49.000Z",
-   "feed": "Federal Reserve"
-  },
-  {
-   "headline": "College sports finally get a playbook",
-   "source": "Morning Brew",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wWF90MHZyZjZjaEpBb1pNenNOTWhnQUUzbTJlRkQ0ZXlCVGwtdlhmaWJfblZlSWF0Mm9rWEFwX01oOTljd2dGVkNuVnVRbGkzM1d4clJteVd4OUhIamt3LW5FM3FrdV9nc1hjMXdoOTB2NzBFcFVjYmhLUHBvdw?oc=5",
-   "published": "2026-12-21T06:01:00.000Z",
-   "feed": "Morning Brew"
-  },
-  {
-   "headline": "CAPITAL IDEAS: How might the Federal Reserve’s latest rate hike affect you?",
-   "source": "The Berkshire Edge",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQWRtS0w4NEQyOF8zX29xdkEzdFZ4R25TYkJJU0VpbEdqWTdqcVN5Qm9kckx0czMzX2lwUU9uZHF1MktqWUhfRFBYQkQ4ZGJwWXp3NFU0NkpkRzV4MWladDZWbW9rdFZ0b1RDWk5uYmJBWDNjMV85aElfSUoyWnFuaEM1eU9oQlFqTEgyb0NvZkk3bmhpVWxxc01PMkhsVmJFU3N6SA?oc=5",
-   "published": "2026-12-21T05:05:19.000Z",
-   "feed": "Federal Reserve"
-  },
-  {
-   "headline": "Middle Market Debt Weekly: Fed Signals More Hikes",
-   "source": "ABF Journal",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOEtDaWczUWZvbmNXS0xrVHlyMkFLcEc1M0FfdVJkbVhLQU9kUjRjRWhHenBLSmh6cFZNZHlVRzRHVTBzaUFqRmVRUUwyQ2Z0blE0QlVFS2lrMzlQLXhnbFlOYnJtR2M0ZU1nbW1zeFM0aGo5TTVvYTdGTFF3cHQ0RmRn?oc=5",
-   "published": "2026-12-21T02:32:35.000Z",
-   "feed": "Refinancing"
-  },
-  {
-   "headline": "Auburn-based Knee Deep Brewing Company files for Chapter 11 bankruptcy",
-   "source": "The Business Journals",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNzg2MkloeWd4Y2hEU09QVTF0a3JUeGRycWMxN2l6YmItZGxTU1dDYTNJR3VFVFZldWloT2R2TEdvMGtucFZjWEQ0SFZSNEpfUE9lRDAwVmdFR1BaUE5CUmpRZXdseXBBZGp1NHlXZTBMSEZxQVFUaHhBaXdpalMySWtHN2s4dHI2QXN5cTlTbGk4QQ?oc=5",
-   "published": "2026-12-21T02:24:00.000Z",
-   "feed": "Restructuring"
-  },
-  {
-   "headline": "AI debt’s borrowers are changing: financing is shifting from the likes of Microsoft to junk-rated bitcoin miners paying 10%, while investment-grade AI debt has ",
-   "source": "WEEX",
-   "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPTTdVY0std0s2TzdMLXdCb19oV0JzX29IdzZEZEtKMlExNDVWbVpwdktOcUhKUU9hYjl4WGlQRmhPdk9hX3M2VWlLSFI5ZkJXaGhXUUxwNEJCNzV6RGdBWmt6TVM3cUEtU1hRbDB5cl8tSlB3QlNsZkl6a2pNaUVaZll3WXVTX2xFZXZsWFNwamhtcnM4NDRiRDdjNVltc2VwcUR3dFVkZzdpYUhXQTg5djI4dTNhLTJfSFJmS0VMREQxTEpnWFh4aGJ1R3lzM3g1UnJVR1pOV0otOWxqYUtDRjZ6R1V1RTY4cWJzS0xWMVcyemhmUUxFeHpvZ080dVBvYTlZeHpvYXVfSGs1MFRpd2xhc3NONVNtNkM3NjN2MmpwYld5MUtLNkpHRFVqM0lEa2VfekJlb2JJTWlQMEpRWjR3VWVuejNFVm10SGhaS18wcHh6SXlEOFFCbHl6Wlc3OUlGQlA0bXd6NTFvUUJKSVMxX3U?oc=5",
-   "published": "2026-12-21T02:21:47.000Z",
-   "feed": "Leveraged loans"
-  },
-  {
-   "headline": "The Week Ahead: PCE Inflation Test Follows Stock Market Rebound",
-   "source": "FXEmpire",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbkg2QmdSdkxOR3N3Tm5FLTRsT1FpdUd2dlgtQU85U3BQSXdLMXpLOVlPSUdvTVdsWGF2aFBFRUg4T19jWmtEZ3g3SXllYk5hNGhIREVaY2VGb1phdlU2Qm9hU3l3MnNKdi1seVVzSnQ0Y1psWDdsTW4xRlpKTk5sVUVwNkl5d1hwSHBDYVBpcVFnanJRQkxsSzBCOE9SWmVkbVluMlFnV3JZZks3Q3NCSGpVSQ?oc=5",
-   "published": "2026-12-21T02:02:00.000Z",
+   "published": "2026-12-21T16:59:51.000Z",
    "feed": "Inflation"
   },
   {
-   "headline": "AI Debt Financing Shifts: Investment-Grade Issuance Stalls for Over Six Weeks as Bitcoin Miner Steps In at 10.25% Coupon",
-   "source": "BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE13QTVYd3lwdWVQVEtRUVBxNVBhcEJRSkxqOHVHMXllRDhxUU9oUDNsUms0VjljRklLVklnTkRqc056T0hPa1psb09idzRiNEpPQy1BdW5QQlFsQ3RUSTRfY2FJU1pnUHppdXV0dGRLN0VBOFB3TXc?oc=5",
-   "published": "2026-12-21T01:55:00.000Z",
-   "feed": "Leveraged loans"
+   "headline": "Ellington Management white paper highlights rising dispersion within credit markets",
+   "source": "PEI PERE",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbl9GaGJrcU1kMVdCQjREYVFfT1ZIRmZFSEtPRllSd0pRLURhNnJpUkJRZHM2YmNVS0k1WnRaVnpkMW92UnU2VENvRnI5UHlOOFkwRnY5QzRMbGV1Vy1IN2ZMMUxmd3dQamcwWHBXQWFHUUVxV1hoZkMydnpzcjRnSmwxRVRJMFZ6LU9tYTBnb29RZW9LUGdzY1dBODdIRnBxYzl0azFqU1pBWlRLZTRHYjJrRmxKZExKeW9hMUhpbDNNQ21pbzJVQQ?oc=5",
+   "published": "2026-12-21T16:49:59.000Z",
+   "feed": "Private credit"
   },
   {
-   "headline": "3 Things to Know About Capstone's Fiscal Q2",
-   "source": "The Motley Fool",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSk9UZXhXUVRmUElFajVITkRud0ROOUFkcXVVSEpLRFl3bFJNRnV2dEFvMXozamx6TUFITmJPZm5RdVc0dF9FMTM2cnJQQ3V5Z3lQY1AxS09vaUlTTXZPb0d5cXBudUpoUEtEZkZrOUNOV0k4TW1pazVaV1BaWlcxYlFKUFJQQldMWExLODhSWl82R0JIdUVjdUk1bEhvTUhjelVwbXBqVm9VYWc?oc=5",
-   "published": "2026-12-20T23:58:41.000Z",
-   "feed": "Refinancing"
+   "headline": "Bond yields rise to start Christmas week",
+   "source": "The Hill",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fS2luZnpLekJlMXo3S1NsaUlid1N0RTJNcHcteWRrQ1NRYnFLR3E3UEtJOGVhUXd2UW1aMjh1ek0yWkxmNHpWSlIzUlh5N252ZFNxOXN6N3NhVm9FclRvT1pYdU9XVEwyMkptVGYtWkozTTRZYkFZM9IBfkFVX3lxTE5fRFJRemVsZmVhU05MdmV0SEw1MktzaklxN0N2R2VXeDBUcG41RENoYXVzc0VtQlZ1Q1F5QXVfeG1oMzFSZG04eHBhbVkwU2V5NzV5cnhkLU9hV1VVbEc0Nm9SLXZnUDZzYXpyTW9wTzRPYmptVVpDRzE4TlFFZw?oc=5",
+   "published": "2026-12-21T16:48:00.000Z",
+   "feed": "Treasury yields"
   },
   {
-   "headline": "Eight American Hospitality Properties REIT hotel owners exit chapter 11; Fort Wayne stay hearing set for Jan. 11",
-   "source": "ElevenFlo",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNY0Ewek5hYWNqOVhaR2ltQXF2UGtRTEtlUS1CalJEYWFKMjFSWGtFVVhMY2NpMlp6UEg1a3A2UjlXZUNZdzg4MTFKVnRQU1VYOEs1X2h2YVVKZVVQdHk0bG14Q3FhUWNRb0o2QjJSbXI1Q1lOYlNPakEyYTBsZXRpcTl2eFdlam9FcGVj?oc=5",
-   "published": "2026-12-20T20:05:15.000Z",
+   "headline": "Optimum files for Chapter 11 bankruptcy and what it means for customers",
+   "source": "WTAP",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZUZ6ZUtLWVNEVFBQX0VnZC1xanVNQlRCa0R4TGJLTGlOUHBmWHROZVptU2Vxd3ZYd19Qa2tvYmlaa09hZVFpamZpUnU3MEc4THBVYXVHOHotVDhPa3FnZGNOM285R01EM3A5b3Y0NDFnYTZvdm9ob2lyS2wtM2doeTFBWmVqeS1NWjBqUTlwS0ZfeUhkOUlF0gGrAUFVX3lxTE44N1pDbG5COWtQWDZVcWwwcXZ5RVd3YnF3d1owckR1cXE4c1YzUnVlWlA0dFNMM1B3OUQ3OTZEY0VZRHJwY004Wk1GNUNNU1Z3aV8tbHNVVUZZdjZvUUFsY19TdjBaQzVHbE5sUGd2Wm0zMHl0ZS1wNjJZT1lpTkJ6UVVOdVR6RnVBbXRyaHJwX2FJMlVlUEgwS1ZnNFZyYmZCVkZhdFdDUTF5Yw?oc=5",
+   "published": "2026-12-21T16:29:00.000Z",
    "feed": "Restructuring"
   },
   {
-   "headline": "CPE源峰 Acquires Swiss Brand Mammut in Full, Deal Reportedly Valued at Up to €500 Million",
-   "source": "finance.biggo.com",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ScUdOMFVDeTJqZHhHalZlM0NySGx5eFlXR2Y3c2lHMEthZUhjMllDbldWVU1SZ1VhUm9GaUp5cWtCRThoU3RGbmRaa2FmMWx2ejBjSnRqXzMzamZuVi1fejlLU01waEUyTTFKRENuNzEwbnZGV3c?oc=5",
-   "published": "2026-12-20T14:56:26.000Z",
+   "headline": "Nuveen Raises $541M for Its Largest CLO Equity Fund",
+   "source": "https://www.connectmoney.com/",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYWN4S2NBSlB1TV9xZE9TSE9kYnY5M3I2bmhlY3Raa3ZjQWx1bURjTFFydWY0VjZDOFVnenpDM1RhMWhuMDk1ZzV2VHNUNDNNTUdIcmh2S2RNT1h5blZPX2ttd2hteVRGZnRMZGp4ZXFVc3NKOEZ1RmRGLWZDdTc3YnEyNHhZbXdxWDBMNU5BelB1Zw?oc=5",
+   "published": "2026-12-21T14:57:11.000Z",
+   "feed": "CLOs"
+  },
+  {
+   "headline": "Cornerstone plans Chapter 11, sees more challenges ahead for vinyl products",
+   "source": "Plastics News",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUTJqRnZ4TnVhQWZPN1oySXNQbVFGdEFNRWVIZ0ljbGlnd1VyUG5NckZpbU9mZXRCMXFac0xNSGZ5ZkRPeFBUWTh0OWJ4YkZTNThOQkd1X0c4VS1zYmJlcUhCYjEzUUJUOURzOFJEa0V3aFlITTE1VjNRdjlpNFFwUWlmNTRVX0FER0szUy1OemZBcloycEJ3MG1VSV8tMlh2Vm1R?oc=5",
+   "published": "2026-12-21T14:21:00.000Z",
+   "feed": "Restructuring"
+  },
+  {
+   "headline": "How private credit toughed out its annus horribilis",
+   "source": "The Economist",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQk1ZM3p5R3V6cXJONVhaS0Z4R1ZmQnBGTVZyeXJqQTlBMFJ1RWp6OG1BSVA1WW5xVEJnX2lYUE1kbUplLVBzU1l0OFpqLUtvR0dCaXY1YnJBZWREc3dVbXlpUElIVDBnS2d2RERlcWt5RzI3X2JZZnVhZWdyS2dJNmJGYm1INmpJRnNaTUVmWUEwUHdfOElucjlVUjlUOC1VTTIyOHlIVlNHUHlEQmlv?oc=5",
+   "published": "2026-12-21T13:45:56.000Z",
+   "feed": "Private credit"
+  },
+  {
+   "headline": "Oportun Refinances Term Loans and Secures $50 Million Revolving Facility",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaXlnUklMS292NHdJWEFkVlptOHQ3M2tQdTN2NXYwQ2k1b0plTTVQbXdRdzg3M2VTc21ESV9IcFBHVTdQeUs0WXV1V0xKdnR0R1laNjJhUlFUbGlyaXp1LWloSG5za0VMWkQ1a0dCLVZvLW1XbHhuMVlBTFhSSTBMR0R0OS03ME9PdDVDc0pocG9nSjJQZjdnb0ozRFdVMHFJcEpzT1JQdGwtUTZ4NTdJakh1RmVjR09BUFBSNTAtNEdpc3h3VFA1QU1rTFJLUQ?oc=5",
+   "published": "2026-12-21T13:11:04.000Z",
+   "feed": "Refinancing"
+  },
+  {
+   "headline": "Software ETFs to Buy as SaaSpocalypse Risk Returns Amid Rising Debt",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQXgtd1dtT1dKdzFlNmVobTYyMkRwVzJvaWlkVGVscHVnam9NYTZ6bTZ3TDNFVy1DYkdPVUpNcHFURF82dGoxUXV2bWVwaUpvTHE1MXZfcGVsc2k2WnBQVlQ3SWVlTkdNUngwcm11aDVQNXNlQnlGdVE0dF9DODRoWGZuN3p2ZGF4VjlFT1hldEROOVRtb0RNTjI5M2NNNzk0NkpteVVyZjlHUG9mekh6d3JZTXVIMHlteVVZdXlqUXc?oc=5",
+   "published": "2026-12-21T13:03:00.000Z",
+   "feed": "Leveraged loans"
+  },
+  {
+   "headline": "Corporate Growth Conference 2026: Q&A with Casella CEO Ned Coletta",
+   "source": "Waste Today -",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbEpaN2ZpRENQSlJLOURmUzZsaTBhQXVOZUNPazJrODdQZVBYN01VUEM1UC1jQnlwXzMwdUlhUlNMcFBoQTNBamp0VGdSdkVsS3FfTEl0bTFUdnV5dVFtc0JmU2Qyc2hIN1BsYTJNNndESVZ3eXliaGFvU0dkakcxeGp4SWQ3eVp4Vy1tZmUyb2F1bkRMWHVCT3AxR3FZRE5QNVFrbkwwc1E2WGJMbUV4ZkFCb0xSeFN5N2JQUTNCTmVtd2s?oc=5",
+   "published": "2026-12-21T13:00:00.000Z",
    "feed": "Houlihan Lokey"
+  },
+  {
+   "headline": "Exclusive / Federal Reserve completes review of bank exposure to private credit",
+   "source": "Semafor",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV3htbEpidTJLUER0SGltNTRsck1XWXdTcGEwbzVqNU9fQndPSlVPWUVtZGhtclRGaXlGRnRCRTZJZWkxUTJJMl9tWlB4RHBmeWE1Tmw1WFd4UG12UlRJMnVRZ05tU242eWMxbzlxUUowa2xGRDFuaXU0dUI1LUIxWEJSQXFjaGZOV2ZyVlZvTmItSFo0aktFanYxUmpPanNmanVqQWdBU0NtcmpPTmZr?oc=5",
+   "published": "2026-12-21T12:55:00.000Z",
+   "feed": "Private credit"
+  },
+  {
+   "headline": "Private Equity Fundraising & Capital Trends",
+   "source": "PitchBook",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE90UG81czNsWlplSlhab1AzTVM2amw4amhtY1FOa3NlYkh2SGR6UXJ4X2tzazhsSnRSb0pnSFdEeXZ6VXp1QWJ2U21wSG5GRTB3Y2d2eFJIYl9WZUhl?oc=5",
+   "published": "2026-12-21T12:35:32.000Z",
+   "feed": "PitchBook News"
   }
  ]
 }
