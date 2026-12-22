@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "generatedAt": "2026-12-22T17:24:22.028Z",
+ "generatedAt": "2026-12-22T19:05:00.533Z",
  "databaseSaved": true,
  "stories": [
   {
@@ -11,7 +11,7 @@
    "connections": [],
    "slot": "slok",
    "date": "2026-12-22",
-   "published": "2026-12-22T17:22:47.140Z",
+   "published": "2026-12-22T19:04:43.587Z",
    "tags": [
     "rates"
    ],
@@ -31,13 +31,61 @@
    "connections": [],
    "slot": "brew",
    "date": "2026-12-22",
-   "published": "2026-12-22T17:22:47.624Z",
+   "published": "2026-12-22T19:04:43.872Z",
    "tags": [],
    "feed": "Morning Brew",
    "sources": [
     {
      "name": "Morning Brew",
      "url": "https://www.morningbrew.com/issues/latest"
+    }
+   ]
+  },
+  {
+   "id": "a264f00ec90daff34e79",
+   "headline": "Brightspeed to reorganize following Chapter 11 filings",
+   "summary": "Internet provider Brightspeed is seeking bankruptcy court protection through Chapter 11 filings to undergo a corporate reorganization, according to court records.",
+   "facts": [
+    "Internet provider Brightspeed is seeking bankruptcy court protection through Chapter 11 filings to undergo a corporate reorganization, according to court records."
+   ],
+   "connections": [
+    "This corporate distress and restructuring impacts credit markets and default risk assessments for leveraged telecom borrowers."
+   ],
+   "slot": "credit",
+   "date": "2026-12-22",
+   "published": "2026-12-22T17:25:03.000Z",
+   "tags": [
+    "distressed"
+   ],
+   "feed": "Restructuring",
+   "sources": [
+    {
+     "name": "Johnson City Press",
+     "url": "https://johnsoncitypress.com/news/489114/brightspeed-to-reorganize-following-chapter-11-filings/"
+    }
+   ]
+  },
+  {
+   "id": "c908f871350a55c7a669",
+   "headline": "Weekly Recap: KNOP directors reject sponsor buyout and raise distribution nearly fourfold",
+   "summary": "Independent directors of KNOT Offshore Partners LP (NYSE:KNOP) rejected an unsolicited take-private offer from their sponsor after failing to agree on terms. Simultaneously, the company raised its quarterly distribution per unit three times, nearly quadrupling it.",
+   "facts": [
+    "Independent directors of KNOT Offshore Partners LP (NYSE:KNOP) rejected an unsolicited take-private offer from their sponsor after failing to agree on terms. Simultaneously, the company raised its quarterly distribution per unit three times, nearly quadrupling it."
+   ],
+   "connections": [
+    "This highlights ongoing corporate governance tensions in take-private buyout negotiations and aggressive cash return strategies within master limited partnerships."
+   ],
+   "slot": "credit",
+   "date": "2026-12-21",
+   "published": "2026-12-21T11:00:00.000Z",
+   "tags": [
+    "lbo"
+   ],
+   "feed": "LBOs",
+   "sources": [
+    {
+     "name": "TradingView",
+     "url": "https://www.tradingview.com/news/tradingview:b8b8168be3a00:0-weekly-recap-knop-directors-reject-sponsor-buyout-and-raise-distribution-nearly-fourfold/"
     }
    ]
   },
@@ -60,8 +108,8 @@
    "feed": "Federal Reserve",
    "sources": [
     {
-     "name": "The Motley Fool",
-     "url": "https://www.fool.com/investing/2026/12/22/fed-rate-hikes-could-rattle-stocks-in-2027-heres-what-history-says-investors-should-do/"
+     "url": "https://www.fool.com/investing/2026/12/22/fed-rate-hikes-could-rattle-stocks-in-2027-heres-what-history-says-investors-should-do/",
+     "name": "The Motley Fool"
     }
    ]
   },
@@ -84,8 +132,8 @@
    "feed": "Refinancing",
    "sources": [
     {
-     "name": "TradingView",
-     "url": "https://www.tradingview.com/news/tradingview:a5ee69aaf0bf5:0-cbl-properties-cbl-closes-30-8m-loan-refinancing/"
+     "url": "https://www.tradingview.com/news/tradingview:a5ee69aaf0bf5:0-cbl-properties-cbl-closes-30-8m-loan-refinancing/",
+     "name": "TradingView"
     }
    ]
   },
@@ -108,8 +156,8 @@
    "feed": "Treasury yields",
    "sources": [
     {
-     "name": "Investor's Business Daily",
-     "url": "https://www.investors.com/news/oil-prices-treasury-yields-stall-sp-500-santa-rally/"
+     "url": "https://www.investors.com/news/oil-prices-treasury-yields-stall-sp-500-santa-rally/",
+     "name": "Investor's Business Daily"
     }
    ]
   },
@@ -132,56 +180,8 @@
    "feed": "Federal Reserve",
    "sources": [
     {
-     "name": "The Century Foundation",
-     "url": "https://tcf.org/content/commentary/three-charts-that-explain-why-credit-card-companies-are-fighting-an-interest-rate-cap/"
-    }
-   ]
-  },
-  {
-   "id": "4871b5bb9a939974919e",
-   "headline": "Houlihan Lokey, Inc. Class A Market Cap – BX:HLI",
-   "summary": "Houlihan Lokey, Inc. Class A has a market capitalization of 7.71 billion CHF as of December 22, 2026. The text provides current and historical market cap data, yearly changes, and stock price drivers.",
-   "facts": [
-    "Houlihan Lokey, Inc. Class A has a market capitalization of 7.71 billion CHF as of December 22, 2026. The text provides current and historical market cap data, yearly changes, and stock price drivers."
-   ],
-   "connections": [
-    "Market capitalization data helps track the valuation and financial metrics of advisory firms involved in deal-making."
-   ],
-   "slot": "credit",
-   "date": "2026-12-22",
-   "published": "2026-12-22T13:09:34.000Z",
-   "tags": [
-    "sponsors"
-   ],
-   "feed": "Houlihan Lokey",
-   "sources": [
-    {
-     "name": "TradingView",
-     "url": "https://www.tradingview.com/symbols/BX-HLI/financials-market-cap/"
-    }
-   ]
-  },
-  {
-   "id": "a906b4c13b41e0d2c4c3",
-   "headline": "Cornerstone Building Brands Plans Chapter 11 Restructuring",
-   "summary": "Cornerstone Building Brands plans a prepackaged Chapter 11 restructuring, backed by owner CD&R and major creditors, to reduce net debt by $4.5 billion, cut annual interest by $300 million, and extend debt maturities to 2033.",
-   "facts": [
-    "Cornerstone Building Brands plans a prepackaged Chapter 11 restructuring, backed by owner CD&R and major creditors, to reduce net debt by $4.5 billion, cut annual interest by $300 million, and extend debt maturities to 2033."
-   ],
-   "connections": [
-    "It illustrates how private equity sponsors use prepackaged bankruptcy to deleverage highly leveraged balance sheets and restructure debt burdens in private credit markets."
-   ],
-   "slot": "credit",
-   "date": "2026-12-22",
-   "published": "2026-12-22T12:00:00.000Z",
-   "tags": [
-    "distressed"
-   ],
-   "feed": "Restructuring",
-   "sources": [
-    {
-     "name": "Roofing Contractor",
-     "url": "https://www.roofingcontractor.com/articles/103040-cornerstone-building-brands-plans-chapter-11-restructuring"
+     "url": "https://tcf.org/content/commentary/three-charts-that-explain-why-credit-card-companies-are-fighting-an-interest-rate-cap/",
+     "name": "The Century Foundation"
     }
    ]
   }
@@ -196,10 +196,17 @@
  "latest": [
   {
    "headline": "Fed Rate Hikes Could Rattle Stocks in 2027. Here's What History Says Investors Should Do.",
-   "source": "The Motley Fool",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQXJkVjhmMkZWb0t0alZoSTluR2JyOHFQOVg2MkZmYmF1VFBFU2d0MHVpUkVWcVgtUEVMSVhCdXBsOGpaajZIdjhGR0l3WGFCMklzYUFMb2t4ckJ5M2dPUGxfNi1QZy14VkhrdjczZ01GQUo5RHpqT3ZXbFpyQUJVV1BWN0dxU2dBQ204VzBJY1l6UDJzdW44U0EzUmxCV2dVN3dkc2lJMm1KX1FaSXMzTmhidnJYbmdEN25CNkZ3eGdXTmVCQ3BBSg?oc=5",
-   "published": "2026-12-22T17:13:02.000Z",
+   "source": "Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTVctX2p0V1Y4SndBcWxSWkNFQVlyMUtfSDJHYTVRV1haV1JfVnpnd3R0WVFGUFloRUJQQ1lSajA2dHhLTDFYUFJ2S181dEhtYXZHY3hBMWs2RG1iLU9HQ2FmLWFQNDl4N0Z0bEJzTV9xdTY5WWhaWnlDYTczN0FCVmVqU2dUTXNybmhyV0k0elltNnhFLXdQdHNKMW1wRGxiT25yczlDR0dTcEVQazA4eEdjMERJZw?oc=5",
+   "published": "2026-12-22T17:33:00.000Z",
    "feed": "Federal Reserve"
+  },
+  {
+   "headline": "Brightspeed to reorganize following Chapter 11 filings",
+   "source": "Johnson City Press",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONzlhTEg4US03djBZUDdSbUZtNm5DQmJMdEY3WGRPQTNRVU53eTRzSUFxZmVpVU5ZV2V1R3J5bXhDNG5INkVPQlRJbDB1TEM3aDBUWkJkV0dHcWtTekVVZnRWUjhpdXJkYTlnWnd1dmpKenlCSXNwVnR1X193SDFFdFV2ME9BWEg1UVJWaW9IQjd2R19XcnpXM1hpdjM?oc=5",
+   "published": "2026-12-22T17:25:03.000Z",
+   "feed": "Restructuring"
   },
   {
    "headline": "CBL Properties Closes Refinancing of Loan Secured by the Outlet Shoppes at Laredo",
@@ -216,11 +223,11 @@
    "feed": "Refinancing"
   },
   {
-   "headline": "Rising Oil Prices, Treasury Yields Help Stall S&P 500 Santa Rally",
-   "source": "Investor's Business Daily",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRTdnYU5CWWduY1Y0SUozWXpkN19YTGdLZk8tMVlVcUY0c21rNFg3dGtjcDBKSkhuRXMwbnphajVnVVNrVWpHVDNOSTNFc1gxY0N0a0dPTUtUSWhvYkFEVXNuS3NybUwxWW9yWDJ4RThCd3puc0djS1FpVzhnQVZseUJOcHVmTFdpSE9v?oc=5",
-   "published": "2026-12-22T15:36:00.000Z",
-   "feed": "Treasury yields"
+   "headline": "Houlihan Lokey, Inc. Market Cap – NYSE:HLI",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Zc0wxdk9EWW9XSzNyYU5YZDJsT3pocmd0VGZYaHVFWERid1dfNnpvUTVPaGlYRTIzbWlObV9kbnN4ekdkUFhnbVNHWTREaHNGRG1Sd0NGcXZkSG80TEdObE02MVhDSzEzMXNvQnRIR3Y3ak5zdHc?oc=5",
+   "published": "2026-12-22T15:31:14.000Z",
+   "feed": "Houlihan Lokey"
   },
   {
    "headline": "Up next for private credit: Bigger winners, bigger losers and more diversification",
@@ -251,13 +258,6 @@
    "feed": "Federal Reserve"
   },
   {
-   "headline": "Houlihan Lokey, Inc. Class A Market Cap – BX:HLI",
-   "source": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBWWmdSQlN6OVhXV0ZRaFYxSWJFNkJfaFZid2hrMkVaOFNCYVl0R2tNTWt1bXFJckFINTl1d19RbmFSZGN2T2dfLU9RdDVKVDdCbW5qUDBPQVZBZHlaMEp1TF80M1RJNTBWYkhoV0hOMi1nZ3c?oc=5",
-   "published": "2026-12-22T13:09:34.000Z",
-   "feed": "Houlihan Lokey"
-  },
-  {
    "headline": "Senegal secures $2 billion IMF rescue, paving way for debt restructuring",
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVE1hT01oa2hGMFlDRkhJWUkwaWNOX1lFZ1VnUmNVb3h3V3FhaDRqbkU0enJaRC1rMDFoS2NBSzFWQlhwYUJlYVBOblBiR0lXRVAtUjlPVHlNMExiSndPdjh5SDBsSjFKWktoUUdKU25tYUgwSEdUa3ZfZ0EzZkNQdUhPVmk2ZXlKckstRjViWTl1NjNEMWZQeGV1WE5Nek14LU52Wi1CVFFnWldMVFp0Vk5JSWxiTWNzRzVwbEdUM0JXVVNXT1E?oc=5",
@@ -286,25 +286,25 @@
    "feed": "High-yield bonds"
   },
   {
+   "headline": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeWdVZTlkWTFLOXZSNWRiWElGeTFSSjViMGRXbzZxbk9lUVdvMG1vaDF4ZmdRY0lFTy1vSUoyck9rczlNa0pmZzZ4MmUwMDRpTzZtNTltY2hXcktUWExJbjg3WGt3TnpqUTlUa1Z6TkhyOGVpSW5FZHFlUFlEa1pCUkVCY1B3NGJfcWI4bGp30gGTAUFVX3lxTE03Q3ZuNVpvdUdGTnVLX3kteHdoQkZvR3kzQ25OWkxRbzdvWHZvcDgwOFRvZkNKaHhXUGJCbXBrOUdQX01fNHJDT3V4eXplck9VMGhWMllTclN0TnVNR2h6S1ZGQUFZX2p3SHdrTDBqZGZBVGxQNlVwbXBCTHE3bldwLU04Z1hwbHZZOXltNHR1ZmVSRQ?oc=5",
+   "published": "2026-12-22T08:42:47.000Z",
+   "feed": "Treasury yields"
+  },
+  {
+   "headline": "Wall Street’s fave new word is ‘compute’ (as a noun)",
+   "source": "Morning Brew",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQXFWX2NZeDgwWjNnMFFRaVZxOUYwUzROMXRzQ21aQlBvalJMdXhPOUxCVGdnMjFxZHJqMUxnRWJWSjdDb0dVRjJHVVVNMlMwY0tyMklxVlpfVzRPVUhpMFNGNmpIZ0o5ZzJXTm53OTFXT0lhaDNlRGFuSWhPcGowN2hvcFVzeHhmbjhN?oc=5",
+   "published": "2026-12-22T06:01:00.000Z",
+   "feed": "Morning Brew"
+  },
+  {
    "headline": "Tue, Dec 22nd, 2026 — Solve this Brew Mini: Mint condition",
    "source": "Morning Brew",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92Q3ZVR2VxMFFjSkJoNWxCSl9RSV8tNk8yY3FkSUQ3R1FLQWFxRTc4WGNZZ3Ewc3k2VTB3SzM2UllnMThlY3M5eEVIYzRpNnlSLTAwdVd3cnlvUXU3R3pxNmpBdHViT3U4ZGc?oc=5",
    "published": "2026-12-22T05:38:29.000Z",
    "feed": "Morning Brew"
-  },
-  {
-   "headline": "GoldenTree Asset Management Closes €632MM CLO Under GLM Strategy",
-   "source": "ABF Journal",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSVJMRVliQThyQmpmd2ItUUJFMUh4UnZfVVRhRGJRZkRsNXlrUlliSk9wOWI5TnMwNG9BckNoWS1FVTBrdnpGdDZITDc4Vi1kcTZhMHoyOGF1YjRhV2RjLTJsT2UwNnREVEUtTE5VcGEyenoxb0JDZ2c5Wm1IVm90MzdMYVVMVVBwTW5YOE9aUG5VQXR6c3Bn?oc=5",
-   "published": "2026-12-22T04:43:48.000Z",
-   "feed": "CLOs"
-  },
-  {
-   "headline": "Bondholder deal spurs Oroville Hospital plan to exit Chapter 11 by March 2027",
-   "source": "KRCR",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQVNJZDdCZ1NCblgycDh2aFI5MFU5SkRyM3l6VmM4TW1IUm1NeENyOWo4SWNUSHFVMk9xakJBNFJCMUtGYUxtU0hiY2trYVFfU2xqcGRlMVVoZmhwX0ZlSVlEQlpGZXJrY2oxQUdNVlZUSmhXNDIwQ08xa25FaUpQNzltZWpIbUVZM3lWWjR2VUhzTU1peTNGdmtKRzUwWHkwNjcyQWMzRkhEZ0U?oc=5",
-   "published": "2026-12-22T02:04:40.000Z",
-   "feed": "Restructuring"
   }
  ]
 }
