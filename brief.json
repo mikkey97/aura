@@ -1,17 +1,17 @@
 {
  "date": "2026-12-22",
- "generatedAt": "2026-12-22T11:01:43.205Z",
+ "generatedAt": "2026-12-22T17:24:22.028Z",
  "databaseSaved": true,
  "stories": [
   {
-   "id": "ade144738970798f6ae4",
-   "headline": "2026 Was the Hottest Year on Record. 2027 May Top It.",
-   "summary": "Global surface temperatures hit a record high in 2026, and forecasts from the UK's Met Office (the national meteorological service) suggest 2027 could push even higher, a trajectory with significant implications for infrastructure, insurance and climate-exposed assets. Subscribe for daily updates.",
+   "id": "69680fbd153e88c254b8",
+   "headline": "The Dollar Share in FX Reserves Is Rising",
+   "summary": "It is often suggested that the dollar is becoming less important in the global economy. Subscribe for daily updates.",
    "facts": [],
    "connections": [],
    "slot": "slok",
    "date": "2026-12-22",
-   "published": "2026-12-22T11:01:18.618Z",
+   "published": "2026-12-22T17:22:47.140Z",
    "tags": [
     "rates"
    ],
@@ -19,7 +19,7 @@
    "sources": [
     {
      "name": "Apollo · The Daily Spark",
-     "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/2026-was-the-hottest-year-on-record-2027-may-top-it"
+     "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/the-dollar-share-in-fx-reserves-is-rising"
     }
    ]
   },
@@ -31,7 +31,7 @@
    "connections": [],
    "slot": "brew",
    "date": "2026-12-22",
-   "published": "2026-12-22T11:01:18.913Z",
+   "published": "2026-12-22T17:22:47.624Z",
    "tags": [],
    "feed": "Morning Brew",
    "sources": [
@@ -42,90 +42,114 @@
    ]
   },
   {
-   "id": "9f5d5922cd6976950286",
-   "headline": "Treasury Rates Today: December 21, 2026",
-   "summary": "This article reports U.S. Treasury yields as of December 21, 2026, showing the 1-month T-bill at 4.31%, the 12-month T-bill at 4.76%, the 10-year note at 5.02%, and the 30-year bond at 5.41%.",
+   "id": "946aff2e2df75032293e",
+   "headline": "Fed Rate Hikes Could Rattle Stocks in 2027. Here's What History Says Investors Should Do.",
+   "summary": "Following the Fed's rate hike to 4%–4.25% with two more expected in 2027, historical data shows S&P 500 returns typically weaken for four months before recovering to post gains over the next year.",
    "facts": [
-    "This article reports U.S. Treasury yields as of December 21, 2026, showing the 1-month T-bill at 4.31%, the 12-month T-bill at 4.76%, the 10-year note at 5.02%, and the 30-year bond at 5.41%."
+    "Following the Fed's rate hike to 4%–4.25% with two more expected in 2027, historical data shows S&P 500 returns typically weaken for four months before recovering to post gains over the next year."
    ],
    "connections": [
-    "These baseline risk-free rates directly drive economy-wide borrowing costs, credit pricing, and fixed-income deal valuations."
+    "This matters because higher rates increase borrowing costs and discount future earnings, impacting credit markets, valuations, and deal-making."
    ],
    "slot": "rates",
    "date": "2026-12-22",
-   "published": "2026-12-22T05:27:51.000Z",
+   "published": "2026-12-22T17:13:02.000Z",
+   "tags": [
+    "fed"
+   ],
+   "feed": "Federal Reserve",
+   "sources": [
+    {
+     "name": "The Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/22/fed-rate-hikes-could-rattle-stocks-in-2027-heres-what-history-says-investors-should-do/"
+    }
+   ]
+  },
+  {
+   "id": "e8a983d89fef1d3823af",
+   "headline": "CBL Properties (CBL) Closes $30.8M Loan Refinancing",
+   "summary": "CBL Properties refinanced a $30.8 million, five-year loan at an 8.0% interest-only rate, secured by The Outlet Shoppes at Laredo, to repay an existing $29 million balance.",
+   "facts": [
+    "CBL Properties refinanced a $30.8 million, five-year loan at an 8.0% interest-only rate, secured by The Outlet Shoppes at Laredo, to repay an existing $29 million balance."
+   ],
+   "connections": [
+    "It extends the company's debt maturity runway to 2028 without altering operating guidance."
+   ],
+   "slot": "credit",
+   "date": "2026-12-22",
+   "published": "2026-12-22T16:30:00.000Z",
+   "tags": [
+    "refi"
+   ],
+   "feed": "Refinancing",
+   "sources": [
+    {
+     "name": "TradingView",
+     "url": "https://www.tradingview.com/news/tradingview:a5ee69aaf0bf5:0-cbl-properties-cbl-closes-30-8m-loan-refinancing/"
+    }
+   ]
+  },
+  {
+   "id": "0eed829463bb8c69a182",
+   "headline": "Rising Oil Prices, Treasury Yields Help Stall S&P 500 Santa Rally",
+   "summary": "Rising crude oil prices and Treasury yields reached nearly three-week highs amid U.S.-Iran conflict escalations and a chip stock dive, stalling the S&P 500's Santa rally.",
+   "facts": [
+    "Rising crude oil prices and Treasury yields reached nearly three-week highs amid U.S.-Iran conflict escalations and a chip stock dive, stalling the S&P 500's Santa rally."
+   ],
+   "connections": [
+    "This combined action ratcheted up Federal Reserve rate-hike pressures, directly impacting borrowing costs and credit market conditions."
+   ],
+   "slot": "rates",
+   "date": "2026-12-22",
+   "published": "2026-12-22T15:36:00.000Z",
    "tags": [
     "treasuries"
    ],
    "feed": "Treasury yields",
    "sources": [
     {
-     "name": "Forbes",
-     "url": "https://www.forbes.com/advisor/investing/treasury-rates/"
+     "name": "Investor's Business Daily",
+     "url": "https://www.investors.com/news/oil-prices-treasury-yields-stall-sp-500-santa-rally/"
     }
    ]
   },
   {
-   "id": "2df59ebf180035d0e036",
-   "headline": "Bondholder deal spurs Oroville Hospital plan to exit Chapter 11 by March 2027",
-   "summary": "Oroville Hospital and its parent OroHealth filed a Chapter 11 reorganization plan aiming to exit bankruptcy by March 31, 2027, following a bondholder deal providing up to $23 million for capital and operations.",
+   "id": "2d417ab49757822c2ed7",
+   "headline": "Three Charts That Explain Why Credit Card Companies Are Fighting an Interest Rate Cap",
+   "summary": "Americans owed $1.29 trillion in credit card debt by late 2026, paying over $160 billion in interest in 2024 as average APRs surged to 22.8 percent. Despite risks, credit card lending yields a 6.8 percent return on assets.",
    "facts": [
-    "Oroville Hospital and its parent OroHealth filed a Chapter 11 reorganization plan aiming to exit bankruptcy by March 31, 2027, following a bondholder deal providing up to $23 million for capital and operations."
+    "Americans owed $1.29 trillion in credit card debt by late 2026, paying over $160 billion in interest in 2024 as average APRs surged to 22.8 percent. Despite risks, credit card lending yields a 6.8 percent return on assets."
    ],
    "connections": [
-    "It illustrates debtor-creditor restructuring negotiations and debtor-in-possession financing terms within the municipal/nonprofit bond and credit markets."
+    "High profitability and excess returns—driven by interchange fees covering rewards and massive marketing spending—disprove banks' claims that rate caps would hurt viability."
    ],
-   "slot": "credit",
-   "date": "2026-12-21",
-   "published": "2026-12-22T02:04:40.000Z",
+   "slot": "rates",
+   "date": "2026-12-22",
+   "published": "2026-12-22T13:27:42.000Z",
    "tags": [
-    "distressed"
+    "fed"
    ],
-   "feed": "Restructuring",
+   "feed": "Federal Reserve",
    "sources": [
     {
-     "name": "KRCR",
-     "url": "https://krcrtv.com/news/local/bondholder-deal-spurs-oroville-hospital-plan-to-exit-chapter-11-by-march-2027"
+     "name": "The Century Foundation",
+     "url": "https://tcf.org/content/commentary/three-charts-that-explain-why-credit-card-companies-are-fighting-an-interest-rate-cap/"
     }
    ]
   },
   {
-   "id": "cc46b87fb83908d1beb1",
-   "headline": "Q&A: Why there’s no shortage of conviction on Indian infrastructure",
-   "summary": "India’s $7 billion AUM quasi-sovereign fund NIIF delivers double-digit returns by taking on greenfield execution risk in underbuilt sectors like renewables and data centers. India features a $3 billion cost per gigawatt versus $10 billion in the US and 6-7% annual GDP growth.",
+   "id": "4871b5bb9a939974919e",
+   "headline": "Houlihan Lokey, Inc. Class A Market Cap – BX:HLI",
+   "summary": "Houlihan Lokey, Inc. Class A has a market capitalization of 7.71 billion CHF as of December 22, 2026. The text provides current and historical market cap data, yearly changes, and stock price drivers.",
    "facts": [
-    "India’s $7 billion AUM quasi-sovereign fund NIIF delivers double-digit returns by taking on greenfield execution risk in underbuilt sectors like renewables and data centers. India features a $3 billion cost per gigawatt versus $10 billion in the US and 6-7% annual GDP growth."
+    "Houlihan Lokey, Inc. Class A has a market capitalization of 7.71 billion CHF as of December 22, 2026. The text provides current and historical market cap data, yearly changes, and stock price drivers."
    ],
    "connections": [
-    "Higher global interest rates force allocators to seek higher-yielding, value-added infrastructure deals with execution risk in emerging markets like India."
+    "Market capitalization data helps track the valuation and financial metrics of advisory firms involved in deal-making."
    ],
    "slot": "credit",
-   "date": "2026-12-21",
-   "published": "2026-12-22T01:02:11.000Z",
-   "tags": [
-    "private-credit"
-   ],
-   "feed": "PitchBook News",
-   "sources": [
-    {
-     "name": "PitchBook",
-     "url": "https://pitchbook.com/news/articles/q-a-why-theres-no-shortage-of-conviction-on-indian-infrastructure"
-    }
-   ]
-  },
-  {
-   "id": "e526b5d8effa714cc5ce",
-   "headline": "Weekly Recap: Houlihan Lokey reports $2.618 billion revenue and gets KBW downgrade",
-   "summary": "Houlihan Lokey reported FY2026 revenue of $2.618 billion and an 11% five-year revenue CAGR, while leading global M&A and restructuring deal counts, but received a KBW downgrade to Market Perform with a $142 price target.",
-   "facts": [
-    "Houlihan Lokey reported FY2026 revenue of $2.618 billion and an 11% five-year revenue CAGR, while leading global M&A and restructuring deal counts, but received a KBW downgrade to Market Perform with a $142 price target."
-   ],
-   "connections": [
-    "This highlights the firm's strong position in M&A and restructuring deal-making despite a cautious analyst rating."
-   ],
-   "slot": "credit",
-   "date": "2026-12-21",
-   "published": "2026-12-21T11:00:00.000Z",
+   "date": "2026-12-22",
+   "published": "2026-12-22T13:09:34.000Z",
    "tags": [
     "sponsors"
    ],
@@ -133,7 +157,31 @@
    "sources": [
     {
      "name": "TradingView",
-     "url": "https://www.tradingview.com/news/tradingview:e92ada8c65a50:0-weekly-recap-houlihan-lokey-reports-2-618-billion-revenue-and-gets-kbw-downgrade/"
+     "url": "https://www.tradingview.com/symbols/BX-HLI/financials-market-cap/"
+    }
+   ]
+  },
+  {
+   "id": "a906b4c13b41e0d2c4c3",
+   "headline": "Cornerstone Building Brands Plans Chapter 11 Restructuring",
+   "summary": "Cornerstone Building Brands plans a prepackaged Chapter 11 restructuring, backed by owner CD&R and major creditors, to reduce net debt by $4.5 billion, cut annual interest by $300 million, and extend debt maturities to 2033.",
+   "facts": [
+    "Cornerstone Building Brands plans a prepackaged Chapter 11 restructuring, backed by owner CD&R and major creditors, to reduce net debt by $4.5 billion, cut annual interest by $300 million, and extend debt maturities to 2033."
+   ],
+   "connections": [
+    "It illustrates how private equity sponsors use prepackaged bankruptcy to deleverage highly leveraged balance sheets and restructure debt burdens in private credit markets."
+   ],
+   "slot": "credit",
+   "date": "2026-12-22",
+   "published": "2026-12-22T12:00:00.000Z",
+   "tags": [
+    "distressed"
+   ],
+   "feed": "Restructuring",
+   "sources": [
+    {
+     "name": "Roofing Contractor",
+     "url": "https://www.roofingcontractor.com/articles/103040-cornerstone-building-brands-plans-chapter-11-restructuring"
     }
    ]
   }
@@ -147,32 +195,102 @@
  },
  "latest": [
   {
-   "headline": "This 11.2% Payer’s “End of Year Sale” Just Got Even Better",
-   "source": "Contrarian Outlook",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbnVFVWZEZWQ2VVNDR3N0WXpMWXd6NFY2a2YySzEtbkQ1S3dPMVdfNTh0M1NpNHdFZFRoMVlWcTNGQmZhT3VxUC13WWxDZ19LQ2RTUmxydHc2RkRQdXdoWnBoVVdlSkVScVBjaF9qZndhMjRMVGhWMVJRekRtMXpXV2dMUU1SQ3dJMXZVV2F3?oc=5",
-   "published": "2026-12-22T10:05:00.000Z",
-   "feed": "High-yield bonds"
-  },
-  {
-   "headline": "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for Wall Street's AI-Driven Stock Market.",
+   "headline": "Fed Rate Hikes Could Rattle Stocks in 2027. Here's What History Says Investors Should Do.",
    "source": "The Motley Fool",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOFJTblJrU2Vwd0xCY2h1U3RoNkwzTlRBV3hkUlF3VnhMWU5udkoxckxNZER2T1ZiNms1RmhjUHphZllXMkZadjFVMDJqbnZtOTQzR0NwSDBRYmltc2FrVlhMdHY1ejA2UjUzcXNUVVFEZmROcVd2Qld1bUR6amhheXR2Q2luV0prcHA4eC1QS1ZUWFROdUxQTVVUeDM4bnJFR0Q5YTlDNEx2dExKX3ZmYVlvV0dEVzNfbG1ET3FubmVxcTFoMVFMVC00eDliX2ZvSWQtWmdqajJiZG9iLTBuTQ?oc=5",
-   "published": "2026-12-22T09:01:01.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQXJkVjhmMkZWb0t0alZoSTluR2JyOHFQOVg2MkZmYmF1VFBFU2d0MHVpUkVWcVgtUEVMSVhCdXBsOGpaajZIdjhGR0l3WGFCMklzYUFMb2t4ckJ5M2dPUGxfNi1QZy14VkhrdjczZ01GQUo5RHpqT3ZXbFpyQUJVV1BWN0dxU2dBQ204VzBJY1l6UDJzdW44U0EzUmxCV2dVN3dkc2lJMm1KX1FaSXMzTmhidnJYbmdEN25CNkZ3eGdXTmVCQ3BBSg?oc=5",
+   "published": "2026-12-22T17:13:02.000Z",
    "feed": "Federal Reserve"
   },
   {
-   "headline": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-   "source": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeWdVZTlkWTFLOXZSNWRiWElGeTFSSjViMGRXbzZxbk9lUVdvMG1vaDF4ZmdRY0lFTy1vSUoyck9rczlNa0pmZzZ4MmUwMDRpTzZtNTltY2hXcktUWExJbjg3WGt3TnpqUTlUa1Z6TkhyOGVpSW5FZHFlUFlEa1pCUkVCY1B3NGJfcWI4bGp30gGTAUFVX3lxTE03Q3ZuNVpvdUdGTnVLX3kteHdoQkZvR3kzQ25OWkxRbzdvWHZvcDgwOFRvZkNKaHhXUGJCbXBrOUdQX01fNHJDT3V4eXplck9VMGhWMllTclN0TnVNR2h6S1ZGQUFZX2p3SHdrTDBqZGZBVGxQNlVwbXBCTHE3bldwLU04Z1hwbHZZOXltNHR1ZmVSRQ?oc=5",
-   "published": "2026-12-22T08:42:47.000Z",
+   "headline": "CBL Properties Closes Refinancing of Loan Secured by the Outlet Shoppes at Laredo",
+   "source": "Quantisnow",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV2FGRUFwZWZKOE9BQVp0ZGJUMjRVUFl6dWJaZlp6dXNCSWplNWwwSjNiejVENVRJaFBwRFJmalhJT0taX2EwZGEyR3BZWmxoVzlFT0g1eDBDcWo5NXZ0NktpZld0X3ZnaUdHSzZ5dTFoSkwwa0JUTFVqSHkySGUzWWZubTRrT204VnNLYnJWcVJjbU1ESmNiWlpUWC1rMnI5SFRrZFJ1Qy12dw?oc=5",
+   "published": "2026-12-22T16:40:12.000Z",
+   "feed": "Refinancing"
+  },
+  {
+   "headline": "CBL Properties (CBL) Closes $30.8M Loan Refinancing",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRlpyZkE0S1U4WG1DTHQ2N3JzMzdNWjBYVUtQckRqNDE3eHI2OHhOT0FKYVdBcnZ5bGhsTU81ck9Ld3R1dTgyaU5yUlIxV3FUalhSckN5aFlwdTdKcUxVSGoyRkhoVUZjWGlzZUx3WXY5ODNHX0dWQVpoSGxSa00yd0x0Vk9OekpTcXBIUUhiRFBJNWhFYjk4elhZOUV2NXVrbDlPZHRnQk82QjM1V2o4?oc=5",
+   "published": "2026-12-22T16:30:00.000Z",
+   "feed": "Refinancing"
+  },
+  {
+   "headline": "Rising Oil Prices, Treasury Yields Help Stall S&P 500 Santa Rally",
+   "source": "Investor's Business Daily",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRTdnYU5CWWduY1Y0SUozWXpkN19YTGdLZk8tMVlVcUY0c21rNFg3dGtjcDBKSkhuRXMwbnphajVnVVNrVWpHVDNOSTNFc1gxY0N0a0dPTUtUSWhvYkFEVXNuS3NybUwxWW9yWDJ4RThCd3puc0djS1FpVzhnQVZseUJOcHVmTFdpSE9v?oc=5",
+   "published": "2026-12-22T15:36:00.000Z",
    "feed": "Treasury yields"
   },
   {
-   "headline": "Treasury Rates Today: December 21, 2026",
-   "source": "Forbes",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yck9yOUFWR0FpdE9oMU00NGZWMVVrb25MOWxBWmRuU3Ztc1FvdGJZZlBMXzZwUnpPQVp5Mlg4UzFwX2VZTG00SUFUa3p0VVoxRFZOY2M3V2N3R1ZlLXhCdVVpWHNKd2s?oc=5",
-   "published": "2026-12-22T05:27:51.000Z",
+   "headline": "Up next for private credit: Bigger winners, bigger losers and more diversification",
+   "source": "Pensions & Investments",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZzVpMk5KcnpNb1RsY2d3R2VVR1RXaUhrZ0xOMEtrUlE3VFZWN2FLMDJhdFRiejc3ZFJOUW1tbGg1MWU5dGJqaXMyeUthVnFMUjVLcnJWQzdfNTBvbzlPWU9uOHRMZXhfclVzN19hQXBuWGlhcC1TWEhVdmZnMmhVSlRiVnJuSjYwVEExZTZoZWZTU0FHWFd3RWxxZFJEMDBUQkhoZU16Z2VmNjZLT29IQ0xUU0NvRmRBWU5RRkFiaUFrN2JOeUtYSFJuTnVDamxKcU5XbmFZQ2pVVFhO?oc=5",
+   "published": "2026-12-22T15:00:00.000Z",
+   "feed": "Private credit"
+  },
+  {
+   "headline": "More Software Firms Agree to Higher Funding Costs to Extend Debt",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNzdzelc4X3hoREZUZDUzQ3ZGOWlmNEp5dklobGZBSDVkYzdWY2c3X2VrellJUFVMdjBkZW1zSzZBQW4tQUNBek1xUTlPWDBpYUs1TVZUbzhfQV92ZEtxdkpSb08xX29QZHltc2FidzV3ZjNCd0dxQkxOaUVUT1ZOZU1ES3ZfWG9sUUR0OUgzYUUzR2Z6Y0kwYmE3cF9CMkRLNnRfX01yd2hKMXgxTnBHMDVya1JXdw?oc=5",
+   "published": "2026-12-22T14:02:33.000Z",
+   "feed": "Leveraged loans"
+  },
+  {
+   "headline": "Silver Point’s Michael Gatto Steps Back From Private Credit Role",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON2pvVEVjYUlybVJ5VlpkNTA3elYzaUpHLWc4YjB2WFhVSE5yeDFvbENiUEYtQ180WmdEWkNGS05NQk1sb3dFaER4eFJLZHN6UE9vRjRtdkJraXkwbUdNLW5ZWnc3VmJYMGFzOWVZYmVzclhsS0xvU25OSWFsQTlyTlk0VjZFcVpxUGhKVm9mLXhRR2MyVlUxZTV4WVZkS3g0bkpmcjhabTJaeEFsSWxELTNUR2oxdw?oc=5",
+   "published": "2026-12-22T13:30:00.000Z",
+   "feed": "Private credit"
+  },
+  {
+   "headline": "Three Charts That Explain Why Credit Card Companies Are Fighting an Interest Rate Cap",
+   "source": "The Century Foundation",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeWtCN3lGUjg0Mm5waURfY1I0R1lnQ1h1NnQ5T19uSnpPS2dwNVdGeDk1Z2M3UHVONjhGX2pidWY4cmJFUng2ZGdzd0M5WVhoQTg2OHNTSk5Dcm14N0d1M05RVFBTTHdhMzJSUmV2VE5XdXZPUnloNmV5ZWpSV1drOE1OcEprODVoN1R2MVdnaDN5b2dQWkJqenhwb0VmVmFVYWU1NFNjdi0ycl9nQXhmMzB1bE1zdC1ZWkt2Ym9B?oc=5",
+   "published": "2026-12-22T13:27:42.000Z",
+   "feed": "Federal Reserve"
+  },
+  {
+   "headline": "Houlihan Lokey, Inc. Class A Market Cap – BX:HLI",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBWWmdSQlN6OVhXV0ZRaFYxSWJFNkJfaFZid2hrMkVaOFNCYVl0R2tNTWt1bXFJckFINTl1d19RbmFSZGN2T2dfLU9RdDVKVDdCbW5qUDBPQVZBZHlaMEp1TF80M1RJNTBWYkhoV0hOMi1nZ3c?oc=5",
+   "published": "2026-12-22T13:09:34.000Z",
+   "feed": "Houlihan Lokey"
+  },
+  {
+   "headline": "Senegal secures $2 billion IMF rescue, paving way for debt restructuring",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVE1hT01oa2hGMFlDRkhJWUkwaWNOX1lFZ1VnUmNVb3h3V3FhaDRqbkU0enJaRC1rMDFoS2NBSzFWQlhwYUJlYVBOblBiR0lXRVAtUjlPVHlNMExiSndPdjh5SDBsSjFKWktoUUdKU25tYUgwSEdUa3ZfZ0EzZkNQdUhPVmk2ZXlKckstRjViWTl1NjNEMWZQeGV1WE5Nek14LU52Wi1CVFFnWldMVFp0Vk5JSWxiTWNzRzVwbEdUM0JXVVNXT1E?oc=5",
+   "published": "2026-12-22T12:11:01.000Z",
+   "feed": "Restructuring"
+  },
+  {
+   "headline": "Cornerstone Building Brands Plans Chapter 11 Restructuring",
+   "source": "Roofing Contractor",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZUltcWJaY3Q0SWFBUU5ncFV0cXJ6X19EbC1UT1lhc01oRWRValdzSDJNdW5zTU44NEREeGN4SDlKQXhOWUJpajBDcTRVRnpGYU95VkRHZ0g1M2J6M2UzYkNzTGVTSmhXc1NGWG9ZOEkxZ0tIRVFFWXY1cXdxdVRTZy12R19yMmZ3bXRPZzlNNWt5WjNDbGJLbDZZTGl0Smoyek16NjhtSVU3WDNE?oc=5",
+   "published": "2026-12-22T12:00:00.000Z",
+   "feed": "Restructuring"
+  },
+  {
+   "headline": "U.S. Treasury Yields Rise Following Flurry of Economic Data; Eurozone Yields Mixed",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSFdPcFl3UlZ2NmtySkx5M21RVlU1WDc5OFAxNUplVDZSRFkyeGIwOU9tVDktek9ya1dFU2F5cWVvclN5bjRIU1p2RkNtUVBjYTZjM3pnZmM1bGpJWEpnamVxR2FzRXpPWjFZNWU3bno4S2FsblQzUk5jR2ZqdDJwek9XY1Z2S2l5NWtQREtYcTBob1g2OVZ0TWxqSGJYWDdmU094TXlzLXdranNJalFDV2dUNUxHLUx4RTY0dzRodDQzM0stY213VG1UUUk?oc=5",
+   "published": "2026-12-22T10:39:58.000Z",
    "feed": "Treasury yields"
+  },
+  {
+   "headline": "This 11.2% Payer’s “End of Year Sale” Just Got Even Better",
+   "source": "Contrarian Outlook",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbnVFVWZEZWQ2VVNDR3N0WXpMWXd6NFY2a2YySzEtbkQ1S3dPMVdfNTh0M1NpNHdFZFRoMVlWcTNGQmZhT3VxUC13WWxDZ19LQ2RTUmxydHc2RkRQdXdoWnBoVVdlSkVScVBjaF9qZndhMjRMVGhWMVJRekRtMXpXV2dMUU1SQ3dJMXZVV2F3?oc=5",
+   "published": "2026-12-22T10:04:38.000Z",
+   "feed": "High-yield bonds"
+  },
+  {
+   "headline": "Tue, Dec 22nd, 2026 — Solve this Brew Mini: Mint condition",
+   "source": "Morning Brew",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92Q3ZVR2VxMFFjSkJoNWxCSl9RSV8tNk8yY3FkSUQ3R1FLQWFxRTc4WGNZZ3Ewc3k2VTB3SzM2UllnMThlY3M5eEVIYzRpNnlSLTAwdVd3cnlvUXU3R3pxNmpBdHViT3U4ZGc?oc=5",
+   "published": "2026-12-22T05:38:29.000Z",
+   "feed": "Morning Brew"
   },
   {
    "headline": "GoldenTree Asset Management Closes €632MM CLO Under GLM Strategy",
@@ -187,76 +305,6 @@
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQVNJZDdCZ1NCblgycDh2aFI5MFU5SkRyM3l6VmM4TW1IUm1NeENyOWo4SWNUSHFVMk9xakJBNFJCMUtGYUxtU0hiY2trYVFfU2xqcGRlMVVoZmhwX0ZlSVlEQlpGZXJrY2oxQUdNVlZUSmhXNDIwQ08xa25FaUpQNzltZWpIbUVZM3lWWjR2VUhzTU1peTNGdmtKRzUwWHkwNjcyQWMzRkhEZ0U?oc=5",
    "published": "2026-12-22T02:04:40.000Z",
    "feed": "Restructuring"
-  },
-  {
-   "headline": "Q&A: Why there’s no shortage of conviction on Indian infrastructure",
-   "source": "PitchBook",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQakVVWnA1Rk1YWjFkcktEOE9DeGh5eDRJY3FQNGVid29wVU9Kc3hGaThpXzR4OGg1VGVUWnNfS3RzMFd6R2tDRGlIMDB5ZHBMMlZRWl8ya1Q3VnBaN3RaSFRMZzRpQlJRb21iMEVrZGM5NDZERHZYUy0zX1pvdWd3aWRVLW1CbkZMWGNTQTJyeEwyODdzMWJyZ1pVbVJKcFpyRWdj?oc=5",
-   "published": "2026-12-22T01:02:11.000Z",
-   "feed": "PitchBook News"
-  },
-  {
-   "headline": "Brightspeed files Chapter 11 bankruptcy",
-   "source": "WJHL",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTnpyMHdyM05SSWJ4eGppd3luSzRxd0FOeTQxVEg4MzlJcTg1UFBjQWx5dGtCZ1A0bEkxcC1HTTJNQWpuQVYwUzRUVDZkM0ZWQ1c4UlVUNmdxeG5qQzR1N3hIRHg2SE95NkNZaEVGbHRCWi1vdDIyM01yeU4yNG03ZVNR?oc=5",
-   "published": "2026-12-21T23:28:12.000Z",
-   "feed": "Restructuring"
-  },
-  {
-   "headline": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTVrTHRHa014dG13al9odFAta1ZITGE2M3Ftd2EwZzh1TUxtNE9hS1I3a1lSWV9VLTdULXVOaU9vNnExZEwzSzJhTXRsYk5SRVo2TWh1anNPSmRiUWVhRzBRQ3hURDdaRFEyT1lBaUJaTFlUS05XOHhpYklSUHZOZnh3RWNBMndoVUdGcUlkT3FlS2tNN2JMQ2FTMF9Rd21pUjZRcGluSTMzV3VHcUNseVYzLXkzLXpVbUtUZjBpbWNwWU9veVNjZnZB?oc=5",
-   "published": "2026-12-21T22:58:03.000Z",
-   "feed": "Federal Reserve"
-  },
-  {
-   "headline": "Harley-Davidson-controlled LiveWire Group to lay off 56 amid bankruptcy",
-   "source": "The Business Journals",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY3dTVnB0R09mNnJtd09zUlRScDBWZnJIMlBoR1A5LUZrWXgza01WMG5hMXd2QWlneGdheGszQWZ0QXJyN2pDMFh5VWZLZUJDdmlJaGRfXzVmRFJxaXB0ZEpGdUNXYW5DLXRaSmYtMV92OWNMemQyWTJ5X1MxbDZmUmJ3Zk9NM1lWNjVuWENFOE10ZmIzRTBUOS1xZlBrTmYxa25WcHZjRU4xUQ?oc=5",
-   "published": "2026-12-21T22:27:00.000Z",
-   "feed": "Restructuring"
-  },
-  {
-   "headline": "What the Fed will be watching in this week's inflation report",
-   "source": "Marketplace.org",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS3pTU2N2ajQtOHRvb2ZjVlNJa2FhLUVmUGQyQUlKakdOVWt2STltb0FNX2x6UUpYWmJPY2hjeEpBLUV3SXlVdDlHU2kxcnJlS1QyVUg1TTRId2c2VHdtemFVeUNlbWhRTVhVNVFjU0ZBdHRFdFlOUWtsMXdpY29jVlA0dnNhN2UzZlNuaTh3Z3dWSTVfSkl5LQ?oc=5",
-   "published": "2026-12-21T22:00:24.000Z",
-   "feed": "Inflation"
-  },
-  {
-   "headline": "Latest AI News & Market Insights",
-   "source": "PitchBook",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiTkhUWm9VNEtHNGFwQXlxbVVUSHFVVUdBNFFqUzliaXIwU3FmQW40cFJsOXU0enV3ZWN4bGYwSTFpbDBwSXhkQTZrRnk5VkZCT2k1TWR3Z2RldkdrQzViUnhJc0FwTVk?oc=5",
-   "published": "2026-12-21T20:32:56.000Z",
-   "feed": "PitchBook News"
-  },
-  {
-   "headline": "If all roads run through Nvidia, buckle up",
-   "source": "PitchBook",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE45NDFyVGNFbVUzWTNkZXJBOXJ5NURjcEtqbjJRU0ZFUGhLMU1GZndwZTBudVA2NmVLakpJMnJIMzNEMmVURVZLYWptVXctbVlMQmVSMlJrcmhmX3pVdGlTemx4eVRQVnN1S2w3RzE4Ri01d1Nl?oc=5",
-   "published": "2026-12-21T20:21:49.000Z",
-   "feed": "PitchBook News"
-  },
-  {
-   "headline": "PCE Inflation Report: Prices May Have Stopped Rising in November. The Fed Might Hike Anyway",
-   "source": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcVN5djFVQ1FyajJNN3Rtc09ZWlZreHVyVDZwcVlGbnFoaFN3aDF6bmhrenV6TkJfMWRzbHgwTlQ5dGxLeXAwbUROU0ZpYmM3QUVId1NHa2xIOS05QlI4bm5CWm9PdUtzWXhLMmNXQ2VpS2IyUU5kTzM0eU45NWJRY2lKMDJtWm1sNl9Sc3BjSTNtdTRtTTNkenlSeUE?oc=5",
-   "published": "2026-12-21T17:43:11.000Z",
-   "feed": "Inflation"
-  },
-  {
-   "headline": "Nuveen Raises $541M for Its Largest CLO Equity Fund",
-   "source": "https://www.connectmoney.com/",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYWN4S2NBSlB1TV9xZE9TSE9kYnY5M3I2bmhlY3Raa3ZjQWx1bURjTFFydWY0VjZDOFVnenpDM1RhMWhuMDk1ZzV2VHNUNDNNTUdIcmh2S2RNT1h5blZPX2ttd2hteVRGZnRMZGp4ZXFVc3NKOEZ1RmRGLWZDdTc3YnEyNHhZbXdxWDBMNU5BelB1Zw?oc=5",
-   "published": "2026-12-21T14:57:11.000Z",
-   "feed": "CLOs"
-  },
-  {
-   "headline": "Corporate Growth Conference 2026: Q&A with Casella CEO Ned Coletta",
-   "source": "Recycling Today",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPem9nRHl1clpzNUpCWUZGSDVEdVhtQXBiVlRUeF80NkdjTjEtSjdpYnZPeG9HTFp4QTREZHQxblpMN2NvRVhrMTFzZUtHRU1kZy1EbTEyR3ZaMjk5YTVfQTFhc3U5N2NtYk1ueXRHeHF6dDRmWGRCTXdRWGZXUy1tdWRtOGNScjYzWHBQMnNUVVY2aVp1TjFBb1Q4SmI0NmYzczZVaXBMclRvZjlQeDVtaDdWZk9BbElmTVFhc3pB?oc=5",
-   "published": "2026-12-21T13:04:21.000Z",
-   "feed": "Houlihan Lokey"
   }
  ]
 }
