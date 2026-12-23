@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "generatedAt": "2026-12-23T17:02:25.016Z",
+ "generatedAt": "2026-12-23T18:55:45.566Z",
  "databaseSaved": true,
  "stories": [
   {
@@ -11,7 +11,7 @@
    "connections": [],
    "slot": "slok",
    "date": "2026-12-23",
-   "published": "2026-12-23T17:00:05.046Z",
+   "published": "2026-12-23T18:55:08.262Z",
    "tags": [
     "rates"
    ],
@@ -31,13 +31,133 @@
    "connections": [],
    "slot": "brew",
    "date": "2026-12-23",
-   "published": "2026-12-23T17:00:05.424Z",
+   "published": "2026-12-23T18:55:08.718Z",
    "tags": [],
    "feed": "Morning Brew",
    "sources": [
     {
      "name": "Morning Brew",
      "url": "https://www.morningbrew.com/issues/latest"
+    }
+   ]
+  },
+  {
+   "id": "95dc61b0580beb22febc",
+   "headline": "Private credit’s next chapter",
+   "summary": "Global private credit AUM reached $4.1 trillion by the end of 2025, driven by 17% annual growth, asset diversification, and institutional backing, though pockets of credit stress are emerging.",
+   "facts": [
+    "Global private credit AUM reached $4.1 trillion by the end of 2025, driven by 17% annual growth, asset diversification, and institutional backing, though pockets of credit stress are emerging."
+   ],
+   "connections": [
+    "It matters for credit markets because rapid growth, moving beyond mid-market lending to larger borrowers, requires careful monitoring of hidden portfolio risks and systemic vulnerabilities."
+   ],
+   "slot": "credit",
+   "date": "2026-12-23",
+   "published": "2026-12-23T18:45:00.000Z",
+   "tags": [
+    "private-credit"
+   ],
+   "feed": "Private credit",
+   "sources": [
+    {
+     "name": "OMFIF",
+     "url": "https://www.omfif.org/2026/12/private-credits-next-chapter/"
+    }
+   ]
+  },
+  {
+   "id": "890acacaa08b9f41e12f",
+   "headline": "Optimum plans to cut debt by 70% following Chapter 11 bankruptcy filing",
+   "summary": "Optimum filed for Chapter 11 bankruptcy and plans to reduce its debt by 70% through a restructuring expected to finish by mid-2027, with no changes for customers.",
+   "facts": [
+    "Optimum filed for Chapter 11 bankruptcy and plans to reduce its debt by 70% through a restructuring expected to finish by mid-2027, with no changes for customers."
+   ],
+   "connections": [
+    "It illustrates corporate balance sheet restructuring and credit risk management in distressed debt markets."
+   ],
+   "slot": "credit",
+   "date": "2026-12-23",
+   "published": "2026-12-23T18:14:37.000Z",
+   "tags": [
+    "distressed"
+   ],
+   "feed": "Restructuring",
+   "sources": [
+    {
+     "name": "cbs19.tv",
+     "url": "https://www.cbs19.tv/video/news/nation-world/optimum-plans-cut/501-5f9de832-7e8d-45d0-a950-22bbb0f9aa58"
+    }
+   ]
+  },
+  {
+   "id": "dad3333c2796b2460255",
+   "headline": "2026 wrapped: The hottest private credit headlines",
+   "summary": "In 2026, private credit faced a software sector sell-off (\"SaaSpocalypse\") and major defaults like Market Financial Solutions (£1.3bn shortfall), while pivoting to fund a massive $500bn AI infrastructure push with Nvidia and tech giants.",
+   "facts": [
+    "In 2026, private credit faced a software sector sell-off (\"SaaSpocalypse\") and major defaults like Market Financial Solutions (£1.3bn shortfall), while pivoting to fund a massive $500bn AI infrastructure push with Nvidia and tech giants."
+   ],
+   "connections": [
+    "It highlights asset class resilience amid regulatory scrutiny, massive tech-driven deal-making, and credit risks from sector-specific defaults."
+   ],
+   "slot": "credit",
+   "date": "2026-12-23",
+   "published": "2026-12-23T15:54:54.000Z",
+   "tags": [
+    "private-credit"
+   ],
+   "feed": "Private credit",
+   "sources": [
+    {
+     "name": "Alternative Credit Investor",
+     "url": "https://alternativecreditinvestor.com/2026/12/23/2026-wrapped-the-hottest-private-credit-headlines/"
+    }
+   ]
+  },
+  {
+   "id": "715ec0ca187e7a3c269e",
+   "headline": "Fed's favored inflation measure shows prices climbed 3.8% last month, above the central bank's target",
+   "summary": "The Fed’s favored inflation measure showed prices climbed 3.8% annually last month, exceeding the 2% target, while Q3 GDP growth remained strong at 4.3% and unemployment sat at 4%.",
+   "facts": [
+    "The Fed’s favored inflation measure showed prices climbed 3.8% annually last month, exceeding the 2% target, while Q3 GDP growth remained strong at 4.3% and unemployment sat at 4%."
+   ],
+   "connections": [
+    "Persistently high inflation and a strong economy signal the Fed will likely continue raising interest rates, increasing borrowing costs for credit markets and deals."
+   ],
+   "slot": "rates",
+   "date": "2026-12-23",
+   "published": "2026-12-23T15:38:28.000Z",
+   "tags": [
+    "fed"
+   ],
+   "feed": "Federal Reserve",
+   "sources": [
+    {
+     "name": "PBS",
+     "url": "https://www.pbs.org/newshour/economy/feds-favored-inflation-measure-shows-prices-climbed-3-8-last-month-above-the-central-banks-target"
+    }
+   ]
+  },
+  {
+   "id": "eccd5544a430edc58ea2",
+   "headline": "Investor group raises Yamada Holdings stake to 17.48%, with take-private on its list",
+   "summary": "An investor group increased its combined stake in Yamada Holdings to 17.48% from 15.05% through off-market purchases, signaling potential shareholder proposals ranging from higher dividends to a management buyout.",
+   "facts": [
+    "An investor group increased its combined stake in Yamada Holdings to 17.48% from 15.05% through off-market purchases, signaling potential shareholder proposals ranging from higher dividends to a management buyout."
+   ],
+   "connections": [
+    "This highlights active deal-making and M&A pressure in Japanese equities, driven by leveraged funding and activist shareholder strategies."
+   ],
+   "slot": "credit",
+   "date": "2026-12-23",
+   "published": "2026-12-23T11:05:15.000Z",
+   "tags": [
+    "lbo"
+   ],
+   "feed": "LBOs",
+   "sources": [
+    {
+     "name": "Tokyo Brief",
+     "url": "https://tokyobrief.com/articles/yamada-holdings-investor-group-17-48-stake-take-private"
     }
    ]
   },
@@ -60,128 +180,8 @@
    "feed": "PitchBook News",
    "sources": [
     {
-     "name": "PitchBook",
-     "url": "https://pitchbook.com/news/articles/leveraged-loan-fund-aum-continues-to-slide-amid-inflation-elevated-risk"
-    }
-   ]
-  },
-  {
-   "id": "6c51a312d59778d24248",
-   "headline": "Higher U.S. Interest Rates Present Challenges for South Korea’s Economy",
-   "summary": "Higher U.S. interest rates (projected at 4.6% by end-2027) limit the Bank of Korea's policy options, widening the rate differential to 0.75-1.00 percentage points, pressuring the won, and increasing KOSPI volatility (down 34.77%).",
-   "facts": [
-    "Higher U.S. interest rates (projected at 4.6% by end-2027) limit the Bank of Korea's policy options, widening the rate differential to 0.75-1.00 percentage points, pressuring the won, and increasing KOSPI volatility (down 34.77%)."
-   ],
-   "connections": [
-    "This rate differential and currency depreciation raise import costs and capital outflow risks, complicating corporate valuations, investment pricing, and central bank policy."
-   ],
-   "slot": "rates",
-   "date": "2026-12-23",
-   "published": "2026-12-23T14:55:29.000Z",
-   "tags": [
-    "fed"
-   ],
-   "feed": "Federal Reserve",
-   "sources": [
-    {
-     "name": "Korea Economic Institute of America -",
-     "url": "https://keia.org/analysis/higher-u-s-interest-rates-present-challenges-for-south-koreas-economy/"
-    }
-   ]
-  },
-  {
-   "id": "d5a42fd68a2ae5e816e9",
-   "headline": "Franklin Templeton Closes $175 Million Crown City CLO Fund II to Support Up to $3 Billion in U.S. CLO Issuance",
-   "summary": "Franklin Templeton closed its Crown City CLO Fund II with $175 million in equity commitments. The vehicle will support up to $3 billion in U.S. CLO issuance across six to eight transactions over the next 24 months.",
-   "facts": [
-    "Franklin Templeton closed its Crown City CLO Fund II with $175 million in equity commitments. The vehicle will support up to $3 billion in U.S. CLO issuance across six to eight transactions over the next 24 months."
-   ],
-   "connections": [
-    "Captive equity funds give institutional managers reliable capital to warehouse loans and issue CLOs despite market volatility."
-   ],
-   "slot": "credit",
-   "date": "2026-12-23",
-   "published": "2026-12-23T11:55:27.000Z",
-   "tags": [
-    "clo"
-   ],
-   "feed": "CLOs",
-   "sources": [
-    {
-     "name": "HedgeCo.Net",
-     "url": "https://hedgeco.net/news/12/2026/franklin-templeton-closes-175-million-crown-city-clo-fund-ii-to-support-up-to-3-billion-in-us-clo-issuance.html"
-    }
-   ]
-  },
-  {
-   "id": "0e829618623da2c97442",
-   "headline": "Federal Reserve gets set for a bumpy 2027",
-   "summary": "The Federal Reserve raised interest rates in December 2026 under Chair Kevin Warsh to combat inflation, with the dot plot and CME FedWatch indicating at least two more hikes (up to 75 basis points) in 2027 despite White House opposition.",
-   "facts": [
-    "The Federal Reserve raised interest rates in December 2026 under Chair Kevin Warsh to combat inflation, with the dot plot and CME FedWatch indicating at least two more hikes (up to 75 basis points) in 2027 despite White House opposition."
-   ],
-   "connections": [
-    "This reinforces central bank independence and signals a prolonged high-rate environment, directly driving up bond yields and mortgage rates."
-   ],
-   "slot": "rates",
-   "date": "2026-12-23",
-   "published": "2026-12-23T11:08:08.000Z",
-   "tags": [
-    "fed"
-   ],
-   "feed": "Federal Reserve",
-   "sources": [
-    {
-     "name": "mpamag.com",
-     "url": "https://www.mpamag.com/us/mortgage-industry/industry-trends/federal-reserve-gets-set-for-a-bumpy-2027/601875"
-    }
-   ]
-  },
-  {
-   "id": "f014709ec915b415276d",
-   "headline": "Specialty finance trends for 2027",
-   "summary": "RSM highlights five 2027 specialty finance trends, including a $1.4 trillion private credit market (2025), high financial AI adoption (87%), and rising asset-backed securities issuances ($582 billion in H1 2026).",
-   "facts": [
-    "RSM highlights five 2027 specialty finance trends, including a $1.4 trillion private credit market (2025), high financial AI adoption (87%), and rising asset-backed securities issuances ($582 billion in H1 2026)."
-   ],
-   "connections": [
-    "It matters because selective investors and expanding AI adoption directly impact nonbank credit availability, risk management, and securitization deal-making."
-   ],
-   "slot": "credit",
-   "date": "2026-12-22",
-   "published": "2026-12-22T20:11:34.000Z",
-   "tags": [
-    "lev-loans"
-   ],
-   "feed": "Leveraged loans",
-   "sources": [
-    {
-     "name": "RSM US LLP",
-     "url": "https://www.rsmus.com/insights/industries/financial-services/specialty-finance-trends-for-2027"
-    }
-   ]
-  },
-  {
-   "id": "6f230350d2fc8e47c3c2",
-   "headline": "Euro holds below 1.0700 with all eyes on US PCE inflation report",
-   "summary": "The EUR/USD exchange rate flatlines below 1.0700, near a 21-month low of 1.0663, as investors await the upcoming US PCE inflation report and final Q3 GDP data.",
-   "facts": [
-    "The EUR/USD exchange rate flatlines below 1.0700, near a 21-month low of 1.0663, as investors await the upcoming US PCE inflation report and final Q3 GDP data."
-   ],
-   "connections": [
-    "It directly dictates Federal Reserve monetary policy expectations, shaping future interest rates, bond yields, and cross-border deal-making costs."
-   ],
-   "slot": "rates",
-   "date": "2026-12-23",
-   "published": "2026-12-23T09:26:44.000Z",
-   "tags": [
-    "inflation"
-   ],
-   "feed": "Inflation",
-   "sources": [
-    {
-     "url": "https://www.fxstreet.com/news/euro-holds-below-10700-with-all-eyes-on-us-pce-inflation-report-202612230926",
-     "name": "FXStreet"
+     "url": "https://pitchbook.com/news/articles/leveraged-loan-fund-aum-continues-to-slide-amid-inflation-elevated-risk",
+     "name": "PitchBook"
     }
    ]
   }
@@ -194,6 +194,34 @@
   "theme": "Simple integrity"
  },
  "latest": [
+  {
+   "headline": "Private credit’s next chapter",
+   "source": "OMFIF",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rMzE4NlhSSW9PZGxkMFN3RDZQajJnWU5jLTZVaUFQYWhTTFIxaXByS1dyOUpQOXp5NS1RRUNGazBrcjhOb0VWNHdOOEpBSnB4SndUanpGc0RXOENEN09GVHlLa190anNDRS1z?oc=5",
+   "published": "2026-12-23T18:45:00.000Z",
+   "feed": "Private credit"
+  },
+  {
+   "headline": "Optimum plans to cut debt by 70% following Chapter 11 bankruptcy filing",
+   "source": "cbs19.tv",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa2hmNWJ5c3FOMzV3a24wajRWQUNxY2ZLczVtMDBWRUVaa1U1XzJMMFEtMXp5WTI4VXl1RlB6R3B4Zl9US1BOLUpiYUhxU1ZjRnUyVVZZM2FyQXZ0bTRyVFhZWDFGeE9nVGZhd0pyMDhteFhWU2VvVGpaWWp1MzlISXNGZEV2STNmS21xQ0t4V1p5a0s1Zmk1UlRUNGJwSndicHJ1NWdR?oc=5",
+   "published": "2026-12-23T18:14:37.000Z",
+   "feed": "Restructuring"
+  },
+  {
+   "headline": "The Fed Is Poised for Its First January Rate Hike in 21 Years",
+   "source": "Barron's",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTXNsZTF5ZEZ2QVZrb05ZaGhLY2dFdVZTdVg3OUtzNXpsMUVyeXJacGxZdVJmZ1NRX3B2ZXVoYnVRdUduazlkN1paU3doNzdBVkZ5NmJCRk1mZ3RYQkMyd1NObjB2eS1mSmJPOHp5NGdmS2E3WXdPdWlnUmhNUHpoUGhMcjVkalVwSlRTZg?oc=5",
+   "published": "2026-12-23T17:41:00.000Z",
+   "feed": "Federal Reserve"
+  },
+  {
+   "headline": "Russia's top steel pipemaker TMK seeks state aid, debt restructuring",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbjllZzNONFhCYktPTVV0V0NvcFMxTHdfMXFOM0FmcHRqS1BTeWZBdGkxaUd4V1ppejRsSmh1ekVqYXVqaExxMExVc1ZwM0dvTmFmN0NlY1pCZzlNVVBSNTBwdFk0SHBfVTNxb1BoSFNka3E5R3l4dkVuVkstVHhOVjc4cV9WOGFjVGVYUDBNaEdlUWo5TmhoS0Q5V05xMlA4aE53TmtaMzIwRGloSjQ5X3p2UmpqemVuMFk4?oc=5",
+   "published": "2026-12-23T17:13:30.000Z",
+   "feed": "Restructuring"
+  },
   {
    "headline": "Monthly US PCE inflation slows in November, but price pressures remain elevated",
    "source": "Reuters",
@@ -216,6 +244,27 @@
    "feed": "Houlihan Lokey"
   },
   {
+   "headline": "Franklin Templeton Closes $175 Million Crown City CLO Fund II to Support Up to $3 Billion in U.S. CLO Issuance",
+   "source": "HedgeCo.Net",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWUNMTEtvVkZoMWw5M2ZCSnAzZ19FYVdSejVtU3Brd1k5V05lU09raEpMZS1pRW94eFdVZk1PTF9neWttdXQ2bFk3STcySUwtZWhMRHFnSjJCWVE1OXNmMWdRc0tvR2tNXzBIRGFYa1JUc0pqU09FaV9SLW9rUzhQZVNLWHVRUjVzd1VkWkF2QWV3RkpGU0NUWlJsdXZPdDhPZXVqNGMzZzhhZ19acXFKMzFMcHZGZ0U1TV9nQzRzcWdwUmotQjlVc2FiMWU3bVZBdW9acHdNbVhERFky?oc=5",
+   "published": "2026-12-23T15:56:15.000Z",
+   "feed": "CLOs"
+  },
+  {
+   "headline": "2026 wrapped: The hottest private credit headlines",
+   "source": "Alternative Credit Investor",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTURrdHI1MlNTeVVIbjdYRmZleHF6SElKUXlaekppaGl1Vk9QdHhhVGxRU0tfaWRKODVoQUh0dnlsckJYeWJUN2V2bWpycWpPWGsxeWp5Rk9EOEZ4T2VXZTRWakxNdHJWd3N3ZUltQUZlWmFsLVN6M2xDX0dfTEpiQW5hRlNDcG84N0FIeGZiMDVKVWlySGo0TDMwX2dsQjc1?oc=5",
+   "published": "2026-12-23T15:54:54.000Z",
+   "feed": "Private credit"
+  },
+  {
+   "headline": "Fed's favored inflation measure shows prices climbed 3.8% last month, above the central bank's target",
+   "source": "PBS",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPY3BOWjVRdkdWa2RReHFIQklVcnNINzlKY1c4S3Y0ZzFZeF85S2NmRUZSazZtcG9rY3FiMldVT2kweWt4UV93aGdYS3gybEN1T3VyajlZUTNhM3pNMzVWVjdvdjBSSE1ueGUtWENVNXZtQ056cE1UelFKcng5c2tyek5jb0pXR2F3NjFRNXVkbjREVzEtN01XbTNEdnVCMGtLVGo1ckpQYnphRUlpYkd6NTRZc2ZtcTdxQlVRQ1hhdmhKZ1BlaGhfclJoZWpWbXM?oc=5",
+   "published": "2026-12-23T15:38:28.000Z",
+   "feed": "Federal Reserve"
+  },
+  {
    "headline": "Treasury, European Bond Yields Climb After U.S. PCE Data",
    "source": "WSJ",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTHJfODJ2TDBuaDdZeXB0T0VSWDNyQmNQeHJlTmU5b2o3S2cyZk8wR2Y3ZVN3bElCYUpta0pKbm4yQWM5dVpRZ1ZRUjQ1RGdTVzFRV0pBbVJjN2FSOEZtZ3NXTjFOSHhWLXc1UUtxbFZza1VWaTduU2xseDJlVjRKYkIycTJIZTFZTGo1ODZrMnRXVG5kNWxnT0E2WFl1Y284UVV3OVZzVUJabmJ0WlVBNGV3?oc=5",
@@ -228,13 +277,6 @@
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTnNiZXl3bmwyZVNXb0pmaXdHOVBOZGlfZTBfbEpkVlNZdk5nSHRqRWh3VTUtUi02WjkxcHYxYmp2NTZ4MnI2NXZLSDdyQXZSUmduZFZSeXpybmJxOVVOTndQN29DRFpnTG10UkxQZ0VPamx4Mk1MdUtraU1QaDhEQ3k2dlAxNkdZVHdxMG9TR0FLYWdqclo1dy1pMnhONmJYWjAyWGRwZl9EU2NtWGprOGI2Q084UzJkZ3dycEdvUG9kOS1wZld4X3dnbnRDWnlqeDJUSFd0UQ?oc=5",
    "published": "2026-12-23T15:00:03.000Z",
    "feed": "High-yield bonds"
-  },
-  {
-   "headline": "Higher U.S. Interest Rates Present Challenges for South Korea’s Economy",
-   "source": "Korea Economic Institute of America -",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSHhiTWJvdjl1RHoxZmdpT1NyNlpoVkh6Skp3YWM4OUVmSW9LazhqRzVEeHhkRzNpalU5OHRRcFpmUXVEcGhlSjlrVDQ4ZUlSRzI4SVk3NzBOY05OWmR4RVBsMHN5eENMSHA2U2luZ25iLU0xa2htWWVUaC1VMDNYWVJlcE4zT1h5b2JLM2x6eXdyZW9pSFgxdm9VZmM?oc=5",
-   "published": "2026-12-23T14:55:29.000Z",
-   "feed": "Federal Reserve"
   },
   {
    "headline": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
@@ -251,13 +293,6 @@
    "feed": "Inflation"
   },
   {
-   "headline": "Russia's top steel pipemaker TMK seeks state aid, debt restructuring",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbjllZzNONFhCYktPTVV0V0NvcFMxTHdfMXFOM0FmcHRqS1BTeWZBdGkxaUd4V1ppejRsSmh1ekVqYXVqaExxMExVc1ZwM0dvTmFmN0NlY1pCZzlNVVBSNTBwdFk0SHBfVTNxb1BoSFNka3E5R3l4dkVuVkstVHhOVjc4cV9WOGFjVGVYUDBNaEdlUWo5TmhoS0Q5V05xMlA4aE53TmtaMzIwRGloSjQ5X3p2UmpqemVuMFk4?oc=5",
-   "published": "2026-12-23T12:28:34.000Z",
-   "feed": "Restructuring"
-  },
-  {
    "headline": "Solstad Offshore Signs USD 230 Million Senior Secured Term Loans and USD 20 Million RCF With Q4 2030 Maturity",
    "source": "The Globe and Mail",
    "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOLXN1VDFsODlhMFVPc1RNRUMtWVZhMHlMblIxTVhFdFpRbzZHS2V4X2VzQ3VvbW4tUWh3eHU0cURWb2FvamtLdDRfTEoyRDAxWVNVTzlXaVRjdXliVE5TODNVTXN3N1llemdyMHk3Q1ZvQmJIQWQ4UHo4SFQwSkRUTnlDTmJNWk5wQl9Wc1NDWjJfck9tSTZsd19lWjB1SE5wRW9VUmlsTUNwSXVMT1NWMi1ySWZraFFMNUlEUzNkRFpBY2hfU3RXLXBlRkpwWk1ta0xMVnJWc09kc0xOamhBaC1oYTAwXzRSMjVHYkE2Z3NTWXdpLVVTUUVfVEpDc21HTnNPc2RBczVNZEpKbDNGYkxzdUNSS3dtQWc?oc=5",
@@ -265,46 +300,11 @@
    "feed": "Refinancing"
   },
   {
-   "headline": "Franklin Templeton Closes $175 Million Crown City CLO Fund II to Support Up to $3 Billion in U.S. CLO Issuance",
-   "source": "HedgeCo.Net",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWUNMTEtvVkZoMWw5M2ZCSnAzZ19FYVdSejVtU3Brd1k5V05lU09raEpMZS1pRW94eFdVZk1PTF9neWttdXQ2bFk3STcySUwtZWhMRHFnSjJCWVE1OXNmMWdRc0tvR2tNXzBIRGFYa1JUc0pqU09FaV9SLW9rUzhQZVNLWHVRUjVzd1VkWkF2QWV3RkpGU0NUWlJsdXZPdDhPZXVqNGMzZzhhZ19acXFKMzFMcHZGZ0U1TV9nQzRzcWdwUmotQjlVc2FiMWU3bVZBdW9acHdNbVhERFky?oc=5",
-   "published": "2026-12-23T11:55:27.000Z",
-   "feed": "CLOs"
-  },
-  {
-   "headline": "Federal Reserve gets set for a bumpy 2027",
-   "source": "mpamag.com",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNTRaSU1yWDRyVHZpdW45OExWZmRrWmoxdy16cWw2NUd2VWVrS0JLa3dLTENqRG50YV9WX1YtM2pnMVpWQ2pJR3QyYUxBdXpMY1FyMlFlcUJhZ3N2Q00tMkpOYWR4ZE0xdnVMQkVzamxua1JYbUdqVUpoa1Uwd1BtYzI5QlRVeFczN2pxMnBtV2lLRUxQR2FDdGFZWl9xLVlWa0k0cGZkYWV4YkY1?oc=5",
-   "published": "2026-12-23T11:08:08.000Z",
-   "feed": "Federal Reserve"
-  },
-  {
-   "headline": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
-   "source": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTZmRkWnkydXhJSGlzVzMydEpueU9KZ0E5NUtVcnNvb3FpLTdkbG1yRU8xVE5QNXRKSzhoZThCY2hicUFvNGZnaTBERmV6LUx1Ty1MUmhZVkJPYWRTOGRtRUJCMGF3N19hSnZleGU4UdIBdEFVX3lxTE5KZ2xXSVhfaXhNV05UOWtUSE5lVGJUVzhiZVFkLVBqYXMxeDZwNmlScjZaZ2dFNVNmUDh4Z0tlYU1fM0EzTFFuY3dGX1ZFTW5LR3hDWGdlSlN6bFdDWXJUWEhaZy1TU1k4TmlZNGJrRHNYRFdz?oc=5",
-   "published": "2026-12-23T10:06:04.000Z",
-   "feed": "Treasury yields"
-  },
-  {
-   "headline": "Venture enters 2027 how it entered 2022: rich on paper",
-   "source": "PitchBook",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWk8yN01SRnlWd2RpZmtVYU5OcHJIbE93bmNFS3ZJT3RPeWc5azZjSUw5SFJqbTJKMHU2NWFDVE9jVmJSZDhwNzVYdWRBVTBQQlkyLVRxN0gtQWhSZUltXzJ2VGxZREVzTE5lbHNKZENPblRnT0M5OHlqNlNfa0F5bkRlT0N5YVgySWo3ME00bVBVZ2pTZFBrVw?oc=5",
-   "published": "2026-12-23T08:27:00.000Z",
-   "feed": "PitchBook News"
-  },
-  {
-   "headline": "Moody’s Downgrades Compass Diversified Credit Rating as Refinancing Risks Mount",
-   "source": "SGB Media",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOazY0SGo5TEhpQnBWU3NRTC0zVGM3YWFXaXVjZVhEUjJEZ0x0cURFTHZUZ0J1Mm5WdjRNVnBXT3NoUzNLamh2emx0Q2JIT2ROczB0eVk5T1g2V3pqZWp4WEhFekRIeDdMUDFRckF6ekJmS3JzNW0xa2Y2TEhUVHAxOV80alNjX2NfMmlES1dSRmNFNkRVUEhiSXhtcXNkWlFMUV9F?oc=5",
-   "published": "2026-12-23T06:34:28.000Z",
-   "feed": "Refinancing"
-  },
-  {
-   "headline": "John Hancock Emerging Markets Debt Fund Q3 2026 Commentary (JEMIX)",
-   "source": "Seeking Alpha",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeDNUdW5rY001aHpDQUlWdDRDd1dMWFF3aDZVT0h1TUVkaUFaWVpuYW5lOVJXMXNVU2dEWl82b2RaZFNuV3VaWk1RalI3dkJNaFZGVmoxNHJncnJ5eUJpWHZfY2dKeFlPUEx3SVB1ajl5d3FBeU9FRS03eHplTTU5aFYtN2owRFZlaFc5a3JQYWk4WWpBNU9VWllzOFJSOEx0XzljaUxHTGFxV2FHUG5hZmRIb3E0V19DZks4Ml9TV3NIQQ?oc=5",
-   "published": "2026-12-23T05:38:00.000Z",
-   "feed": "High-yield bonds"
+   "headline": "Investor group raises Yamada Holdings stake to 17.48%, with take-private on its list",
+   "source": "Tokyo Brief",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM185Y0pVaEV6QlJZZ1NVemRNR1VGd2dCUEdtb3pPaFVfclpYR3o5ZkEtZEhYNHpsQnNqQThpTW0xVnYxNVNGdW5rVzQybjZGNzhhVjVEU2djQ0ZtZU91bU1RTUc1RmIycWxJM3pNRjg3enVyTlZfTVdqLXUtVVpvdHFyOFF5TnVpV3BzZWYxVHo?oc=5",
+   "published": "2026-12-23T11:05:15.000Z",
+   "feed": "LBOs"
   }
  ]
 }
