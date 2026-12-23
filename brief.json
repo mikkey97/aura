@@ -1,17 +1,17 @@
 {
- "date": "2026-12-22",
- "generatedAt": "2026-12-22T19:05:00.533Z",
+ "date": "2026-12-23",
+ "generatedAt": "2026-12-23T11:01:47.659Z",
  "databaseSaved": true,
  "stories": [
   {
-   "id": "69680fbd153e88c254b8",
-   "headline": "The Dollar Share in FX Reserves Is Rising",
-   "summary": "It is often suggested that the dollar is becoming less important in the global economy. Subscribe for daily updates.",
+   "id": "1925257b8398d1028efa",
+   "headline": "Long-Duration Assets, Long-Duration Liabilities: A Natural Match",
+   "summary": "The ongoing manufacturing boom is not in T-shirts or socks. Subscribe for daily updates.",
    "facts": [],
    "connections": [],
    "slot": "slok",
-   "date": "2026-12-22",
-   "published": "2026-12-22T19:04:43.587Z",
+   "date": "2026-12-23",
+   "published": "2026-12-23T11:01:29.860Z",
    "tags": [
     "rates"
    ],
@@ -19,19 +19,19 @@
    "sources": [
     {
      "name": "Apollo · The Daily Spark",
-     "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/the-dollar-share-in-fx-reserves-is-rising"
+     "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/long-duration-assets-long-duration-liabilities-a-natural-match"
     }
    ]
   },
   {
    "id": "c5825b47a1dfe67cb2e1",
-   "headline": "OpenAI's agents held a wedding...",
+   "headline": "Gen Z backlash to AI content is growing...",
    "summary": "",
    "facts": [],
    "connections": [],
    "slot": "brew",
-   "date": "2026-12-22",
-   "published": "2026-12-22T19:04:43.872Z",
+   "date": "2026-12-23",
+   "published": "2026-12-23T11:01:30.104Z",
    "tags": [],
    "feed": "Morning Brew",
    "sources": [
@@ -42,269 +42,269 @@
    ]
   },
   {
-   "id": "a264f00ec90daff34e79",
-   "headline": "Brightspeed to reorganize following Chapter 11 filings",
-   "summary": "Internet provider Brightspeed is seeking bankruptcy court protection through Chapter 11 filings to undergo a corporate reorganization, according to court records.",
+   "id": "6f230350d2fc8e47c3c2",
+   "headline": "Euro holds below 1.0700 with all eyes on US PCE inflation report",
+   "summary": "The EUR/USD exchange rate flatlines below 1.0700, near a 21-month low of 1.0663, as investors await the upcoming US PCE inflation report and final Q3 GDP data.",
    "facts": [
-    "Internet provider Brightspeed is seeking bankruptcy court protection through Chapter 11 filings to undergo a corporate reorganization, according to court records."
+    "The EUR/USD exchange rate flatlines below 1.0700, near a 21-month low of 1.0663, as investors await the upcoming US PCE inflation report and final Q3 GDP data."
    ],
    "connections": [
-    "This corporate distress and restructuring impacts credit markets and default risk assessments for leveraged telecom borrowers."
+    "It directly dictates Federal Reserve monetary policy expectations, shaping future interest rates, bond yields, and cross-border deal-making costs."
    ],
-   "slot": "credit",
-   "date": "2026-12-22",
-   "published": "2026-12-22T17:25:03.000Z",
+   "slot": "rates",
+   "date": "2026-12-23",
+   "published": "2026-12-23T09:26:44.000Z",
    "tags": [
-    "distressed"
+    "inflation"
    ],
-   "feed": "Restructuring",
+   "feed": "Inflation",
    "sources": [
     {
-     "name": "Johnson City Press",
-     "url": "https://johnsoncitypress.com/news/489114/brightspeed-to-reorganize-following-chapter-11-filings/"
+     "name": "FXStreet",
+     "url": "https://www.fxstreet.com/news/euro-holds-below-10700-with-all-eyes-on-us-pce-inflation-report-202612230926"
     }
    ]
   },
   {
-   "id": "c908f871350a55c7a669",
-   "headline": "Weekly Recap: KNOP directors reject sponsor buyout and raise distribution nearly fourfold",
-   "summary": "Independent directors of KNOT Offshore Partners LP (NYSE:KNOP) rejected an unsolicited take-private offer from their sponsor after failing to agree on terms. Simultaneously, the company raised its quarterly distribution per unit three times, nearly quadrupling it.",
+   "id": "d4be23aa75deb46a22d8",
+   "headline": "The Maturity Wall Will Split Large Caps From Small Caps",
+   "summary": "A $2.1 trillion credit maturity wall approaches by 2030, hitting small-cap companies hardest. While the median Russell 1000 covers interest 5.5 times, the median Russell 2000 covers it just 1.6 times.",
    "facts": [
-    "Independent directors of KNOT Offshore Partners LP (NYSE:KNOP) rejected an unsolicited take-private offer from their sponsor after failing to agree on terms. Simultaneously, the company raised its quarterly distribution per unit three times, nearly quadrupling it."
+    "A $2.1 trillion credit maturity wall approaches by 2030, hitting small-cap companies hardest. While the median Russell 1000 covers interest 5.5 times, the median Russell 2000 covers it just 1.6 times."
    ],
    "connections": [
-    "This highlights ongoing corporate governance tensions in take-private buyout negotiations and aggressive cash return strategies within master limited partnerships."
+    "Refinancing at elevated rates threatens highly leveraged small caps, turning low valuations into potential value traps."
    ],
    "slot": "credit",
-   "date": "2026-12-21",
-   "published": "2026-12-21T11:00:00.000Z",
+   "date": "2026-12-23",
+   "published": "2026-12-23T09:34:39.000Z",
+   "tags": [
+    "lev-loans"
+   ],
+   "feed": "Leveraged loans",
+   "sources": [
+    {
+     "name": "Real Investment Advice",
+     "url": "https://realinvestmentadvice.com/resources/blog/the-maturity-wall-will-split-large-caps-from-small-caps/"
+    }
+   ]
+  },
+  {
+   "id": "e46612d30c8aad286e84",
+   "headline": "Mizuho to form Japan buyout loan fund as deal boom persists",
+   "summary": "Mizuho Financial Group is forming a buyout loan fund to tap outside money and meet rising demand for acquisition financing in Japan amid an ongoing deal boom.",
+   "facts": [
+    "Mizuho Financial Group is forming a buyout loan fund to tap outside money and meet rising demand for acquisition financing in Japan amid an ongoing deal boom."
+   ],
+   "connections": [
+    "This highlights how major Japanese banks are innovating with alternative capital structures to fund surging corporate M&A activity and leverage demand."
+   ],
+   "slot": "credit",
+   "date": "2026-12-23",
+   "published": "2026-12-23T05:39:00.000Z",
    "tags": [
     "lbo"
    ],
    "feed": "LBOs",
    "sources": [
     {
-     "name": "TradingView",
-     "url": "https://www.tradingview.com/news/tradingview:b8b8168be3a00:0-weekly-recap-knop-directors-reject-sponsor-buyout-and-raise-distribution-nearly-fourfold/"
+     "name": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/business/2026/12/23/companies/mizuho-buyout-loan-fund/"
     }
    ]
   },
   {
-   "id": "946aff2e2df75032293e",
-   "headline": "Fed Rate Hikes Could Rattle Stocks in 2027. Here's What History Says Investors Should Do.",
-   "summary": "Following the Fed's rate hike to 4%–4.25% with two more expected in 2027, historical data shows S&P 500 returns typically weaken for four months before recovering to post gains over the next year.",
+   "id": "c9baa637165c88e2ed88",
+   "headline": "Optimum files for Chapter 11 bankruptcy",
+   "summary": "Internet service provider Optimum filed for Chapter 11 bankruptcy to slash its debt from over $25.3 billion to $7.4 billion—a 70% reduction—with CSC Holdings receiving 95.55% of recognized equity, while customer service remains unchanged.",
    "facts": [
-    "Following the Fed's rate hike to 4%–4.25% with two more expected in 2027, historical data shows S&P 500 returns typically weaken for four months before recovering to post gains over the next year."
+    "Internet service provider Optimum filed for Chapter 11 bankruptcy to slash its debt from over $25.3 billion to $7.4 billion—a 70% reduction—with CSC Holdings receiving 95.55% of recognized equity, while customer service remains unchanged."
    ],
    "connections": [
-    "This matters because higher rates increase borrowing costs and discount future earnings, impacting credit markets, valuations, and deal-making."
-   ],
-   "slot": "rates",
-   "date": "2026-12-22",
-   "published": "2026-12-22T17:13:02.000Z",
-   "tags": [
-    "fed"
-   ],
-   "feed": "Federal Reserve",
-   "sources": [
-    {
-     "url": "https://www.fool.com/investing/2026/12/22/fed-rate-hikes-could-rattle-stocks-in-2027-heres-what-history-says-investors-should-do/",
-     "name": "The Motley Fool"
-    }
-   ]
-  },
-  {
-   "id": "e8a983d89fef1d3823af",
-   "headline": "CBL Properties (CBL) Closes $30.8M Loan Refinancing",
-   "summary": "CBL Properties refinanced a $30.8 million, five-year loan at an 8.0% interest-only rate, secured by The Outlet Shoppes at Laredo, to repay an existing $29 million balance.",
-   "facts": [
-    "CBL Properties refinanced a $30.8 million, five-year loan at an 8.0% interest-only rate, secured by The Outlet Shoppes at Laredo, to repay an existing $29 million balance."
-   ],
-   "connections": [
-    "It extends the company's debt maturity runway to 2028 without altering operating guidance."
+    "This massive restructuring highlights credit market distress in high-leverage telecom deals and demonstrates how debt-heavy firms negotiate balance sheet deleveraging with creditors."
    ],
    "slot": "credit",
    "date": "2026-12-22",
-   "published": "2026-12-22T16:30:00.000Z",
+   "published": "2026-12-23T03:45:25.000Z",
    "tags": [
-    "refi"
+    "distressed"
    ],
-   "feed": "Refinancing",
+   "feed": "Restructuring",
    "sources": [
     {
-     "url": "https://www.tradingview.com/news/tradingview:a5ee69aaf0bf5:0-cbl-properties-cbl-closes-30-8m-loan-refinancing/",
-     "name": "TradingView"
+     "name": "cbs19.tv",
+     "url": "https://www.cbs19.tv/article/money/business/optimum-chapter-11-bankruptcy/501-e023debc-d2bf-4cd9-b1e6-62ac7f42916e"
     }
    ]
   },
   {
-   "id": "0eed829463bb8c69a182",
-   "headline": "Rising Oil Prices, Treasury Yields Help Stall S&P 500 Santa Rally",
-   "summary": "Rising crude oil prices and Treasury yields reached nearly three-week highs amid U.S.-Iran conflict escalations and a chip stock dive, stalling the S&P 500's Santa rally.",
+   "id": "86c99919100439f8f6d1",
+   "headline": "Corporate Debt Maturity Wave Looms in High-Rate Era: $460 Billion in Junk Bonds and Leveraged Loans Due in 2028",
+   "summary": "Junk bonds and leveraged loans maturing will surge from $150 billion in 2027 to $460 billion in 2028, with $2.1 trillion due by 2030, hitting over-leveraged companies facing high interest rates.",
    "facts": [
-    "Rising crude oil prices and Treasury yields reached nearly three-week highs amid U.S.-Iran conflict escalations and a chip stock dive, stalling the S&P 500's Santa rally."
+    "Junk bonds and leveraged loans maturing will surge from $150 billion in 2027 to $460 billion in 2028, with $2.1 trillion due by 2030, hitting over-leveraged companies facing high interest rates."
    ],
    "connections": [
-    "This combined action ratcheted up Federal Reserve rate-hike pressures, directly impacting borrowing costs and credit market conditions."
+    "It highlights mounting credit distress and rising defaults, signaling the end of easy refinancing for vulnerable borrowers in private equity and corporate debt markets."
    ],
-   "slot": "rates",
+   "slot": "credit",
    "date": "2026-12-22",
-   "published": "2026-12-22T15:36:00.000Z",
+   "published": "2026-12-23T00:55:00.000Z",
    "tags": [
-    "treasuries"
+    "lev-loans"
    ],
-   "feed": "Treasury yields",
+   "feed": "Leveraged loans",
    "sources": [
     {
-     "url": "https://www.investors.com/news/oil-prices-treasury-yields-stall-sp-500-santa-rally/",
-     "name": "Investor's Business Daily"
+     "name": "BigGo Finance",
+     "url": "https://finance.biggo.com/news/278e350c-f070-4c52-8bfb-aaf2cd9a1a5f"
     }
    ]
   },
   {
-   "id": "2d417ab49757822c2ed7",
-   "headline": "Three Charts That Explain Why Credit Card Companies Are Fighting an Interest Rate Cap",
-   "summary": "Americans owed $1.29 trillion in credit card debt by late 2026, paying over $160 billion in interest in 2024 as average APRs surged to 22.8 percent. Despite risks, credit card lending yields a 6.8 percent return on assets.",
+   "id": "14fffeb4bc88b9c2c9c6",
+   "headline": "Q4 2026 PE Exit Pacing: Expectation Versus Reality",
+   "summary": "PitchBook reports that the 2021 US private equity vintage is exiting slower than past cohorts, with 75.9% of deals still held after nearly five years. Current exit values convert a much smaller fraction of NAV into liquidity compared to the 2021 peak.",
    "facts": [
-    "Americans owed $1.29 trillion in credit card debt by late 2026, paying over $160 billion in interest in 2024 as average APRs surged to 22.8 percent. Despite risks, credit card lending yields a 6.8 percent return on assets."
+    "PitchBook reports that the 2021 US private equity vintage is exiting slower than past cohorts, with 75.9% of deals still held after nearly five years. Current exit values convert a much smaller fraction of NAV into liquidity compared to the 2021 peak."
    ],
    "connections": [
-    "High profitability and excess returns—driven by interchange fees covering rewards and massive marketing spending—disprove banks' claims that rate caps would hurt viability."
+    "Slow exit pacing traps capital, delaying distributions to limited partners and hindering future private equity deal-making and fundraising cycles."
    ],
-   "slot": "rates",
+   "slot": "credit",
    "date": "2026-12-22",
-   "published": "2026-12-22T13:27:42.000Z",
+   "published": "2026-12-22T21:15:20.000Z",
    "tags": [
-    "fed"
+    "private-credit"
    ],
-   "feed": "Federal Reserve",
+   "feed": "PitchBook News",
    "sources": [
     {
-     "url": "https://tcf.org/content/commentary/three-charts-that-explain-why-credit-card-companies-are-fighting-an-interest-rate-cap/",
-     "name": "The Century Foundation"
+     "name": "PitchBook",
+     "url": "https://pitchbook.com/news/reports/q4-2026-pe-exit-pacing-expectation-versus-reality"
     }
    ]
   }
  ],
  "quote": {
-  "date": "2026-12-22",
-  "quote": "Loss is nothing else than change.",
+  "date": "2026-12-23",
+  "quote": "If it is not right, do not do it: if it is not true, do not say it.",
   "author": "Marcus Aurelius",
-  "source": "Meditations IX.35, George Long translation (1862)",
-  "theme": "Loss is change"
+  "source": "Meditations XII.17, George Long translation (1862)",
+  "theme": "Simple integrity"
  },
  "latest": [
   {
-   "headline": "Fed Rate Hikes Could Rattle Stocks in 2027. Here's What History Says Investors Should Do.",
-   "source": "Nasdaq",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTVctX2p0V1Y4SndBcWxSWkNFQVlyMUtfSDJHYTVRV1haV1JfVnpnd3R0WVFGUFloRUJQQ1lSajA2dHhLTDFYUFJ2S181dEhtYXZHY3hBMWs2RG1iLU9HQ2FmLWFQNDl4N0Z0bEJzTV9xdTY5WWhaWnlDYTczN0FCVmVqU2dUTXNybmhyV0k0elltNnhFLXdQdHNKMW1wRGxiT25yczlDR0dTcEVQazA4eEdjMERJZw?oc=5",
-   "published": "2026-12-22T17:33:00.000Z",
-   "feed": "Federal Reserve"
+   "headline": "Mizuho targets $18.6bn leveraged buyout fund, among Japan's largest",
+   "source": "Nikkei Asia",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc3Y3YnVFRFo4UmxnM0VxeGpVTGE5akZHdUltQTduNW5EZHczTS1sbEU2VVJsZV95bmZMem5xaTBtUlNCOFlCaTQzWktyeE9ZNXRUQVFIVXJ2dU8wRlRieGljNXVUelZUaXFVWE50NE15Z0N5Y2c5WTc5LUh6aTVyU2VDN3RkNWNrdFZibDRhajZlaVJaSnFEVW5tYlBkY0FpMWd1Wld1c2NxQQ?oc=5",
+   "published": "2026-12-23T09:55:00.000Z",
+   "feed": "LBOs"
   },
   {
-   "headline": "Brightspeed to reorganize following Chapter 11 filings",
-   "source": "Johnson City Press",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONzlhTEg4US03djBZUDdSbUZtNm5DQmJMdEY3WGRPQTNRVU53eTRzSUFxZmVpVU5ZV2V1R3J5bXhDNG5INkVPQlRJbDB1TEM3aDBUWkJkV0dHcWtTekVVZnRWUjhpdXJkYTlnWnd1dmpKenlCSXNwVnR1X193SDFFdFV2ME9BWEg1UVJWaW9IQjd2R19XcnpXM1hpdjM?oc=5",
-   "published": "2026-12-22T17:25:03.000Z",
-   "feed": "Restructuring"
-  },
-  {
-   "headline": "CBL Properties Closes Refinancing of Loan Secured by the Outlet Shoppes at Laredo",
-   "source": "Quantisnow",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV2FGRUFwZWZKOE9BQVp0ZGJUMjRVUFl6dWJaZlp6dXNCSWplNWwwSjNiejVENVRJaFBwRFJmalhJT0taX2EwZGEyR3BZWmxoVzlFT0g1eDBDcWo5NXZ0NktpZld0X3ZnaUdHSzZ5dTFoSkwwa0JUTFVqSHkySGUzWWZubTRrT204VnNLYnJWcVJjbU1ESmNiWlpUWC1rMnI5SFRrZFJ1Qy12dw?oc=5",
-   "published": "2026-12-22T16:40:12.000Z",
-   "feed": "Refinancing"
-  },
-  {
-   "headline": "CBL Properties (CBL) Closes $30.8M Loan Refinancing",
-   "source": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRlpyZkE0S1U4WG1DTHQ2N3JzMzdNWjBYVUtQckRqNDE3eHI2OHhOT0FKYVdBcnZ5bGhsTU81ck9Ld3R1dTgyaU5yUlIxV3FUalhSckN5aFlwdTdKcUxVSGoyRkhoVUZjWGlzZUx3WXY5ODNHX0dWQVpoSGxSa00yd0x0Vk9OekpTcXBIUUhiRFBJNWhFYjk4elhZOUV2NXVrbDlPZHRnQk82QjM1V2o4?oc=5",
-   "published": "2026-12-22T16:30:00.000Z",
-   "feed": "Refinancing"
-  },
-  {
-   "headline": "Houlihan Lokey, Inc. Market Cap – NYSE:HLI",
-   "source": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Zc0wxdk9EWW9XSzNyYU5YZDJsT3pocmd0VGZYaHVFWERid1dfNnpvUTVPaGlYRTIzbWlObV9kbnN4ekdkUFhnbVNHWTREaHNGRG1Sd0NGcXZkSG80TEdObE02MVhDSzEzMXNvQnRIR3Y3ak5zdHc?oc=5",
-   "published": "2026-12-22T15:31:14.000Z",
-   "feed": "Houlihan Lokey"
-  },
-  {
-   "headline": "Up next for private credit: Bigger winners, bigger losers and more diversification",
-   "source": "Pensions & Investments",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZzVpMk5KcnpNb1RsY2d3R2VVR1RXaUhrZ0xOMEtrUlE3VFZWN2FLMDJhdFRiejc3ZFJOUW1tbGg1MWU5dGJqaXMyeUthVnFMUjVLcnJWQzdfNTBvbzlPWU9uOHRMZXhfclVzN19hQXBuWGlhcC1TWEhVdmZnMmhVSlRiVnJuSjYwVEExZTZoZWZTU0FHWFd3RWxxZFJEMDBUQkhoZU16Z2VmNjZLT29IQ0xUU0NvRmRBWU5RRkFiaUFrN2JOeUtYSFJuTnVDamxKcU5XbmFZQ2pVVFhO?oc=5",
-   "published": "2026-12-22T15:00:00.000Z",
-   "feed": "Private credit"
-  },
-  {
-   "headline": "More Software Firms Agree to Higher Funding Costs to Extend Debt",
-   "source": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNzdzelc4X3hoREZUZDUzQ3ZGOWlmNEp5dklobGZBSDVkYzdWY2c3X2VrellJUFVMdjBkZW1zSzZBQW4tQUNBek1xUTlPWDBpYUs1TVZUbzhfQV92ZEtxdkpSb08xX29QZHltc2FidzV3ZjNCd0dxQkxOaUVUT1ZOZU1ES3ZfWG9sUUR0OUgzYUUzR2Z6Y0kwYmE3cF9CMkRLNnRfX01yd2hKMXgxTnBHMDVya1JXdw?oc=5",
-   "published": "2026-12-22T14:02:33.000Z",
+   "headline": "The Maturity Wall Will Split Large Caps From Small Caps",
+   "source": "Real Investment Advice",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTjZLcGNKSjd2X2c5WVA5T0IzUDkxYWYtYUxTeWZCeUczRDh1aDJGQ1JiMjJJRmxfLUMxWFJuSnhrREpNaU1zSGxZNUk0ckd5czVGRU4zbjliNzFjMkdKWTNkN1pUcGlCSzFwTkJIckVGUlJRbWdrQUlXUEJRYmV2LWd0dE5jZGxqSTBLWDlqSEhqcjNhLWFPNTRrMzNjYVVmTjhSWXFKYw?oc=5",
+   "published": "2026-12-23T09:34:39.000Z",
    "feed": "Leveraged loans"
   },
   {
-   "headline": "Silver Point’s Michael Gatto Steps Back From Private Credit Role",
-   "source": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON2pvVEVjYUlybVJ5VlpkNTA3elYzaUpHLWc4YjB2WFhVSE5yeDFvbENiUEYtQ180WmdEWkNGS05NQk1sb3dFaER4eFJLZHN6UE9vRjRtdkJraXkwbUdNLW5ZWnc3VmJYMGFzOWVZYmVzclhsS0xvU25OSWFsQTlyTlk0VjZFcVpxUGhKVm9mLXhRR2MyVlUxZTV4WVZkS3g0bkpmcjhabTJaeEFsSWxELTNUR2oxdw?oc=5",
-   "published": "2026-12-22T13:30:00.000Z",
+   "headline": "Euro holds below 1.0700 with all eyes on US PCE inflation report",
+   "source": "FXStreet",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONnVZU0d1eEJtTWJESlkxTHRjNmZLMm1ucmRQbFRoUWdyV1ZheHpXalBvaExSVWdiblFFZlc1dE93UWJPSkhRUjFkWVRlM0ZTemNfd3RKNHNoV1I0bUJ5ZWc2djNJNjR4azZmLXZ3RjZpd292el9QbmhXM1N4ZVRlcGhmT1BOdzZqMXFlNkxzb1VzaFd4WGhfQkM1ZVFleE1XajAyRnlnWV9mQQ?oc=5",
+   "published": "2026-12-23T09:26:44.000Z",
+   "feed": "Inflation"
+  },
+  {
+   "headline": "Dollar holds near 21-month high ahead of final US inflation reading of the year",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
+   "published": "2026-12-23T09:22:33.000Z",
+   "feed": "Inflation"
+  },
+  {
+   "headline": "2026 Year-End Review: Private Credit Continues To Keep Restructurings Out Of Court",
+   "source": "Legal 500",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQd0tXUk15cGdxb1M1elNxVTZmb3BDUW1jY3dEN3lDRkR0TVpDaFpHc1MyOC1hOGx4Vnl6STFwZExTVDhKNVRydzVRV1B1TFdUbmtUZVMwTXN6azlDUG42SzNVVHRMV2RCY0JIR0VKMUVJdkZaZmVwMUNYNlZoeGVna3ZJTXNPdTBwM29mVHRSdVZGcmp2dGJ2MnJuTHRMb1lFQlZDN2liSWlXRldUUnctVlBSelRadGJhZ1FKWXRaZGR3YkVWQ0JMMW1GT1pkcHJVTks4Wm1YQ2I1TVRQVUdIWERpMDVxaVB5?oc=5",
+   "published": "2026-12-23T09:12:10.000Z",
    "feed": "Private credit"
   },
   {
-   "headline": "Three Charts That Explain Why Credit Card Companies Are Fighting an Interest Rate Cap",
-   "source": "The Century Foundation",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeWtCN3lGUjg0Mm5waURfY1I0R1lnQ1h1NnQ5T19uSnpPS2dwNVdGeDk1Z2M3UHVONjhGX2pidWY4cmJFUng2ZGdzd0M5WVhoQTg2OHNTSk5Dcm14N0d1M05RVFBTTHdhMzJSUmV2VE5XdXZPUnloNmV5ZWpSV1drOE1OcEprODVoN1R2MVdnaDN5b2dQWkJqenhwb0VmVmFVYWU1NFNjdi0ycl9nQXhmMzB1bE1zdC1ZWkt2Ym9B?oc=5",
-   "published": "2026-12-22T13:27:42.000Z",
-   "feed": "Federal Reserve"
+   "headline": "Venture enters 2027 how it entered 2022: rich on paper",
+   "source": "PitchBook",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWk8yN01SRnlWd2RpZmtVYU5OcHJIbE93bmNFS3ZJT3RPeWc5azZjSUw5SFJqbTJKMHU2NWFDVE9jVmJSZDhwNzVYdWRBVTBQQlkyLVRxN0gtQWhSZUltXzJ2VGxZREVzTE5lbHNKZENPblRnT0M5OHlqNlNfa0F5bkRlT0N5YVgySWo3ME00bVBVZ2pTZFBrVw?oc=5",
+   "published": "2026-12-23T08:27:00.000Z",
+   "feed": "PitchBook News"
   },
   {
-   "headline": "Senegal secures $2 billion IMF rescue, paving way for debt restructuring",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVE1hT01oa2hGMFlDRkhJWUkwaWNOX1lFZ1VnUmNVb3h3V3FhaDRqbkU0enJaRC1rMDFoS2NBSzFWQlhwYUJlYVBOblBiR0lXRVAtUjlPVHlNMExiSndPdjh5SDBsSjFKWktoUUdKU25tYUgwSEdUa3ZfZ0EzZkNQdUhPVmk2ZXlKckstRjViWTl1NjNEMWZQeGV1WE5Nek14LU52Wi1CVFFnWldMVFp0Vk5JSWxiTWNzRzVwbEdUM0JXVVNXT1E?oc=5",
-   "published": "2026-12-22T12:11:01.000Z",
-   "feed": "Restructuring"
+   "headline": "Moody’s Downgrades Compass Diversified Credit Rating as Refinancing Risks Mount",
+   "source": "SGB Media",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOazY0SGo5TEhpQnBWU3NRTC0zVGM3YWFXaXVjZVhEUjJEZ0x0cURFTHZUZ0J1Mm5WdjRNVnBXT3NoUzNLamh2emx0Q2JIT2ROczB0eVk5T1g2V3pqZWp4WEhFekRIeDdMUDFRckF6ekJmS3JzNW0xa2Y2TEhUVHAxOV80alNjX2NfMmlES1dSRmNFNkRVUEhiSXhtcXNkWlFMUV9F?oc=5",
+   "published": "2026-12-23T06:34:28.000Z",
+   "feed": "Refinancing"
   },
   {
-   "headline": "Cornerstone Building Brands Plans Chapter 11 Restructuring",
-   "source": "Roofing Contractor",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZUltcWJaY3Q0SWFBUU5ncFV0cXJ6X19EbC1UT1lhc01oRWRValdzSDJNdW5zTU44NEREeGN4SDlKQXhOWUJpajBDcTRVRnpGYU95VkRHZ0g1M2J6M2UzYkNzTGVTSmhXc1NGWG9ZOEkxZ0tIRVFFWXY1cXdxdVRTZy12R19yMmZ3bXRPZzlNNWt5WjNDbGJLbDZZTGl0Smoyek16NjhtSVU3WDNE?oc=5",
-   "published": "2026-12-22T12:00:00.000Z",
-   "feed": "Restructuring"
+   "headline": "Mizuho to form Japan buyout loan fund as deal boom persists",
+   "source": "The Japan Times",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTGZfSWRpeGRJOXNFUFRWeDdTaXhhek12VHF4NTJxWmczbmlzSENKam52N3lIbWtJNXhzNEF4cFpkVlZsaHBXVTZoczN6MWJhTTg4azlzalJZVDR6NUp2OFdKNUhwYzVoTWVaZ25kT2JtT2djNWkzb0VRV1JYZmFsaENxUUZpbUYwc0JR?oc=5",
+   "published": "2026-12-23T05:39:00.000Z",
+   "feed": "LBOs"
   },
   {
-   "headline": "U.S. Treasury Yields Rise Following Flurry of Economic Data; Eurozone Yields Mixed",
-   "source": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSFdPcFl3UlZ2NmtySkx5M21RVlU1WDc5OFAxNUplVDZSRFkyeGIwOU9tVDktek9ya1dFU2F5cWVvclN5bjRIU1p2RkNtUVBjYTZjM3pnZmM1bGpJWEpnamVxR2FzRXpPWjFZNWU3bno4S2FsblQzUk5jR2ZqdDJwek9XY1Z2S2l5NWtQREtYcTBob1g2OVZ0TWxqSGJYWDdmU094TXlzLXdranNJalFDV2dUNUxHLUx4RTY0dzRodDQzM0stY213VG1UUUk?oc=5",
-   "published": "2026-12-22T10:39:58.000Z",
-   "feed": "Treasury yields"
-  },
-  {
-   "headline": "This 11.2% Payer’s “End of Year Sale” Just Got Even Better",
-   "source": "Contrarian Outlook",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbnVFVWZEZWQ2VVNDR3N0WXpMWXd6NFY2a2YySzEtbkQ1S3dPMVdfNTh0M1NpNHdFZFRoMVlWcTNGQmZhT3VxUC13WWxDZ19LQ2RTUmxydHc2RkRQdXdoWnBoVVdlSkVScVBjaF9qZndhMjRMVGhWMVJRekRtMXpXV2dMUU1SQ3dJMXZVV2F3?oc=5",
-   "published": "2026-12-22T10:04:38.000Z",
+   "headline": "John Hancock Emerging Markets Debt Fund Q3 2026 Commentary (JEMIX)",
+   "source": "Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeDNUdW5rY001aHpDQUlWdDRDd1dMWFF3aDZVT0h1TUVkaUFaWVpuYW5lOVJXMXNVU2dEWl82b2RaZFNuV3VaWk1RalI3dkJNaFZGVmoxNHJncnJ5eUJpWHZfY2dKeFlPUEx3SVB1ajl5d3FBeU9FRS03eHplTTU5aFYtN2owRFZlaFc5a3JQYWk4WWpBNU9VWllzOFJSOEx0XzljaUxHTGFxV2FHUG5hZmRIb3E0V19DZks4Ml9TV3NIQQ?oc=5",
+   "published": "2026-12-23T05:38:00.000Z",
    "feed": "High-yield bonds"
   },
   {
-   "headline": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-   "source": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeWdVZTlkWTFLOXZSNWRiWElGeTFSSjViMGRXbzZxbk9lUVdvMG1vaDF4ZmdRY0lFTy1vSUoyck9rczlNa0pmZzZ4MmUwMDRpTzZtNTltY2hXcktUWExJbjg3WGt3TnpqUTlUa1Z6TkhyOGVpSW5FZHFlUFlEa1pCUkVCY1B3NGJfcWI4bGp30gGTAUFVX3lxTE03Q3ZuNVpvdUdGTnVLX3kteHdoQkZvR3kzQ25OWkxRbzdvWHZvcDgwOFRvZkNKaHhXUGJCbXBrOUdQX01fNHJDT3V4eXplck9VMGhWMllTclN0TnVNR2h6S1ZGQUFZX2p3SHdrTDBqZGZBVGxQNlVwbXBCTHE3bldwLU04Z1hwbHZZOXltNHR1ZmVSRQ?oc=5",
-   "published": "2026-12-22T08:42:47.000Z",
-   "feed": "Treasury yields"
+   "headline": "Optimum files for Chapter 11 bankruptcy",
+   "source": "cbs19.tv",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOFhCOVMwX25JQlJnLW9TVjRGdnBjM0lya0Q2UlFTeUhSMGp4amNOZnNGZm9Ca1k5cHFRWXM3OWthd3Z4ZWY2azBFcS0tY1B6WVJqQ2tDSHJlUzhITENPclF5SmN1bllIbDNPSjBuQVBBblg2RlY2V2dXVFc0cExOZ3N1a3FrWlJSc3VYUVBqRFNSaHFraDNVbUFRSUhMU2xlR2U3NWtNbUxJdjFaa2JMRl9rQWk?oc=5",
+   "published": "2026-12-23T03:45:25.000Z",
+   "feed": "Restructuring"
   },
   {
-   "headline": "Wall Street’s fave new word is ‘compute’ (as a noun)",
-   "source": "Morning Brew",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQXFWX2NZeDgwWjNnMFFRaVZxOUYwUzROMXRzQ21aQlBvalJMdXhPOUxCVGdnMjFxZHJqMUxnRWJWSjdDb0dVRjJHVVVNMlMwY0tyMklxVlpfVzRPVUhpMFNGNmpIZ0o5ZzJXTm53OTFXT0lhaDNlRGFuSWhPcGowN2hvcFVzeHhmbjhN?oc=5",
-   "published": "2026-12-22T06:01:00.000Z",
-   "feed": "Morning Brew"
+   "headline": "Senegal secures $2 billion IMF loan as debt restructuring looms",
+   "source": "France 24",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU0tGZzcxMTZRU1N2aHpnWWJHVVNjQm04azhwVzhFS29NdTA3ZGRTY2ZkekR1YXh2REVZXzRacFhlV0hDanlTcDdGTGE4M1FCdW82YUQtejJPM0g3TWhJeFdLZHNadHBzYnRuYWl6OXpFekFCWm1VSTNXMlFzdXM1dng1R29rTjc3aktBVG9ZODlING9LU2VtMGtRbWdYOEVJNW1OdUlzbXlSdw?oc=5",
+   "published": "2026-12-23T01:54:07.000Z",
+   "feed": "Restructuring"
   },
   {
-   "headline": "Tue, Dec 22nd, 2026 — Solve this Brew Mini: Mint condition",
-   "source": "Morning Brew",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92Q3ZVR2VxMFFjSkJoNWxCSl9RSV8tNk8yY3FkSUQ3R1FLQWFxRTc4WGNZZ3Ewc3k2VTB3SzM2UllnMThlY3M5eEVIYzRpNnlSLTAwdVd3cnlvUXU3R3pxNmpBdHViT3U4ZGc?oc=5",
-   "published": "2026-12-22T05:38:29.000Z",
-   "feed": "Morning Brew"
+   "headline": "Corporate Debt Maturity Wave Looms in High-Rate Era: $460 Billion in Junk Bonds and Leveraged Loans Due in 2028",
+   "source": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04U1R1Qm12dEI4WFdGaUt1QnpVWV81S2wtTmcwQkRBWjhDd1l3cnpDT0tmS2YycHlicUVmZkhYYWt4UFZIcEN2ZWZHU3NpY1E2elpDWnNXVEd0MElFcVd4TkR3WmRHRWpNN1Q2SDFaU2ExYi1VS3c?oc=5",
+   "published": "2026-12-23T00:55:00.000Z",
+   "feed": "Leveraged loans"
+  },
+  {
+   "headline": "Franklin Templeton closes $175 million CLO equity fund",
+   "source": "Asset Securitization Report",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPY1dwdVp2OUQ4LVBZbmpNQVJ0VGNfaGpyZEpXWUZfa1V2LWE2NmNlbUdGTEpmQ01wM2hhOVZvb0tSdi1IRlN4YkE4dTJUUjVxc1MyS2NxTjNxeko4ZEFZUGZTZV9ua0liZG9BcnlXeFBubEhXOXladVNfYXhpXzRPWTlEaTFKZ21DYXZtM1BXUnN1UGwxR3NoeWZR?oc=5",
+   "published": "2026-12-23T00:15:26.000Z",
+   "feed": "CLOs"
+  },
+  {
+   "headline": "All I want for Christmas is 27,467 barrels of bourbon",
+   "source": "PitchBook",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVENodC11RWdSVVQ4eU9Ja2xucUxyU2s4ZWVaVERoREZfNjFLRWk3bW9tMHpEd1ZoZnVOV2xJZERjUzZyMHhvazVObzgyeWpiZ1h4em1xLWJFVXoyWHRfTURxVXJGZ3AwVXY3cF9Qa3BMMHlYLUFmWDhTNlJYLXJ2c21xM2RJeURwWXJfR1UzV2tubHc?oc=5",
+   "published": "2026-12-22T22:54:21.000Z",
+   "feed": "PitchBook News"
+  },
+  {
+   "headline": "Bumble’s $300 Million Private-Credit Financing and Take-Private Plan (BMBL)",
+   "source": "AlphaStreet",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUkE2T2h2QUVvdUZiZTdUWFM3M29KMlA4LXdkM2pYMEYzOTZpcXF0bVlQWDR2T3RidUJFV2taOVg4ckVRTkpfQW1ULWNnb3BHTUlyUWViSmhHTG91NFZXNExSaVVCLVo2cDNjcmlrNUlyaFRUVHN6U2JUWUhHdU5ENDRNRTJWU1lKZEdQc0VVS1c2RUItalNFZy1ueDFiVHpxMUxN0gGoAUFVX3lxTE9RNHg4aWxabEt6MHJEYWJmYUJpekhBdXVPX2RKTTFNNEpPamMzMUhsMTRHYnVDSEU5SzJLNUJ0Q3RISHM2UGZVUWw0aWttTnBrZDNVbkllQWw3QjJlUzZ4dkExTmYzbmdIbzRpOU9PWlA4d3Y0TXBlSVg1MFVSZHNsb0FTaHIzUklYNFhiaEZSaF9UVzZxcU5MSktHT0NZdlBGYmczXzl3Mg?oc=5",
+   "published": "2026-12-22T22:06:23.000Z",
+   "feed": "LBOs"
+  },
+  {
+   "headline": "Q4 2026 PE Exit Pacing: Expectation Versus Reality",
+   "source": "PitchBook",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV00yV2h3VjluSXNfS0VOaGw0aDV6WHkyRC1nVDkwbndtcGpqdEVFc3VHTkRPN1VsbVZaREdOOFpWcl9HM0dkOXZtbGNCN0FUUWdUQUlYMUhXZm5QRmZ6Z3JiZHVlSEZqdnpVTVRJZlFUTDBlblNHa1h1VGluTXJyRU5hakNiUV9oeHBLeg?oc=5",
+   "published": "2026-12-22T21:15:20.000Z",
+   "feed": "PitchBook News"
   }
  ]
 }
