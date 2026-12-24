@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "generatedAt": "2026-12-24T17:00:29.999Z",
+ "generatedAt": "2026-12-24T18:36:55.949Z",
  "databaseSaved": true,
  "stories": [
   {
@@ -11,7 +11,7 @@
    "connections": [],
    "slot": "slok",
    "date": "2026-12-24",
-   "published": "2026-12-24T17:00:18.596Z",
+   "published": "2026-12-24T18:36:43.305Z",
    "tags": [
     "rates"
    ],
@@ -26,22 +26,42 @@
   {
    "id": "c5825b47a1dfe67cb2e1",
    "headline": "Skydance needs HBO's new series to be a hit...",
-   "summary": "Skydance needs HBO's new series to be a hit. No key numbers or further details are provided in the text.",
-   "facts": [
-    "Skydance needs HBO's new series to be a hit. No key numbers or further details are provided in the text."
-   ],
-   "connections": [
-    "This situation relates to entertainment sector deal-making and investment performance."
-   ],
+   "summary": "",
+   "facts": [],
+   "connections": [],
    "slot": "brew",
    "date": "2026-12-24",
-   "published": "2026-12-24T17:00:19.148Z",
+   "published": "2026-12-24T18:36:43.606Z",
    "tags": [],
    "feed": "Morning Brew",
    "sources": [
     {
      "name": "Morning Brew",
      "url": "https://www.morningbrew.com/issues/latest"
+    }
+   ]
+  },
+  {
+   "id": "b0ab30baff46b47617b9",
+   "headline": "Gold rises as dollar eases; Fed rate hike concerns linger",
+   "summary": "Spot gold rose 0.5% to $3,641.19 an ounce as a 0.2% dollar dip eased prices, though bullion remains headed for a third weekly decline and its worst year since 2013.",
+   "facts": [
+    "Spot gold rose 0.5% to $3,641.19 an ounce as a 0.2% dollar dip eased prices, though bullion remains headed for a third weekly decline and its worst year since 2013."
+   ],
+   "connections": [
+    "Persistent inflation and hawkish Fed expectations—with high rate-hike probabilities—weigh on non-yielding gold, signaling tighter monetary conditions for credit markets."
+   ],
+   "slot": "rates",
+   "date": "2026-12-23",
+   "published": "2026-12-24T04:29:00.000Z",
+   "tags": [
+    "fed"
+   ],
+   "feed": "Federal Reserve",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/24/gold-price-today-federal-reserve-metals.html"
     }
    ]
   },
@@ -64,8 +84,8 @@
    "feed": "Treasury yields",
    "sources": [
     {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html"
+     "url": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html",
+     "name": "CNBC"
     }
    ]
   },
@@ -88,8 +108,8 @@
    "feed": "Restructuring",
    "sources": [
     {
-     "name": "Whatnow",
-     "url": "https://whatnow.com/news/bankruptcy/a-northwest-indiana-home-buying-company-seeks-chapter-11-bankruptcy-protection/"
+     "url": "https://whatnow.com/news/bankruptcy/a-northwest-indiana-home-buying-company-seeks-chapter-11-bankruptcy-protection/",
+     "name": "Whatnow"
     }
    ]
   },
@@ -112,8 +132,8 @@
    "feed": "LBOs",
    "sources": [
     {
-     "name": "Investing.com",
-     "url": "https://www.investing.com/news/analyst-ratings/needham-downgrades-commercecom-stock-rating-after-takeprivate-deal-93CH-5103875"
+     "url": "https://www.investing.com/news/analyst-ratings/needham-downgrades-commercecom-stock-rating-after-takeprivate-deal-93CH-5103875",
+     "name": "Investing.com"
     }
    ]
   },
@@ -136,8 +156,8 @@
    "feed": "LBOs",
    "sources": [
     {
-     "name": "Proactive financial news",
-     "url": "https://www.proactiveinvestors.com/companies/news/1104084/xplr-infrastructure-shares-surge-97-on-11-a-share-take-private-deal-1104084.html"
+     "url": "https://www.proactiveinvestors.com/companies/news/1104084/xplr-infrastructure-shares-surge-97-on-11-a-share-take-private-deal-1104084.html",
+     "name": "Proactive financial news"
     }
    ]
   },
@@ -160,32 +180,8 @@
    "feed": "Restructuring",
    "sources": [
     {
-     "name": "Fox Business",
-     "url": "https://www.foxbusiness.com/lifestyle/florida-pizza-chain-files-bankruptcy-blaming-high-interest-lenders"
-    }
-   ]
-  },
-  {
-   "id": "065374c2c9ae1d8a0c42",
-   "headline": "Look Ahead 2027: Investors eye private real estate credit to enhance portfolio construction, according to Principal’s Hill",
-   "summary": "Private real estate credit outperformed comparable asset classes in the first half of 2026, according to Principal's Hill.",
-   "facts": [
-    "Private real estate credit outperformed comparable asset classes in the first half of 2026, according to Principal's Hill."
-   ],
-   "connections": [
-    "This highlights strong relative performance in a higher-for-longer interest rate environment shaping credit markets."
-   ],
-   "slot": "credit",
-   "date": "2026-12-24",
-   "published": "2026-12-24T13:00:28.000Z",
-   "tags": [
-    "private-credit"
-   ],
-   "feed": "Private credit",
-   "sources": [
-    {
-     "name": "PEI PERE",
-     "url": "https://www.pei-privaterealestate.com/credit/look-ahead-2027-investors-eye-private-real-estate-credit-to-enhance-portfolio-construction-according-to-principals-hill/"
+     "url": "https://www.foxbusiness.com/lifestyle/florida-pizza-chain-files-bankruptcy-blaming-high-interest-lenders",
+     "name": "Fox Business"
     }
    ]
   }
@@ -199,6 +195,13 @@
  },
  "latest": [
   {
+   "headline": "Private credit roundup: As 2026 closes, redemptions ease and loan stress rises",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMnB0alpZVEhORkZjX3RHWnJrV2ZJTDNuSE5NZi15Q2xPVDE1Nkl6LVRHVGYwSTV5eFFqbDVFeUFiUUhhUUpVZXE5UE1aM0NocTc2MFdkcHJGclhaek10U0ZEeGdzVEMweHZmZDg1RFV1RmpOV3hhRjU5MXFJdl9sODhRWWtud3ZncVg4RlQ3aWc0c1R4dDVyWkg0ejljczc1ZG5HRVF1bTZNZlhmY2JFMjZBQ1JST3dwNnM4VUUwR2toZHc?oc=5",
+   "published": "2026-12-24T17:05:29.000Z",
+   "feed": "Private credit"
+  },
+  {
    "headline": "A Northwest Indiana Home-Buying Company Seeks Chapter 11 Bankruptcy Protection",
    "source": "Whatnow",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeUMyVEpkWUlfSzJ2a0RwTk5vUk5XX20tVEpFU1pFLVE2ZVBydFFUd3NDRWxXUW9DN2o3dTVWeE1DQlpxUU01Z1NBYUk3QVdraFpJYWxueEIwd0M3Z1N1LXJNY3pITzNwYk1PMVdkOGRwWXpseDRqTzh4MENsTmh0MnFpWk9KOVozRDlZTmw2ZS0wZmhnb0tkQ3JMem82U3p5RndkS1RUS2lMMUU0MHRGZXZTdjFHdw?oc=5",
@@ -206,17 +209,17 @@
    "feed": "Restructuring"
   },
   {
-   "headline": "Needham downgrades Commerce.com stock rating after take-private deal",
-   "source": "Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOXzN4a1RpTEhZemVKRjJIbzJGWlJYNHhoeFU3Q3pGZEZqbFdYeGd1WWd2eVpkYmgwR1ZXZWw3MUVReEQ5dGNqQThyZ3Q1U0Y3UUx1b3hyeE54bnRzczk5U0VkQWtXTjhIZ1JqbzY0WnNFSTcxbk04U0xXY1hIcllZYU1zNHBmNHRZYmpGeHoxVzNOMHVqbGhJalB3TXdOcDl3dDJuMUgwQndoSjZVcHBZa0E2eVFPcXBzZFQwbTFpOEEydWFT?oc=5",
-   "published": "2026-12-24T14:22:47.000Z",
-   "feed": "LBOs"
-  },
-  {
    "headline": "XPLR Infrastructure shares surge 97% on $11-a-share take-private deal",
    "source": "Proactive financial news",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObWF3Y2xpbW5hUmJCRmZMN004TXhXSVhtdEhUelNOLWN1QjRUNXEzOFhmZ2cyOWNodlhZQktvU3psdGh4bEVzTFpjTksyVVNVWktkc2tBRmdMdURpRTVTWmd5RldJMU9HRk9xUVNNRFdobXZjVUlMT2tYeFl0OVhzWGpQZC1QNDFLQnlTa0tkOWY2cUhxcm9CYmw1Rk5OWnNzeGVLNzZYNnZva2J2bFpJSW4zUGczcjJfb1E0eDRLbGVWaVlBTEdha2MwX1VWMzdCRk9LMQ?oc=5",
    "published": "2026-12-24T14:20:00.000Z",
+   "feed": "LBOs"
+  },
+  {
+   "headline": "Needham downgrades Commerce.com stock rating after take-private deal",
+   "source": "Investing.com UK",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeFN3MHJlRHc0VHhCR1BYTHl6U1hTbEZJZUd6WnN3R0RaZElaeVVITUNVWHdFWk44blVvUWZISHl4MnZHNjNXYzQxbXJsRHMwWklPUkxnaDNqbVNrclNVMWxYNF9rNC1nOHpiSS0zR1pHZ2tJQllPTklKVnVRT3k1TjduTmcyRzc2T3VqRHYtYzUzTUhfaEFUWFlWdzd0TW5abnJaaDktQkhFOVlMTlo3OTlXUU05VG9fd3lZZk9PVHI3MUs5cXc?oc=5",
+   "published": "2026-12-24T14:02:00.000Z",
    "feed": "LBOs"
   },
   {
@@ -269,13 +272,6 @@
    "feed": "Treasury yields"
   },
   {
-   "headline": "The Twelve Days of Christmas (Private Credit Edition)",
-   "source": "Alternative Credit Investor",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObE55UTAwdlZUZUxBYlV6WnhhS056TG5DTk9aSWJGcWU4ZHRwN01oVzVCVjM5Ty1KWm1CNkhOZnQ5NWhIZk1FRmRkY21HZFNTWTN0V2lub0Nsd2pFNDZmeTJtZ1YxSjA0MWQ0U2FJQVN5SlVOZmJUSTFQeERqckdtOHVKQ0pqRXJHSlpYRGNhSUozZl8zSk1EQnM0cW9kSnBwMDEw?oc=5",
-   "published": "2026-12-24T09:07:56.000Z",
-   "feed": "Private credit"
-  },
-  {
    "headline": "Houlihan Lokey, Inc. (HLI) Stock Forecasts",
    "source": "Yahoo Finance",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd21xdER0UmhzUGIzQXkteEJWaXhnMFFHZWpXdUh4MWQxRzByUXFhVWRYM09ycjJOS2FVQjNJZnBfbzZDNE9aTTJCY0Nscmt3cDAwUHcwNjV0VTg4Wi1DZjNoVDEwb0xQNm1rTmZNNlpYYVBlaWQ1VEZHbHRIMktQa2R4ZWhwUUtsYXltOFNvMA?oc=5",
@@ -304,11 +300,11 @@
    "feed": "Morning Brew"
   },
   {
-   "headline": "Franklin Templeton Closes $175MM of Crown City CLO Fund II",
-   "source": "ABF Journal",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVFVQYjRBNlJnMVM2a0Y0VjlvWC14T0pFeVpkaG5HOS11cDQ3YlZWR0ZoeVp0TmV3dlpHNGZxWkd2dkFmR2RWLWVnOFhmQmVkM00tZHFEZHhORXBiRThRd09GSHlhRmxWSnlLVWhpVElwQzFnZTBQaWxtREZoVFFBNWFTeVl0X08wQkpNZzNB?oc=5",
-   "published": "2026-12-24T04:26:59.000Z",
-   "feed": "CLOs"
+   "headline": "Anthropic can’t keep up with its AI agents’ lies, study says",
+   "source": "Morning Brew",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS2dBcGhaT0JYVmFoakRxTlVtd1hXSVZIb0VGakhPREFfeFdaQ3F0RVVrbVJwTnhlSnhsU1RITzJ1cjc2RGw1T3lVaUxDTThTOWN6MGtfMU1CeGJrMHBIekpCbmhHTUJJbU42Tlk2ZGpZa3ZfcWN6UUF3R1dROG1SSXphdFhZZjIycGFTbnRHcElBTG43MXE4SA?oc=5",
+   "published": "2026-12-24T05:01:00.000Z",
+   "feed": "Morning Brew"
   }
  ]
 }
