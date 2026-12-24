@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "generatedAt": "2026-12-24T11:01:31.855Z",
+ "generatedAt": "2026-12-24T17:00:29.999Z",
  "databaseSaved": true,
  "stories": [
   {
@@ -11,7 +11,7 @@
    "connections": [],
    "slot": "slok",
    "date": "2026-12-24",
-   "published": "2026-12-24T11:01:07.332Z",
+   "published": "2026-12-24T17:00:18.596Z",
    "tags": [
     "rates"
    ],
@@ -26,12 +26,16 @@
   {
    "id": "c5825b47a1dfe67cb2e1",
    "headline": "Skydance needs HBO's new series to be a hit...",
-   "summary": "",
-   "facts": [],
-   "connections": [],
+   "summary": "Skydance needs HBO's new series to be a hit. No key numbers or further details are provided in the text.",
+   "facts": [
+    "Skydance needs HBO's new series to be a hit. No key numbers or further details are provided in the text."
+   ],
+   "connections": [
+    "This situation relates to entertainment sector deal-making and investment performance."
+   ],
    "slot": "brew",
    "date": "2026-12-24",
-   "published": "2026-12-24T11:01:08.035Z",
+   "published": "2026-12-24T17:00:19.148Z",
    "tags": [],
    "feed": "Morning Brew",
    "sources": [
@@ -42,14 +46,14 @@
    ]
   },
   {
-   "id": "0f2de0020d4ceb726815",
-   "headline": "Treasury yields move lower as investors weigh the state of the economy",
-   "summary": "U.S. Treasury yields inched lower during a holiday-shortened trading week, with the 10-year down over 1 basis point to 5.011%, as investors evaluated hotter-than-expected November PCE inflation of 3.8% year-over-year.",
+   "id": "a664ab13238c8e0ff0c2",
+   "headline": "Treasury yields are little changed as investors weigh the level of inflation and the state of the economy",
+   "summary": "U.S. Treasury yields held mostly steady on Christmas Eve amid a shortened trading week, with the 10-year yield at 5.028% (up 89 basis points year-to-date) following a hotter-than-expected November PCE inflation reading of 3.8%.",
    "facts": [
-    "U.S. Treasury yields inched lower during a holiday-shortened trading week, with the 10-year down over 1 basis point to 5.011%, as investors evaluated hotter-than-expected November PCE inflation of 3.8% year-over-year."
+    "U.S. Treasury yields held mostly steady on Christmas Eve amid a shortened trading week, with the 10-year yield at 5.028% (up 89 basis points year-to-date) following a hotter-than-expected November PCE inflation reading of 3.8%."
    ],
    "connections": [
-    "Persistent sticky inflation and looming Fed rate hike expectations threaten to cause an economic slowdown, impacting borrowing costs and credit markets."
+    "Persistently high inflation and markets pricing an 85% chance of a January Fed rate hike signal ongoing upward pressure on borrowing costs and credit pricing."
    ],
    "slot": "rates",
    "date": "2026-12-24",
@@ -66,74 +70,122 @@
    ]
   },
   {
-   "id": "a6d018622e2fe6a9813c",
-   "headline": "The Twelve Days of Christmas (Private Credit Edition)",
-   "summary": "A lighthearted holiday parody lists twelve private credit wishlist items, highlighting robust fundraising, institutional demand from insurers, portfolio stability, and liquidity management tools like 5% gates and continuation vehicles (CVs).",
+   "id": "9f88514eb133f4070d9d",
+   "headline": "A Northwest Indiana Home-Buying Company Seeks Chapter 11 Bankruptcy Protection",
+   "summary": "Northwest Indiana real estate investment firm Housemart Inc. filed for Chapter 11 bankruptcy, listing over 100 creditors, approximately $9.4 million in assets, and $28.6 million in liabilities.",
    "facts": [
-    "A lighthearted holiday parody lists twelve private credit wishlist items, highlighting robust fundraising, institutional demand from insurers, portfolio stability, and liquidity management tools like 5% gates and continuation vehicles (CVs)."
+    "Northwest Indiana real estate investment firm Housemart Inc. filed for Chapter 11 bankruptcy, listing over 100 creditors, approximately $9.4 million in assets, and $28.6 million in liabilities."
    ],
    "connections": [
-    "It highlights strong market sentiment and robust capital flows in private credit, keeping deal-making active despite banking competition."
+    "It highlights credit risk and distress in private real estate investing, impacting unsecured creditors and affiliated entities like Midwest Rental Solutions."
    ],
    "slot": "credit",
    "date": "2026-12-24",
-   "published": "2026-12-24T09:08:19.000Z",
-   "tags": [
-    "private-credit"
-   ],
-   "feed": "Private credit",
-   "sources": [
-    {
-     "name": "Alternative Credit Investor",
-     "url": "https://alternativecreditinvestor.com/2026/12/24/the-twelve-days-of-christmas-private-credit-edition/"
-    }
-   ]
-  },
-  {
-   "id": "587f965f3c84c500773f",
-   "headline": "Enviri Completes Refinancing of Senior Secured Credit Facility",
-   "summary": "Enviri refinanced its $522 million senior secured credit facility—comprising a $340 million term loan and a $182 million revolver—maturing in December 2031, with pricing unchanged at 175 to 225 basis points over SOFR and a maximum net leverage ratio covenant of 3.0x.",
-   "facts": [
-    "Enviri refinanced its $522 million senior secured credit facility—comprising a $340 million term loan and a $182 million revolver—maturing in December 2031, with pricing unchanged at 175 to 225 basis points over SOFR and a maximum net leverage ratio covenant of 3.0x."
-   ],
-   "connections": [
-    "It shows robust bank group support for extending corporate debt maturities while keeping credit pricing stable."
-   ],
-   "slot": "credit",
-   "date": "2026-12-23",
-   "published": "2026-12-24T04:30:48.000Z",
-   "tags": [
-    "refi"
-   ],
-   "feed": "Refinancing",
-   "sources": [
-    {
-     "name": "ABF Journal",
-     "url": "https://www.abfjournal.com/enviri-completes-refinancing-of-senior-secured-credit-facility/"
-    }
-   ]
-  },
-  {
-   "id": "17c814968d589b2018e9",
-   "headline": "Cabinet passes motion to promulgate bill extending corporate debt restructuring act",
-   "summary": "South Korea's Cabinet approved a bill extending the Corporate Restructuring Promotion Act to December 31, 2030, preserving the legal basis for creditor-led workouts for troubled firms.",
-   "facts": [
-    "South Korea's Cabinet approved a bill extending the Corporate Restructuring Promotion Act to December 31, 2030, preserving the legal basis for creditor-led workouts for troubled firms."
-   ],
-   "connections": [
-    "This law prevents sudden bankruptcies and stabilizes credit markets by providing a structured framework for distressed debt restructuring."
-   ],
-   "slot": "credit",
-   "date": "2026-12-23",
-   "published": "2026-12-24T01:58:34.000Z",
+   "published": "2026-12-24T16:00:43.000Z",
    "tags": [
     "distressed"
    ],
    "feed": "Restructuring",
    "sources": [
     {
-     "name": "The Korea Herald",
-     "url": "https://www.koreaherald.com/article/10979511"
+     "name": "Whatnow",
+     "url": "https://whatnow.com/news/bankruptcy/a-northwest-indiana-home-buying-company-seeks-chapter-11-bankruptcy-protection/"
+    }
+   ]
+  },
+  {
+   "id": "fa6bbeec84c48996c052",
+   "headline": "Needham downgrades Commerce.com stock rating after take-private deal",
+   "summary": "Needham downgraded Commerce.com from Buy to Hold following a $380 million take-private agreement by Haveli Investments at $4.15 per share in cash.",
+   "facts": [
+    "Needham downgraded Commerce.com from Buy to Hold following a $380 million take-private agreement by Haveli Investments at $4.15 per share in cash."
+   ],
+   "connections": [
+    "Announced buyouts set a valuation ceiling, shifting analyst ratings to neutral as arbitrage takes over."
+   ],
+   "slot": "credit",
+   "date": "2026-12-24",
+   "published": "2026-12-24T14:22:47.000Z",
+   "tags": [
+    "lbo"
+   ],
+   "feed": "LBOs",
+   "sources": [
+    {
+     "name": "Investing.com",
+     "url": "https://www.investing.com/news/analyst-ratings/needham-downgrades-commercecom-stock-rating-after-takeprivate-deal-93CH-5103875"
+    }
+   ]
+  },
+  {
+   "id": "35bb6b859815d8aafbaa",
+   "headline": "XPLR Infrastructure shares surge 97% on $11-a-share take-private deal",
+   "summary": "Renewable energy group XPLR Infrastructure agreed to a $1.04 billion take-private deal with Ares Management, causing its shares to surge 97% in pre-market trading to $10.88. Ares will acquire all publicly traded common units for $11 each in cash.",
+   "facts": [
+    "Renewable energy group XPLR Infrastructure agreed to a $1.04 billion take-private deal with Ares Management, causing its shares to surge 97% in pre-market trading to $10.88. Ares will acquire all publicly traded common units for $11 each in cash."
+   ],
+   "connections": [
+    "This transaction highlights strong private equity and alternative asset manager appetite for large-scale leveraged buyouts in the renewable infrastructure sector."
+   ],
+   "slot": "credit",
+   "date": "2026-12-24",
+   "published": "2026-12-24T14:20:00.000Z",
+   "tags": [
+    "lbo"
+   ],
+   "feed": "LBOs",
+   "sources": [
+    {
+     "name": "Proactive financial news",
+     "url": "https://www.proactiveinvestors.com/companies/news/1104084/xplr-infrastructure-shares-surge-97-on-11-a-share-take-private-deal-1104084.html"
+    }
+   ]
+  },
+  {
+   "id": "8d9359ce6dfe1c33411e",
+   "headline": "Florida pizza chain files for bankruptcy, blaming high-interest lenders",
+   "summary": "Florida pizza chain Rustic Doughworks filed for Chapter 11 bankruptcy, listing up to $50,000 in assets and $100,000 to $500,000 in liabilities, after high-cost merchant cash advance agreements draining $1,500 daily crippled its finances.",
+   "facts": [
+    "Florida pizza chain Rustic Doughworks filed for Chapter 11 bankruptcy, listing up to $50,000 in assets and $100,000 to $500,000 in liabilities, after high-cost merchant cash advance agreements draining $1,500 daily crippled its finances."
+   ],
+   "connections": [
+    "It highlights the severe liquidity risks small businesses face when relying on high-interest, short-term merchant cash advances for survival."
+   ],
+   "slot": "credit",
+   "date": "2026-12-24",
+   "published": "2026-12-24T13:07:00.000Z",
+   "tags": [
+    "distressed"
+   ],
+   "feed": "Restructuring",
+   "sources": [
+    {
+     "name": "Fox Business",
+     "url": "https://www.foxbusiness.com/lifestyle/florida-pizza-chain-files-bankruptcy-blaming-high-interest-lenders"
+    }
+   ]
+  },
+  {
+   "id": "065374c2c9ae1d8a0c42",
+   "headline": "Look Ahead 2027: Investors eye private real estate credit to enhance portfolio construction, according to Principal’s Hill",
+   "summary": "Private real estate credit outperformed comparable asset classes in the first half of 2026, according to Principal's Hill.",
+   "facts": [
+    "Private real estate credit outperformed comparable asset classes in the first half of 2026, according to Principal's Hill."
+   ],
+   "connections": [
+    "This highlights strong relative performance in a higher-for-longer interest rate environment shaping credit markets."
+   ],
+   "slot": "credit",
+   "date": "2026-12-24",
+   "published": "2026-12-24T13:00:28.000Z",
+   "tags": [
+    "private-credit"
+   ],
+   "feed": "Private credit",
+   "sources": [
+    {
+     "name": "PEI PERE",
+     "url": "https://www.pei-privaterealestate.com/credit/look-ahead-2027-investors-eye-private-real-estate-credit-to-enhance-portfolio-construction-according-to-principals-hill/"
     }
    ]
   }
@@ -147,10 +199,80 @@
  },
  "latest": [
   {
+   "headline": "A Northwest Indiana Home-Buying Company Seeks Chapter 11 Bankruptcy Protection",
+   "source": "Whatnow",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeUMyVEpkWUlfSzJ2a0RwTk5vUk5XX20tVEpFU1pFLVE2ZVBydFFUd3NDRWxXUW9DN2o3dTVWeE1DQlpxUU01Z1NBYUk3QVdraFpJYWxueEIwd0M3Z1N1LXJNY3pITzNwYk1PMVdkOGRwWXpseDRqTzh4MENsTmh0MnFpWk9KOVozRDlZTmw2ZS0wZmhnb0tkQ3JMem82U3p5RndkS1RUS2lMMUU0MHRGZXZTdjFHdw?oc=5",
+   "published": "2026-12-24T16:00:43.000Z",
+   "feed": "Restructuring"
+  },
+  {
+   "headline": "Needham downgrades Commerce.com stock rating after take-private deal",
+   "source": "Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOXzN4a1RpTEhZemVKRjJIbzJGWlJYNHhoeFU3Q3pGZEZqbFdYeGd1WWd2eVpkYmgwR1ZXZWw3MUVReEQ5dGNqQThyZ3Q1U0Y3UUx1b3hyeE54bnRzczk5U0VkQWtXTjhIZ1JqbzY0WnNFSTcxbk04U0xXY1hIcllZYU1zNHBmNHRZYmpGeHoxVzNOMHVqbGhJalB3TXdOcDl3dDJuMUgwQndoSjZVcHBZa0E2eVFPcXBzZFQwbTFpOEEydWFT?oc=5",
+   "published": "2026-12-24T14:22:47.000Z",
+   "feed": "LBOs"
+  },
+  {
+   "headline": "XPLR Infrastructure shares surge 97% on $11-a-share take-private deal",
+   "source": "Proactive financial news",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObWF3Y2xpbW5hUmJCRmZMN004TXhXSVhtdEhUelNOLWN1QjRUNXEzOFhmZ2cyOWNodlhZQktvU3psdGh4bEVzTFpjTksyVVNVWktkc2tBRmdMdURpRTVTWmd5RldJMU9HRk9xUVNNRFdobXZjVUlMT2tYeFl0OVhzWGpQZC1QNDFLQnlTa0tkOWY2cUhxcm9CYmw1Rk5OWnNzeGVLNzZYNnZva2J2bFpJSW4zUGczcjJfb1E0eDRLbGVWaVlBTEdha2MwX1VWMzdCRk9LMQ?oc=5",
+   "published": "2026-12-24T14:20:00.000Z",
+   "feed": "LBOs"
+  },
+  {
+   "headline": "Florida pizza chain files for bankruptcy, blaming high-interest lenders",
+   "source": "Fox Business",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeVB5NlptbzU0dGNoSnR0dG5hWnpUb2FSU1lVYUZ0LVA5eS1LYUx3YkE3ZG9PclVXQVhneWkza1dHbGUydFJDN09UUmJRSm9Eb1JudXZQTEdvNUp6TUpJWlM3RFBvQVllaVYteExiSnRNU1BHNDlvRXNwMUdDdWliOUZ6NFRYc2hmXzJ5ekRpSVY1WXhKbnpsNG1nQjNLTklzeWprOG00UdIBrAFBVV95cUxOVmpxNFo3dzdjUHR5TldEWjFBY280cVRsSEx3d3hpd085VkxwVGtQVmFTenp2cXdoeHEybE9vcDNpcG15VmFOeUoteXVuS0dfa2R1aUxXYmQyS0xrVG5jUnFoZjVyN2h0UnYxVVhBTzA2Qk83Vk5rbGEzWU9ab1E2ZW9VOC1oYlYtRWNVVklMaHpYRFFFVDRPb0czWF80b19NLUJhSzB1cVVvcGRV?oc=5",
+   "published": "2026-12-24T13:07:00.000Z",
+   "feed": "Restructuring"
+  },
+  {
+   "headline": "Look Ahead 2027: Investors eye private real estate credit to enhance portfolio construction, according to Principal’s Hill",
+   "source": "PEI PERE",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQaTJMU215QjA1YmVHeXNSUHNjVXIxTkI3dEVzdWVka3VXd0tUWjVIVlByUXZkb0hrVUhxdW9PNXZfd1JwWGFPb2R2UENvRWdNeHpOV3RxNTJ6QXRfY1d4ZFJucVVaM1V1dExSa0lrd2pWaW56S3VfVGEweGJGcngxVC1rTlR2ZzRfcmtXNzVIVTFDSm4xM0Z1WEF0RTZNdEt1SmFaRERzMUl5T09ONk54N1N3a0hpN0FVbWg0ek85TlRRdDBXekllOUU1VHlZYkdoRkVzeXBmNE93dEl4TUpCTnpBVlVZaGVQYU1ZWjllM2JFaDdVZUpYMg?oc=5",
+   "published": "2026-12-24T13:00:28.000Z",
+   "feed": "Private credit"
+  },
+  {
+   "headline": "Yum! Brands, Inc. Completes Refinancing of Senior Secured Credit Facilities",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeHUzMEdvT2lXV2xsMWw1Y3BuQW1vUWRHbnRPT0RGNnA4YTFnU2J0S1Z1TUZaUDU3cGZMaEJzekx2dW9uLUlHb0V0OWpKcVp1TDVRMjhoZExqUENFbmpvdkZzdzN6aDBYeGo4aTJ4MFVaRDVVUkNOTV9VZVFUZ2R5TGFGeWh6MTI3NG8zVWZDM2hDQV9sbFdhRG42M3ZHNVBpRTVr?oc=5",
+   "published": "2026-12-24T13:00:00.000Z",
+   "feed": "Refinancing"
+  },
+  {
+   "headline": "Yum! Brands, Inc. (YUM) Completes $3.0B Credit Facility Refinancing",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdzAzeGJxYU1WeGlZTU5MaGEwZ1lFb1pqX0FNeVZjejZpbVNmNDN0Q3FremJBWGxQa0NPT0xVRHM1aFRTdnJkUzl3Wk1HQXpXdlJQN09pSWEwVk5wVTdsZ1BRcFF1RjVTVm5MTnpVWDR4M2k5SHJMb0h0TWd5Z18wWVljM25uMVpkMWxqUEZsZy1TRVJWcUxITmJwVzlNVzRJcVRDN05ORzhSeE1KRmFvSXgxTm1FRnF4Vk5KZjJzUlo?oc=5",
+   "published": "2026-12-24T13:00:00.000Z",
+   "feed": "Refinancing"
+  },
+  {
+   "headline": "Oroville Hospital files proposed plan to exit Chapter 11 bankruptcy",
+   "source": "Chico Enterprise-Record",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR21qMG5vcWxDT3NSa1dObTJDQ1R6ZzRSNGM0MGlCOUlMYXhtSU5zUlp3QlBWNWRuaHJtS0E4M0JfSGlzZ0pmaFl3c2tONER5YWJ4dWtrTGFJNmVVSkhnT0dZX0RJdkZxTi1kaXU5ZWRDc0lrekhkUVFBRHcwMjY1UVZPckRGYWl1ZzQ3WFUwWHJSbk4zd1RWTWQ0Q3NHVW5wVlBCZk93?oc=5",
+   "published": "2026-12-24T12:11:06.000Z",
+   "feed": "Restructuring"
+  },
+  {
+   "headline": "Federal Reserve raises interest rates, citing persistent inflation",
+   "source": "Mahomet Daily",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0xQaGtXYzhOMElNSjB5YU1kSjA4ak5hcmhhdEZuNzlqWDBmNTdtYXQ5TDZYal9WVXhBSkN4WlAtR0FvY3dFbHU4bDZma1dhZDMyWFlpQ2JMRFREQ1k2NlZTMUotZlRiMU1SWENsMFhqc1k3SE1DTFhneWp2NUJXaDR3aElxd2JJODhVNThTQnhCYmpoa1E?oc=5",
+   "published": "2026-12-24T11:36:24.000Z",
+   "feed": "Federal Reserve"
+  },
+  {
+   "headline": "U.S. Treasury Yields Decline Following Mixed Wholesale Price Data",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3lGU1JPY1JHd3JVc2Q4dDM0RXJ1UUR5WmYxS0VkNWlJaVVscXpCUy1ZTXFQczJEZnBkTEhtUF9Yc2R4S3VaRWFocFhBcDI3ZE9OSTByVUl5TmcydVRKcXdGUUFIdU9fOXRPRUtDdlN3aEtIY3ctNjMyem1MWXhtSGFNUlRFVTdCc0JUeUhHU3VoSHA3c25MTjV1TXlJa0pwOE1tbjVvWjBDb3lYN2hiUEV6NUg?oc=5",
+   "published": "2026-12-24T10:18:52.000Z",
+   "feed": "Treasury yields"
+  },
+  {
    "headline": "The Twelve Days of Christmas (Private Credit Edition)",
    "source": "Alternative Credit Investor",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObE55UTAwdlZUZUxBYlV6WnhhS056TG5DTk9aSWJGcWU4ZHRwN01oVzVCVjM5Ty1KWm1CNkhOZnQ5NWhIZk1FRmRkY21HZFNTWTN0V2lub0Nsd2pFNDZmeTJtZ1YxSjA0MWQ0U2FJQVN5SlVOZmJUSTFQeERqckdtOHVKQ0pqRXJHSlpYRGNhSUozZl8zSk1EQnM0cW9kSnBwMDEw?oc=5",
-   "published": "2026-12-24T09:08:19.000Z",
+   "published": "2026-12-24T09:07:56.000Z",
    "feed": "Private credit"
   },
   {
@@ -161,11 +283,18 @@
    "feed": "Houlihan Lokey"
   },
   {
-   "headline": "Treasury yields move lower as investors weigh the state of the economy",
+   "headline": "Treasury yields are little changed as investors weigh the level of inflation and the state of the economy",
    "source": "CNBC",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9vV2szSFF6UGU5SkdzWldrOG9sQlU5bnRoMkRteEZmVXVTWkM1d0QyQWtFamlvSW42OFE1V3BaRU95WV9ucGVBNjBZYW5xd0xjcEdSU2lfb1l6VTNtY2luSzRWTUtmQjVNOXVrOWZTcUl2QXRGVXpn0gF8QVVfeXFMTWRVSkhlaGlhTWs3bl9TTmdoVV8wN1N6TF9XMzNkSnY3UGFPYnRmVWdBTWVyNHdLMGlGRzRiMU1DeGpKdjlGTjhMNE90VjRnMTFFMUxQeWhJUkhwbmdRbG02N2xsd01YNExvMmJSODB4NGNqSkJXQU90a3VjWQ?oc=5",
    "published": "2026-12-24T08:28:23.000Z",
    "feed": "Treasury yields"
+  },
+  {
+   "headline": "Expensive new Harry Potter series debuts on Christmas Day",
+   "source": "Morning Brew",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcGQwUjhfbnNDc0dQcGRxVEVDc2hpbmVqcVhvRk8zYlowNmd1TDBqbFF2Z2N1ZTh5d21BTFFycGRzWEhOeHpyVHpNWnpRbnpCY2xSaS0xZTdwOEdaa0tJbVVIcGpsZzRqMkYzREtqYVUzR3doT2Q4NFZ1elNrZlIyT3RB?oc=5",
+   "published": "2026-12-24T06:14:00.000Z",
+   "feed": "Morning Brew"
   },
   {
    "headline": "Walmart billionaires are bringing the NBA to Vegas",
@@ -175,88 +304,11 @@
    "feed": "Morning Brew"
   },
   {
-   "headline": "Enviri Completes Refinancing of Senior Secured Credit Facility",
+   "headline": "Franklin Templeton Closes $175MM of Crown City CLO Fund II",
    "source": "ABF Journal",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUFJxNnN6QTRFWWFzWTVpcEtTRkpYRTlHaTFoSWFlRGI4OENLZlF4M3ZjXzFxSElra0t3ejJuM3dOUGREQjdZeGttMU9rTTBCbjJ6THlCb3lzTzZfaVZ0djFCMUxVUFpDNFpCcmlELXFlSlQ5OTljMXBNZXMxV3lXQXdfX201Sk9CRjlNcHNETmkxSlZ5?oc=5",
-   "published": "2026-12-24T04:30:48.000Z",
-   "feed": "Refinancing"
-  },
-  {
-   "headline": "Hemlo Mining Completes $250MM Credit Facility Refinancing",
-   "source": "ABF Journal",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQblhHNDc4TEtBYlRjREF6R3pqb0NSVnRtRXlxN3hReEgwdXUxVmhaNnFEZ2FzWlNTcjFnOWVraGpJXzN2dGl2QXg5R2pQYWNHZUJXTm96OTNvajkwVHhIUzEtMDdvNE5ZSGlYdHlkQW9jaWVIbXZmQVdxcmszLUJnVXpEU0xnMFNlWHhfYw?oc=5",
-   "published": "2026-12-24T04:29:50.000Z",
-   "feed": "Refinancing"
-  },
-  {
-   "headline": "Gold lackluster as sticky inflation reinforces Fed rate-hike bets",
-   "source": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT1Q5MHIycmMtdDdYcWY5RVNBNlhMWmlRWWdDMmZ4UW5YMVlNc3FoWnZCVjVUajFuWm0yQml0MWFxRWtZQWZSWXVDejh4S1B1QV9rTGtDa3VRdHVHVWV2WHFDdloxaFhkSzRuMDRXT1pralVCekVQREQwWUU3bGxlbl9n0gGHAUFVX3lxTFBUVWEtb01HaTVoOFhaeTZjSHlHUjRhcFNtbGVIWUgyeENqc3JnVjNEOGdzWDlZYzFldEEyckRweEViMXMxOUY5RGtFc090SG9uRzdXVWoxUXc5emZiaFlWTWpsT2N4ZW5tVXd3cDRuZ19zbzUzTXVVY05zWlF1MDZLTk9TZUVQSQ?oc=5",
-   "published": "2026-12-24T04:29:00.000Z",
-   "feed": "Federal Reserve"
-  },
-  {
-   "headline": "Trump calls the Fed the ‘Biggest Problem’",
-   "source": "The Hill",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVTFkeHkzbjVCVFJXNkdRaG1wbnpETXNHYkROVy1uTTV2bEViVTVXYzhMd1pqSkpQVkM1UmtVVTJjTEpsNkxEelI4VTdWMEpwT2wxaTFmdVktQlpUOHJLd2sxM2liNHNlbV9RMkJhSld5TlZ1SGhfWEYzLWl2T09HcUFkb05pZHNEXzRGRNIBkgFBVV95cUxNTTZYQV9sa3FoRFhfLTNSWlVQOUN5LW1jeno3TmRhMkR3bUdRcEhaTTc2V1ZzenA1dXBPQmMtSWRMblZHeFhJTWROcE5QUm9lV2NwOFBZeHhKcXNqV3IwNkpJVW5RUXNtSVhGajltLW1WNjllLWNpTzYzN1A1ZktuX1hPT0EyRlRWQjA2TFcwanNaZw?oc=5",
-   "published": "2026-12-24T02:56:00.000Z",
-   "feed": "Federal Reserve"
-  },
-  {
-   "headline": "Cabinet passes motion to promulgate bill extending corporate debt restructuring act",
-   "source": "The Korea Herald",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA0TEpFWUZnbllQRHB3SmpEWHVJUDVvdmZqbHQwakg1QnJ4V3NZNm10MUhTaXlYX0I3NDBleXJaZzJRN0pwQTlMQ1BYVl9IWXVsaDA0NGJMWQ?oc=5",
-   "published": "2026-12-24T01:58:34.000Z",
-   "feed": "Restructuring"
-  },
-  {
-   "headline": "NYSE: PAG: Kessler Topaz Meltzer & Check, LLP is Investigating Take Private Transaction and Encourages Penske Automotive Group, Inc. (NYSE: PAG) Investors to Co",
-   "source": "PR Newswire",
-   "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOUjAxcnJXbUxGSkhhM0N6RnN1ZHlEQUlCMzNKYnMzS1hnUDRTTVJ6NUNiUmJPYVk3aXlhRnJyQVpXNGVnbjJyZXdTVE43Z2UyOE05SHJidFZUTHJHWUdVa04ySml4cVVWWDkyR1JCZDRDOHhHX0ZNSTY2Ty1URWQ5dW9mU3lTN0dmV3I5RjIwTlFPOFNGT1I5MkktTTRRQ1MyR2pkTDZOY0hwUzVpak5XbTR4ajRuRjN5VnFidDY3Yzd3LW5fQ1p0dnpqczZBN01vbXZGMFBRX0pkUnl4MmE1QmhCNXdMMlI1MlpOV056cjY3QTB3bHFWUndTdl9RaXZQRU41OGlfb1BQNndWQkVXVURsVjdPcXFKMmNKVU9QdmdUNDUtdlg0OXRjblNpNnoyRHNYa1VfXzdXWUxMRVg5dVRTbw?oc=5",
-   "published": "2026-12-24T00:06:00.000Z",
-   "feed": "LBOs"
-  },
-  {
-   "headline": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5",
-   "published": "2026-12-23T23:39:48.000Z",
-   "feed": "Inflation"
-  },
-  {
-   "headline": "FINRA’s 2027 Regulatory Oversight Report: AI, 23/5 Trading, Private Credit, Event Contracts, and More",
-   "source": "Morgan Lewis",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNd2VrQjVQYTRaSk9LQ3F5UERnRmJMaFh1UWJtYk5hb0ZOT083Z0lkVEYtcTUwTXJlLXgtbVlvZlBDZ2VISllRRHU5ZGQ3dUVsWjJ0SzNUa3RPTi12aXNzS3hZR0lMWFFtbG42NjlPTnlmdWtGcm5TTG5fam1VdVhtSEJuZW8tY0ttMzFvalJXaHkybTNvekNNZW5tekh6MXJldW5rTW1uWWdPUlAzTzI0SFc3cWlobkNLZGlJU19BbkpqY3Bkd0F4VTJ0WmRWOFdXd3c?oc=5",
-   "published": "2026-12-23T22:07:12.000Z",
-   "feed": "Private credit"
-  },
-  {
-   "headline": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5",
-   "published": "2026-12-23T22:00:38.000Z",
-   "feed": "Federal Reserve"
-  },
-  {
-   "headline": "Rising Yields & Wider Spreads Test Bond Investors in 2027",
-   "source": "ETF Database",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNzlqSk9tejdDb0QtblFDd1B4S082TDRrREtCZmZ6WGR2Tkc4SU4ybDVfLUZMUTdIbllCYV9YNGVVTzdzN2tXTUVmUHNkN1NTazM5a3FXSi1YVTNiT1JhTVhkZjdqWng3aG1vS1dkWFlWSG1FUmpOSWVHLUh6ZXNYVVVMNkN5bjdiRGRjRHpQZ2laRDFKUy01R0p3?oc=5",
-   "published": "2026-12-23T21:11:45.000Z",
-   "feed": "High-yield bonds"
-  },
-  {
-   "headline": "Inflation outlook 2027: What treasury yields and financial conditions are signaling",
-   "source": "Silicon Valley Bank",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY3A2RXlBQlZJUG9xajB0SXNqYzZ3Y2JOTmJwbnM0VGZPeWNoeGNqcElpa1Bia2xhY2ZkTi0wdktNdFRlWmxvRGt5VUZ3dHlSZ0R3dGRCNGVmM0RTTVlRdUN1R1laTWROUFFmRjNCYWJFVC10UTBJTV9DMWhVRWNPekprdkpaSTNjRkU2NzZRcE8zMHFYaXUzZ2N0bnNvU0Y5Mm9zUFVuQ1RlTkx4?oc=5",
-   "published": "2026-12-23T19:44:43.000Z",
-   "feed": "Treasury yields"
-  },
-  {
-   "headline": "Am Law 100 firm Lewis Brisbois explores private equity backing",
-   "source": "PitchBook",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMk4zdXlrb3djbktjT3haTEJVeFl5bGxyS0pZT1ZZY3dxeXd6Mnl4emFlMkhQb0x6UUFNU3FPTWY4QjBYYVdRLWl3N2E3M3BiZGVVT3RjZlBSYkVBLW4xUXgtVzVycGE2ejQxbzZ0d0pCNVUyX3JXNVhHcVNoZGctbjBFMXNNMXQteGNsM3k4NFBfdEVtMjNxOXQ5SzFzWGM?oc=5",
-   "published": "2026-12-23T19:26:28.000Z",
-   "feed": "PitchBook News"
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVFVQYjRBNlJnMVM2a0Y0VjlvWC14T0pFeVpkaG5HOS11cDQ3YlZWR0ZoeVp0TmV3dlpHNGZxWkd2dkFmR2RWLWVnOFhmQmVkM00tZHFEZHhORXBiRThRd09GSHlhRmxWSnlLVWhpVElwQzFnZTBQaWxtREZoVFFBNWFTeVl0X08wQkpNZzNB?oc=5",
+   "published": "2026-12-24T04:26:59.000Z",
+   "feed": "CLOs"
   }
  ]
 }
