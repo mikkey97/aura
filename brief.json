@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "generatedAt": "2026-12-25T17:01:04.082Z",
+ "generatedAt": "2026-12-25T18:37:54.645Z",
  "databaseSaved": true,
  "stories": [
   {
@@ -11,7 +11,7 @@
    "connections": [],
    "slot": "slok",
    "date": "2026-12-25",
-   "published": "2026-12-25T17:00:14.682Z",
+   "published": "2026-12-25T18:37:46.420Z",
    "tags": [
     "rates"
    ],
@@ -26,18 +26,70 @@
   {
    "id": "c5825b47a1dfe67cb2e1",
    "headline": "Skydance needs HBO's new series to be a hit...",
-   "summary": "",
-   "facts": [],
-   "connections": [],
+   "summary": "Skydance needs HBO's upcoming new series to be a commercial hit, according to a recent business report. No specific financial numbers are provided in the text.",
+   "facts": [
+    "Skydance needs HBO's upcoming new series to be a commercial hit, according to a recent business report. No specific financial numbers are provided in the text."
+   ],
+   "connections": [
+    "This situation impacts ongoing deal-making and content monetization strategies in the media sector."
+   ],
    "slot": "brew",
    "date": "2026-12-25",
-   "published": "2026-12-25T17:00:15.033Z",
+   "published": "2026-12-25T18:37:46.769Z",
    "tags": [],
    "feed": "Morning Brew",
    "sources": [
     {
      "name": "Morning Brew",
      "url": "https://www.morningbrew.com/issues/latest"
+    }
+   ]
+  },
+  {
+   "id": "3996a142bb9b5fc4a8ae",
+   "headline": "A columnist names three ETFs he is considering ...",
+   "summary": "Columnist Todd Shriber highlights three ETFs for 2027: a value ETF with a 0.03% fee and 17% 2026 gain, a profitable small-cap fund, and a fallen-angel high-yield bond ETF yielding nearly 8%.",
+   "facts": [
+    "Columnist Todd Shriber highlights three ETFs for 2027: a value ETF with a 0.03% fee and 17% 2026 gain, a profitable small-cap fund, and a fallen-angel high-yield bond ETF yielding nearly 8%."
+   ],
+   "connections": [
+    "It matters for credit markets because fallen-angel bond funds offer higher-quality high-yield debt derived from former investment-grade corporate ratings."
+   ],
+   "slot": "credit",
+   "date": "2026-12-25",
+   "published": "2026-12-25T18:29:30.000Z",
+   "tags": [
+    "hy"
+   ],
+   "feed": "High-yield bonds",
+   "sources": [
+    {
+     "name": "Pluang",
+     "url": "https://pluang.com/en/news-feed/tiga-etf-untuk-dibeli-pada-2027-dan-disimpan-jangka-panjang"
+    }
+   ]
+  },
+  {
+   "id": "7c35c140e2fa678aec65",
+   "headline": "Watch November PCE inflation rises 3.8% annually, remaining sticky above Fed target - FBN",
+   "summary": "The November PCE inflation report shows headline inflation rising 3.8% annually and core inflation ticking up to 3.4%, alongside continued U.S. economic expansion.",
+   "facts": [
+    "The November PCE inflation report shows headline inflation rising 3.8% annually and core inflation ticking up to 3.4%, alongside continued U.S. economic expansion."
+   ],
+   "connections": [
+    "Sticky inflation above the Federal Reserve's target influences future interest rate decisions, impacting credit market costs and deal-making conditions."
+   ],
+   "slot": "rates",
+   "date": "2026-12-24",
+   "published": "2026-12-24T07:01:07.000Z",
+   "tags": [
+    "inflation"
+   ],
+   "feed": "Inflation",
+   "sources": [
+    {
+     "name": "FOX One",
+     "url": "https://www.fox.com/watch/clip/6410092883112/november-pce-inflation-rises-3-8-annually-remaining-sticky-above-fed-target"
     }
    ]
   },
@@ -60,8 +112,8 @@
    "feed": "Private credit",
    "sources": [
     {
-     "name": "HedgeCo.Net",
-     "url": "https://hedgeco.net/news/12/2026/private-credit-closes-2026-with-easing-redemptions-as-q3-pik-loans-double-and-restructurings-surge-to-2-73-billion.html"
+     "url": "https://hedgeco.net/news/12/2026/private-credit-closes-2026-with-easing-redemptions-as-q3-pik-loans-double-and-restructurings-surge-to-2-73-billion.html",
+     "name": "HedgeCo.Net"
     }
    ]
   },
@@ -84,8 +136,8 @@
    "feed": "Restructuring",
    "sources": [
     {
-     "name": "TheStreet",
-     "url": "https://www.thestreet.com/retail/2026s-biggest-chapter-11-bankruptcy-cases-and-resolutions"
+     "url": "https://www.thestreet.com/retail/2026s-biggest-chapter-11-bankruptcy-cases-and-resolutions",
+     "name": "TheStreet"
     }
    ]
   },
@@ -108,8 +160,8 @@
    "feed": "Federal Reserve",
    "sources": [
     {
-     "name": "Pasadena Now",
-     "url": "https://www.pasadenanow.com/business/rate-watch-10-year-treasury-yield-closes-at-5-02-as-30-year-mortgage-rate-falls-to-7-15-pasadena-sba-loan-costs-100-12-more-a-month-than-in-december-2025/"
+     "url": "https://www.pasadenanow.com/business/rate-watch-10-year-treasury-yield-closes-at-5-02-as-30-year-mortgage-rate-falls-to-7-15-pasadena-sba-loan-costs-100-12-more-a-month-than-in-december-2025/",
+     "name": "Pasadena Now"
     }
    ]
   },
@@ -132,56 +184,8 @@
    "feed": "Inflation",
    "sources": [
     {
-     "name": "TradingView",
-     "url": "https://www.tradingview.com/news/stocktwits:82e63f25c094b:0-the-weekly-bond-spread-sticky-inflation-keeps-treasuries-boxed-in-this-week-as-fed-rate-hike-bets-hold-firm/"
-    }
-   ]
-  },
-  {
-   "id": "f0cb3df399b933fba14c",
-   "headline": "Fitch assigns ratings to Elmwood CLO 52",
-   "summary": "Fitch assigned ratings to Elmwood CLO 52, which manages a roughly $400 million leveraged loan portfolio averaging 'B' credit quality with a 5.1-year reinvestment period.",
-   "facts": [
-    "Fitch assigned ratings to Elmwood CLO 52, which manages a roughly $400 million leveraged loan portfolio averaging 'B' credit quality with a 5.1-year reinvestment period."
-   ],
-   "connections": [
-    "It provides transparency into structured credit risk, collateral performance, and stress testing for market participants in the collateralized loan obligation sector."
-   ],
-   "slot": "credit",
-   "date": "2026-12-24",
-   "published": "2026-12-24T18:18:36.000Z",
-   "tags": [
-    "clo"
-   ],
-   "feed": "CLOs",
-   "sources": [
-    {
-     "name": "Traders Union",
-     "url": "https://tradersunion.com/news/institutions/show/4859449-fitch-elmwood-clo-52-ratings/"
-    }
-   ]
-  },
-  {
-   "id": "7ed802d832af9cacf18e",
-   "headline": "Warren Buffett Compared Interest Rates to Gravity. Berkshire Hathaway Stock Still Rose in 2022 as the Fed Hiked 7 Times.",
-   "summary": "In 2022, Berkshire Hathaway defied Warren Buffett’s rule that interest rates act like gravity, rising 3.3% while the S&P 500 fell 19.5% during seven Fed rate hikes, driven by a 35% jump in insurance investment income.",
-   "facts": [
-    "In 2022, Berkshire Hathaway defied Warren Buffett’s rule that interest rates act like gravity, rising 3.3% while the S&P 500 fell 19.5% during seven Fed rate hikes, driven by a 35% jump in insurance investment income."
-   ],
-   "connections": [
-    "Rising interest rates increase investment income on Berkshire's massive cash pile and fixed-income portfolios, turning monetary tightening into a unique corporate advantage."
-   ],
-   "slot": "rates",
-   "date": "2026-12-24",
-   "published": "2026-12-25T03:30:00.000Z",
-   "tags": [
-    "fed"
-   ],
-   "feed": "Federal Reserve",
-   "sources": [
-    {
-     "url": "https://www.fool.com/investing/2026/12/24/warren-buffett-compared-interest-rates-to-gravity-berkshire-hathaway-stock-still-rose-in-2022-as-the-fed-hiked-7-times/",
-     "name": "The Motley Fool"
+     "url": "https://www.tradingview.com/news/stocktwits:82e63f25c094b:0-the-weekly-bond-spread-sticky-inflation-keeps-treasuries-boxed-in-this-week-as-fed-rate-hike-bets-hold-firm/",
+     "name": "TradingView"
     }
    ]
   }
@@ -194,6 +198,13 @@
   "theme": "Drop the complaint"
  },
  "latest": [
+  {
+   "headline": "A columnist names three ETFs he is considering ...",
+   "source": "Pluang",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOGxPd2w3cXhZdEpKNkM2OGQ1UG41Tl9BLVFmWUM3RjIzcl9ndFN3ZE8tT1lJWkdER2ZXVWpid3FnSnlkeHh5NXpydnZIalotRllObnJnZVhWMWdMdXVOcTVPckFtY0VCWGxRXy1ZaWxUWDBER2ktMWVKdUsxaGt2NnI2clZOY3RjTDA2RWx2ZkJWekFOdVE?oc=5",
+   "published": "2026-12-25T18:29:30.000Z",
+   "feed": "High-yield bonds"
+  },
   {
    "headline": "Touchstone Ultra Short Duration Fixed Income Fund Q3 2026 Commentary (TSDAX)",
    "source": "Seeking Alpha",
@@ -230,10 +241,17 @@
    "feed": "High-yield bonds"
   },
   {
-   "headline": "Rate Watch: 10-Year Treasury Yield Closes at 5.02% as 30-Year Mortgage Rate Falls to 7.15%; Pasadena SBA Loan Costs $100.12 More a Month Than in December 2025",
-   "source": "Pasadena Now",
-   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOZ3R6NGt2bEZDaTlmWlZXNTFELTNHejJoaTZial9YMkQ3azFvMTJCU3cyYmZwYm5raHZzTzlzZDJhQ2pJWDBJa1FQcmNsMzZZWUVRcWQ5dVUwNjF1WG81TzdGU1lTUWVsUHdyMS1aZmJrR2swRlpIQzhUdG1fV0xhZWZ1VmlPX1cwbTBDRk5DUGN1aHpxMjdOZmJaNVdmeDh0WlJQbzlZUE5GYXIteGlOdmZ5aEVoS3hMMzdoLXN0WndUZE5oeXVsa205TzU3akNzNUhDYm92Y2pjelJiOFBFbGxyOXZFdVk1ckQ5ZjE5WGpIMFlHUG5uVkRIWlMzTm1LODNIZGxVMHk5eGdBMlhVbmp2OHVQdVBhV2hZ?oc=5",
-   "published": "2026-12-25T08:00:00.000Z",
+   "headline": "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemRqUWpIMHhHVjNBVVJ0QVViRm5qWEJKWnBCWDZGNWdNRGhHVnQ2Snp2T2hpS3ZTLWoyVS03eUNjZGM2YnV6V05lcm1icm5RZ1ZnT2hBUXVkU0tDZ1VYTVYxekFzV1N1LXZ3MU5GZnBwbU5pdnVqcVhUVXUxS1ZucjlxVFpkLXpJSzktei1Ha1pZUF9PN0prc19IOWJGVmt4QnJuU1NlY0NyOXNtQWZCSlVnNTjSAboBQVVfeXFMTmlqX2NPWnU3TlNWOUU0MlkzR2FmUzZ4eGo2VDFJSXljSnRvTFhlSnJQUUl4aVdEdjM1NEtyclVFa1dCZS1YTXFGcTNpWDZnYmFjRl9wc3Y5bU1fejNPcGpIZGhudDhTY3RGRlBEdU1ZcWRYeWh3Q2toUUNCQ0ZrM2FLRjJWcFl0a0FOUUJyN1hWM2pTcGFNUEQ5b0hXLXNFcHNUdF9LZHFuTnNqYk5NOGJoTWpmY050Tlln?oc=5",
+   "published": "2026-12-25T06:37:56.000Z",
+   "feed": "Federal Reserve"
+  },
+  {
+   "headline": "Fed’s Biggest Hawks Are Losing Their Votes. That Could Mean Fewer Rate Increases in 2027.",
+   "source": "Barron's",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRnV0VkdJNVU3dTFCNk9rcXd2NVRYLU81Y2pCdzVRWnZkNVVNVlhzUzhJTDRYSGNMTHFHbGtuTXJEaVJ2WXFZOEFYRENSWDdDMjBZMGpuUDNueUtkaG81V0kyVmdUTjJveWZGLUpyd3RqWlNaX05xTG41aEVWblpxNC12TFNpYUl0RXF6NTZCcU8tZlJLZms4VjdaQ201d0xlanZHa1BB?oc=5",
+   "published": "2026-12-25T04:01:13.000Z",
    "feed": "Federal Reserve"
   },
   {
@@ -242,13 +260,6 @@
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ2F5bFByUjNJd0MtZXY1YWFOUjZoLWdIdTU5cThSQ1k2SURMaDNhak1nTmZZZ09ndXlDbHpBUEZiX1NfZDZEeU1qalJYSG80NTVXcVcxRW82RHAxM2RrNjdfUUZqODlSVWszbkpFWXkxU1hzVTQ5YTJvTEZ0NjEtRUNpc09UOWNadkxHanN5NnRDbjZ0bUZZS2ZYM2Rad01zaGQ1UEZhX2w?oc=5",
    "published": "2026-12-25T04:00:00.000Z",
    "feed": "Treasury yields"
-  },
-  {
-   "headline": "Warren Buffett Compared Interest Rates to Gravity. Berkshire Hathaway Stock Still Rose in 2022 as the Fed Hiked 7 Times.",
-   "source": "The Motley Fool",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOS2ZPTFNPeHVnSDlyVk51cWkyYmFGSWpscldhYUhvbGRxUnFCWlZkSTUzcHdCcjBUQUZyOGFhUzlhOXdnVmJMLWZoY1V5U0xQbjd2eGhmSmdpQ3hhNy1mX1ZpWWJ4cE5LdVBKRXAzTEJCaUNWNUtQNzJhQ3A0T1p2Z0xVSzkyU0Jxd3U3TWlPWlBfaGlQUUdYYmo3QnM5NWhWWUlNdTBtX2IzM3dWRGUySWJ3a2E0eWZjQTgxaFJHR2prZVdsaEZDMlExVkNJelNlOUhCWnA0NGxtTVQtY3pTTkk0WGhCVkVoNl9QVXNjRWEzcW8?oc=5",
-   "published": "2026-12-25T03:30:00.000Z",
-   "feed": "Federal Reserve"
   },
   {
    "headline": "The Weekly Bond Spread: Sticky Inflation Keeps Treasuries Boxed In This Week As Fed Rate-Hike Bets Hold Firm",
@@ -298,13 +309,6 @@
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMnB0alpZVEhORkZjX3RHWnJrV2ZJTDNuSE5NZi15Q2xPVDE1Nkl6LVRHVGYwSTV5eFFqbDVFeUFiUUhhUUpVZXE5UE1aM0NocTc2MFdkcHJGclhaek10U0ZEeGdzVEMweHZmZDg1RFV1RmpOV3hhRjU5MXFJdl9sODhRWWtud3ZncVg4RlQ3aWc0c1R4dDVyWkg0ejljczc1ZG5HRVF1bTZNZlhmY2JFMjZBQ1JST3dwNnM4VUUwR2toZHc?oc=5",
    "published": "2026-12-24T17:05:29.000Z",
    "feed": "Private credit"
-  },
-  {
-   "headline": "Fitch puts XPLR ratings on negative watch over Ares take-private deal",
-   "source": "Traders Union",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc0FTLXZoSWZpMXV4cjhpN21XYXlHaHNYNTgtM0pnYXM4WjkyT0VVVlRuV1g1N29uOEtGZWpheTVXdTJZOXlHcktEUVBDRmFhU0RrY042dUtiSUpjVjZZdDhSUkx4ZzdsNWRTWngyUDdHb1BKcEVvRmJXTzB4bTlzbWFDOEgwdU5hZE15b0dhWlBTa3JjVjJFOEhjV1k3UQ?oc=5",
-   "published": "2026-12-24T16:19:49.000Z",
-   "feed": "LBOs"
   }
  ]
 }
