@@ -102,7 +102,147 @@ const CLASSES = `2026-09-11 10:20 11:15 BUSFIN 3500|Schoenbaum Hall 320
 2026-12-08 09:35 10:55 BUSMHR 3200H|Gerlach Hall 245
 2026-12-08 11:10 12:30 BUSADM 3890H|Gerlach Hall 245
 2026-12-08 14:20 15:40 BUSFIN 3220|Sullivant Hall 220
-2026-12-09 14:20 15:40 BUSFIN 3220|Schoenbaum Hall 330`
+2026-12-09 14:20 15:40 BUSFIN 3220|Schoenbaum Hall 330
+2027-01-11 09:35 10:55 BUSFIN 4211 · Corp Fin|Schoenbaum Hall 205
+2027-01-11 11:10 12:30 BUSFIN 4221 · Investments|Mason Hall 405
+2027-01-12 09:35 10:55 BUSOBA 3230H · Ops Mgt|Schoenbaum Hall 215
+2027-01-12 11:10 12:30 BUSADM 3890H · Honors Sem|Mason Hall 405
+2027-01-12 13:50 14:45 KNSFHP 1157.01 · Golf|PAES Bldg A065
+2027-01-13 09:35 10:55 BUSFIN 4211 · Corp Fin|Schoenbaum Hall 205
+2027-01-13 11:10 12:30 BUSFIN 4221 · Investments|Mason Hall 405
+2027-01-14 09:35 10:55 BUSOBA 3230H · Ops Mgt|Schoenbaum Hall 215
+2027-01-14 11:10 12:30 BUSADM 3890H · Honors Sem|Mason Hall 405
+2027-01-14 13:50 14:45 KNSFHP 1157.01 · Golf|PAES Bldg A065
+2027-01-19 09:35 10:55 BUSOBA 3230H · Ops Mgt|Schoenbaum Hall 215
+2027-01-19 11:10 12:30 BUSADM 3890H · Honors Sem|Mason Hall 405
+2027-01-19 13:50 14:45 KNSFHP 1157.01 · Golf|PAES Bldg A065
+2027-01-20 09:35 10:55 BUSFIN 4211 · Corp Fin|Schoenbaum Hall 205
+2027-01-20 11:10 12:30 BUSFIN 4221 · Investments|Mason Hall 405
+2027-01-21 09:35 10:55 BUSOBA 3230H · Ops Mgt|Schoenbaum Hall 215
+2027-01-21 11:10 12:30 BUSADM 3890H · Honors Sem|Mason Hall 405
+2027-01-21 13:50 14:45 KNSFHP 1157.01 · Golf|PAES Bldg A065
+2027-01-25 09:35 10:55 BUSFIN 4211 · Corp Fin|Schoenbaum Hall 205
+2027-01-25 11:10 12:30 BUSFIN 4221 · Investments|Mason Hall 405
+2027-01-26 09:35 10:55 BUSOBA 3230H · Ops Mgt|Schoenbaum Hall 215
+2027-01-26 11:10 12:30 BUSADM 3890H · Honors Sem|Mason Hall 405
+2027-01-26 13:50 14:45 KNSFHP 1157.01 · Golf|PAES Bldg A065
+2027-01-27 09:35 10:55 BUSFIN 4211 · Corp Fin|Schoenbaum Hall 205
+2027-01-27 11:10 12:30 BUSFIN 4221 · Investments|Mason Hall 405
+2027-01-28 09:35 10:55 BUSOBA 3230H · Ops Mgt|Schoenbaum Hall 215
+2027-01-28 11:10 12:30 BUSADM 3890H · Honors Sem|Mason Hall 405
+2027-01-28 13:50 14:45 KNSFHP 1157.01 · Golf|PAES Bldg A065
+2027-02-01 09:35 10:55 BUSFIN 4211 · Corp Fin|Schoenbaum Hall 205
+2027-02-01 11:10 12:30 BUSFIN 4221 · Investments|Mason Hall 405
+2027-02-02 09:35 10:55 BUSOBA 3230H · Ops Mgt|Schoenbaum Hall 215
+2027-02-02 11:10 12:30 BUSADM 3890H · Honors Sem|Mason Hall 405
+2027-02-02 13:50 14:45 KNSFHP 1157.01 · Golf|PAES Bldg A065
+2027-02-03 09:35 10:55 BUSFIN 4211 · Corp Fin|Schoenbaum Hall 205
+2027-02-03 11:10 12:30 BUSFIN 4221 · Investments|Mason Hall 405
+2027-02-04 09:35 10:55 BUSOBA 3230H · Ops Mgt|Schoenbaum Hall 215
+2027-02-04 11:10 12:30 BUSADM 3890H · Honors Sem|Mason Hall 405
+2027-02-04 13:50 14:45 KNSFHP 1157.01 · Golf|PAES Bldg A065
+2027-02-08 09:35 10:55 BUSFIN 4211 · Corp Fin|Schoenbaum Hall 205
+2027-02-08 11:10 12:30 BUSFIN 4221 · Investments|Mason Hall 405
+2027-02-09 09:35 10:55 BUSOBA 3230H · Ops Mgt|Schoenbaum Hall 215
+2027-02-09 11:10 12:30 BUSADM 3890H · Honors Sem|Mason Hall 405
+2027-02-09 13:50 14:45 KNSFHP 1157.01 · Golf|PAES Bldg A065
+2027-02-10 09:35 10:55 BUSFIN 4211 · Corp Fin|Schoenbaum Hall 205
+2027-02-10 11:10 12:30 BUSFIN 4221 · Investments|Mason Hall 405
+2027-02-11 09:35 10:55 BUSOBA 3230H · Ops Mgt|Schoenbaum Hall 215
+2027-02-11 11:10 12:30 BUSADM 3890H · Honors Sem|Mason Hall 405
+2027-02-11 13:50 14:45 KNSFHP 1157.01 · Golf|PAES Bldg A065
+2027-02-15 09:35 10:55 BUSFIN 4211 · Corp Fin|Schoenbaum Hall 205
+2027-02-15 11:10 12:30 BUSFIN 4221 · Investments|Mason Hall 405
+2027-02-16 09:35 10:55 BUSOBA 3230H · Ops Mgt|Schoenbaum Hall 215
+2027-02-16 11:10 12:30 BUSADM 3890H · Honors Sem|Mason Hall 405
+2027-02-16 13:50 14:45 KNSFHP 1157.01 · Golf|PAES Bldg A065
+2027-02-17 09:35 10:55 BUSFIN 4211 · Corp Fin|Schoenbaum Hall 205
+2027-02-17 11:10 12:30 BUSFIN 4221 · Investments|Mason Hall 405
+2027-02-18 09:35 10:55 BUSOBA 3230H · Ops Mgt|Schoenbaum Hall 215
+2027-02-18 11:10 12:30 BUSADM 3890H · Honors Sem|Mason Hall 405
+2027-02-18 13:50 14:45 KNSFHP 1157.01 · Golf|PAES Bldg A065
+2027-02-22 09:35 10:55 BUSFIN 4211 · Corp Fin|Schoenbaum Hall 205
+2027-02-22 11:10 12:30 BUSFIN 4221 · Investments|Mason Hall 405
+2027-02-23 09:35 10:55 BUSOBA 3230H · Ops Mgt|Schoenbaum Hall 215
+2027-02-23 11:10 12:30 BUSADM 3890H · Honors Sem|Mason Hall 405
+2027-02-23 13:50 14:45 KNSFHP 1157.01 · Golf|PAES Bldg A065
+2027-02-24 09:35 10:55 BUSFIN 4211 · Corp Fin|Schoenbaum Hall 205
+2027-02-24 11:10 12:30 BUSFIN 4221 · Investments|Mason Hall 405
+2027-02-25 09:35 10:55 BUSOBA 3230H · Ops Mgt|Schoenbaum Hall 215
+2027-02-25 11:10 12:30 BUSADM 3890H · Honors Sem|Mason Hall 405
+2027-02-25 13:50 14:45 KNSFHP 1157.01 · Golf|PAES Bldg A065
+2027-03-01 09:35 10:55 BUSFIN 4211 · Corp Fin|Schoenbaum Hall 205
+2027-03-01 11:10 12:30 BUSFIN 4221 · Investments|Mason Hall 405
+2027-03-02 09:35 10:55 BUSOBA 3230H · Ops Mgt|Schoenbaum Hall 215
+2027-03-02 11:10 12:30 BUSADM 3890H · Honors Sem|Mason Hall 405
+2027-03-02 13:50 14:45 KNSFHP 1157.01 · Golf|PAES Bldg A065
+2027-03-03 09:35 10:55 BUSFIN 4211 · Corp Fin|Schoenbaum Hall 205
+2027-03-03 11:10 12:30 BUSFIN 4221 · Investments|Mason Hall 405
+2027-03-04 09:35 10:55 BUSOBA 3230H · Ops Mgt|Schoenbaum Hall 215
+2027-03-04 11:10 12:30 BUSADM 3890H · Honors Sem|Mason Hall 405
+2027-03-04 13:50 14:45 KNSFHP 1157.01 · Golf|PAES Bldg A065
+2027-03-08 09:35 10:55 BUSFIN 4211 · Corp Fin|Schoenbaum Hall 205
+2027-03-08 11:10 12:30 BUSFIN 4221 · Investments|Mason Hall 405
+2027-03-09 09:35 10:55 BUSOBA 3230H · Ops Mgt|Schoenbaum Hall 215
+2027-03-09 11:10 12:30 BUSADM 3890H · Honors Sem|Mason Hall 405
+2027-03-09 13:50 14:45 KNSFHP 1157.01 · Golf|PAES Bldg A065
+2027-03-10 09:35 10:55 BUSFIN 4211 · Corp Fin|Schoenbaum Hall 205
+2027-03-10 11:10 12:30 BUSFIN 4221 · Investments|Mason Hall 405
+2027-03-11 09:35 10:55 BUSOBA 3230H · Ops Mgt|Schoenbaum Hall 215
+2027-03-11 11:10 12:30 BUSADM 3890H · Honors Sem|Mason Hall 405
+2027-03-11 13:50 14:45 KNSFHP 1157.01 · Golf|PAES Bldg A065
+2027-03-22 09:35 10:55 BUSFIN 4211 · Corp Fin|Schoenbaum Hall 205
+2027-03-22 11:10 12:30 BUSFIN 4221 · Investments|Mason Hall 405
+2027-03-23 09:35 10:55 BUSOBA 3230H · Ops Mgt|Schoenbaum Hall 215
+2027-03-23 11:10 12:30 BUSADM 3890H · Honors Sem|Mason Hall 405
+2027-03-23 13:50 14:45 KNSFHP 1157.01 · Golf|PAES Bldg A065
+2027-03-24 09:35 10:55 BUSFIN 4211 · Corp Fin|Schoenbaum Hall 205
+2027-03-24 11:10 12:30 BUSFIN 4221 · Investments|Mason Hall 405
+2027-03-25 09:35 10:55 BUSOBA 3230H · Ops Mgt|Schoenbaum Hall 215
+2027-03-25 11:10 12:30 BUSADM 3890H · Honors Sem|Mason Hall 405
+2027-03-25 13:50 14:45 KNSFHP 1157.01 · Golf|PAES Bldg A065
+2027-03-29 09:35 10:55 BUSFIN 4211 · Corp Fin|Schoenbaum Hall 205
+2027-03-29 11:10 12:30 BUSFIN 4221 · Investments|Mason Hall 405
+2027-03-30 09:35 10:55 BUSOBA 3230H · Ops Mgt|Schoenbaum Hall 215
+2027-03-30 11:10 12:30 BUSADM 3890H · Honors Sem|Mason Hall 405
+2027-03-30 13:50 14:45 KNSFHP 1157.01 · Golf|PAES Bldg A065
+2027-03-31 09:35 10:55 BUSFIN 4211 · Corp Fin|Schoenbaum Hall 205
+2027-03-31 11:10 12:30 BUSFIN 4221 · Investments|Mason Hall 405
+2027-04-01 09:35 10:55 BUSOBA 3230H · Ops Mgt|Schoenbaum Hall 215
+2027-04-01 11:10 12:30 BUSADM 3890H · Honors Sem|Mason Hall 405
+2027-04-01 13:50 14:45 KNSFHP 1157.01 · Golf|PAES Bldg A065
+2027-04-05 09:35 10:55 BUSFIN 4211 · Corp Fin|Schoenbaum Hall 205
+2027-04-05 11:10 12:30 BUSFIN 4221 · Investments|Mason Hall 405
+2027-04-06 09:35 10:55 BUSOBA 3230H · Ops Mgt|Schoenbaum Hall 215
+2027-04-06 11:10 12:30 BUSADM 3890H · Honors Sem|Mason Hall 405
+2027-04-06 13:50 14:45 KNSFHP 1157.01 · Golf|PAES Bldg A065
+2027-04-07 09:35 10:55 BUSFIN 4211 · Corp Fin|Schoenbaum Hall 205
+2027-04-07 11:10 12:30 BUSFIN 4221 · Investments|Mason Hall 405
+2027-04-08 09:35 10:55 BUSOBA 3230H · Ops Mgt|Schoenbaum Hall 215
+2027-04-08 11:10 12:30 BUSADM 3890H · Honors Sem|Mason Hall 405
+2027-04-08 13:50 14:45 KNSFHP 1157.01 · Golf|PAES Bldg A065
+2027-04-12 09:35 10:55 BUSFIN 4211 · Corp Fin|Schoenbaum Hall 205
+2027-04-12 11:10 12:30 BUSFIN 4221 · Investments|Mason Hall 405
+2027-04-13 09:35 10:55 BUSOBA 3230H · Ops Mgt|Schoenbaum Hall 215
+2027-04-13 11:10 12:30 BUSADM 3890H · Honors Sem|Mason Hall 405
+2027-04-13 13:50 14:45 KNSFHP 1157.01 · Golf|PAES Bldg A065
+2027-04-14 09:35 10:55 BUSFIN 4211 · Corp Fin|Schoenbaum Hall 205
+2027-04-14 11:10 12:30 BUSFIN 4221 · Investments|Mason Hall 405
+2027-04-15 09:35 10:55 BUSOBA 3230H · Ops Mgt|Schoenbaum Hall 215
+2027-04-15 11:10 12:30 BUSADM 3890H · Honors Sem|Mason Hall 405
+2027-04-15 13:50 14:45 KNSFHP 1157.01 · Golf|PAES Bldg A065
+2027-04-19 09:35 10:55 BUSFIN 4211 · Corp Fin|Schoenbaum Hall 205
+2027-04-19 11:10 12:30 BUSFIN 4221 · Investments|Mason Hall 405
+2027-04-20 09:35 10:55 BUSOBA 3230H · Ops Mgt|Schoenbaum Hall 215
+2027-04-20 11:10 12:30 BUSADM 3890H · Honors Sem|Mason Hall 405
+2027-04-20 13:50 14:45 KNSFHP 1157.01 · Golf|PAES Bldg A065
+2027-04-21 09:35 10:55 BUSFIN 4211 · Corp Fin|Schoenbaum Hall 205
+2027-04-21 11:10 12:30 BUSFIN 4221 · Investments|Mason Hall 405
+2027-04-22 09:35 10:55 BUSOBA 3230H · Ops Mgt|Schoenbaum Hall 215
+2027-04-22 11:10 12:30 BUSADM 3890H · Honors Sem|Mason Hall 405
+2027-04-22 13:50 14:45 KNSFHP 1157.01 · Golf|PAES Bldg A065
+2027-04-26 09:35 10:55 BUSFIN 4211 · Corp Fin|Schoenbaum Hall 205
+2027-04-26 11:10 12:30 BUSFIN 4221 · Investments|Mason Hall 405`
 .split("\n").map(l=>{
   const [dt, rest] = l.split("|");
   const p = dt.split(" ");
@@ -278,7 +418,7 @@ function busyItems(iso){
     const skey=`c|${c.title}|${wd}|${c.s}`, bkey=`c|${iso}|${c.s}|${c.title}`;
     if(!keep(bkey,skey)) return;
     const last = CLASSES.filter(x=>x.title===c.title && x.s===c.s && weekdayIdx(x.date)===wd).map(x=>x.date).sort().pop();
-    out.push({s:c.s,e:c.e,title:c.title,meta:c.loc,kind:"class",src:"builtin",cal:"Autumn 2026 calendar",occ:iso,bkey,skey,recurring:true,until:last});
+    out.push({s:c.s,e:c.e,title:c.title,meta:c.loc,kind:"class",src:"builtin",cal:(c.date>="2027-01-01"?"Spring 2027 calendar":"Autumn 2026 calendar"),occ:iso,bkey,skey,recurring:true,until:last});
   });
   ONEOFFS.filter(o=>o.date===iso).forEach(o=>{
     const skey=`o|${o.date}|${o.s}|${o.title}`;
@@ -473,6 +613,25 @@ function renderStats(){
    timeline
    ============================================================ */
 const TL_START = 6*60, TL_END = 23*60;
+// Spring 2027 class colors (Mike's clematis palette, Dec 25 2026). One color per class, used on
+// the calendar, Today and the Assignments tab so a class reads the same everywhere.
+const COURSE_COLORS = {
+  "BUSFIN 4211":    {short:"Corp Fin",    c:"#8E6EB7", ink:"#FFFFFF"},
+  "BUSFIN 4221":    {short:"Investments", c:"#2F6A28", ink:"#FFFFFF"},
+  "BUSOBA 3230H":   {short:"Ops Mgt",     c:"#A46D7D", ink:"#FFFFFF"},
+  "BUSADM 3890H":   {short:"Honors Sem",  c:"#B1A8DE", ink:"#241B3D"},
+  "KNSFHP 1157.01": {short:"Golf",        c:"#85B135", ink:"#1E2C08"},
+  // online classes: no meetings on the calendar, assignments only
+  "BUSFIN 4201":    {short:"Financial Data", c:"#E2E2F6", ink:"#2E2A52", line:"#B1A8DE", online:true},
+  "BUSFIN 4250":    {short:"Global Finance", c:"#ECE6C8", ink:"#4A4220", line:"#C9BD86", online:true}
+};
+function courseKey(t){ const m=String(t||"").toUpperCase().match(/\b([A-Z]{3,7})\s*(\d{4}(?:\.\d{1,2})?H?)(?![\d.])/); return m ? m[1]+" "+m[2] : ""; }
+function courseInfo(t){ return COURSE_COLORS[courseKey(t)] || null; }
+// a colored "BUSFIN 4211 · Corp Fin" tag, or the plain course text for any other class
+function courseTag(t){ const k=courseKey(t), i=COURSE_COLORS[k]; return i ? `<span class="ctag" style="--cc:${i.c};--ci:${i.ink};--cl:${i.line||i.c}"${i.online?' title="Online class"':""}>${esc(k+" · "+i.short)}</span>` : esc(t||""); }
+// extra class + style for a calendar item of a colored class
+function ccCls(x){ return x && x.kind==="class" && courseInfo(x.title) ? " cc" : ""; }
+function ccSty(x){ const i = x && x.kind==="class" && courseInfo(x.title); return i ? `--cc:${i.c};--ci:${i.ink};` : ""; }
 function kindClass(k){ return k==="meeting" ? "meet" : (["class","hw","gym","call"].includes(k) ? k : "other"); }
 const KIND_COL = {class:"rgba(11,114,133,.7)",meet:"rgba(37,99,201,.7)",hw:"rgba(214,4,122,.7)",gym:"rgba(24,121,78,.6)",
                   call:"rgba(106,75,196,.7)",other:"rgba(120,80,150,.35)",free:"rgba(120,80,150,.18)"};
@@ -515,8 +674,8 @@ function drawDay(iso, deskSel, mobSel, editable){
   lanes.forEach(lane=>{
     html += `<div class="tl-lane">` + lane.map(ev=>{
       const w = pos(mins(ev.e))-pos(mins(ev.s));
-      return `<div class="tl-bar k-${kindClass(ev.kind)} ${ev.src==="ev"?"mine":""} ${clash.has(ev.title+ev.s)?"clash":""}"
-        style="left:${pos(mins(ev.s))}%;width:${Math.max(w,1.1)}%"
+      return `<div class="tl-bar k-${kindClass(ev.kind)}${ccCls(ev)} ${ev.src==="ev"?"mine":""} ${clash.has(ev.title+ev.s)?"clash":""}"
+        style="${ccSty(ev)}left:${pos(mins(ev.s))}%;width:${Math.max(w,1.1)}%"
         data-tt="${esc(ev.title)}" data-tm="${esc(t12(ev.s)+"–"+t12(ev.e)+(ev.meta?" · "+ev.meta:""))}"
         data-ts="${esc(ev.cal+(ev.rtext?" · "+ev.rtext:"")+(editable?" · tap to edit":""))}"
         ${editable?`data-calocc="${busy.indexOf(ev)}"`:""}
@@ -531,7 +690,7 @@ function drawDay(iso, deskSel, mobSel, editable){
   $(mobSel).innerHTML = items.map(it=>{
     const isFree = it.kind==="free";
     const live = isToday && !isFree && mins(it.s)<=nm && nm<mins(it.e);
-    const col = KIND_COL[isFree?"free":kindClass(it.kind)];
+    const col = (!isFree && ccSty(it)) ? courseInfo(it.title).c : KIND_COL[isFree?"free":kindClass(it.kind)];
     const hook = !editable ? "" : (isFree ? `data-calfree="${esc(it.s+"|"+it.e)}"` : `data-calocc="${busy.indexOf(it)}"`);
     return `<div class="tlm-row ${isFree?"free":""} ${live?"now":""} ${editable?"click":""}" ${hook} ${editable?'tabindex="0" role="button"':""}>
       <div class="t">${esc(t12(it.s))}</div>
@@ -584,7 +743,7 @@ function arow(a){
   else tag=`${d}d`;
   return `<div class="row ${a.done||isDropped(a)||(d!==null&&d<0)?"dim":""}">
     <div><div class="name">${esc(a.name)}</div>
-      <div class="sub">${esc(a.course||"")}${a.due?` · due ${esc(niceDate(a.due))}`:""}${a.hours?` · ~${esc(a.hours)}h`:""}${a.type?` · ${esc(a.type)}`:""}</div>
+      <div class="sub">${courseTag(a.course)}${a.due?` · due ${esc(niceDate(a.due))}`:""}${a.hours?` · ~${esc(a.hours)}h`:""}${a.type?` · ${esc(a.type)}`:""}</div>
       ${a.flag?`<div class="flag">⚑ ${esc(a.flag)}</div>`:""}</div>
     <div class="cks"><span class="chip ${cls}">${esc(tag)}</span>
       ${isDropped(a)?"":`<button class="ck st ${a.started?"on":""}" data-ast="${esc(a.id)}" title="Started" aria-label="Started" aria-pressed="${!!a.started}">✓</button><button class="ck dn ${a.done?"on":""}" data-adn="${esc(a.id)}" title="Done" aria-label="Done" aria-pressed="${!!a.done}">✓</button>`}</div></div>`;
@@ -599,6 +758,7 @@ function dueClass(a){
 function courseList(){
   const set=new Map();
   (meta.courses||[]).forEach(c=>set.set(c.code,c.office||""));
+  if(TODAY>="2026-12-15" && TODAY<="2027-05-15") Object.keys(COURSE_COLORS).forEach(k=>{ if(![...set.keys()].some(c=>courseKey(c)===k)) set.set(k,""); });
   assignments.filter(a=>!isDropped(a)).forEach(a=>{ if(a.course && !set.has(a.course)) set.set(a.course,a.office||""); });
   return [...set.entries()].map(([code,office])=>({code,office}));
 }
@@ -661,7 +821,7 @@ function renderAssignments(){
     const lock=isDropped(a)?"disabled":"";
     return head + `<tr class="ln r-${dc}">
       <td><div class="nm">${esc(a.name)}</div>${a.details?`<div class="det">${esc(a.details)}</div>`:""}</td>
-      <td style="white-space:nowrap">${esc(a.course||"")}</td>
+      <td style="white-space:nowrap">${courseTag(a.course)}</td>
       <td style="white-space:nowrap">${a.due?esc(niceDate(a.due)):"—"}</td>
       <td><span class="dl ${dc==="2d"?"d2":dc}">${esc(dl)}</span></td>
       <td class="c" data-l="Started"><button class="ck st ${a.started?"on":""}" data-ast="${esc(a.id)}" ${lock} aria-label="Started" aria-pressed="${!!a.started}">✓</button></td>
@@ -1327,8 +1487,8 @@ function renderAhead(){
     const routine = calShowRoutine ? items.filter(x=>x.src!=="ev" && x.kind!=="class") : [];
     const lines = [
       ...hol.map(h=>`<span class="cal-chip hol">${esc(h)}</span>`),
-      ...due.map(a=>`<span class="cal-chip duec">Due · ${esc(a.name||"")}</span>`),
-      ...[...mine, ...cls.filter(c=>!mine.includes(c)), ...routine].sort((a,b)=>mins(a.s)-mins(b.s)).map(x=>`<span class="cal-chip k-${kindClass(x.kind)}"><span class="tm">${esc(t12(x.s).replace(":00","").replace(" ","").toLowerCase())}</span>${esc(x.title)}</span>`)
+      ...due.map(a=>{ const i=courseInfo(a.course); return `<span class="cal-chip duec${i?" cc":""}" ${i?`style="--cc:${i.line||i.c}"`:""}>Due · ${esc(a.name||"")}</span>`; }),
+      ...[...mine, ...cls.filter(c=>!mine.includes(c)), ...routine].sort((a,b)=>mins(a.s)-mins(b.s)).map(x=>`<span class="cal-chip k-${kindClass(x.kind)}${ccCls(x)}" style="${ccSty(x)}"><span class="tm">${esc(t12(x.s).replace(":00","").replace(" ","").toLowerCase())}</span>${esc(ccSty(x)?courseInfo(x.title).short:x.title)}</span>`)
     ];
     const MAX = 5;
     const shownLines = lines.length>MAX ? lines.slice(0,MAX-1) : lines;
@@ -1363,14 +1523,14 @@ function renderDay(){
     + (longest?` · longest gap ${durTxt(mins(longest.e)-mins(longest.s))} at ${t12(longest.s)}`:"")
     + (clash.length?` · <span style="color:var(--warn)">overlap on the calendar</span>`:"");
   const due = dueOn(iso);
-  let list = busy.map((x,i)=>`<div class="drow k-${kindClass(x.kind)}">
+  let list = busy.map((x,i)=>`<div class="drow k-${kindClass(x.kind)}${ccCls(x)}" style="${ccSty(x)}">
       <div class="t">${esc(t12(x.s))}<br>${esc(t12(x.e))}</div>
       <div style="min-width:0"><div class="ti">${esc(x.title)}${x.src==="ev"?`<span class="tag mine">yours</span>`:""}${x.recurring?`<span class="tag">repeats</span>`:""}</div>
         <div class="mt">${esc([x.meta, x.notes, x.src==="ev"?x.rtext:x.cal].filter(Boolean).join(" · "))}</div></div>
       <button class="ed" type="button" data-calocc="${i}">Edit</button></div>`).join("");
   list = `<div class="day-hint">Tap an item above to edit or remove it, or tap a free block to add something there.</div>` + list;
   if(!busy.length) list = `<div class="empty">Nothing scheduled. Tap “+ Add event” or a free block above.</div>`;
-  if(due.length) list += `<div class="dsec">Assignments due</div>` + due.map(a=>`<div class="duerow"><span class="c">${esc(a.course||"")}</span><span style="${a.done?"text-decoration:line-through;color:var(--ink-3)":""}">${esc(a.name||"")}</span></div>`).join("");
+  if(due.length) list += `<div class="dsec">Assignments due</div>` + due.map(a=>`<div class="duerow"><span class="c">${courseTag(a.course)}</span><span style="${a.done?"text-decoration:line-through;color:var(--ink-3)":""}">${esc(a.name||"")}</span></div>`).join("");
   $("#day-list").innerHTML = list;
 }
 
@@ -1549,7 +1709,7 @@ function renderMini(){
   const items = scheduleFor(iso), busy = items.filter(x=>x.kind!=="free");
   const free = items.filter(x=>x.kind==="free"), freeMin = free.reduce((n,f)=>n+(mins(f.e)-mins(f.s)),0);
   const span = TL_END-TL_START, pos = m => ((Math.max(TL_START,Math.min(TL_END,m))-TL_START)/span)*100;
-  let strip = busy.map(x=>`<span class="b k-${kindClass(x.kind)}" style="left:${pos(mins(x.s))}%;width:${Math.max(pos(mins(x.e))-pos(mins(x.s)),.8)}%"
+  let strip = busy.map(x=>`<span class="b k-${kindClass(x.kind)}${ccCls(x)}" style="${ccSty(x)}left:${pos(mins(x.s))}%;width:${Math.max(pos(mins(x.e))-pos(mins(x.s)),.8)}%"
       data-tt="${esc(x.title)}" data-tm="${esc(t12(x.s)+"–"+t12(x.e))}" data-ts="${esc(x.cal)}"></span>`).join("");
   if(iso===TODAY){ const nm=nowMins(); if(nm>=TL_START && nm<=TL_END) strip += `<span class="nw" style="left:${pos(nm)}%"></span>`; }
   $("#mini-strip").innerHTML = strip;
@@ -1559,9 +1719,9 @@ function renderMini(){
   // your own events and classes first; routine items fill the rest
   const ranked = [...busy].sort((a,b)=>((a.src==="ev"?0:a.kind==="class"?1:2)-(b.src==="ev"?0:b.kind==="class"?1:2)) || mins(a.s)-mins(b.s));
   const shown = new Set(ranked.slice(0,6));
-  let list = busy.filter(x=>shown.has(x)).map(x=>`<div class="mr k-${kindClass(x.kind)} ${x.src==="ev"?"mine":""}" data-miniopen="${iso}" role="button" tabindex="0">
+  let list = busy.filter(x=>shown.has(x)).map(x=>`<div class="mr k-${kindClass(x.kind)}${ccCls(x)} ${x.src==="ev"?"mine":""}" style="${ccSty(x)}" data-miniopen="${iso}" role="button" tabindex="0">
       <span class="t">${esc(t12(x.s))}</span><span class="ti">${esc(x.title)}</span></div>`).join("");
-  list += due.map(a=>`<div class="mr due"><span class="t">DUE</span><span class="ti">${esc((a.course?a.course+" · ":"")+a.name)}</span></div>`).join("");
+  list += due.map(a=>`<div class="mr due"><span class="t">DUE</span><span class="ti">${courseInfo(a.course)?courseTag(a.course)+" "+esc(a.name):esc((a.course?a.course+" · ":"")+a.name)}</span></div>`).join("");
   if(!busy.length && !due.length) list = `<div class="empty" style="padding:10px 12px">Nothing scheduled.</div>`;
   if(busy.length>6) list += `<button class="more" type="button" data-miniopen="${iso}">+ ${busy.length-6} more · open day</button>`;
   $("#mini-list").innerHTML = list;
