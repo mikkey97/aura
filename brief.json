@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "generatedAt": "2026-12-25T11:01:26.692Z",
+ "generatedAt": "2026-12-25T17:01:04.082Z",
  "databaseSaved": true,
  "stories": [
   {
@@ -11,7 +11,7 @@
    "connections": [],
    "slot": "slok",
    "date": "2026-12-25",
-   "published": "2026-12-25T11:01:00.003Z",
+   "published": "2026-12-25T17:00:14.682Z",
    "tags": [
     "rates"
    ],
@@ -26,22 +26,138 @@
   {
    "id": "c5825b47a1dfe67cb2e1",
    "headline": "Skydance needs HBO's new series to be a hit...",
-   "summary": "Skydance needs HBO's new series to be a hit.",
-   "facts": [
-    "Skydance needs HBO's new series to be a hit."
-   ],
-   "connections": [
-    "SKIP"
-   ],
+   "summary": "",
+   "facts": [],
+   "connections": [],
    "slot": "brew",
    "date": "2026-12-25",
-   "published": "2026-12-25T11:01:00.511Z",
+   "published": "2026-12-25T17:00:15.033Z",
    "tags": [],
    "feed": "Morning Brew",
    "sources": [
     {
      "name": "Morning Brew",
      "url": "https://www.morningbrew.com/issues/latest"
+    }
+   ]
+  },
+  {
+   "id": "605951c38476f7bf2b5e",
+   "headline": "Private Credit Closes 2026 With Easing Redemptions as Q3 PIK Loans Double and Restructurings Surge to $2.73 Billion:",
+   "summary": "Private credit closed 2026 with easing retail redemption queues for major platforms like Blackstone and Apollo, but underlying borrower stress surged, evidenced by Q3 PIK loans doubling to $2.93 billion and restructurings jumping to $2.73 billion.",
+   "facts": [
+    "Private credit closed 2026 with easing retail redemption queues for major platforms like Blackstone and Apollo, but underlying borrower stress surged, evidenced by Q3 PIK loans doubling to $2.93 billion and restructurings jumping to $2.73 billion."
+   ],
+   "connections": [
+    "It matters because rising PIK utilization and falling recovery rates signal that credit selection will dictate returns despite stabilizing fund liquidity."
+   ],
+   "slot": "credit",
+   "date": "2026-12-25",
+   "published": "2026-12-25T15:57:44.000Z",
+   "tags": [
+    "private-credit"
+   ],
+   "feed": "Private credit",
+   "sources": [
+    {
+     "name": "HedgeCo.Net",
+     "url": "https://hedgeco.net/news/12/2026/private-credit-closes-2026-with-easing-redemptions-as-q3-pik-loans-double-and-restructurings-surge-to-2-73-billion.html"
+    }
+   ]
+  },
+  {
+   "id": "96293682adb936576ed2",
+   "headline": "2026’s biggest Chapter 11 bankruptcy cases and resolutions",
+   "summary": "In 2026, commercial Chapter 11 filings rose 11% to 6,560 cases, driven by high debt strains affecting major brands like Saks, QVC, and Spirit Airlines.",
+   "facts": [
+    "In 2026, commercial Chapter 11 filings rose 11% to 6,560 cases, driven by high debt strains affecting major brands like Saks, QVC, and Spirit Airlines."
+   ],
+   "connections": [
+    "This surge highlights how elevated borrowing costs and tight credit conditions are driving corporate distress and reshaping deal-making."
+   ],
+   "slot": "credit",
+   "date": "2026-12-25",
+   "published": "2026-12-25T15:33:00.000Z",
+   "tags": [
+    "distressed"
+   ],
+   "feed": "Restructuring",
+   "sources": [
+    {
+     "name": "TheStreet",
+     "url": "https://www.thestreet.com/retail/2026s-biggest-chapter-11-bankruptcy-cases-and-resolutions"
+    }
+   ]
+  },
+  {
+   "id": "1285f2464c58b3819a54",
+   "headline": "Rate Watch: 10-Year Treasury Yield Closes at 5.02% as 30-Year Mortgage Rate Falls to 7.15%; Pasadena SBA Loan Costs $100.12 More a Month Than in December 2025",
+   "summary": "The article reports that following a Fed rate hike to 4.00%–4.25%, the 10-year Treasury yield closed at 5.02%, the 30-year mortgage fell to 7.15%, and SBA 7(a) loan rates reached 11.75%.",
+   "facts": [
+    "The article reports that following a Fed rate hike to 4.00%–4.25%, the 10-year Treasury yield closed at 5.02%, the 30-year mortgage fell to 7.15%, and SBA 7(a) loan rates reached 11.75%."
+   ],
+   "connections": [
+    "It shows how recent Federal Reserve monetary policy and rising Treasury yields directly increase borrowing costs for mortgages and small business loans."
+   ],
+   "slot": "rates",
+   "date": "2026-12-25",
+   "published": "2026-12-25T08:00:00.000Z",
+   "tags": [
+    "fed"
+   ],
+   "feed": "Federal Reserve",
+   "sources": [
+    {
+     "name": "Pasadena Now",
+     "url": "https://www.pasadenanow.com/business/rate-watch-10-year-treasury-yield-closes-at-5-02-as-30-year-mortgage-rate-falls-to-7-15-pasadena-sba-loan-costs-100-12-more-a-month-than-in-december-2025/"
+    }
+   ]
+  },
+  {
+   "id": "948421e3d723c9f8ae3c",
+   "headline": "The Weekly Bond Spread: Sticky Inflation Keeps Treasuries Boxed In This Week As Fed Rate-Hike Bets Hold Firm",
+   "summary": "U.S. Treasuries traded in a narrow band as the final 2026 inflation report showed core PCE at 3.4% and headline PCE at 3.8%, driving the 10-year yield to 5.02% and the 2-year yield to 4.86%.",
+   "facts": [
+    "U.S. Treasuries traded in a narrow band as the final 2026 inflation report showed core PCE at 3.4% and headline PCE at 3.8%, driving the 10-year yield to 5.02% and the 2-year yield to 4.86%."
+   ],
+   "connections": [
+    "Sticky inflation reinforces expectations of further Fed rate hikes, keeping borrowing costs elevated and weighing on long-duration bonds."
+   ],
+   "slot": "rates",
+   "date": "2026-12-24",
+   "published": "2026-12-25T00:22:00.000Z",
+   "tags": [
+    "inflation"
+   ],
+   "feed": "Inflation",
+   "sources": [
+    {
+     "name": "TradingView",
+     "url": "https://www.tradingview.com/news/stocktwits:82e63f25c094b:0-the-weekly-bond-spread-sticky-inflation-keeps-treasuries-boxed-in-this-week-as-fed-rate-hike-bets-hold-firm/"
+    }
+   ]
+  },
+  {
+   "id": "f0cb3df399b933fba14c",
+   "headline": "Fitch assigns ratings to Elmwood CLO 52",
+   "summary": "Fitch assigned ratings to Elmwood CLO 52, which manages a roughly $400 million leveraged loan portfolio averaging 'B' credit quality with a 5.1-year reinvestment period.",
+   "facts": [
+    "Fitch assigned ratings to Elmwood CLO 52, which manages a roughly $400 million leveraged loan portfolio averaging 'B' credit quality with a 5.1-year reinvestment period."
+   ],
+   "connections": [
+    "It provides transparency into structured credit risk, collateral performance, and stress testing for market participants in the collateralized loan obligation sector."
+   ],
+   "slot": "credit",
+   "date": "2026-12-24",
+   "published": "2026-12-24T18:18:36.000Z",
+   "tags": [
+    "clo"
+   ],
+   "feed": "CLOs",
+   "sources": [
+    {
+     "name": "Traders Union",
+     "url": "https://tradersunion.com/news/institutions/show/4859449-fitch-elmwood-clo-52-ratings/"
     }
    ]
   },
@@ -64,80 +180,8 @@
    "feed": "Federal Reserve",
    "sources": [
     {
-     "name": "The Motley Fool",
-     "url": "https://www.fool.com/investing/2026/12/24/warren-buffett-compared-interest-rates-to-gravity-berkshire-hathaway-stock-still-rose-in-2022-as-the-fed-hiked-7-times/"
-    }
-   ]
-  },
-  {
-   "id": "80b06433a984d70bc38c",
-   "headline": "Infill Innovation Inc. bankruptcy",
-   "summary": "Infill Innovation Inc. filed for Chapter 11 bankruptcy in the Southern District of California on December 23, 2026, reporting $10 million to $50 million in liabilities against just $100,001 to $500,000 in assets.",
-   "facts": [
-    "Infill Innovation Inc. filed for Chapter 11 bankruptcy in the Southern District of California on December 23, 2026, reporting $10 million to $50 million in liabilities against just $100,001 to $500,000 in assets."
-   ],
-   "connections": [
-    "This severe balance sheet insolvency highlights acute credit risk and distress in small-cap corporate debt markets."
-   ],
-   "slot": "credit",
-   "date": "2026-12-25",
-   "published": "2026-12-25T07:51:50.000Z",
-   "tags": [
-    "distressed"
-   ],
-   "feed": "Restructuring",
-   "sources": [
-    {
-     "name": "ElevenFlo",
-     "url": "https://elevenflo.com/cases/infill-innovation-inc-500155"
-    }
-   ]
-  },
-  {
-   "id": "6cd656cc7db5bd9e26ae",
-   "headline": "Key Inflation Metric Hits 3-Year High",
-   "summary": "November's overall PCE rose 3.8% and core PCE rose 3.4% year over year, reaching the highest readings since November 2023 despite falling fuel prices, while Q3 GDP grew a healthy 4.3%.",
-   "facts": [
-    "November's overall PCE rose 3.8% and core PCE rose 3.4% year over year, reaching the highest readings since November 2023 despite falling fuel prices, while Q3 GDP grew a healthy 4.3%."
-   ],
-   "connections": [
-    "Higher inflation forces the Federal Reserve to hike interest rates at least twice early next year, impacting borrowing costs, deal-making, and interest-sensitive sectors like housing."
-   ],
-   "slot": "rates",
-   "date": "2026-12-24",
-   "published": "2026-12-24T05:03:58.000Z",
-   "tags": [
-    "inflation"
-   ],
-   "feed": "Inflation",
-   "sources": [
-    {
-     "name": "The Daily Upside",
-     "url": "https://www.thedailyupside.com/economics/inflation-prices/key-inflation-metric-hits-3-year-high/"
-    }
-   ]
-  },
-  {
-   "id": "4734f1b1f066eb5d6d9c",
-   "headline": "Gold heads for third straight weekly loss on Fed rate hike concerns",
-   "summary": "Gold rose 0.5% to $3,641.19 an ounce as the dollar weakened, but headed for its third straight weekly decline amid persistent U.S. inflation and expectations of Federal Reserve rate hikes.",
-   "facts": [
-    "Gold rose 0.5% to $3,641.19 an ounce as the dollar weakened, but headed for its third straight weekly decline amid persistent U.S. inflation and expectations of Federal Reserve rate hikes."
-   ],
-   "connections": [
-    "Hawkish Fed rate expectations directly increase the opportunity cost of holding non-yielding assets, suppressing gold valuations and tightening financial conditions."
-   ],
-   "slot": "rates",
-   "date": "2026-12-23",
-   "published": "2026-12-24T04:29:00.000Z",
-   "tags": [
-    "fed"
-   ],
-   "feed": "Federal Reserve",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/24/gold-price-today-federal-reserve-metals.html"
+     "url": "https://www.fool.com/investing/2026/12/24/warren-buffett-compared-interest-rates-to-gravity-berkshire-hathaway-stock-still-rose-in-2022-as-the-fed-hiked-7-times/",
+     "name": "The Motley Fool"
     }
    ]
   }
@@ -151,11 +195,53 @@
  },
  "latest": [
   {
-   "headline": "Infill Innovation Inc. bankruptcy",
-   "source": "ElevenFlo",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJaW12UE9vdHRRd18zeUNBd003QUpUYVpUTExXUzNLNHlGelRFTFR2N0R6R0hSUXNPWDh4azJnb3lFUnR5UWhRQ203RVlEQkUxMVRrNy00aThWek9EUmJteF9wNUFuNXc?oc=5",
-   "published": "2026-12-25T07:51:50.000Z",
+   "headline": "Touchstone Ultra Short Duration Fixed Income Fund Q3 2026 Commentary (TSDAX)",
+   "source": "Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQUNaaHBlNE45WUMxRWZjd0RGQ0ZXSWdpcnVzcTZvY3Z0UUc2blk3WTVhWEtpN182SWxvR2E5aHZaWGtxejR5TW5PRnhtQVpkVF9XMUdHQ3p5YjlzT1RJdEVTVnJKcVNGel9vaE1KRUMyNzRucmRrTUZaaWMzNEVzUjhQN1BYZHl0WVN5VWtQeXZnRVFoN2lKTkxSU015SkloelhwbTdRZVhZd2M4RVE?oc=5",
+   "published": "2026-12-25T16:05:00.000Z",
+   "feed": "CLOs"
+  },
+  {
+   "headline": "Private Credit Closes 2026 With Easing Redemptions as Q3 PIK Loans Double and Restructurings Surge to $2.73 Billion:",
+   "source": "HedgeCo.Net",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQUpLV1RwbG9TVDNaVHRfamd4R0FKbkw3a3lveDIxY2FJOGZLZTRHdENfd0ZtMC1VZHdTNFJ1ckVKZHB4R3p0Mk9BNlk1SzV2dEh0dWVFRzcwdjJNNDVua1ctT1FkZEN6NXI5a285MURBMWh5cENLMW9KLVN1XzA3NGNnV1NpdFpMTWpaVTZQdzhJaUtVdEtiaWZyS0c4WEM4aHBHMmJTVm9lU2ZlMEloSXFFY3lGdWtNUU5iUmRhU2JUN2dXYnNsUXpWbWNORTd6TDNqcXlVWGdSQUNwaUdGTmdyc0YwSTQ?oc=5",
+   "published": "2026-12-25T15:57:44.000Z",
+   "feed": "Private credit"
+  },
+  {
+   "headline": "2026’s biggest Chapter 11 bankruptcy cases and resolutions",
+   "source": "TheStreet",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVWs0QV9ZdEFITFpidFlFRDF4SXVPLWpEa1A0Z0l4aFlJYWQ0Z1lRS0s0aFNhcjBKdzJnZ2o4Rk9xTkw0QmJaTDdES01OaFc3STdzTUtzemRER0NVeDlJT3pZcWhab0hsTHFpWlpzTzRjc0s2Q2J3bU41YlRaNVFZc1ZqR3JDSmxNMi1ucFV2WjVERzZ0?oc=5",
+   "published": "2026-12-25T15:33:00.000Z",
    "feed": "Restructuring"
+  },
+  {
+   "headline": "UAE markets subdued as US interest rate expectations weigh",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbzBjXzNIZW9QSDhKMFc4aFRQSlYwRm5rdXE5dVJYQ09WN19aVWd3dm0zYVpqQlFvd3ZWUHpMdEc5UnRCYnJiMnlwcm4zWFZVRjZFcFFJM0dVYjh6WFpUUXNqY2dqeWJVZmFTMWFZSFA1WmhWWFRnQTlTRFZuMDhxV2dPQmtzRmVwald4a2p2S1JVOVZEMnc0bVFjVXVpSHI5VWJjeEpGenQzVmUya0E?oc=5",
+   "published": "2026-12-25T12:46:58.000Z",
+   "feed": "Federal Reserve"
+  },
+  {
+   "headline": "Is VSLAX a Strong Bond Fund Right Now?",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOUp0X29DX2pjbExwSTY1azVMTzJ3aFBjNGJVSnkzRHhIZ0tiVmNUa3VGRno4bDdrMmcwQ0ZPeEFyNTdONG5GclkteXNTSkFYZkNqNmoxVHJkMDdnOGVHaVRYd0xYRzE2cURlZDdqb1RFTnJWTW93YldjWTRJc1FHQUMxbHBlNzhMTnotS05IcnBhRzRKRnNJ?oc=5",
+   "published": "2026-12-25T11:00:02.000Z",
+   "feed": "High-yield bonds"
+  },
+  {
+   "headline": "Rate Watch: 10-Year Treasury Yield Closes at 5.02% as 30-Year Mortgage Rate Falls to 7.15%; Pasadena SBA Loan Costs $100.12 More a Month Than in December 2025",
+   "source": "Pasadena Now",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOZ3R6NGt2bEZDaTlmWlZXNTFELTNHejJoaTZial9YMkQ3azFvMTJCU3cyYmZwYm5raHZzTzlzZDJhQ2pJWDBJa1FQcmNsMzZZWUVRcWQ5dVUwNjF1WG81TzdGU1lTUWVsUHdyMS1aZmJrR2swRlpIQzhUdG1fV0xhZWZ1VmlPX1cwbTBDRk5DUGN1aHpxMjdOZmJaNVdmeDh0WlJQbzlZUE5GYXIteGlOdmZ5aEVoS3hMMzdoLXN0WndUZE5oeXVsa205TzU3akNzNUhDYm92Y2pjelJiOFBFbGxyOXZFdVk1ckQ5ZjE5WGpIMFlHUG5uVkRIWlMzTm1LODNIZGxVMHk5eGdBMlhVbmp2OHVQdVBhV2hZ?oc=5",
+   "published": "2026-12-25T08:00:00.000Z",
+   "feed": "Federal Reserve"
+  },
+  {
+   "headline": "Treasuries Pay 5% and SCHD Yields 2.98%. Why Own the Dividend ETF?",
+   "source": "The Motley Fool",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ2F5bFByUjNJd0MtZXY1YWFOUjZoLWdIdTU5cThSQ1k2SURMaDNhak1nTmZZZ09ndXlDbHpBUEZiX1NfZDZEeU1qalJYSG80NTVXcVcxRW82RHAxM2RrNjdfUUZqODlSVWszbkpFWXkxU1hzVTQ5YTJvTEZ0NjEtRUNpc09UOWNadkxHanN5NnRDbjZ0bUZZS2ZYM2Rad01zaGQ1UEZhX2w?oc=5",
+   "published": "2026-12-25T04:00:00.000Z",
+   "feed": "Treasury yields"
   },
   {
    "headline": "Warren Buffett Compared Interest Rates to Gravity. Berkshire Hathaway Stock Still Rose in 2022 as the Fed Hiked 7 Times.",
@@ -165,11 +251,11 @@
    "feed": "Federal Reserve"
   },
   {
-   "headline": "SME Lending's New Fuel: Kintai, Kapital, Tide and Clad",
-   "source": "FinanceX Magazine",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaFdYeGhiQmZmdm9ZcTZzVUV2RUVHOG9sbklDUU5KckJsc3FmY2s0NlFtZFJBekcyQnl6bTlqclFFOHhqdlpZOEUzdi1zTUxRbVRJbzh2Nm9ldVVrdnZ1UVZYU2RteWZuRGc4eTRBclR5V0Z0TlBweUJmaGx2Njh5MGQ3c2V4akxUZlAyYThOUWx5QQ?oc=5",
-   "published": "2026-12-25T01:43:25.000Z",
-   "feed": "Private credit"
+   "headline": "The Weekly Bond Spread: Sticky Inflation Keeps Treasuries Boxed In This Week As Fed Rate-Hike Bets Hold Firm",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSFktV2traHZFNmdwdkdUa0ZIXzdqX3hRUmlqVDVILUw4Y0RlOFZ4RUV5NmNzdE5pcE5rUDBUc2hPZUpCenE2UkpuQ2VUSFJ0TmRTSGVNR0luRUdFcDNhSE9wQlV2WG5nUGFtbVl4dkZsMGtpd202QkhROHZUXy1WOE0tS1lMR3Z1ZTgwakRfclBTMlM4ZEpMTzhpM1FTdVYxZTg5bC1uUVBJT2NEaHRyeW01eC1zeEJFUDBycXZmejY1QnF0NTY5RTFvODlPYkN2QmtTUEJLd3dySHhpb0NTWWNCRVhYeERRU05xS0NnNTN4OHFaRkdSUFlob08?oc=5",
+   "published": "2026-12-25T00:22:00.000Z",
+   "feed": "Inflation"
   },
   {
    "headline": "U.S. Treasury Yields Decline Following Mixed Wholesale Price Data",
@@ -200,6 +286,13 @@
    "feed": "Restructuring"
   },
   {
+   "headline": "Fitch assigns ratings to Elmwood CLO 52",
+   "source": "Traders Union",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUW1IcGpTSWc3MGl6bm9YbWwzZFhQZ2dnYVlKTzQ2VnVkWk9wZjVqQVVvX3MwVXRmS19mNEppZGY5OTJUZHF2QTJmZ3RZQnMxSjVzbUNQaEhjMjNaNGxkcWZMOGZpVUFjcUdwd0hEOG42SU9ma2kzSko4WTkydWVydFpfRUswTm0wTEY3WVl3?oc=5",
+   "published": "2026-12-24T18:18:36.000Z",
+   "feed": "CLOs"
+  },
+  {
    "headline": "Private credit roundup: As 2026 closes, redemptions ease and loan stress rises",
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMnB0alpZVEhORkZjX3RHWnJrV2ZJTDNuSE5NZi15Q2xPVDE1Nkl6LVRHVGYwSTV5eFFqbDVFeUFiUUhhUUpVZXE5UE1aM0NocTc2MFdkcHJGclhaek10U0ZEeGdzVEMweHZmZDg1RFV1RmpOV3hhRjU5MXFJdl9sODhRWWtud3ZncVg4RlQ3aWc0c1R4dDVyWkg0ejljczc1ZG5HRVF1bTZNZlhmY2JFMjZBQ1JST3dwNnM4VUUwR2toZHc?oc=5",
@@ -212,55 +305,6 @@
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc0FTLXZoSWZpMXV4cjhpN21XYXlHaHNYNTgtM0pnYXM4WjkyT0VVVlRuV1g1N29uOEtGZWpheTVXdTJZOXlHcktEUVBDRmFhU0RrY042dUtiSUpjVjZZdDhSUkx4ZzdsNWRTWngyUDdHb1BKcEVvRmJXTzB4bTlzbWFDOEgwdU5hZE15b0dhWlBTa3JjVjJFOEhjV1k3UQ?oc=5",
    "published": "2026-12-24T16:19:49.000Z",
    "feed": "LBOs"
-  },
-  {
-   "headline": "Securitize adds tokenized funds with BlackRock, Neuberger Berman and ARK Invest",
-   "source": "Crypto Briefing",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZEFjSEdZdHhGMWxlWVRjVGZOMVZRdEZzeFB5cVZ4SXFJOXVSQ3pSTG5mQVlXTzEwcWFqNE5KVUVRQktzeHZDRDRDenZGZ0tDdHllVkRJbVpMdmFkUklJX2JkUmxoS1A5UWRzdlhQeWJyb1FUSEg4WGNyaGVSbDFnTVMycEs?oc=5",
-   "published": "2026-12-24T15:34:59.000Z",
-   "feed": "High-yield bonds"
-  },
-  {
-   "headline": "XPLR Infrastructure shares surge 97% on $11-a-share take-private deal",
-   "source": "Proactive financial news",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObWF3Y2xpbW5hUmJCRmZMN004TXhXSVhtdEhUelNOLWN1QjRUNXEzOFhmZ2cyOWNodlhZQktvU3psdGh4bEVzTFpjTksyVVNVWktkc2tBRmdMdURpRTVTWmd5RldJMU9HRk9xUVNNRFdobXZjVUlMT2tYeFl0OVhzWGpQZC1QNDFLQnlTa0tkOWY2cUhxcm9CYmw1Rk5OWnNzeGVLNzZYNnZva2J2bFpJSW4zUGczcjJfb1E0eDRLbGVWaVlBTEdha2MwX1VWMzdCRk9LMQ?oc=5",
-   "published": "2026-12-24T14:20:00.000Z",
-   "feed": "LBOs"
-  },
-  {
-   "headline": "European VC exits slip in 2026",
-   "source": "PitchBook",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ibm1wY3R6WVVzRGhOS1pNMHMwVkhvcHdyZ240NU1ZeGFEaE9IeEhQRG0zU3BlNXgzN0RsSi1SOV8zY2RKOFNHU1c0REZHaklMYklGZ1ZUd1R1allYMjBPempuUzVWVno0U1FfamxuZVp1Vk9J?oc=5",
-   "published": "2026-12-24T13:55:21.000Z",
-   "feed": "PitchBook News"
-  },
-  {
-   "headline": "Look Ahead 2027: Investors eye private real estate credit to enhance portfolio construction, according to Principal’s Hill",
-   "source": "PEI PERE",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQaTJMU215QjA1YmVHeXNSUHNjVXIxTkI3dEVzdWVka3VXd0tUWjVIVlByUXZkb0hrVUhxdW9PNXZfd1JwWGFPb2R2UENvRWdNeHpOV3RxNTJ6QXRfY1d4ZFJucVVaM1V1dExSa0lrd2pWaW56S3VfVGEweGJGcngxVC1rTlR2ZzRfcmtXNzVIVTFDSm4xM0Z1WEF0RTZNdEt1SmFaRERzMUl5T09ONk54N1N3a0hpN0FVbWg0ek85TlRRdDBXekllOUU1VHlZYkdoRkVzeXBmNE93dEl4TUpCTnpBVlVZaGVQYU1ZWjllM2JFaDdVZUpYMg?oc=5",
-   "published": "2026-12-24T13:00:28.000Z",
-   "feed": "Private credit"
-  },
-  {
-   "headline": "Yum! Brands, Inc. (YUM) Completes $3.0B Credit Facility Refinancing",
-   "source": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdzAzeGJxYU1WeGlZTU5MaGEwZ1lFb1pqX0FNeVZjejZpbVNmNDN0Q3FremJBWGxQa0NPT0xVRHM1aFRTdnJkUzl3Wk1HQXpXdlJQN09pSWEwVk5wVTdsZ1BRcFF1RjVTVm5MTnpVWDR4M2k5SHJMb0h0TWd5Z18wWVljM25uMVpkMWxqUEZsZy1TRVJWcUxITmJwVzlNVzRJcVRDN05ORzhSeE1KRmFvSXgxTm1FRnF4Vk5KZjJzUlo?oc=5",
-   "published": "2026-12-24T13:00:00.000Z",
-   "feed": "Refinancing"
-  },
-  {
-   "headline": "The Banker Behind The Sales Of Built, Good Culture And Purely Elizabeth",
-   "source": "Forbes",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSGtQemdtNWZzMUNjT0p2RW1QSlBud28tUzYwODBNWTBFQmk0UE83VFp3OEVEYUtoMWdRM2MwYU9SNmhVcDFkOUdVdWdxaFNKdkZlX3N5Z2pNTlRGOGk5Nl9NTGl4Q1VwNElvVDM0Q3lraVNNS3BEbWJzdEZvQnNNeUdJVHlpZHdqODktT0xJYk1YcS1xOHo4Q0tieldoMHlYVnRLVkl4Z1VuVkpzenNRd2dUblpiSGtYR3c?oc=5",
-   "published": "2026-12-24T11:30:00.000Z",
-   "feed": "Houlihan Lokey"
-  },
-  {
-   "headline": "Houlihan Lokey, Inc. (HLI) Stock Forecasts",
-   "source": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORkh6eXFqeU5WaWx5Nk1EcjMwenNuT3dhemFCdndLbHZiYUN3UWZ2cjhiMVdubHpqVmdHZkdadzFudlJOeXpETnk2ZVdLUE5GN3pVanlQZjJRM3lLRXBVaVhNYVBMSjFtWVBVS3ZrWC1IYXphTFpwYnVIN3RGbFFqVFhWdHl4RkNSRk1yV0xRSUU?oc=5",
-   "published": "2026-12-24T10:29:52.000Z",
-   "feed": "Houlihan Lokey"
   }
  ]
 }
