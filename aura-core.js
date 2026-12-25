@@ -251,33 +251,46 @@ const CLASSES = `2026-09-11 10:20 11:15 BUSFIN 3500|Schoenbaum Hall 320
 
 // weekly routine from the Home calendar. 0=Sun … 6=Sat. Stale 2022–23 entries dropped.
 const ROUTINE = {
-  1:[["05:50","07:20","Gym With Line","gym"],["07:30","08:35","Get Ready + Breakfast","other"],
-     ["09:00","10:00","Fisher Ambassador — Homework","hw"],["12:30","12:45","Call Mom","call"],
+  1:[["05:50","07:20","Gym With Line","gym"],["07:30","08:35","Get Ready + Breakfast","other","2027-01-10"],
+     ["09:00","10:00","Fisher Ambassador — Homework","hw","2027-01-10"],["12:30","12:45","Call Mom","call","2027-01-10"],
      ["13:00","15:00","Lunch + Fisher Ambassador Office Hours","other","2026-12-03"],
-     ["16:15","18:15","Homework — Cohort + Bus Law","hw"],["18:30","19:00","Dinner + Call Dad","call"],
-     ["20:15","21:30","Hold — PowerPoint & Excel","hw"]],
-  2:[["06:00","07:20","Gym With Line","gym"],["07:20","08:45","Get Ready & Breakfast","other"],
-     ["12:35","13:05","Call Mom","call"],["13:00","14:00","Lunch — Cohort HW & Bus Law","hw"],
+     ["16:15","18:15","Homework — Cohort + Bus Law","hw","2027-01-10"],["18:30","19:00","Dinner + Call Dad","call","2027-01-10"],
+     ["20:15","21:30","Hold — PowerPoint & Excel","hw","2027-01-10"]],
+  2:[["06:00","07:20","Gym With Line","gym"],["07:20","08:45","Get Ready & Breakfast","other","2027-01-10"],
+     ["12:35","13:05","Call Mom","call","2027-01-10"],["13:00","14:00","Lunch — Cohort HW & Bus Law","hw","2027-01-10"],
      ["13:45","15:00","Fisher consulting in Thailand","other","2026-10-07"],
-     ["16:00","17:15","Break","other"],["17:20","17:30","Call Dad","call"],
-     ["17:45","19:45","Cohort Homework or Business Law","hw"],
-     ["20:00","21:00","Dinner / Call Dad + PowerPoint & Excel","hw"]],
-  3:[["08:00","08:30","Wake Up — Get Ready","other"],["09:05","10:05","Fisher Ambassador — Read Book","hw"],
-     ["12:30","12:45","Call Mom","call"],["13:00","14:00","Lunch — Fisher Ambassador + Bus Law HW","hw"],
-     ["16:45","17:00","Call Dad","call"],["17:15","18:15","Insurance Homework","hw"],
+     ["16:00","17:15","Break","other","2027-01-10"],["17:20","17:30","Call Dad","call","2027-01-10"],
+     ["17:45","19:45","Cohort Homework or Business Law","hw","2027-01-10"],
+     ["20:00","21:00","Dinner / Call Dad + PowerPoint & Excel","hw","2027-01-10"]],
+  3:[["08:00","08:30","Wake Up — Get Ready","other","2027-01-10"],["09:05","10:05","Fisher Ambassador — Read Book","hw","2027-01-10"],
+     ["12:30","12:45","Call Mom","call","2027-01-10"],["13:00","14:00","Lunch — Fisher Ambassador + Bus Law HW","hw","2027-01-10"],
+     ["16:45","17:00","Call Dad","call","2027-01-10"],["17:15","18:15","Insurance Homework","hw","2027-01-10"],
      ["19:00","20:00","NABA Meeting / Dinner","other","2026-12-04"]],
-  4:[["05:50","07:20","Gym With Line","gym"],["12:00","15:00","Fisher Ambassador — Bus Finance HW + Bus Law notes","hw"],
-     ["12:40","13:00","Call Mom","call"],["16:10","17:35","Relax","other"],
-     ["18:00","19:30","Homework — Bus Law / Insurance / Bus Finance","hw"],
-     ["19:45","20:00","Dinner / Call Dad","call"],["20:15","21:30","Hold — PowerPoint & Excel","hw"]],
-  5:[["05:50","07:20","Gym With Line","gym"],["09:00","10:00","Fisher Ambassador — Insurance reading","hw"],
-     ["12:30","12:45","Call Mom","call"],["13:00","15:50","Fisher Ambassador — Insurance + Bus Finance","hw"],
-     ["16:15","17:15","Relax","other"],["17:30","17:45","Call Dad","call"],["18:00","22:00","Line","other"]],
-  6:[["12:00","13:25","Grocery Shopping","other"],["14:00","16:00","Insurance / Bus Finance / Law / Cohort","hw"],
-     ["16:15","17:15","Clean Room","other"],["18:00","19:30","Law + BUSFIN Homework","hw"],
-     ["20:15","21:45","Hold — PowerPoint & Excel","hw"]],
-  0:[["16:00","20:00","Meal Prep","other"],["20:30","21:30","Law + BUSFIN SmartBook — Cohort Homework","hw"]]
+  4:[["05:50","07:20","Gym With Line","gym"],["12:00","15:00","Fisher Ambassador — Bus Finance HW + Bus Law notes","hw","2027-01-10"],
+     ["12:40","13:00","Call Mom","call","2027-01-10"],["16:10","17:35","Relax","other","2027-01-10"],
+     ["18:00","19:30","Homework — Bus Law / Insurance / Bus Finance","hw","2027-01-10"],
+     ["19:45","20:00","Dinner / Call Dad","call","2027-01-10"],["20:15","21:30","Hold — PowerPoint & Excel","hw","2027-01-10"]],
+  5:[["05:50","07:20","Gym With Line","gym"],["09:00","10:00","Fisher Ambassador — Insurance reading","hw","2027-01-10"],
+     ["12:30","12:45","Call Mom","call","2027-01-10"],["13:00","15:50","Fisher Ambassador — Insurance + Bus Finance","hw","2027-01-10"],
+     ["16:15","17:15","Relax","other","2027-01-10"],["17:30","17:45","Call Dad","call","2027-01-10"],["18:00","22:00","Line","other"]],
+  6:[["12:00","13:25","Grocery Shopping","other"],["14:00","16:00","Insurance / Bus Finance / Law / Cohort","hw","2027-01-10"],
+     ["16:15","17:15","Clean Room","other"],["18:00","19:30","Law + BUSFIN Homework","hw","2027-01-10"],
+     ["20:15","21:45","Hold — PowerPoint & Excel","hw","2027-01-10"]],
+  0:[["16:00","20:00","Meal Prep","other"],["20:30","21:30","Law + BUSFIN SmartBook — Cohort Homework","hw","2027-01-10"]]
 };
+
+// Spring 2027 routine (from Jan 11), rebuilt around the spring classes on Dec 25 2026.
+// Gym, Line, groceries, cleaning and meal prep carry on from the fall rows above.
+const ROUTINE_SPRING = {
+  1:[["07:30","08:35","Get Ready + Breakfast","other",null,"2027-01-11"],["08:40","09:25","Prep — Corp Fin & Investments","hw",null,"2027-01-11"],["12:30","12:45","Call Mom","call",null,"2027-01-11"],["12:45","13:30","Lunch","other",null,"2027-01-11"],["13:30","15:30","Fisher Ambassador","other",null,"2027-01-11"],["16:00","17:45","Homework — Corp Fin + Investments","hw",null,"2027-01-11"],["18:00","18:30","Dinner + Call Dad","call",null,"2027-01-11"],["19:00","20:00","Online — Financial Data","hw",null,"2027-01-11"],["20:15","21:30","Hold — PowerPoint & Excel","hw",null,"2027-01-11"]],
+  2:[["07:20","08:45","Get Ready & Breakfast","other",null,"2027-01-11"],["08:50","09:25","Prep — Ops Mgt & Honors Sem","hw",null,"2027-01-11"],["12:30","12:45","Call Mom","call",null,"2027-01-11"],["12:45","13:40","Lunch","other",null,"2027-01-11"],["15:00","17:00","Fisher Ambassador","other",null,"2027-01-11"],["17:20","17:30","Call Dad","call",null,"2027-01-11"],["17:45","19:15","Homework — Ops Mgt + Honors Sem","hw",null,"2027-01-11"],["19:30","20:15","Dinner","other",null,"2027-01-11"],["20:30","21:30","Online — Global Finance","hw",null,"2027-01-11"]],
+  3:[["08:00","08:30","Wake Up — Get Ready","other",null,"2027-01-11"],["08:35","09:25","Breakfast + Prep — Corp Fin","hw",null,"2027-01-11"],["12:30","12:45","Call Mom","call",null,"2027-01-11"],["12:45","13:30","Lunch","other",null,"2027-01-11"],["13:30","15:30","Fisher Ambassador","other",null,"2027-01-11"],["16:45","17:00","Call Dad","call",null,"2027-01-11"],["17:15","18:45","Homework — Corp Fin + Investments","hw",null,"2027-01-11"],["19:00","19:45","Dinner","other",null,"2027-01-11"],["20:00","21:00","Online — Financial Data","hw",null,"2027-01-11"]],
+  4:[["07:30","08:35","Get Ready + Breakfast","other",null,"2027-01-11"],["08:40","09:25","Prep — Ops Mgt & Honors Sem","hw",null,"2027-01-11"],["12:30","12:45","Call Mom","call",null,"2027-01-11"],["12:45","13:40","Lunch","other",null,"2027-01-11"],["15:00","17:00","Fisher Ambassador","other",null,"2027-01-11"],["18:00","19:30","Homework — Ops Mgt + Honors Sem","hw",null,"2027-01-11"],["19:45","20:00","Dinner / Call Dad","call",null,"2027-01-11"],["20:15","21:30","Online — Global Finance","hw",null,"2027-01-11"]],
+  5:[["08:00","08:45","Get Ready + Breakfast","other",null,"2027-01-11"],["09:00","12:00","Online classes — Financial Data + Global Finance","hw",null,"2027-01-11"],["12:30","12:45","Call Mom","call",null,"2027-01-11"],["13:00","16:00","Fisher Ambassador","other",null,"2027-01-11"],["16:15","17:15","Relax","other",null,"2027-01-11"],["17:30","17:45","Call Dad","call",null,"2027-01-11"]],
+  6:[["14:00","16:00","Homework — Corp Fin / Investments","hw",null,"2027-01-11"],["18:00","19:30","Homework — Financial Data / Global Finance","hw",null,"2027-01-11"],["20:15","21:45","Hold — PowerPoint & Excel","hw",null,"2027-01-11"]],
+  0:[["20:30","21:30","Plan the week + Ops Mgt / Honors Sem prep","hw",null,"2027-01-11"]]
+};
+for(const d in ROUTINE_SPRING) ROUTINE[d] = [...(ROUTINE[d]||[]), ...ROUTINE_SPRING[d]];
 
 // dated one-offs from the Home calendar
 const ONEOFFS = [
@@ -427,6 +440,7 @@ function busyItems(iso){
   });
   (ROUTINE[wd]||[]).forEach(r=>{
     if(r[4] && iso > r[4]) return;
+    if(r[5] && iso < r[5]) return;   // starts later (spring rows)
     const skey=`r|${wd}|${r[0]}|${r[2]}`, bkey=`${skey}|${iso}`;
     if(!keep(bkey,skey)) return;
     out.push({s:r[0],e:r[1],title:r[2],meta:"",kind:r[3],src:"builtin",cal:"Home calendar",occ:iso,bkey,skey,recurring:true,until:r[4]||null});
