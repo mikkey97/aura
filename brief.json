@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "generatedAt": "2026-12-26T11:01:17.956Z",
+ "generatedAt": "2026-12-26T16:00:01.957Z",
  "databaseSaved": true,
  "stories": [
   {
@@ -11,7 +11,7 @@
    "connections": [],
    "slot": "slok",
    "date": "2026-12-26",
-   "published": "2026-12-26T11:00:56.831Z",
+   "published": "2026-12-26T15:59:45.311Z",
    "tags": [
     "rates"
    ],
@@ -26,12 +26,16 @@
   {
    "id": "c5825b47a1dfe67cb2e1",
    "headline": "Revealing the biggest stories of 2026...",
-   "summary": "",
-   "facts": [],
-   "connections": [],
+   "summary": "SKIP",
+   "facts": [
+    "SKIP"
+   ],
+   "connections": [
+    "SKIP"
+   ],
    "slot": "brew",
    "date": "2026-12-26",
-   "published": "2026-12-26T11:00:57.439Z",
+   "published": "2026-12-26T15:59:45.681Z",
    "tags": [],
    "feed": "Morning Brew",
    "sources": [
@@ -42,74 +46,146 @@
    ]
   },
   {
-   "id": "d6b52013e7f339d80d27",
-   "headline": "U.S. Economy Posts Strong Third-Quarter Growth As Arizona Faces Economic Headwinds",
-   "summary": "In Q3 2026, U.S. real GDP grew at an annualized rate of 4.25% to reach $33.068 trillion. In November, annual headline PCE inflation reached 3.75%, core PCE rose to 3.41%, and real disposable income increased by 0.27%.",
+   "id": "e68219304ab9528554e7",
+   "headline": "Trump and Federal Reserve set for confrontation in 2027",
+   "summary": "President Trump and the Federal Reserve face a 2027 clash as the central bank projects further interest rate hikes, following a net 50 basis point increase and political pressure in 2026.",
    "facts": [
-    "In Q3 2026, U.S. real GDP grew at an annualized rate of 4.25% to reach $33.068 trillion. In November, annual headline PCE inflation reached 3.75%, core PCE rose to 3.41%, and real disposable income increased by 0.27%."
+    "President Trump and the Federal Reserve face a 2027 clash as the central bank projects further interest rate hikes, following a net 50 basis point increase and political pressure in 2026."
    ],
    "connections": [
-    "Persistently high inflation above the Federal Reserve's 2 percent target and strong GDP growth impact future interest rate decisions and credit market conditions."
+    "Ongoing friction over monetary policy directly impacts borrowing costs, credit market pricing, and the valuation of deal-making pipelines."
    ],
    "slot": "rates",
-   "date": "2026-12-25",
-   "published": "2026-12-26T02:13:18.000Z",
+   "date": "2026-12-26",
+   "published": "2026-12-26T11:00:00.000Z",
    "tags": [
-    "inflation"
+    "fed"
    ],
-   "feed": "Inflation",
+   "feed": "Federal Reserve",
    "sources": [
     {
-     "name": "Arizona Daily Independent",
-     "url": "https://arizonadailyindependent.com/2026/12/25/inflation-and-disposable-income-rose-in-november/"
+     "name": "The Hill",
+     "url": "https://thehill.com/business/6297114-trump-fed-interest-rate-collision/"
     }
    ]
   },
   {
-   "id": "a6b43bb62d520afd7220",
-   "headline": "How the Personal Consumption Expenditures Price Index Measures Inflation",
-   "summary": "The Bureau of Economic Analysis reported that the headline PCE price index rose 3.8% annually in October, while core PCE rose 3.3%, keeping both above the Fed's 2% target.",
+   "id": "286f442d554c466339f2",
+   "headline": "NYSE: PAG: Kessler Topaz Meltzer & Check, LLP is",
+   "summary": "Law firm Kessler Topaz Meltzer & Check is investigating Penske Automotive Group's proposed take-private transaction at $212 per share, focusing on potential fiduciary duty breaches and fairness to minority shareholders.",
    "facts": [
-    "The Bureau of Economic Analysis reported that the headline PCE price index rose 3.8% annually in October, while core PCE rose 3.3%, keeping both above the Fed's 2% target."
+    "Law firm Kessler Topaz Meltzer & Check is investigating Penske Automotive Group's proposed take-private transaction at $212 per share, focusing on potential fiduciary duty breaches and fairness to minority shareholders."
    ],
    "connections": [
-    "These inflation readings guide Federal Reserve monetary policy decisions, directly impacting borrowing costs, credit markets, and investment strategies."
-   ],
-   "slot": "rates",
-   "date": "2026-12-25",
-   "published": "2026-12-25T10:43:48.000Z",
-   "tags": [
-    "inflation"
-   ],
-   "feed": "Inflation",
-   "sources": [
-    {
-     "name": "SmartAsset.com",
-     "url": "https://smartasset.com/financial-advisor/personal-consumption-expenditures-price-index"
-    }
-   ]
-  },
-  {
-   "id": "a9e8ee66bdf949717237",
-   "headline": "Kioti Tractor Manufacturer Daedong Files for Court-Assisted Debt Restructuring",
-   "summary": "Daedong, the South Korean maker of Kioti tractors, filed for court-assisted debt restructuring via the ARS program on December 18. It faces over $700 million in debt—80% maturing within 12 months—against just $39 million in cash.",
-   "facts": [
-    "Daedong, the South Korean maker of Kioti tractors, filed for court-assisted debt restructuring via the ARS program on December 18. It faces over $700 million in debt—80% maturing within 12 months—against just $39 million in cash."
-   ],
-   "connections": [
-    "It illustrates severe liquidity mismatch and credit risk, as high financing costs and currency volatility overwhelm a firm despite record revenue."
+    "It highlights legal scrutiny and shareholder litigation risks surrounding the fairness of valuation and process in M&A take-private deals."
    ],
    "slot": "credit",
-   "date": "2026-12-24",
-   "published": "2026-12-25T00:06:49.000Z",
+   "date": "2026-12-26",
+   "published": "2026-12-26T15:43:00.000Z",
+   "tags": [
+    "lbo"
+   ],
+   "feed": "LBOs",
+   "sources": [
+    {
+     "name": "GlobeNewswire",
+     "url": "https://www.globenewswire.com/news-release/2026/12/26/3427486/0/en/nyse-pag-kessler-topaz-meltzer-check-llp-is-investigating-take-private-transaction-and-encourages-penske-automotive-group-inc-nyse-pag-investors-to-contact-the-firm.html"
+    }
+   ]
+  },
+  {
+   "id": "7a147997f5f87a3685d6",
+   "headline": "Debt restructuring remains one of three pillars for Ukraine's debt sustainability – IMF",
+   "summary": "The IMF's EFF review maintains Ukraine's medium-term debt sustainability, assuming the war lasts through 2027 (baseline) or 2028 (adverse). Recovery relies on fiscal adjustment, concessional financing, and debt restructuring to target 68% debt-to-GDP by 2035.",
+   "facts": [
+    "The IMF's EFF review maintains Ukraine's medium-term debt sustainability, assuming the war lasts through 2027 (baseline) or 2028 (adverse). Recovery relies on fiscal adjustment, concessional financing, and debt restructuring to target 68% debt-to-GDP by 2035."
+   ],
+   "connections": [
+    "It signals potential secondary commercial debt restructurings, impacting sovereign credit risk pricing, private creditor participation, and emerging market debt valuations."
+   ],
+   "slot": "credit",
+   "date": "2026-12-26",
+   "published": "2026-12-26T15:13:36.000Z",
    "tags": [
     "distressed"
    ],
    "feed": "Restructuring",
    "sources": [
     {
-     "name": "Maquinac",
-     "url": "https://maquinac.com/english/kioti-tractor-manufacturer-daedong-files-for-court-assisted-debt-restructuring/"
+     "name": "Interfax-Ukraine",
+     "url": "https://en.interfax.com.ua/news/economic/1258242.html"
+    }
+   ]
+  },
+  {
+   "id": "47b8cb39c43923bb046c",
+   "headline": "Egypt Seeks to Refinance $817 Million in Dollar Debt",
+   "summary": "Egypt is refinancing $817 million in maturing dollar T-bills through a new $750 million one-year issuance, rolling over about 91.8% of the debt.",
+   "facts": [
+    "Egypt is refinancing $817 million in maturing dollar T-bills through a new $750 million one-year issuance, rolling over about 91.8% of the debt."
+   ],
+   "connections": [
+    "The auction's clearing yield will signal current sovereign credit risk and debt-servicing costs for emerging-market foreign currency obligations."
+   ],
+   "slot": "credit",
+   "date": "2026-12-26",
+   "published": "2026-12-26T15:13:10.000Z",
+   "tags": [
+    "refi"
+   ],
+   "feed": "Refinancing",
+   "sources": [
+    {
+     "name": "Sada Elbalad English",
+     "url": "https://see.news/egypt-seeks-to-refinance-817-million-in-dollar-debt"
+    }
+   ]
+  },
+  {
+   "id": "221232ca59ee435a9155",
+   "headline": "How Brandon Ng Became A Food Industry Dealmaker",
+   "summary": "38-year-old Houlihan Lokey banker Brandon Ng arranged the sales of Built, Good Culture, and Purely Elizabeth in transactions valued at approximately $5 billion.",
+   "facts": [
+    "38-year-old Houlihan Lokey banker Brandon Ng arranged the sales of Built, Good Culture, and Purely Elizabeth in transactions valued at approximately $5 billion."
+   ],
+   "connections": [
+    "This highlights active middle-market M&A deal-making and advisory activity within the food industry sector."
+   ],
+   "slot": "credit",
+   "date": "2026-12-26",
+   "published": "2026-12-26T15:06:33.000Z",
+   "tags": [
+    "sponsors"
+   ],
+   "feed": "Houlihan Lokey",
+   "sources": [
+    {
+     "name": "Forbes Middle East",
+     "url": "https://forbesmiddleeast.com/billionaires/world-billionaires/how-this-38-year-old-became-the-food-industrys-hottest-dealmaker"
+    }
+   ]
+  },
+  {
+   "id": "c50a9810763ad07a0542",
+   "headline": "Free float of Coller Private Credit Secondaries Class S Shares – NASDAQ:CPCSX",
+   "summary": "This TradingView data page provides quarterly and annual statistics, including the free float, for Coller Private Credit Secondaries Class S Shares (NASDAQ:CPCSX). No specific numerical values for the float or shares outstanding are included in the text.",
+   "facts": [
+    "This TradingView data page provides quarterly and annual statistics, including the free float, for Coller Private Credit Secondaries Class S Shares (NASDAQ:CPCSX). No specific numerical values for the float or shares outstanding are included in the text."
+   ],
+   "connections": [
+    "Tracking free float and share statistics for private credit secondaries like CPCSX is essential for analyzing liquidity and trading dynamics in private debt markets."
+   ],
+   "slot": "credit",
+   "date": "2026-12-26",
+   "published": "2026-12-26T13:49:10.000Z",
+   "tags": [
+    "private-credit"
+   ],
+   "feed": "Private credit",
+   "sources": [
+    {
+     "name": "TradingView",
+     "url": "https://www.tradingview.com/symbols/NASDAQ-CPCSX/financials-statistics-and-ratios/float-shares-outstanding/"
     }
    ]
   }
@@ -123,25 +199,74 @@
  },
  "latest": [
   {
+   "headline": "NYSE: PAG: Kessler Topaz Meltzer & Check, LLP is",
+   "source": "GlobeNewswire",
+   "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOcmtzbGtucDBlN1VNb3M1YU5FWVBCZVVScGxWNnctSGFaeFo5bUcyUWdWTVhIUnBCYjFyYVRkYlRBS1RRLXYtdjBPYjg1ZTkwWUJSUmw0R29Kbi1uRGxPSWRxMVFLNWpvcW5ic01BSDBnbVJPbmo3alF4U2xoWXVQT2FmU2ZpWlphbVgxTHkxUFQwOU9QM3dHWk5PME9TV0VfaE1oRVBPLWdOZW11cTRKZWRSNjRqLUY5OXB4bURibUprdkc4TGpUT0lLeUp1S2RqVnJ0X1ZZNk80ZWVNNnB6ZDM0MlRiT1dYNE9vSEFla3JxSTdZVzJEbGpjRU1rTTM2YzQwbHhQUmRoV3ctLVNUc1B0bXFtQll6UnlsN1VCckNscnljR2ZPVjJQWmJyVXBLaHFrV3Y2a3ZCZ0JVcXB5cEVwWUZ4b3R6NnlYcHFmVVlsdklpdWxJ?oc=5",
+   "published": "2026-12-26T15:43:00.000Z",
+   "feed": "LBOs"
+  },
+  {
+   "headline": "Debt restructuring remains one of three pillars for Ukraine's debt sustainability – IMF",
+   "source": "Interfax-Ukraine",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjUmlHbDRvaDlIWHRkM3NMa29lUG5WVTdVeTNyRkFhcHhpbWI2dlFBYnNRUUhjMXUtelJqOTlSNzVSZTNtczBJZ0dPNEhaTFNPc0pPX0tSNHAyZ09hUUNrSXdMd9IBaEFVX3lxTE9EakhDR0wxODBNUW1yd2ZkU2FOcmJXemdRYTNqMVIyNk12QVVwOFhuSTB3eGw4YUsxWmlYN19pU29NakZSSEoyaTJtYXhxSmE1bm9zX1NiUm1OMU1Qc1Njd2t0QURQdi1J?oc=5",
+   "published": "2026-12-26T15:13:36.000Z",
+   "feed": "Restructuring"
+  },
+  {
+   "headline": "Egypt Seeks to Refinance $817 Million in Dollar Debt",
+   "source": "Sada Elbalad English",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aLWVkNkFtVS1fYnJocWZDS3FFUUl5bU1xamtjY2pLZ0RJS29SSGFlWi1oemVMWnN2N0VXZkJLNXhST0xsUkdBaEZYY0NUWHFvNEt3RkxLcUtwRjlMT2tVOERjbF9Kbk52TDZhYy1aTnBzLXNnVEgw?oc=5",
+   "published": "2026-12-26T15:13:10.000Z",
+   "feed": "Refinancing"
+  },
+  {
+   "headline": "How Brandon Ng Became A Food Industry Dealmaker",
+   "source": "Forbes Middle East",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTGhPZ3JQazM3Rk1SXzdVRlpvTGxHbWZzTnpSREJIZ09XYTNrOVRoeHlJT3N2UVh2QmI2dS1vR2hHdGptdnRHbDNtNXhLZXc1d21UZGd1X2NrZ1FqNDJ2QV94NVpHTWc4Z19Ma0YybTMzZDMzVnNZUFBWbFItMkJONHctTjMxY1h4dFBmNlZtSVR0M1BDVXNzcGQ0Rm1VbzNRUmdGa0JDdnpRVkJhbWVQYWZKQ2t1eC1xc29UVjFxZkpOSzA?oc=5",
+   "published": "2026-12-26T15:06:33.000Z",
+   "feed": "Houlihan Lokey"
+  },
+  {
+   "headline": "Free float of Coller Private Credit Secondaries Class S Shares – NASDAQ:CPCSX",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLWw1MndOY2xqQUZ4ZXg3ZGRaSGtBdGtlTkpWb1pnbGdNcVY2clYzeFgxOVg5QmtDbkVjY2FhcVF0Z2Q5ZzFJZlY4ZUxCRnp6YXN0LUpKSHpoZ19KZWpUV0REUDhpbC1CODREQUxXbFpUcTJJc1NXQ1duUkFOU285UDRwVWlGWnRxczNXUVBmTVZGeEQyQlFzMFk2dnp1MGN1ZlJJSk9xN09KZkk?oc=5",
+   "published": "2026-12-26T13:49:10.000Z",
+   "feed": "Private credit"
+  },
+  {
+   "headline": "Costco and Nordstrom supplier files for Chapter 11 bankruptcy",
+   "source": "TheStreet",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUTlrY29wMEpNUXMtN1Nlejl6MTJ2empMVkRhWmluZmo3R3p1ZWwtdHV6TURrVWRWOHhYTHhpRERyZER5SFpZbFpoM2dRSjJOY1VJVTIyc3JXX1NjeUhhNUtaTm52YlZTaGhvOVh5OFY0dFFoaGR4WXUtOFJMeDFrTEtESXM4TldTRmZneVhfdzRsNVlSVmxWaUpPSDRhdHNvSDNaS3FyOA?oc=5",
+   "published": "2026-12-26T13:33:00.000Z",
+   "feed": "Restructuring"
+  },
+  {
+   "headline": "Proposed Medicaid reimbursement reductions raise concerns for North Dakota long-term care facilities",
+   "source": "Grand Forks Herald",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPODhycTR6b295c0hOdUNsOGV3dHdGWXNKVXVmVDFkbFBsYjY3dHI2eWwtRzVKNEFpdVpmdG9YYmloX3NoVXpPSlZPZEZoUkdjOUtGQ0VMc19vOEdvTml6SWJxZDhvaTNUb082am9hSW5FT0s2Z0dRT1F6ci0zcEczQ3I4N19yYVhWY0pDYy1NUmt3RF96akpMR2lnVkphNTJwYlBMUmxKQV91bWx1SXlONFhMNUNhMTJXOUpfcG5zaTRFdnlDeTR1OVRyWVhIQURnZ2xSTG42X1NCbG50LW91Vno0S0Rudw?oc=5",
+   "published": "2026-12-26T13:04:26.000Z",
+   "feed": "LBOs"
+  },
+  {
+   "headline": "Centrifuge’s JAAA becomes largest RWA collateral on Aave Horizon",
+   "source": "Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRGtWWFVoWEZkMzFES3pnMjBKU0tDNHJ0QXlqQjdMeVNKbnRzUHhjRnVabVBEU0dXMUJheENVYVUzakNMUHo5Q1hJX2tueG83S2dJWDQ4RDF0ZWY3UmJiYW1hSXpiNHp2LWVuV1NHOGNZaHdUSVRudDdIYjFhX0FpOEU1TTdyUQ?oc=5",
+   "published": "2026-12-26T11:59:42.000Z",
+   "feed": "CLOs"
+  },
+  {
+   "headline": "Trump and Federal Reserve set for confrontation in 2027",
+   "source": "The Hill",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uRTN0c0hYRlczdE5HM3JvVVhEYmtHc0dLbUtvcDJHMVJiVGZrZ2JMcC1zLWMzU0thMEpSZEROdGRMYS1fcUtFQm9YU1YxVGFNc2NmQ0xyTGhiY0pXRnQ1NWNYRVliYWM0NHZuRHJYYlFRNUd2Qmh5NGhUY9IBgAFBVV95cUxOdmVRUWVESHdIUlV6MGxicEFFdXFBN1IyMlM4d3JPVU95ZnFEdGFYaElHOUdCSlNESVNReklfbXdObWVFcHN5MEZyMU03OU5RTU16OHZ0N1E5WjA4elVYUUhqRXlweXh2UExDSHNlQzdFaVVEWGhmRXVONDd3WTh1OQ?oc=5",
+   "published": "2026-12-26T11:00:00.000Z",
+   "feed": "Federal Reserve"
+  },
+  {
    "headline": "Picklr Franchise files Chapter 11 after parent company",
    "source": "ThePickleBase",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYRWowY1gwS1pOMWJKQ1NCd083bEtWWVN2TjZQQmlsYlR4cWVYRFR0UldHZndqeDFmdW5qVjhYanJ4Y0tUU29CZGtkMjZaY2JWTjZMaXlNREpnaF9tUENPQnEyM3Y2OGU3UkVOSUMzaw?oc=5",
    "published": "2026-12-26T09:08:53.000Z",
    "feed": "Restructuring"
-  },
-  {
-   "headline": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
-   "source": "WRAL",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZWoyeHNJN2pHT3FKeXBjdWFydHhSeEpncjZ4NkhDTlNPTkY4V205OHVVZmxsVmdsb3hOWXN5dFNfVWVaN3dia2JQLTRiZVpLN1hYZmdMM0tFMWhHNG1GdDhXVTlhUjEyVlFsSXhTLXhCbzVaTzdZQ2c4X3RZMzdhSDV0eEFYbjFDd05HaXBJdkotMVhGdWJZS1MyWFUwbUZGYkNyMjg4ZXNDY2MtV1pNY1FEbklidTFQLWNVM2duckV4RzNFMDRGclF1dDU?oc=5",
-   "published": "2026-12-26T09:05:21.000Z",
-   "feed": "Federal Reserve"
-  },
-  {
-   "headline": "Municipality Cannot Take Private Land for Road Construction Without Compensation: SC",
-   "source": "TaxGuru",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbDNWQ1F3Q1dnaTVUMHVSWnhJTWUwd29TQk1WZ2NULTQ3c1EtNzRfVFRzTGVlYVZ3TTkzWjltQzRKVFVhdjUwSzFZQ2tKR1ZvOHp0WWdwaVFaWjVTamV1YVNGbGs2MDZyeGhtRlZoVGd1T1dqYnpmc0czZkEtUTBtZ19VcWdlc28yQmZseDItQk9zSDE3NnhqcmtMY19TUzJwMWtvODVydWs3NWRuTnItbmNoNkxNUVdRcGp1ZVNzSEE?oc=5",
-   "published": "2026-12-26T06:23:57.000Z",
-   "feed": "LBOs"
   },
   {
    "headline": "U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes",
@@ -151,16 +276,16 @@
    "feed": "Federal Reserve"
   },
   {
-   "headline": "In Memoriam: We lost a world without rogue AI",
+   "headline": "Business story of the year: Jensen, Jensen, Jensen",
    "source": "Morning Brew",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV2pFc3NtbnlhdWMyR2xLT21yWmVWUDRWYXktQ1NPaVVVdXM2LXlRVktaTGJYVFJ3VnVJWDJPY0g5N20tMGlOTUUwbTZzUWJUQW9QSFpDaGJLNXJ6NURWdWJpNGs4OWVmX0hsTWFZLXJubjI0NnhST0VUSzRGSU1HVDJHVDFBUGs?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUnA3VzlIRFNPSnBNdFhiZmZnTWk5RGVYUTB5c2RlQWVvX1VqbVl1SUlpUHZzSnNNUXlBeTYySVlwSHN6aDhSY2ZqcnB1cFh5UTZ6RkZnYzRSbDZZZ0xEWC1rRnZZUW95QXd6WjlQNVNwUlgxd2ZMZVJJWldCLWl1bllqZ1pGYVNjcEFr?oc=5",
    "published": "2026-12-26T06:01:00.000Z",
    "feed": "Morning Brew"
   },
   {
-   "headline": "Business story of the year: Jensen, Jensen, Jensen",
+   "headline": "In Memoriam: We lost a world without rogue AI",
    "source": "Morning Brew",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUnA3VzlIRFNPSnBNdFhiZmZnTWk5RGVYUTB5c2RlQWVvX1VqbVl1SUlpUHZzSnNNUXlBeTYySVlwSHN6aDhSY2ZqcnB1cFh5UTZ6RkZnYzRSbDZZZ0xEWC1rRnZZUW95QXd6WjlQNVNwUlgxd2ZMZVJJWldCLWl1bllqZ1pGYVNjcEFr?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV2pFc3NtbnlhdWMyR2xLT21yWmVWUDRWYXktQ1NPaVVVdXM2LXlRVktaTGJYVFJ3VnVJWDJPY0g5N20tMGlOTUUwbTZzUWJUQW9QSFpDaGJLNXJ6NURWdWJpNGs4OWVmX0hsTWFZLXJubjI0NnhST0VUSzRGSU1HVDJHVDFBUGs?oc=5",
    "published": "2026-12-26T06:01:00.000Z",
    "feed": "Morning Brew"
   },
@@ -179,60 +304,11 @@
    "feed": "Federal Reserve"
   },
   {
-   "headline": "10-year Treasury yield breaks above 5%, on pace for biggest annual rise since 2022",
-   "source": "CEO Economy",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQmVZY2FRQndVTnhCd3ROdkZELU1ZeDFycTRZczdFWFFWY2IwOURuMllKTjlWZ3F2eldHSkhpQjQzVHVBWjhTbnFTeUl0MXdNcmVmOVo0V0xHbGpmelpoMnVWRS03cmpJSEx0WFlaY2VwTGwzWjd2V2VVTk44MTMwLW5zUDlSRGVtdkRPWkVKR0JzVlh6Q1hhWjN0NzNDWUsyZ3c?oc=5",
-   "published": "2026-12-26T04:21:54.000Z",
-   "feed": "Treasury yields"
-  },
-  {
    "headline": "U.S. Economy Posts Strong Third-Quarter Growth As Arizona Faces Economic Headwinds",
    "source": "Arizona Daily Independent",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZEdYckQtM212UHZwVWc3d3VxbUdfZ010MFJzWmoxRUNsN3ozbDJNVWZ5VXMxZmt0Q1BBN1FJdjZDaG1YZFBwQ0Z3SEdHZkY1Qnc1YjB6b29ENXBxaU5JNE9aamx4YWFYSUtER1hIZGdiUnZSSGtZN1pCVTRQSlpTaG9seFBlUEN5Y2E3UUxHdDB5aHZINC1udVZmaTY?oc=5",
    "published": "2026-12-26T02:13:18.000Z",
    "feed": "Inflation"
-  },
-  {
-   "headline": "Crowd Street Review – Private Market Funds With Steep Fees & Slow Withdrawals",
-   "source": "Money Crashers",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XcW5jT0N2elV2dnlwTUtxVzVlclU0THpLSTNSX3IyR3lSc3JVUzFQaTZObXpULWRnR2pTWWl4TWNIV0RhQ3pCNFJ2WlFpR25WVnVON1JzZFhtb2c2YmFj?oc=5",
-   "published": "2026-12-26T01:30:00.000Z",
-   "feed": "Private credit"
-  },
-  {
-   "headline": "Commerce.com (CMRC) Stock Sees Fair Value Cut As Analysts Align With Take Private Deal",
-   "source": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRXZoTHJ1TWFOb1N1SUZRR3ZyaVBhZXhOdGRzSEFNYnFYSHBsM0hqem9kTlQ4WEZIWGR5c3kyTy1Wbm5mcnhsMDF1OEk5SEh6Rzk5YUprTWFZekZpS0FtUG1Gd2dvdzl0bGVpZjczZHR4Y0F0UjNFMFJzOU4ySWMwYnlXVUFvYU5uemdFcmlIVWhuc2ZHTlFiQQ?oc=5",
-   "published": "2026-12-26T00:11:00.000Z",
-   "feed": "LBOs"
-  },
-  {
-   "headline": "3 Stocks Benefiting From Higher Treasury Yields Through Market Infrastructure",
-   "source": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVzlOTm04MzlSMFduR2liSGtBUXRYUkw4bTJGLXZEZWZRQzNmbFNKQ3FTM2t0eHJOSkNqeW9EalB2Vy1DSXRQdnVheW84WjhSZndQVl8wdTgxWEt4Y0FrLWhMem5tOHZhVGNvNDR1NlNvWkJTZUkxYnFmSVNiY2RnbFd2M0laMGlSMXEwd1V1TW5UQ1BQV19ObWlmM0tTRk91R2c?oc=5",
-   "published": "2026-12-25T23:09:24.000Z",
-   "feed": "Treasury yields"
-  },
-  {
-   "headline": "KKR Stock Leads This Private Credit Screen As AI Funding Demand Builds",
-   "source": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTGwzd1JrbzI5em9TYnJBR3dSTzRpWVFfTEczTjV4Rk5KYU9ySVRLZEhXcWp2eTcxWDZFd053cjhnNTdxd3VJa1RxeUhhQVd6eXBzbnNsRFZvLUc0ZFNlUDYyNkc0SDFFaExwdDR5NEVqcFE3LVpVNThjWkZyb2VwQm5zandETnJVUmJ4Y1VVcGNrTVh5c0FpcnhKdw?oc=5",
-   "published": "2026-12-25T21:08:02.000Z",
-   "feed": "Private credit"
-  },
-  {
-   "headline": "A columnist names three ETFs he is considering ...",
-   "source": "Pluang",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOGxPd2w3cXhZdEpKNkM2OGQ1UG41Tl9BLVFmWUM3RjIzcl9ndFN3ZE8tT1lJWkdER2ZXVWpid3FnSnlkeHh5NXpydnZIalotRllObnJnZVhWMWdMdXVOcTVPckFtY0VCWGxRXy1ZaWxUWDBER2ktMWVKdUsxaGt2NnI2clZOY3RjTDA2RWx2ZkJWekFOdVE?oc=5",
-   "published": "2026-12-25T18:29:30.000Z",
-   "feed": "High-yield bonds"
-  },
-  {
-   "headline": "6 to 8 Percent Interest: When High-Yield and Emerging Market Bonds Are Worth It in 2027 really pay off",
-   "source": "AktienCheck.de",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQnRNdjRHc19ueHUtWFFMTHdLbl82R1p6cU9jRmFIZ1dWcmhCc0hzcm15SksxcmdOdnZXVFl6TWpvTnlGVTJMZ1FObVU5UzhrOEZsQXVzMHlYbnZESTJwUGNtZUFBT1RDUGVpTDdILW9nRWw2QlpQUWJOc3ZUVWVibW9fUExHeUh0?oc=5",
-   "published": "2026-12-25T17:05:16.000Z",
-   "feed": "High-yield bonds"
   }
  ]
 }
