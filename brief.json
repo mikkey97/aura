@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "generatedAt": "2026-12-26T16:00:01.957Z",
+ "generatedAt": "2026-12-26T17:38:17.634Z",
  "databaseSaved": true,
  "stories": [
   {
@@ -11,7 +11,7 @@
    "connections": [],
    "slot": "slok",
    "date": "2026-12-26",
-   "published": "2026-12-26T15:59:45.311Z",
+   "published": "2026-12-26T17:38:09.747Z",
    "tags": [
     "rates"
    ],
@@ -35,7 +35,7 @@
    ],
    "slot": "brew",
    "date": "2026-12-26",
-   "published": "2026-12-26T15:59:45.681Z",
+   "published": "2026-12-26T17:38:10.329Z",
    "tags": [],
    "feed": "Morning Brew",
    "sources": [
@@ -64,8 +64,8 @@
    "feed": "Federal Reserve",
    "sources": [
     {
-     "name": "The Hill",
-     "url": "https://thehill.com/business/6297114-trump-fed-interest-rate-collision/"
+     "url": "https://thehill.com/business/6297114-trump-fed-interest-rate-collision/",
+     "name": "The Hill"
     }
    ]
   },
@@ -88,8 +88,8 @@
    "feed": "LBOs",
    "sources": [
     {
-     "name": "GlobeNewswire",
-     "url": "https://www.globenewswire.com/news-release/2026/12/26/3427486/0/en/nyse-pag-kessler-topaz-meltzer-check-llp-is-investigating-take-private-transaction-and-encourages-penske-automotive-group-inc-nyse-pag-investors-to-contact-the-firm.html"
+     "url": "https://www.globenewswire.com/news-release/2026/12/26/3427486/0/en/nyse-pag-kessler-topaz-meltzer-check-llp-is-investigating-take-private-transaction-and-encourages-penske-automotive-group-inc-nyse-pag-investors-to-contact-the-firm.html",
+     "name": "GlobeNewswire"
     }
    ]
   },
@@ -112,8 +112,8 @@
    "feed": "Restructuring",
    "sources": [
     {
-     "name": "Interfax-Ukraine",
-     "url": "https://en.interfax.com.ua/news/economic/1258242.html"
+     "url": "https://en.interfax.com.ua/news/economic/1258242.html",
+     "name": "Interfax-Ukraine"
     }
    ]
   },
@@ -136,8 +136,8 @@
    "feed": "Refinancing",
    "sources": [
     {
-     "name": "Sada Elbalad English",
-     "url": "https://see.news/egypt-seeks-to-refinance-817-million-in-dollar-debt"
+     "url": "https://see.news/egypt-seeks-to-refinance-817-million-in-dollar-debt",
+     "name": "Sada Elbalad English"
     }
    ]
   },
@@ -160,8 +160,8 @@
    "feed": "Houlihan Lokey",
    "sources": [
     {
-     "name": "Forbes Middle East",
-     "url": "https://forbesmiddleeast.com/billionaires/world-billionaires/how-this-38-year-old-became-the-food-industrys-hottest-dealmaker"
+     "url": "https://forbesmiddleeast.com/billionaires/world-billionaires/how-this-38-year-old-became-the-food-industrys-hottest-dealmaker",
+     "name": "Forbes Middle East"
     }
    ]
   },
@@ -184,8 +184,8 @@
    "feed": "Private credit",
    "sources": [
     {
-     "name": "TradingView",
-     "url": "https://www.tradingview.com/symbols/NASDAQ-CPCSX/financials-statistics-and-ratios/float-shares-outstanding/"
+     "url": "https://www.tradingview.com/symbols/NASDAQ-CPCSX/financials-statistics-and-ratios/float-shares-outstanding/",
+     "name": "TradingView"
     }
    ]
   }
@@ -197,118 +197,5 @@
   "source": "Discourses II.18, George Long translation (1877)",
   "theme": "Become it by doing it"
  },
- "latest": [
-  {
-   "headline": "NYSE: PAG: Kessler Topaz Meltzer & Check, LLP is",
-   "source": "GlobeNewswire",
-   "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOcmtzbGtucDBlN1VNb3M1YU5FWVBCZVVScGxWNnctSGFaeFo5bUcyUWdWTVhIUnBCYjFyYVRkYlRBS1RRLXYtdjBPYjg1ZTkwWUJSUmw0R29Kbi1uRGxPSWRxMVFLNWpvcW5ic01BSDBnbVJPbmo3alF4U2xoWXVQT2FmU2ZpWlphbVgxTHkxUFQwOU9QM3dHWk5PME9TV0VfaE1oRVBPLWdOZW11cTRKZWRSNjRqLUY5OXB4bURibUprdkc4TGpUT0lLeUp1S2RqVnJ0X1ZZNk80ZWVNNnB6ZDM0MlRiT1dYNE9vSEFla3JxSTdZVzJEbGpjRU1rTTM2YzQwbHhQUmRoV3ctLVNUc1B0bXFtQll6UnlsN1VCckNscnljR2ZPVjJQWmJyVXBLaHFrV3Y2a3ZCZ0JVcXB5cEVwWUZ4b3R6NnlYcHFmVVlsdklpdWxJ?oc=5",
-   "published": "2026-12-26T15:43:00.000Z",
-   "feed": "LBOs"
-  },
-  {
-   "headline": "Debt restructuring remains one of three pillars for Ukraine's debt sustainability – IMF",
-   "source": "Interfax-Ukraine",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjUmlHbDRvaDlIWHRkM3NMa29lUG5WVTdVeTNyRkFhcHhpbWI2dlFBYnNRUUhjMXUtelJqOTlSNzVSZTNtczBJZ0dPNEhaTFNPc0pPX0tSNHAyZ09hUUNrSXdMd9IBaEFVX3lxTE9EakhDR0wxODBNUW1yd2ZkU2FOcmJXemdRYTNqMVIyNk12QVVwOFhuSTB3eGw4YUsxWmlYN19pU29NakZSSEoyaTJtYXhxSmE1bm9zX1NiUm1OMU1Qc1Njd2t0QURQdi1J?oc=5",
-   "published": "2026-12-26T15:13:36.000Z",
-   "feed": "Restructuring"
-  },
-  {
-   "headline": "Egypt Seeks to Refinance $817 Million in Dollar Debt",
-   "source": "Sada Elbalad English",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aLWVkNkFtVS1fYnJocWZDS3FFUUl5bU1xamtjY2pLZ0RJS29SSGFlWi1oemVMWnN2N0VXZkJLNXhST0xsUkdBaEZYY0NUWHFvNEt3RkxLcUtwRjlMT2tVOERjbF9Kbk52TDZhYy1aTnBzLXNnVEgw?oc=5",
-   "published": "2026-12-26T15:13:10.000Z",
-   "feed": "Refinancing"
-  },
-  {
-   "headline": "How Brandon Ng Became A Food Industry Dealmaker",
-   "source": "Forbes Middle East",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTGhPZ3JQazM3Rk1SXzdVRlpvTGxHbWZzTnpSREJIZ09XYTNrOVRoeHlJT3N2UVh2QmI2dS1vR2hHdGptdnRHbDNtNXhLZXc1d21UZGd1X2NrZ1FqNDJ2QV94NVpHTWc4Z19Ma0YybTMzZDMzVnNZUFBWbFItMkJONHctTjMxY1h4dFBmNlZtSVR0M1BDVXNzcGQ0Rm1VbzNRUmdGa0JDdnpRVkJhbWVQYWZKQ2t1eC1xc29UVjFxZkpOSzA?oc=5",
-   "published": "2026-12-26T15:06:33.000Z",
-   "feed": "Houlihan Lokey"
-  },
-  {
-   "headline": "Free float of Coller Private Credit Secondaries Class S Shares – NASDAQ:CPCSX",
-   "source": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLWw1MndOY2xqQUZ4ZXg3ZGRaSGtBdGtlTkpWb1pnbGdNcVY2clYzeFgxOVg5QmtDbkVjY2FhcVF0Z2Q5ZzFJZlY4ZUxCRnp6YXN0LUpKSHpoZ19KZWpUV0REUDhpbC1CODREQUxXbFpUcTJJc1NXQ1duUkFOU285UDRwVWlGWnRxczNXUVBmTVZGeEQyQlFzMFk2dnp1MGN1ZlJJSk9xN09KZkk?oc=5",
-   "published": "2026-12-26T13:49:10.000Z",
-   "feed": "Private credit"
-  },
-  {
-   "headline": "Costco and Nordstrom supplier files for Chapter 11 bankruptcy",
-   "source": "TheStreet",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUTlrY29wMEpNUXMtN1Nlejl6MTJ2empMVkRhWmluZmo3R3p1ZWwtdHV6TURrVWRWOHhYTHhpRERyZER5SFpZbFpoM2dRSjJOY1VJVTIyc3JXX1NjeUhhNUtaTm52YlZTaGhvOVh5OFY0dFFoaGR4WXUtOFJMeDFrTEtESXM4TldTRmZneVhfdzRsNVlSVmxWaUpPSDRhdHNvSDNaS3FyOA?oc=5",
-   "published": "2026-12-26T13:33:00.000Z",
-   "feed": "Restructuring"
-  },
-  {
-   "headline": "Proposed Medicaid reimbursement reductions raise concerns for North Dakota long-term care facilities",
-   "source": "Grand Forks Herald",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPODhycTR6b295c0hOdUNsOGV3dHdGWXNKVXVmVDFkbFBsYjY3dHI2eWwtRzVKNEFpdVpmdG9YYmloX3NoVXpPSlZPZEZoUkdjOUtGQ0VMc19vOEdvTml6SWJxZDhvaTNUb082am9hSW5FT0s2Z0dRT1F6ci0zcEczQ3I4N19yYVhWY0pDYy1NUmt3RF96akpMR2lnVkphNTJwYlBMUmxKQV91bWx1SXlONFhMNUNhMTJXOUpfcG5zaTRFdnlDeTR1OVRyWVhIQURnZ2xSTG42X1NCbG50LW91Vno0S0Rudw?oc=5",
-   "published": "2026-12-26T13:04:26.000Z",
-   "feed": "LBOs"
-  },
-  {
-   "headline": "Centrifuge’s JAAA becomes largest RWA collateral on Aave Horizon",
-   "source": "Crypto Briefing",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRGtWWFVoWEZkMzFES3pnMjBKU0tDNHJ0QXlqQjdMeVNKbnRzUHhjRnVabVBEU0dXMUJheENVYVUzakNMUHo5Q1hJX2tueG83S2dJWDQ4RDF0ZWY3UmJiYW1hSXpiNHp2LWVuV1NHOGNZaHdUSVRudDdIYjFhX0FpOEU1TTdyUQ?oc=5",
-   "published": "2026-12-26T11:59:42.000Z",
-   "feed": "CLOs"
-  },
-  {
-   "headline": "Trump and Federal Reserve set for confrontation in 2027",
-   "source": "The Hill",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uRTN0c0hYRlczdE5HM3JvVVhEYmtHc0dLbUtvcDJHMVJiVGZrZ2JMcC1zLWMzU0thMEpSZEROdGRMYS1fcUtFQm9YU1YxVGFNc2NmQ0xyTGhiY0pXRnQ1NWNYRVliYWM0NHZuRHJYYlFRNUd2Qmh5NGhUY9IBgAFBVV95cUxOdmVRUWVESHdIUlV6MGxicEFFdXFBN1IyMlM4d3JPVU95ZnFEdGFYaElHOUdCSlNESVNReklfbXdObWVFcHN5MEZyMU03OU5RTU16OHZ0N1E5WjA4elVYUUhqRXlweXh2UExDSHNlQzdFaVVEWGhmRXVONDd3WTh1OQ?oc=5",
-   "published": "2026-12-26T11:00:00.000Z",
-   "feed": "Federal Reserve"
-  },
-  {
-   "headline": "Picklr Franchise files Chapter 11 after parent company",
-   "source": "ThePickleBase",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYRWowY1gwS1pOMWJKQ1NCd083bEtWWVN2TjZQQmlsYlR4cWVYRFR0UldHZndqeDFmdW5qVjhYanJ4Y0tUU29CZGtkMjZaY2JWTjZMaXlNREpnaF9tUENPQnEyM3Y2OGU3UkVOSUMzaw?oc=5",
-   "published": "2026-12-26T09:08:53.000Z",
-   "feed": "Restructuring"
-  },
-  {
-   "headline": "U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes",
-   "source": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdFpLSko1elFWcGx0Z2FKazVaWl9ad1FuMWhwaE9oclFaQzUtSkdudXhSUXR1eGl5SlkyUHRESzlBcFhaY0VicWViX09oLVlGNWVjQmpNNnA4Vk5qWGFuc2FyZ0lHSjRwQ0FGbGVTWWdYMEx2UzRwTkNVMHVoUHBQUk8yZERZNGhEZHgzV2RTbTVxWDVLSEhkQUhJQ3NHWVY2aDUxaTc0bkJ4eEdwN1p1WXU4emNBWWNLQVR4SjNwOA?oc=5",
-   "published": "2026-12-26T06:07:17.000Z",
-   "feed": "Federal Reserve"
-  },
-  {
-   "headline": "Business story of the year: Jensen, Jensen, Jensen",
-   "source": "Morning Brew",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUnA3VzlIRFNPSnBNdFhiZmZnTWk5RGVYUTB5c2RlQWVvX1VqbVl1SUlpUHZzSnNNUXlBeTYySVlwSHN6aDhSY2ZqcnB1cFh5UTZ6RkZnYzRSbDZZZ0xEWC1rRnZZUW95QXd6WjlQNVNwUlgxd2ZMZVJJWldCLWl1bllqZ1pGYVNjcEFr?oc=5",
-   "published": "2026-12-26T06:01:00.000Z",
-   "feed": "Morning Brew"
-  },
-  {
-   "headline": "In Memoriam: We lost a world without rogue AI",
-   "source": "Morning Brew",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV2pFc3NtbnlhdWMyR2xLT21yWmVWUDRWYXktQ1NPaVVVdXM2LXlRVktaTGJYVFJ3VnVJWDJPY0g5N20tMGlOTUUwbTZzUWJUQW9QSFpDaGJLNXJ6NURWdWJpNGs4OWVmX0hsTWFZLXJubjI0NnhST0VUSzRGSU1HVDJHVDFBUGs?oc=5",
-   "published": "2026-12-26T06:01:00.000Z",
-   "feed": "Morning Brew"
-  },
-  {
-   "headline": "Viral moment of the year: Knicks in Five",
-   "source": "Morning Brew",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUnY3aWNsNWhYMzhIMURGY01uU0loZXdNc05leHg3eFJEcGhsVTVLVUdKVFNRX1JQcXBDUExlQzlTQ2dQaTY4MUY5d2JpTThHaFhmamVyNTEyWUIwcmRTaFhMX2NlMzhxQWpKM3N6MFI3cDNPcXFfM2UzODBWdElkWQ?oc=5",
-   "published": "2026-12-26T06:01:00.000Z",
-   "feed": "Morning Brew"
-  },
-  {
-   "headline": "Federal Reserve raises interest rates, citing persistent inflation",
-   "source": "Mahomet Daily",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0xQaGtXYzhOMElNSjB5YU1kSjA4ak5hcmhhdEZuNzlqWDBmNTdtYXQ5TDZYal9WVXhBSkN4WlAtR0FvY3dFbHU4bDZma1dhZDMyWFlpQ2JMRFREQ1k2NlZTMUotZlRiMU1SWENsMFhqc1k3SE1DTFhneWp2NUJXaDR3aElxd2JJODhVNThTQnhCYmpoa1E?oc=5",
-   "published": "2026-12-26T04:32:03.000Z",
-   "feed": "Federal Reserve"
-  },
-  {
-   "headline": "U.S. Economy Posts Strong Third-Quarter Growth As Arizona Faces Economic Headwinds",
-   "source": "Arizona Daily Independent",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZEdYckQtM212UHZwVWc3d3VxbUdfZ010MFJzWmoxRUNsN3ozbDJNVWZ5VXMxZmt0Q1BBN1FJdjZDaG1YZFBwQ0Z3SEdHZkY1Qnc1YjB6b29ENXBxaU5JNE9aamx4YWFYSUtER1hIZGdiUnZSSGtZN1pCVTRQSlpTaG9seFBlUEN5Y2E3UUxHdDB5aHZINC1udVZmaTY?oc=5",
-   "published": "2026-12-26T02:13:18.000Z",
-   "feed": "Inflation"
-  }
- ]
+ "latest": []
 }
