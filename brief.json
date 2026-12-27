@@ -1,17 +1,17 @@
 {
- "date": "2026-12-26",
- "generatedAt": "2026-12-26T17:38:17.634Z",
+ "date": "2026-12-27",
+ "generatedAt": "2026-12-27T11:01:17.069Z",
  "databaseSaved": true,
  "stories": [
   {
-   "id": "0391a361f5d711fce33a",
-   "headline": "Consumers Expect Stagflation",
-   "summary": "The New York Fed’s latest survey shows consumers expect both higher unemployment and higher inflation, a stagflation signal that points to upward pressure on rates and downward pressure on the S&amp;P 500, see charts below. Subscribe for daily updates.",
+   "id": "32f430df6cf3fb08db21",
+   "headline": "US AI Compute to More Than Quintuple by 2028",
+   "summary": "Projections point to a fivefold increase in the cumulative amount of compute delivered, see chart below. Subscribe for daily updates.",
    "facts": [],
    "connections": [],
    "slot": "slok",
-   "date": "2026-12-26",
-   "published": "2026-12-26T17:38:09.747Z",
+   "date": "2026-12-27",
+   "published": "2026-12-27T11:00:57.275Z",
    "tags": [
     "rates"
    ],
@@ -19,23 +19,19 @@
    "sources": [
     {
      "name": "Apollo · The Daily Spark",
-     "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/consumers-expect-stagflation"
+     "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028"
     }
    ]
   },
   {
    "id": "c5825b47a1dfe67cb2e1",
-   "headline": "Revealing the biggest stories of 2026...",
-   "summary": "SKIP",
-   "facts": [
-    "SKIP"
-   ],
-   "connections": [
-    "SKIP"
-   ],
+   "headline": "What you thought would come true in 2026…",
+   "summary": "",
+   "facts": [],
+   "connections": [],
    "slot": "brew",
-   "date": "2026-12-26",
-   "published": "2026-12-26T17:38:10.329Z",
+   "date": "2026-12-27",
+   "published": "2026-12-27T11:00:57.619Z",
    "tags": [],
    "feed": "Morning Brew",
    "sources": [
@@ -46,156 +42,221 @@
    ]
   },
   {
-   "id": "e68219304ab9528554e7",
-   "headline": "Trump and Federal Reserve set for confrontation in 2027",
-   "summary": "President Trump and the Federal Reserve face a 2027 clash as the central bank projects further interest rate hikes, following a net 50 basis point increase and political pressure in 2026.",
+   "id": "d93e83e41142ebfdd715",
+   "headline": "U.S. inflation up 3.8% in November, GDP 3.4%",
+   "summary": "U.S. annual inflation rose to 3.8% in November with core PCE hitting 4.3%, while third-quarter GDP growth jumped to 3.4%.",
    "facts": [
-    "President Trump and the Federal Reserve face a 2027 clash as the central bank projects further interest rate hikes, following a net 50 basis point increase and political pressure in 2026."
+    "U.S. annual inflation rose to 3.8% in November with core PCE hitting 4.3%, while third-quarter GDP growth jumped to 3.4%."
    ],
    "connections": [
-    "Ongoing friction over monetary policy directly impacts borrowing costs, credit market pricing, and the valuation of deal-making pipelines."
+    "Sticky inflation above target and strong economic expansion suggest the Federal Reserve may continue raising interest rates."
    ],
    "slot": "rates",
-   "date": "2026-12-26",
-   "published": "2026-12-26T11:00:00.000Z",
+   "date": "2026-12-27",
+   "published": "2026-12-27T10:00:00.000Z",
+   "tags": [
+    "inflation"
+   ],
+   "feed": "Inflation",
+   "sources": [
+    {
+     "name": "Livingston Parish News",
+     "url": "https://www.livingstonparishnews.com/stories/us-inflation-up-38-in-november-gdp-34,242594"
+    }
+   ]
+  },
+  {
+   "id": "a6a00dbbf881f2d25495",
+   "headline": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027",
+   "summary": "Wall Street anticipates a January 2027 Fed rate hike following December's unanimous increase. Persistent inflation—driven by 2026 oil shocks above 3%—alongside resilient labor markets and AI investments, keeps the Fed focused on its 2% target.",
+   "facts": [
+    "Wall Street anticipates a January 2027 Fed rate hike following December's unanimous increase. Persistent inflation—driven by 2026 oil shocks above 3%—alongside resilient labor markets and AI investments, keeps the Fed focused on its 2% target."
+   ],
+   "connections": [
+    "It signals tighter credit conditions, rising borrowing costs, and potential headwinds for corporate deal-making as monetary policy remains restrictive."
+   ],
+   "slot": "rates",
+   "date": "2026-12-27",
+   "published": "2026-12-27T08:58:00.000Z",
    "tags": [
     "fed"
    ],
    "feed": "Federal Reserve",
    "sources": [
     {
-     "url": "https://thehill.com/business/6297114-trump-fed-interest-rate-collision/",
-     "name": "The Hill"
+     "name": "The Business Times",
+     "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027"
     }
    ]
   },
   {
-   "id": "286f442d554c466339f2",
-   "headline": "NYSE: PAG: Kessler Topaz Meltzer & Check, LLP is",
-   "summary": "Law firm Kessler Topaz Meltzer & Check is investigating Penske Automotive Group's proposed take-private transaction at $212 per share, focusing on potential fiduciary duty breaches and fairness to minority shareholders.",
+   "id": "11d29e6f832e0706cad6",
+   "headline": "Is FRFZX a Strong Bond Fund Right Now?",
+   "summary": "The article reports that PGIM Floating Rate Income Z (FRFZX) holds a Zacks Rank #2 (Buy), managing $2.05 billion with a 0.71% expense ratio and strong 3-year (7%) and 5-year (5.92%) annualized returns.",
    "facts": [
-    "Law firm Kessler Topaz Meltzer & Check is investigating Penske Automotive Group's proposed take-private transaction at $212 per share, focusing on potential fiduciary duty breaches and fairness to minority shareholders."
+    "The article reports that PGIM Floating Rate Income Z (FRFZX) holds a Zacks Rank #2 (Buy), managing $2.05 billion with a 0.71% expense ratio and strong 3-year (7%) and 5-year (5.92%) annualized returns."
    ],
    "connections": [
-    "It highlights legal scrutiny and shareholder litigation risks surrounding the fairness of valuation and process in M&A take-private deals."
+    "It highlights a lower-volatility, cost-effective high-yield bond fund option within the credit market, offering higher yields despite default risks."
    ],
    "slot": "credit",
    "date": "2026-12-26",
-   "published": "2026-12-26T15:43:00.000Z",
+   "published": "2026-12-27T03:25:02.000Z",
    "tags": [
-    "lbo"
+    "hy"
    ],
-   "feed": "LBOs",
+   "feed": "High-yield bonds",
    "sources": [
     {
-     "url": "https://www.globenewswire.com/news-release/2026/12/26/3427486/0/en/nyse-pag-kessler-topaz-meltzer-check-llp-is-investigating-take-private-transaction-and-encourages-penske-automotive-group-inc-nyse-pag-investors-to-contact-the-firm.html",
-     "name": "GlobeNewswire"
+     "name": "NewsBreak: Local News & Alerts",
+     "url": "https://www.newsbreak.com/zacks-investment-research-321723880/5090763684444-is-frfzx-a-strong-bond-fund-right-now"
     }
    ]
   },
   {
-   "id": "7a147997f5f87a3685d6",
-   "headline": "Debt restructuring remains one of three pillars for Ukraine's debt sustainability – IMF",
-   "summary": "The IMF's EFF review maintains Ukraine's medium-term debt sustainability, assuming the war lasts through 2027 (baseline) or 2028 (adverse). Recovery relies on fiscal adjustment, concessional financing, and debt restructuring to target 68% debt-to-GDP by 2035.",
+   "id": "333350a49f392493a611",
+   "headline": "Caesartstone files Chapter 11; gets delisted from Nasdaq",
+   "summary": "Caesarstone filed for Chapter 11 bankruptcy to pursue an orderly sale, facing a $56.9 million third-quarter operating loss, a $67.7 million jury verdict, and nearly 700 pending silica claims.",
    "facts": [
-    "The IMF's EFF review maintains Ukraine's medium-term debt sustainability, assuming the war lasts through 2027 (baseline) or 2028 (adverse). Recovery relies on fiscal adjustment, concessional financing, and debt restructuring to target 68% debt-to-GDP by 2035."
+    "Caesarstone filed for Chapter 11 bankruptcy to pursue an orderly sale, facing a $56.9 million third-quarter operating loss, a $67.7 million jury verdict, and nearly 700 pending silica claims."
    ],
    "connections": [
-    "It signals potential secondary commercial debt restructurings, impacting sovereign credit risk pricing, private creditor participation, and emerging market debt valuations."
+    "This case demonstrates how massive legal liabilities and litigation risk can trigger corporate insolvency and forced equity delisting."
    ],
    "slot": "credit",
    "date": "2026-12-26",
-   "published": "2026-12-26T15:13:36.000Z",
+   "published": "2026-12-26T18:59:17.000Z",
    "tags": [
     "distressed"
    ],
    "feed": "Restructuring",
    "sources": [
     {
-     "url": "https://en.interfax.com.ua/news/economic/1258242.html",
-     "name": "Interfax-Ukraine"
-    }
-   ]
-  },
-  {
-   "id": "47b8cb39c43923bb046c",
-   "headline": "Egypt Seeks to Refinance $817 Million in Dollar Debt",
-   "summary": "Egypt is refinancing $817 million in maturing dollar T-bills through a new $750 million one-year issuance, rolling over about 91.8% of the debt.",
-   "facts": [
-    "Egypt is refinancing $817 million in maturing dollar T-bills through a new $750 million one-year issuance, rolling over about 91.8% of the debt."
-   ],
-   "connections": [
-    "The auction's clearing yield will signal current sovereign credit risk and debt-servicing costs for emerging-market foreign currency obligations."
-   ],
-   "slot": "credit",
-   "date": "2026-12-26",
-   "published": "2026-12-26T15:13:10.000Z",
-   "tags": [
-    "refi"
-   ],
-   "feed": "Refinancing",
-   "sources": [
-    {
-     "url": "https://see.news/egypt-seeks-to-refinance-817-million-in-dollar-debt",
-     "name": "Sada Elbalad English"
-    }
-   ]
-  },
-  {
-   "id": "221232ca59ee435a9155",
-   "headline": "How Brandon Ng Became A Food Industry Dealmaker",
-   "summary": "38-year-old Houlihan Lokey banker Brandon Ng arranged the sales of Built, Good Culture, and Purely Elizabeth in transactions valued at approximately $5 billion.",
-   "facts": [
-    "38-year-old Houlihan Lokey banker Brandon Ng arranged the sales of Built, Good Culture, and Purely Elizabeth in transactions valued at approximately $5 billion."
-   ],
-   "connections": [
-    "This highlights active middle-market M&A deal-making and advisory activity within the food industry sector."
-   ],
-   "slot": "credit",
-   "date": "2026-12-26",
-   "published": "2026-12-26T15:06:33.000Z",
-   "tags": [
-    "sponsors"
-   ],
-   "feed": "Houlihan Lokey",
-   "sources": [
-    {
-     "url": "https://forbesmiddleeast.com/billionaires/world-billionaires/how-this-38-year-old-became-the-food-industrys-hottest-dealmaker",
-     "name": "Forbes Middle East"
-    }
-   ]
-  },
-  {
-   "id": "c50a9810763ad07a0542",
-   "headline": "Free float of Coller Private Credit Secondaries Class S Shares – NASDAQ:CPCSX",
-   "summary": "This TradingView data page provides quarterly and annual statistics, including the free float, for Coller Private Credit Secondaries Class S Shares (NASDAQ:CPCSX). No specific numerical values for the float or shares outstanding are included in the text.",
-   "facts": [
-    "This TradingView data page provides quarterly and annual statistics, including the free float, for Coller Private Credit Secondaries Class S Shares (NASDAQ:CPCSX). No specific numerical values for the float or shares outstanding are included in the text."
-   ],
-   "connections": [
-    "Tracking free float and share statistics for private credit secondaries like CPCSX is essential for analyzing liquidity and trading dynamics in private debt markets."
-   ],
-   "slot": "credit",
-   "date": "2026-12-26",
-   "published": "2026-12-26T13:49:10.000Z",
-   "tags": [
-    "private-credit"
-   ],
-   "feed": "Private credit",
-   "sources": [
-    {
-     "url": "https://www.tradingview.com/symbols/NASDAQ-CPCSX/financials-statistics-and-ratios/float-shares-outstanding/",
-     "name": "TradingView"
+     "name": "Woodworking Network",
+     "url": "https://www.woodworkingnetwork.com/news/woodworking-industry-news/caesartstone-files-chapter-11-gets-delisted-nasdaq"
     }
    ]
   }
  ],
  "quote": {
-  "date": "2026-12-26",
-  "quote": "If you would be a good reader, read; if a writer, write.",
-  "author": "Epictetus",
-  "source": "Discourses II.18, George Long translation (1877)",
-  "theme": "Become it by doing it"
+  "date": "2026-12-27",
+  "quote": "That which is a hindrance is made a furtherance to an act; and that which is an obstacle on the road helps us on this road.",
+  "author": "Marcus Aurelius",
+  "source": "Meditations V.20, George Long translation (1862)",
+  "theme": "The obstacle helps"
  },
- "latest": []
+ "latest": [
+  {
+   "headline": "Private Credit Wants to Back Cult Movies, Garbage Trucks and Whiskey",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWEs2N1E0aDR0elRTd2FzQXJYNndkOWZ2Ymh3QUFsRDJuYjdxcGRIQ2VjUmdrZ0d4cW0zdDhiWm9odXFXUEVhYnJVZHZMMFk1b2dpQ3p4NVJnSTFQc2s3aEhhUmdMUWphbkxyMlM3V2NzUjN1WnkwUVYwVUpqd2lYN25fODZHb1pCV3F3N3Zlc0pmVmM1VmxpcFhBWGVIWllEUVdHX3ZPQWpNMXhGSkVNdEhNeUE?oc=5",
+   "published": "2026-12-27T10:30:00.000Z",
+   "feed": "Private credit"
+  },
+  {
+   "headline": "U.S. inflation up 3.8% in November, GDP 3.4%",
+   "source": "Livingston Parish News",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa1Q4aERqeWdxTVVTSVg0ZFBHSnFJNmQ1VV9yR21yUnRxbC1wbXM4VUdLT1g4SXptbnlVUVlqNGdiUENodUp0MkJRQ09HVHRETHFmNGNENDItVmFIM3lLUmU0dkhrakR0SUdIdlBNTlNUcDIyNnhtcEpWaHhnUUdmaHQ3amlpUFhoelF1RFBHSV9POTQ?oc=5",
+   "published": "2026-12-27T10:00:00.000Z",
+   "feed": "Inflation"
+  },
+  {
+   "headline": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027",
+   "source": "The Business Times",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaWN6QkF0NmNtV0xGMVRPbUtVczlCYXQxLXppNWx3dkl6TTlHVTI5QnIxN0N3UWlsR3VNajNLdDVyMElLQTF4bkphcGdKXzZKQWZPRWppdFJ6cTgyTlR6RmlyU3RVME5Fekg3MEN4Q291ZnlwTzFWdWlpRV9iVW42MDNGakJ5R1hyd05YSk9YVjJKRzJxMWFEZl9tQkZ2WVJsbmZVTDd5ZFdkbjkybnc2Vk5PVGNUNWhGcWtpemY5YXppdDlBTi1xUFJPRm5Nd2x1dGFNX24zVUdyWEN1cnVKcWF3?oc=5",
+   "published": "2026-12-27T08:58:00.000Z",
+   "feed": "Federal Reserve"
+  },
+  {
+   "headline": "The Fed is expected to continue raising interest rates in 2027",
+   "source": "SteelRadar",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVm5HdTd3blpqTGFsMmFYdm13bUZTdTF6ZEZVTkM3UnUwUlBUVlZNSlRRWkI0YU9HdlJDREZEbUQwb2laZzZGekQ3Ni1BQzBDc2xWY1oxdVRBZXZQWnZncWY1d0RjY3d0VVctMFlEUFFidDJURVBQTm1EbF9Hbl8tTVdQN0Q3WTRxYnFseS10QjFvR1FvVzNjNXpRQUhES1Yy?oc=5",
+   "published": "2026-12-27T08:05:04.000Z",
+   "feed": "Federal Reserve"
+  },
+  {
+   "headline": "Will a Fed Pivot Spike Long-Term Yields?",
+   "source": "Robin J Brooks | Substack",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0zVC05eDdiTVNNU3F6TXFCSGNwb1dSS09qMUJLQ0dTN1JrUGs0Q2xBRU5kLTVqMm01YURRMmFZR2pKSVhuVmk5SVd0bWtGR3pQLV9lMHoxVzZRME1oakdzemNMQ0J1WnBTODRHUEdORmtmeHVZQVEw?oc=5",
+   "published": "2026-12-27T07:01:17.000Z",
+   "feed": "Treasury yields"
+  },
+  {
+   "headline": "Bitcoin’s Slide Could Drag Stocks Lower As Treasury Yields Near Highest Year-End Level Since 2001, McGlone Warns",
+   "source": "Stocktwits",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMVE1ZURUN190SFdVb2hBc1lCX0oyWmk5TWNncmt1US1vVlBfTXE5RUttYl95c0FIZnBYdWcwVlNzdVlycktrQTZ4OFBtbzBPOWJvQnNxUzFSUHNjM09yZWRGQnRHVEVMd0ZLSGg4RXhtOWRMaGw0aHdUd3FPYjl2ZllTeGZzOTJ3a29yZGdlZEtJM1dnWTdHUWZlc20zTHNmM1c5YkNpZHIxRmpUaFhPTnZQeEg3d3h4X29JWFV5UnhFcjJIZHp6VjhDcmRCRHB6TmYw?oc=5",
+   "published": "2026-12-27T03:28:00.000Z",
+   "feed": "Treasury yields"
+  },
+  {
+   "headline": "Is FRFZX a Strong Bond Fund Right Now?",
+   "source": "NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYjNfWEpwTEc4ZGNZWWNkREhWWERzMUkxLWI5UFpSTWk3UmU4SUNUV3ZpZllpUFVqM2NFbUVOOGZER0lROW9aQV81b2Uyb0N6WDNGRjlQWWZPZmozejNfVGZLSjZ3N21BVHRyclJFQlFKLUlfdnRfWEd5a3NQMTdfWXJhb1hLMTluRFFJTHdyVFJFUkN6MklMYVozMl9hTFBhSENXT0t6QnMzcXg5SFpmZVFMMA?oc=5",
+   "published": "2026-12-27T03:25:02.000Z",
+   "feed": "High-yield bonds"
+  },
+  {
+   "headline": "Western Asset Diversified Income Fund Inc. Q3 2026 Commentary (WDI)",
+   "source": "Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdzJwVU51dkU5cF80X2R4V01pX3BFcXRFbWZTX3k2R0VxdENXbFQwOVE1OXpxSzRjYW54Q2kzbzRFQ0FMRzk4N0NfYUZTX0kzQ2JLRGwyMVYtSFJXNlZYaHZsSWc4czhIQWVLdHFnQ1VOZEJwaG9sTWszVUd1OXYyRllLSldrM0JJQWNYVjRzcnBJa21ESEMxU0JDNk90QkVBdWE4?oc=5",
+   "published": "2026-12-27T00:10:00.000Z",
+   "feed": "CLOs"
+  },
+  {
+   "headline": "From AI to high-yield bonds: Five investment themes to watch in 2027",
+   "source": "The Business Times",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU3R4NFhubTJLaHJ2THFEYkJGLUxMRm10LXhONmJnYzRUX2NLTVR0STg3clN1QXcyaFgzdHotUWk1Rnk1a1kzTDBjUk9KWnBEcnBUcVF0Z1ctN2c5NS1DNXM5SnhnM0RneUpYRWk4NlhpTmV3T1FpQy1nZE5ET3BPOFI2b0R1QWMtelVTSlc2OHQzWDJSMnVTRC00MGdocG1xOGk0RGloZw?oc=5",
+   "published": "2026-12-26T23:00:00.000Z",
+   "feed": "High-yield bonds"
+  },
+  {
+   "headline": "2027 Will Be a Hard Year for Private Credit. The Bankruptcies Oaktree sees coming.. and we know who is holding the loans",
+   "source": "Substack",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeHREbi14QnBhNURZd0pKbmlJdkQ0TWpDeWUySkRuNjVpNmkyS0VGTmgzVWJ4UTB0eWhqRGR4dU5pRHFtVUU1NVpsSlhoblpYS3ZDYnJCekoxTEtZQVQyRU1ibXBZcGUyMUN0X1YyR2FxMnA2dG9PWExvd0wtTi1lMFVB?oc=5",
+   "published": "2026-12-26T22:24:59.000Z",
+   "feed": "Private credit"
+  },
+  {
+   "headline": "Billionaire Nelson Peltz's Firm Slashed One Financial Stock by 83% After Helping Take a Rival Private",
+   "source": "24/7 Wall St.",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZFIxTmR0NVhTZnhxMTBJWHNwN1JsVzF3RF81cU5CMEU1dm54ZWJzZ1ZLZnVWYXpKeWNFZFhGcGl3N0IyMUxMUFhrTkw4RkpIamZRVURGcG1QNENsYlJ5RW9fZFJTZEtUcmNjN045eG5jNG9zYlBYdF9mMXhkQ29FdFFmLTNVTEk1R0JyZV8xVU0yNkwwYWoyQnQ0M1ctVWl0Ynd4M3FGVTJGcXRhV2Y0QndaTkk1VWdrTnlyTWV4cDE1QmJpWnFKT1YtekcwVnhLNEhDVmlCUHM2TXc?oc=5",
+   "published": "2026-12-26T21:35:00.000Z",
+   "feed": "LBOs"
+  },
+  {
+   "headline": "Houlihan Terminates Head of Special Situations in Middle East",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVkRwT0xVTS1hOUt6cjdkcUE3RkJsTV9XZS1pamVuZ05ZcVlBYmtOWVE3aGhWQ3dHVHdpREVZRm12WkhseTRsMkRqQnJHN3JuYXFzN1ZjNVFvUVg3WlpNOWxzWHBZaHc4SDZtTkgzX3BWbl8yWXd1YlhSX01xUlNrWGNla1NJNllVbnotZUlwbk9NaS04UXlNYTFrZkc5VUcyTzVqMW5VU0Z4NUN1VFNxVnN3?oc=5",
+   "published": "2026-12-26T19:22:17.000Z",
+   "feed": "Houlihan Lokey"
+  },
+  {
+   "headline": "Caesartstone files Chapter 11; gets delisted from Nasdaq",
+   "source": "Woodworking Network",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTGRDcEJWNWFGV25FVnNqREJCVXBMakptQzNMUDRJVFBxN2hPSl82ZF9LbUJqcWMwMklUQ2JVMHBsUkxtd2xFc0tQMUVKUGw3MDlrd0xlYTBqZ0p3dUN0QmdmeGwzNVRLd1czRlk1SW5KZjVmRm9mNnhXd0NGelVWcERzUUZyQkhNTFo4dFhnNFpQclh3RzBtWmg4TUo0ZXdDSmZIZnRZWkpSYVFPbnpVaTE3amcyTUE?oc=5",
+   "published": "2026-12-26T18:59:17.000Z",
+   "feed": "Restructuring"
+  },
+  {
+   "headline": "Core PCE Inflation Rises to 3.4% in November, a Three-Year High",
+   "source": "immigration-analytics.com",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQXJYWU1WNEd4c29kYlFBUnRlNXFyZDhINHVoWDFvbDlUYTYwbTJpZzhsbS1ycDN4ZmVKN1RwaTlQdGpHRWRfUW5FNGl5TTRxWjJSdmU5TVdoNTBIZmFRZzh0bHpCMDdidzNSbHNQbjNmZ2JJaTFWakpSekkwcklwNFlmSHNMVjU1a0RydU50ZnhiZkJpWGI0?oc=5",
+   "published": "2026-12-26T17:06:55.000Z",
+   "feed": "Inflation"
+  },
+  {
+   "headline": "How Brandon Ng Became A Food Industry Dealmaker",
+   "source": "Forbes Middle East",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTGhPZ3JQazM3Rk1SXzdVRlpvTGxHbWZzTnpSREJIZ09XYTNrOVRoeHlJT3N2UVh2QmI2dS1vR2hHdGptdnRHbDNtNXhLZXc1d21UZGd1X2NrZ1FqNDJ2QV94NVpHTWc4Z19Ma0YybTMzZDMzVnNZUFBWbFItMkJONHctTjMxY1h4dFBmNlZtSVR0M1BDVXNzcGQ0Rm1VbzNRUmdGa0JDdnpRVkJhbWVQYWZKQ2t1eC1xc29UVjFxZkpOSzA?oc=5",
+   "published": "2026-12-26T15:06:33.000Z",
+   "feed": "Houlihan Lokey"
+  },
+  {
+   "headline": "Free float of Coller Private Credit Secondaries Class S Shares – NASDAQ:CPCSX",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLWw1MndOY2xqQUZ4ZXg3ZGRaSGtBdGtlTkpWb1pnbGdNcVY2clYzeFgxOVg5QmtDbkVjY2FhcVF0Z2Q5ZzFJZlY4ZUxCRnp6YXN0LUpKSHpoZ19KZWpUV0REUDhpbC1CODREQUxXbFpUcTJJc1NXQ1duUkFOU285UDRwVWlGWnRxczNXUVBmTVZGeEQyQlFzMFk2dnp1MGN1ZlJJSk9xN09KZkk?oc=5",
+   "published": "2026-12-26T13:49:10.000Z",
+   "feed": "Private credit"
+  }
+ ]
 }
