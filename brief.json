@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "generatedAt": "2026-12-27T11:01:17.069Z",
+ "generatedAt": "2026-12-27T16:47:32.687Z",
  "databaseSaved": true,
  "stories": [
   {
@@ -11,7 +11,7 @@
    "connections": [],
    "slot": "slok",
    "date": "2026-12-27",
-   "published": "2026-12-27T11:00:57.275Z",
+   "published": "2026-12-27T16:47:02.642Z",
    "tags": [
     "rates"
    ],
@@ -31,13 +31,133 @@
    "connections": [],
    "slot": "brew",
    "date": "2026-12-27",
-   "published": "2026-12-27T11:00:57.619Z",
+   "published": "2026-12-27T16:47:03.009Z",
    "tags": [],
    "feed": "Morning Brew",
    "sources": [
     {
      "name": "Morning Brew",
      "url": "https://www.morningbrew.com/issues/latest"
+    }
+   ]
+  },
+  {
+   "id": "e07c01e3d591698092dd",
+   "headline": "A Bond Ladder Built to Pay $50,000 a Year for a Decade, Rung by Rung",
+   "summary": "A hypothetical retiree uses a $387,700 Treasury bond ladder yielding 4.77% to 5.04% to generate $50,000 annually for a decade without selling stocks, though inflation, taxes, and reinvestment risk remain.",
+   "facts": [
+    "A hypothetical retiree uses a $387,700 Treasury bond ladder yielding 4.77% to 5.04% to generate $50,000 annually for a decade without selling stocks, though inflation, taxes, and reinvestment risk remain."
+   ],
+   "connections": [
+    "It illustrates how fixed-income pricing, duration, and inflation-protected securities interact to structure cash flows and manage sequence-of-returns risk."
+   ],
+   "slot": "rates",
+   "date": "2026-12-27",
+   "published": "2026-12-27T15:53:00.000Z",
+   "tags": [
+    "treasuries"
+   ],
+   "feed": "Treasury yields",
+   "sources": [
+    {
+     "name": "24/7 Wall St.",
+     "url": "https://247wallst.com/personal-finance/2026/12/27/a-bond-ladder-built-to-pay-50000-a-year-for-a-decade-rung-by-rung/"
+    }
+   ]
+  },
+  {
+   "id": "5133bd97e49783520dcc",
+   "headline": "Real World Economics: A primer on the Federal Reserve, Part II",
+   "summary": "The article states that the economy is better off with the Federal Reserve System than without it, referencing no other specific monetary data or numbers.",
+   "facts": [
+    "The article states that the economy is better off with the Federal Reserve System than without it, referencing no other specific monetary data or numbers."
+   ],
+   "connections": [
+    "This perspective supports central bank stability, which underpins predictable interest rates and capital allocation in credit markets."
+   ],
+   "slot": "rates",
+   "date": "2026-12-27",
+   "published": "2026-12-27T15:04:21.000Z",
+   "tags": [
+    "fed"
+   ],
+   "feed": "Federal Reserve",
+   "sources": [
+    {
+     "name": "Pioneer Press",
+     "url": "https://www.twincities.com/2026/12/27/real-world-economics-a-primer-on-the-federal-reserve-part-ii/"
+    }
+   ]
+  },
+  {
+   "id": "c4210aa6c548000f4cb6",
+   "headline": "Net income of Coller Private Credit Secondaries Class I Shares – NASDAQ:CPCIX",
+   "summary": "The article provides quarterly and annual net income statistics for Coller Private Credit Secondaries Class I Shares (NASDAQ:CPCIX), sourcing financial data from ICE Data Services, FactSet, and Quartr, with no specific income figures mentioned.",
+   "facts": [
+    "The article provides quarterly and annual net income statistics for Coller Private Credit Secondaries Class I Shares (NASDAQ:CPCIX), sourcing financial data from ICE Data Services, FactSet, and Quartr, with no specific income figures mentioned."
+   ],
+   "connections": [
+    "This financial data tracks private credit fund performance, which is essential for analyzing trends in alternative asset deal-making and credit markets."
+   ],
+   "slot": "credit",
+   "date": "2026-12-27",
+   "published": "2026-12-27T14:24:38.000Z",
+   "tags": [
+    "private-credit"
+   ],
+   "feed": "Private credit",
+   "sources": [
+    {
+     "name": "TradingView",
+     "url": "https://www.tradingview.com/symbols/NASDAQ-CPCIX/financials-income-statement/net-income/"
+    }
+   ]
+  },
+  {
+   "id": "e26895f56ccbf5121f94",
+   "headline": "Florida sourdough pizza chain that grew from a tent to three restaurants has filed for Chapter 11 after i",
+   "summary": "A Florida pizza chain filed for Chapter 11 bankruptcy, reporting up to $50,000 in assets against $500,000 in liabilities, after merchant cash advances drained about $1,500 daily.",
+   "facts": [
+    "A Florida pizza chain filed for Chapter 11 bankruptcy, reporting up to $50,000 in assets against $500,000 in liabilities, after merchant cash advances drained about $1,500 daily."
+   ],
+   "connections": [
+    "It highlights how aggressive short-term alternative credit structures can severely impair corporate cash flows and force small businesses into restructuring."
+   ],
+   "slot": "credit",
+   "date": "2026-12-27",
+   "published": "2026-12-27T13:31:00.000Z",
+   "tags": [
+    "distressed"
+   ],
+   "feed": "Restructuring",
+   "sources": [
+    {
+     "name": "The Times of India",
+     "url": "https://timesofindia.indiatimes.com/world/us/florida-sourdough-pizza-chain-that-grew-from-a-tent-to-three-restaurants-has-filed-for-chapter-11-after-its-owner-said-merchant-cash-advance-lenders-drained-about-1500-a-day-the-company-reported-up-to-50000-in-assets-against-as-much-as-500000-in-liabilities/articleshow/137055318.cms"
+    }
+   ]
+  },
+  {
+   "id": "54b1abc64ad1346b5633",
+   "headline": "U.S. TelePacific's confirmed plan had not taken effect by Nov. 30; government claims due Dec. 28",
+   "summary": "U.S. TelePacific's confirmed Chapter 11 plan had not taken effect by Nov. 30, keeping $1.1 billion in prepetition debt and $77.5 million in DIP financing on its books.",
+   "facts": [
+    "U.S. TelePacific's confirmed Chapter 11 plan had not taken effect by Nov. 30, keeping $1.1 billion in prepetition debt and $77.5 million in DIP financing on its books."
+   ],
+   "connections": [
+    "It highlights debt restructuring mechanics and the critical path of closing conditions in large corporate leverage deals."
+   ],
+   "slot": "credit",
+   "date": "2026-12-27",
+   "published": "2026-12-27T06:52:34.000Z",
+   "tags": [
+    "distressed"
+   ],
+   "feed": "Restructuring",
+   "sources": [
+    {
+     "name": "ElevenFlo",
+     "url": "https://elevenflo.com/cases/u-s-telepacific-corp-16728/analysis"
     }
    ]
   },
@@ -60,80 +180,8 @@
    "feed": "Inflation",
    "sources": [
     {
-     "name": "Livingston Parish News",
-     "url": "https://www.livingstonparishnews.com/stories/us-inflation-up-38-in-november-gdp-34,242594"
-    }
-   ]
-  },
-  {
-   "id": "a6a00dbbf881f2d25495",
-   "headline": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027",
-   "summary": "Wall Street anticipates a January 2027 Fed rate hike following December's unanimous increase. Persistent inflation—driven by 2026 oil shocks above 3%—alongside resilient labor markets and AI investments, keeps the Fed focused on its 2% target.",
-   "facts": [
-    "Wall Street anticipates a January 2027 Fed rate hike following December's unanimous increase. Persistent inflation—driven by 2026 oil shocks above 3%—alongside resilient labor markets and AI investments, keeps the Fed focused on its 2% target."
-   ],
-   "connections": [
-    "It signals tighter credit conditions, rising borrowing costs, and potential headwinds for corporate deal-making as monetary policy remains restrictive."
-   ],
-   "slot": "rates",
-   "date": "2026-12-27",
-   "published": "2026-12-27T08:58:00.000Z",
-   "tags": [
-    "fed"
-   ],
-   "feed": "Federal Reserve",
-   "sources": [
-    {
-     "name": "The Business Times",
-     "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027"
-    }
-   ]
-  },
-  {
-   "id": "11d29e6f832e0706cad6",
-   "headline": "Is FRFZX a Strong Bond Fund Right Now?",
-   "summary": "The article reports that PGIM Floating Rate Income Z (FRFZX) holds a Zacks Rank #2 (Buy), managing $2.05 billion with a 0.71% expense ratio and strong 3-year (7%) and 5-year (5.92%) annualized returns.",
-   "facts": [
-    "The article reports that PGIM Floating Rate Income Z (FRFZX) holds a Zacks Rank #2 (Buy), managing $2.05 billion with a 0.71% expense ratio and strong 3-year (7%) and 5-year (5.92%) annualized returns."
-   ],
-   "connections": [
-    "It highlights a lower-volatility, cost-effective high-yield bond fund option within the credit market, offering higher yields despite default risks."
-   ],
-   "slot": "credit",
-   "date": "2026-12-26",
-   "published": "2026-12-27T03:25:02.000Z",
-   "tags": [
-    "hy"
-   ],
-   "feed": "High-yield bonds",
-   "sources": [
-    {
-     "name": "NewsBreak: Local News & Alerts",
-     "url": "https://www.newsbreak.com/zacks-investment-research-321723880/5090763684444-is-frfzx-a-strong-bond-fund-right-now"
-    }
-   ]
-  },
-  {
-   "id": "333350a49f392493a611",
-   "headline": "Caesartstone files Chapter 11; gets delisted from Nasdaq",
-   "summary": "Caesarstone filed for Chapter 11 bankruptcy to pursue an orderly sale, facing a $56.9 million third-quarter operating loss, a $67.7 million jury verdict, and nearly 700 pending silica claims.",
-   "facts": [
-    "Caesarstone filed for Chapter 11 bankruptcy to pursue an orderly sale, facing a $56.9 million third-quarter operating loss, a $67.7 million jury verdict, and nearly 700 pending silica claims."
-   ],
-   "connections": [
-    "This case demonstrates how massive legal liabilities and litigation risk can trigger corporate insolvency and forced equity delisting."
-   ],
-   "slot": "credit",
-   "date": "2026-12-26",
-   "published": "2026-12-26T18:59:17.000Z",
-   "tags": [
-    "distressed"
-   ],
-   "feed": "Restructuring",
-   "sources": [
-    {
-     "name": "Woodworking Network",
-     "url": "https://www.woodworkingnetwork.com/news/woodworking-industry-news/caesartstone-files-chapter-11-gets-delisted-nasdaq"
+     "url": "https://www.livingstonparishnews.com/stories/us-inflation-up-38-in-november-gdp-34,242594",
+     "name": "Livingston Parish News"
     }
    ]
   }
@@ -146,6 +194,41 @@
   "theme": "The obstacle helps"
  },
  "latest": [
+  {
+   "headline": "A Bond Ladder Built to Pay $50,000 a Year for a Decade, Rung by Rung",
+   "source": "24/7 Wall St.",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWlgwdjlESUJYR0FzQV93cnlVRkxKYkE1d3FtenprOFRfY2NlTHBiUWg1N3RQTjRnNENNbXZsSDVzM3ZCaTRseGFrS2VXTWxDUVYzMzVtNEN5MjJfZUQ2bnMxU0FWd2ViSU92R2U1dllzSHp4MXBjeF9iNjUzeVNaZjlhVi13akh4WUVPZFQ2Rmh2dzNfeGVJdUdPTEFiSzJkUmxCcExUU2ZLSHdyenJiZmVlVXJYNWM?oc=5",
+   "published": "2026-12-27T15:53:00.000Z",
+   "feed": "Treasury yields"
+  },
+  {
+   "headline": "Real World Economics: A primer on the Federal Reserve, Part II",
+   "source": "Pioneer Press",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX2xkeGlfZk1TTDQ1RW1vbWYyTUNTWDlBb0NhSHFQVXZKZnpyVkZFVjFhQXh1S0pBSjV3amJQY1gxRUJ3b1liSzZaMXdRYUlLUEJyNVB6M2l4UWZkSDdHa0R6WUdZM1Q5WWVYdkRPekc3SFJUVy1YY0ZlQnh3c0xNckxNMEhWWDlaZlR3b2l4WTZPNUUwWFZ3RjIxQ21NU3Bn?oc=5",
+   "published": "2026-12-27T15:04:21.000Z",
+   "feed": "Federal Reserve"
+  },
+  {
+   "headline": "Net income of Coller Private Credit Secondaries Class I Shares – NASDAQ:CPCIX",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX3FXY2VoWmNTSUNlNDV1TWtzVkhnUjF6NUhKUEQyaXFGOHY2MWhhaUlZejlMY3JGLUJxZmRFZVJkQWt1VVFtbHZmandOVVBXeEpqdzgyd3NWNmFBRnZvRnVObDRiTTd2eHJmYzhvc0R5WVRMM1BudkgtVDEtM1ZfVFBjMndnUjE2bHY3czFQUHZzdw?oc=5",
+   "published": "2026-12-27T14:24:38.000Z",
+   "feed": "Private credit"
+  },
+  {
+   "headline": "Florida sourdough pizza chain that grew from a tent to three restaurants has filed for Chapter 11 after i",
+   "source": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxPS3lDelU0UmtqdTBBMC0xQTJtQVBmTDNpOGxzS28zUC1POHBJcG5CQlFIaHQyanZVd1VrcF9lRFpieFBJYXZ6WjJEeGRqa2tMRHR0RmR4UElNQWFOMlB1Szc4OVFBVHJoUDc5ck1FMFJGOUh6SmY2LWhyeUlUWWQ3Zi1vUFJ1WVhyQ0VnTGJFSlVjUXhZeWVISXI0NXhveUxxbkJ0b0pDUU1UZFVhZHEwbkhyM3psS1Q0ZU5raWwyRWlCYXlncThaaDRJWElhWmJ0ZmFBNGZEdURMR0RrakZ6THBmcHRlM2k3NmVNVFpMd0xmMFNmVUxiVTE2UGtuWHlDNUE2OG51R2NmNE5zU3lKcnVuM0E0NmlCNEduSlk3UUo3X1p4elhobjlFVGpXU09wVEhFYWhpZlJfa0s3Xy1VZVRHX3pnNVozaG5YVWR2WFRoM0VvS0l0U0lMdkE5Y3E2T001czgxODhlY2c0ZFp2Mmo2NlhibHhvVXIwb3k3eVlya2N6TTdPTkVHenZ5SUZTb1U2MEJtOFBaZEd1NmQ0SVQ2V3dicHMzQXhVeENMa0NCOFY3eHUxWUNsRFAwbm84RGRSai1QMURzNlZvSkFOMl9n0gHXA0FVX3lxTFByWE4wOTRYVEpVSDdtWUxsNjJKdV9jYUN4dnVlUHZUNGUzYXFNWEtuWkdZS0JDVjNhVDk3My1vNWM1ajZIbC1fcTFnOUtDT3JtaUI1aVZkbVFnQk5KZWdYREpRN2FreGRVQ1Vyb3FxVHNIMHo3b2M4THI4ZldOU19mVkZDdm5Hc3NLR04zd3ROTjFLdlpmd3U3cUlTQzBnLU5KT2o4R2NRcTJyNVBqUU1hN1Z5M2RUUlNsVGJPdW1IY0d0THZHY3hkcFN0TVd6VDQyR3BxZS05MFRldEpyOVVvUFdPUHk5dXB3cFN0bDd4WUlPM21jaVZ2SmRFTFR6dVUtSC1ITmY5SjlXeU8tem9FVTFHamFPdl9HVVpJQmpFMV9uUW91UFFCQnZLNU1hMWllaEtwZjVQbVByWl9YaUhrQ0ZwMzQzM0toaTNLYnprN01HSnlFNmlZcV9Wd3VjU0V6Q2N1bEFObGVpOTllNVZtSHltcW5XNjhueF9lVVNXUHpIVlFvN3pjQW1YZEg4bkRKcmVZa1FRU1VVY2ZDN240LVhmeWRhUWx5Vmt2dXNPenFiUUNrNlVqSnhmaXZfeFR3RVZYNEgwczhrX1FjcTFNOWpfMURyOA?oc=5",
+   "published": "2026-12-27T13:31:00.000Z",
+   "feed": "Restructuring"
+  },
+  {
+   "headline": "BDC Weekly Review: Santa Delivers Private Credit Outlooks",
+   "source": "Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWG9mV2lrSkVELUVuNzk0R0Rnd2lNYkp5OVZSSUVha1Y0Mng1YkpYeUtISUtlV183NmUzYUxnLVlYQ290TTFmZWRRZjhNV0RNMVFUQlptck5NMFlveEtoQVYyT3lKWXdncHdGSUQ0Sk1NQndDRElqMFY5QTlpcmpaUUliaXBIWmQ2bXJ5bjFoLXpPUldUQm51N1ZIVDM2QQ?oc=5",
+   "published": "2026-12-27T11:52:55.000Z",
+   "feed": "Private credit"
+  },
   {
    "headline": "Private Credit Wants to Back Cult Movies, Garbage Trucks and Whiskey",
    "source": "WSJ",
@@ -161,11 +244,11 @@
    "feed": "Inflation"
   },
   {
-   "headline": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027",
-   "source": "The Business Times",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaWN6QkF0NmNtV0xGMVRPbUtVczlCYXQxLXppNWx3dkl6TTlHVTI5QnIxN0N3UWlsR3VNajNLdDVyMElLQTF4bkphcGdKXzZKQWZPRWppdFJ6cTgyTlR6RmlyU3RVME5Fekg3MEN4Q291ZnlwTzFWdWlpRV9iVW42MDNGakJ5R1hyd05YSk9YVjJKRzJxMWFEZl9tQkZ2WVJsbmZVTDd5ZFdkbjkybnc2Vk5PVGNUNWhGcWtpemY5YXppdDlBTi1xUFJPRm5Nd2x1dGFNX24zVUdyWEN1cnVKcWF3?oc=5",
-   "published": "2026-12-27T08:58:00.000Z",
-   "feed": "Federal Reserve"
+   "headline": "- PitchBook",
+   "source": "PitchBook",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQeTJuUFhGcTBHZ0pKVklSaDA4ejlBZHNkaDV5RUUyallMWHVITUFmV3BmNkdWZHY2Y2NjZ2ItMUpCRkdwc3ZhY1Zvc0ttQklLbDBHWWprQ0txbmp0M1FOQmozSlJ0dTdxUUdKQ2xVdmQtcW9jYXFTNjlaWmIwQ2JydjgwOXJvQmJ4YmNHZTBPSnhQbWY5WDkzVG45SkhYeF9KS2pQNHp6WGdHRWZjR2NOU2taS2dGNklzTndZX244cDZVN1ByaFJtRk4zaEllZmtFazQ2Q2ZEN0FvTFZ4MjNsejRqNHdrbkJ3cDFpc29oQk9rbzB0RFZ5Wg?oc=5",
+   "published": "2026-12-27T08:18:19.000Z",
+   "feed": "PitchBook News"
   },
   {
    "headline": "The Fed is expected to continue raising interest rates in 2027",
@@ -182,11 +265,11 @@
    "feed": "Treasury yields"
   },
   {
-   "headline": "Bitcoin’s Slide Could Drag Stocks Lower As Treasury Yields Near Highest Year-End Level Since 2001, McGlone Warns",
-   "source": "Stocktwits",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMVE1ZURUN190SFdVb2hBc1lCX0oyWmk5TWNncmt1US1vVlBfTXE5RUttYl95c0FIZnBYdWcwVlNzdVlycktrQTZ4OFBtbzBPOWJvQnNxUzFSUHNjM09yZWRGQnRHVEVMd0ZLSGg4RXhtOWRMaGw0aHdUd3FPYjl2ZllTeGZzOTJ3a29yZGdlZEtJM1dnWTdHUWZlc20zTHNmM1c5YkNpZHIxRmpUaFhPTnZQeEg3d3h4X29JWFV5UnhFcjJIZHp6VjhDcmRCRHB6TmYw?oc=5",
-   "published": "2026-12-27T03:28:00.000Z",
-   "feed": "Treasury yields"
+   "headline": "U.S. TelePacific's confirmed plan had not taken effect by Nov. 30; government claims due Dec. 28",
+   "source": "ElevenFlo",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sOFZtZFNuYXptdGZfME83a1NiWEpIWml2OVktWm42TzY2eXdscXJUcXNhZDFkSVp3eXJZSlJhNEZRZ0taZndQSEhOcXprM0s5Q0tqYVhfdlFEbXcxZWhfSlpuSjVlci1mSFE4cm5UWTI?oc=5",
+   "published": "2026-12-27T06:52:34.000Z",
+   "feed": "Restructuring"
   },
   {
    "headline": "Is FRFZX a Strong Bond Fund Right Now?",
@@ -194,6 +277,13 @@
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYjNfWEpwTEc4ZGNZWWNkREhWWERzMUkxLWI5UFpSTWk3UmU4SUNUV3ZpZllpUFVqM2NFbUVOOGZER0lROW9aQV81b2Uyb0N6WDNGRjlQWWZPZmozejNfVGZLSjZ3N21BVHRyclJFQlFKLUlfdnRfWEd5a3NQMTdfWXJhb1hLMTluRFFJTHdyVFJFUkN6MklMYVozMl9hTFBhSENXT0t6QnMzcXg5SFpmZVFMMA?oc=5",
    "published": "2026-12-27T03:25:02.000Z",
    "feed": "High-yield bonds"
+  },
+  {
+   "headline": "RDNT 8-K & SEC Filings - Yahoo Finance",
+   "source": "Yahoo! Finance Canada",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ENVZhTElkSE5OOVlyYTROOGhYaUdSa3RsaVNVREVxeHBaUkdVN2EwNFR6dm1yaUF4QnJCdGNlTWtBMGVZQ21hZlVPaUFVWlN6MDUwVzBpdm9ER2poanh6MjQ5Y18zXzItaTJjeWxQaXRQNF96cTd3b3NfVEc?oc=5",
+   "published": "2026-12-27T01:40:46.000Z",
+   "feed": "Refinancing"
   },
   {
    "headline": "Western Asset Diversified Income Fund Inc. Q3 2026 Commentary (WDI)",
@@ -210,53 +300,11 @@
    "feed": "High-yield bonds"
   },
   {
-   "headline": "2027 Will Be a Hard Year for Private Credit. The Bankruptcies Oaktree sees coming.. and we know who is holding the loans",
-   "source": "Substack",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeHREbi14QnBhNURZd0pKbmlJdkQ0TWpDeWUySkRuNjVpNmkyS0VGTmgzVWJ4UTB0eWhqRGR4dU5pRHFtVUU1NVpsSlhoblpYS3ZDYnJCekoxTEtZQVQyRU1ibXBZcGUyMUN0X1YyR2FxMnA2dG9PWExvd0wtTi1lMFVB?oc=5",
-   "published": "2026-12-26T22:24:59.000Z",
-   "feed": "Private credit"
-  },
-  {
    "headline": "Billionaire Nelson Peltz's Firm Slashed One Financial Stock by 83% After Helping Take a Rival Private",
    "source": "24/7 Wall St.",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZFIxTmR0NVhTZnhxMTBJWHNwN1JsVzF3RF81cU5CMEU1dm54ZWJzZ1ZLZnVWYXpKeWNFZFhGcGl3N0IyMUxMUFhrTkw4RkpIamZRVURGcG1QNENsYlJ5RW9fZFJTZEtUcmNjN045eG5jNG9zYlBYdF9mMXhkQ29FdFFmLTNVTEk1R0JyZV8xVU0yNkwwYWoyQnQ0M1ctVWl0Ynd4M3FGVTJGcXRhV2Y0QndaTkk1VWdrTnlyTWV4cDE1QmJpWnFKT1YtekcwVnhLNEhDVmlCUHM2TXc?oc=5",
    "published": "2026-12-26T21:35:00.000Z",
    "feed": "LBOs"
-  },
-  {
-   "headline": "Houlihan Terminates Head of Special Situations in Middle East",
-   "source": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVkRwT0xVTS1hOUt6cjdkcUE3RkJsTV9XZS1pamVuZ05ZcVlBYmtOWVE3aGhWQ3dHVHdpREVZRm12WkhseTRsMkRqQnJHN3JuYXFzN1ZjNVFvUVg3WlpNOWxzWHBZaHc4SDZtTkgzX3BWbl8yWXd1YlhSX01xUlNrWGNla1NJNllVbnotZUlwbk9NaS04UXlNYTFrZkc5VUcyTzVqMW5VU0Z4NUN1VFNxVnN3?oc=5",
-   "published": "2026-12-26T19:22:17.000Z",
-   "feed": "Houlihan Lokey"
-  },
-  {
-   "headline": "Caesartstone files Chapter 11; gets delisted from Nasdaq",
-   "source": "Woodworking Network",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTGRDcEJWNWFGV25FVnNqREJCVXBMakptQzNMUDRJVFBxN2hPSl82ZF9LbUJqcWMwMklUQ2JVMHBsUkxtd2xFc0tQMUVKUGw3MDlrd0xlYTBqZ0p3dUN0QmdmeGwzNVRLd1czRlk1SW5KZjVmRm9mNnhXd0NGelVWcERzUUZyQkhNTFo4dFhnNFpQclh3RzBtWmg4TUo0ZXdDSmZIZnRZWkpSYVFPbnpVaTE3amcyTUE?oc=5",
-   "published": "2026-12-26T18:59:17.000Z",
-   "feed": "Restructuring"
-  },
-  {
-   "headline": "Core PCE Inflation Rises to 3.4% in November, a Three-Year High",
-   "source": "immigration-analytics.com",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQXJYWU1WNEd4c29kYlFBUnRlNXFyZDhINHVoWDFvbDlUYTYwbTJpZzhsbS1ycDN4ZmVKN1RwaTlQdGpHRWRfUW5FNGl5TTRxWjJSdmU5TVdoNTBIZmFRZzh0bHpCMDdidzNSbHNQbjNmZ2JJaTFWakpSekkwcklwNFlmSHNMVjU1a0RydU50ZnhiZkJpWGI0?oc=5",
-   "published": "2026-12-26T17:06:55.000Z",
-   "feed": "Inflation"
-  },
-  {
-   "headline": "How Brandon Ng Became A Food Industry Dealmaker",
-   "source": "Forbes Middle East",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTGhPZ3JQazM3Rk1SXzdVRlpvTGxHbWZzTnpSREJIZ09XYTNrOVRoeHlJT3N2UVh2QmI2dS1vR2hHdGptdnRHbDNtNXhLZXc1d21UZGd1X2NrZ1FqNDJ2QV94NVpHTWc4Z19Ma0YybTMzZDMzVnNZUFBWbFItMkJONHctTjMxY1h4dFBmNlZtSVR0M1BDVXNzcGQ0Rm1VbzNRUmdGa0JDdnpRVkJhbWVQYWZKQ2t1eC1xc29UVjFxZkpOSzA?oc=5",
-   "published": "2026-12-26T15:06:33.000Z",
-   "feed": "Houlihan Lokey"
-  },
-  {
-   "headline": "Free float of Coller Private Credit Secondaries Class S Shares – NASDAQ:CPCSX",
-   "source": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLWw1MndOY2xqQUZ4ZXg3ZGRaSGtBdGtlTkpWb1pnbGdNcVY2clYzeFgxOVg5QmtDbkVjY2FhcVF0Z2Q5ZzFJZlY4ZUxCRnp6YXN0LUpKSHpoZ19KZWpUV0REUDhpbC1CODREQUxXbFpUcTJJc1NXQ1duUkFOU285UDRwVWlGWnRxczNXUVBmTVZGeEQyQlFzMFk2dnp1MGN1ZlJJSk9xN09KZkk?oc=5",
-   "published": "2026-12-26T13:49:10.000Z",
-   "feed": "Private credit"
   }
  ]
 }
