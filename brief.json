@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "generatedAt": "2026-12-27T16:47:32.687Z",
+ "generatedAt": "2026-12-27T17:57:22.500Z",
  "databaseSaved": true,
  "stories": [
   {
@@ -11,7 +11,7 @@
    "connections": [],
    "slot": "slok",
    "date": "2026-12-27",
-   "published": "2026-12-27T16:47:02.642Z",
+   "published": "2026-12-27T17:57:15.020Z",
    "tags": [
     "rates"
    ],
@@ -31,13 +31,85 @@
    "connections": [],
    "slot": "brew",
    "date": "2026-12-27",
-   "published": "2026-12-27T16:47:03.009Z",
+   "published": "2026-12-27T17:57:15.323Z",
    "tags": [],
    "feed": "Morning Brew",
    "sources": [
     {
      "name": "Morning Brew",
      "url": "https://www.morningbrew.com/issues/latest"
+    }
+   ]
+  },
+  {
+   "id": "f560ab59e2fef7970122",
+   "headline": "Icahn Enterprises: More Worried About What Comes After (NASDAQ:IEP)",
+   "summary": "Icahn Enterprises can likely cover its $1.4 billion May 2027 debt maturity, but ongoing asset depletion and costly refinancing threaten its future debt repayment and compounding abilities.",
+   "facts": [
+    "Icahn Enterprises can likely cover its $1.4 billion May 2027 debt maturity, but ongoing asset depletion and costly refinancing threaten its future debt repayment and compounding abilities."
+   ],
+   "connections": [
+    "It highlights how expensive refinancing and asset erosion create credit and solvency risks for leveraged holding companies facing upcoming debt walls."
+   ],
+   "slot": "credit",
+   "date": "2026-12-27",
+   "published": "2026-12-27T12:32:00.000Z",
+   "tags": [
+    "refi"
+   ],
+   "feed": "Refinancing",
+   "sources": [
+    {
+     "name": "Seeking Alpha",
+     "url": "https://seekingalpha.com/article/4980441-icahn-enterprises-more-worried-about-what-comes-after"
+    }
+   ]
+  },
+  {
+   "id": "f929fe131b8b0c1c5b2a",
+   "headline": "RNDC bankruptcy: liquidation plan took effect December 2, and administrative claims are due January 4, 2027",
+   "summary": "RNDC’s Chapter 11 liquidation plan took effect December 2, 2026, setting a January 4, 2027 deadline for administrative claims. Unsecured creditors share litigation trust proceeds and $20 million in fixed cash, while lenders hold prepetition ABL/FILO claims of $49,670,170 plus interest.",
+   "facts": [
+    "RNDC’s Chapter 11 liquidation plan took effect December 2, 2026, setting a January 4, 2027 deadline for administrative claims. Unsecured creditors share litigation trust proceeds and $20 million in fixed cash, while lenders hold prepetition ABL/FILO claims of $49,670,170 plus interest."
+   ],
+   "connections": [
+    "It highlights recovery waterfalls, administrative claim priority, and asset liquidation mechanics in distressed credit markets."
+   ],
+   "slot": "credit",
+   "date": "2026-12-27",
+   "published": "2026-12-27T12:29:35.000Z",
+   "tags": [
+    "distressed"
+   ],
+   "feed": "Restructuring",
+   "sources": [
+    {
+     "name": "ElevenFlo",
+     "url": "https://elevenflo.com/cases/republic-national-distributing-company-llc-17752/analysis"
+    }
+   ]
+  },
+  {
+   "id": "9908429afcd10141c5d7",
+   "headline": "He Inherited Family Money, Wrote Science Fiction in Tahiti and Set One Goal in 1995: Live on His Dividends. They Paid About $14,200 That Year and $86,600 in 2017",
+   "summary": "In 1995, Hayford Peirce aimed to live off portfolio dividends. Starting with $14,200, his holdings grew by about 9% annually to reach $86,612 by 2017.",
+   "facts": [
+    "In 1995, Hayford Peirce aimed to live off portfolio dividends. Starting with $14,200, his holdings grew by about 9% annually to reach $86,612 by 2017."
+   ],
+   "connections": [
+    "It illustrates how dividend growth and inflation impact required capital and income strategies across varying portfolio yields."
+   ],
+   "slot": "credit",
+   "date": "2026-12-26",
+   "published": "2026-12-26T18:05:00.000Z",
+   "tags": [
+    "hy"
+   ],
+   "feed": "High-yield bonds",
+   "sources": [
+    {
+     "name": "24/7 Wall St.",
+     "url": "https://247wallst.com/personal-finance/2026/12/26/he-inherited-family-money-wrote-science-fiction-in-tahiti-and-set-one-goal-in-1995-live-on-his-dividends-they-paid-about-14200-that-year-and-86600-in-2017/"
     }
    ]
   },
@@ -60,8 +132,8 @@
    "feed": "Treasury yields",
    "sources": [
     {
-     "name": "24/7 Wall St.",
-     "url": "https://247wallst.com/personal-finance/2026/12/27/a-bond-ladder-built-to-pay-50000-a-year-for-a-decade-rung-by-rung/"
+     "url": "https://247wallst.com/personal-finance/2026/12/27/a-bond-ladder-built-to-pay-50000-a-year-for-a-decade-rung-by-rung/",
+     "name": "24/7 Wall St."
     }
    ]
   },
@@ -84,8 +156,8 @@
    "feed": "Federal Reserve",
    "sources": [
     {
-     "name": "Pioneer Press",
-     "url": "https://www.twincities.com/2026/12/27/real-world-economics-a-primer-on-the-federal-reserve-part-ii/"
+     "url": "https://www.twincities.com/2026/12/27/real-world-economics-a-primer-on-the-federal-reserve-part-ii/",
+     "name": "Pioneer Press"
     }
    ]
   },
@@ -108,80 +180,8 @@
    "feed": "Private credit",
    "sources": [
     {
-     "name": "TradingView",
-     "url": "https://www.tradingview.com/symbols/NASDAQ-CPCIX/financials-income-statement/net-income/"
-    }
-   ]
-  },
-  {
-   "id": "e26895f56ccbf5121f94",
-   "headline": "Florida sourdough pizza chain that grew from a tent to three restaurants has filed for Chapter 11 after i",
-   "summary": "A Florida pizza chain filed for Chapter 11 bankruptcy, reporting up to $50,000 in assets against $500,000 in liabilities, after merchant cash advances drained about $1,500 daily.",
-   "facts": [
-    "A Florida pizza chain filed for Chapter 11 bankruptcy, reporting up to $50,000 in assets against $500,000 in liabilities, after merchant cash advances drained about $1,500 daily."
-   ],
-   "connections": [
-    "It highlights how aggressive short-term alternative credit structures can severely impair corporate cash flows and force small businesses into restructuring."
-   ],
-   "slot": "credit",
-   "date": "2026-12-27",
-   "published": "2026-12-27T13:31:00.000Z",
-   "tags": [
-    "distressed"
-   ],
-   "feed": "Restructuring",
-   "sources": [
-    {
-     "name": "The Times of India",
-     "url": "https://timesofindia.indiatimes.com/world/us/florida-sourdough-pizza-chain-that-grew-from-a-tent-to-three-restaurants-has-filed-for-chapter-11-after-its-owner-said-merchant-cash-advance-lenders-drained-about-1500-a-day-the-company-reported-up-to-50000-in-assets-against-as-much-as-500000-in-liabilities/articleshow/137055318.cms"
-    }
-   ]
-  },
-  {
-   "id": "54b1abc64ad1346b5633",
-   "headline": "U.S. TelePacific's confirmed plan had not taken effect by Nov. 30; government claims due Dec. 28",
-   "summary": "U.S. TelePacific's confirmed Chapter 11 plan had not taken effect by Nov. 30, keeping $1.1 billion in prepetition debt and $77.5 million in DIP financing on its books.",
-   "facts": [
-    "U.S. TelePacific's confirmed Chapter 11 plan had not taken effect by Nov. 30, keeping $1.1 billion in prepetition debt and $77.5 million in DIP financing on its books."
-   ],
-   "connections": [
-    "It highlights debt restructuring mechanics and the critical path of closing conditions in large corporate leverage deals."
-   ],
-   "slot": "credit",
-   "date": "2026-12-27",
-   "published": "2026-12-27T06:52:34.000Z",
-   "tags": [
-    "distressed"
-   ],
-   "feed": "Restructuring",
-   "sources": [
-    {
-     "name": "ElevenFlo",
-     "url": "https://elevenflo.com/cases/u-s-telepacific-corp-16728/analysis"
-    }
-   ]
-  },
-  {
-   "id": "d93e83e41142ebfdd715",
-   "headline": "U.S. inflation up 3.8% in November, GDP 3.4%",
-   "summary": "U.S. annual inflation rose to 3.8% in November with core PCE hitting 4.3%, while third-quarter GDP growth jumped to 3.4%.",
-   "facts": [
-    "U.S. annual inflation rose to 3.8% in November with core PCE hitting 4.3%, while third-quarter GDP growth jumped to 3.4%."
-   ],
-   "connections": [
-    "Sticky inflation above target and strong economic expansion suggest the Federal Reserve may continue raising interest rates."
-   ],
-   "slot": "rates",
-   "date": "2026-12-27",
-   "published": "2026-12-27T10:00:00.000Z",
-   "tags": [
-    "inflation"
-   ],
-   "feed": "Inflation",
-   "sources": [
-    {
-     "url": "https://www.livingstonparishnews.com/stories/us-inflation-up-38-in-november-gdp-34,242594",
-     "name": "Livingston Parish News"
+     "url": "https://www.tradingview.com/symbols/NASDAQ-CPCIX/financials-income-statement/net-income/",
+     "name": "TradingView"
     }
    ]
   }
@@ -194,6 +194,13 @@
   "theme": "The obstacle helps"
  },
  "latest": [
+  {
+   "headline": "Federal Reserve raises interest rates, citing persistent inflation",
+   "source": "Mahomet Daily",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0xQaGtXYzhOMElNSjB5YU1kSjA4ak5hcmhhdEZuNzlqWDBmNTdtYXQ5TDZYal9WVXhBSkN4WlAtR0FvY3dFbHU4bDZma1dhZDMyWFlpQ2JMRFREQ1k2NlZTMUotZlRiMU1SWENsMFhqc1k3SE1DTFhneWp2NUJXaDR3aElxd2JJODhVNThTQnhCYmpoa1E?oc=5",
+   "published": "2026-12-27T15:59:32.000Z",
+   "feed": "Federal Reserve"
+  },
   {
    "headline": "A Bond Ladder Built to Pay $50,000 a Year for a Decade, Rung by Rung",
    "source": "24/7 Wall St.",
@@ -223,11 +230,32 @@
    "feed": "Restructuring"
   },
   {
+   "headline": "Icahn Enterprises: More Worried About What Comes After (NASDAQ:IEP)",
+   "source": "Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd1pYa1YySVpOUW1Rd2hSdGc1ejM0RThnV3dvM0JFeTNGaVRXcE51Y0tIMEVjc2lMdjdRd3h5ZXlCOEw4aWJ3RE5ub2xvUnRkN2Q0cWpTcGJ1R3R6N0JudnQzZ01hWVdDT00xbDRaN3oxQ2hfWkxibnNBa3RrQVpZQmhLbmtWN2FjekpNdzc4ODM4WW1BTm1ieGNn?oc=5",
+   "published": "2026-12-27T12:32:00.000Z",
+   "feed": "Refinancing"
+  },
+  {
+   "headline": "RNDC bankruptcy: liquidation plan took effect December 2, and administrative claims are due January 4, 2027",
+   "source": "ElevenFlo",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQjYxbjlESHBtZHpLWndtTG1SQ1ZfVkNCRUVCMG9PZ291ZndCTF9IeWpnWlA4VVZzVmYyMWN5cld2X3VYQnRCellTNVNwb0h4cUZyajZPVVdPUVJudW5PYUZPaEhlRmJtQUJpNFJWZE4zSmRHYkFUZWZvV1VNa0NOUUZpdnpEX2dDZkV5bXVR?oc=5",
+   "published": "2026-12-27T12:29:35.000Z",
+   "feed": "Restructuring"
+  },
+  {
    "headline": "BDC Weekly Review: Santa Delivers Private Credit Outlooks",
    "source": "Seeking Alpha",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWG9mV2lrSkVELUVuNzk0R0Rnd2lNYkp5OVZSSUVha1Y0Mng1YkpYeUtISUtlV183NmUzYUxnLVlYQ290TTFmZWRRZjhNV0RNMVFUQlptck5NMFlveEtoQVYyT3lKWXdncHdGSUQ0Sk1NQndDRElqMFY5QTlpcmpaUUliaXBIWmQ2bXJ5bjFoLXpPUldUQm51N1ZIVDM2QQ?oc=5",
    "published": "2026-12-27T11:52:55.000Z",
    "feed": "Private credit"
+  },
+  {
+   "headline": "Predictions Brew",
+   "source": "Morning Brew",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9scG41WFZndFJ2UlNyNkJoX1RKTG02M0tFQmtWcUN3b0VZbF9OUWFlOFFDSDNPRXc1V1UwMW9FVnh5dDlCYU4yUXdqdnFmcG5qeXUzNUVHdG9ETTllalNWbUllRHI?oc=5",
+   "published": "2026-12-27T11:03:06.000Z",
+   "feed": "Morning Brew"
   },
   {
    "headline": "Private Credit Wants to Back Cult Movies, Garbage Trucks and Whiskey",
@@ -244,13 +272,6 @@
    "feed": "Inflation"
   },
   {
-   "headline": "- PitchBook",
-   "source": "PitchBook",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQeTJuUFhGcTBHZ0pKVklSaDA4ejlBZHNkaDV5RUUyallMWHVITUFmV3BmNkdWZHY2Y2NjZ2ItMUpCRkdwc3ZhY1Zvc0ttQklLbDBHWWprQ0txbmp0M1FOQmozSlJ0dTdxUUdKQ2xVdmQtcW9jYXFTNjlaWmIwQ2JydjgwOXJvQmJ4YmNHZTBPSnhQbWY5WDkzVG45SkhYeF9KS2pQNHp6WGdHRWZjR2NOU2taS2dGNklzTndZX244cDZVN1ByaFJtRk4zaEllZmtFazQ2Q2ZEN0FvTFZ4MjNsejRqNHdrbkJ3cDFpc29oQk9rbzB0RFZ5Wg?oc=5",
-   "published": "2026-12-27T08:18:19.000Z",
-   "feed": "PitchBook News"
-  },
-  {
    "headline": "The Fed is expected to continue raising interest rates in 2027",
    "source": "SteelRadar",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVm5HdTd3blpqTGFsMmFYdm13bUZTdTF6ZEZVTkM3UnUwUlBUVlZNSlRRWkI0YU9HdlJDREZEbUQwb2laZzZGekQ3Ni1BQzBDc2xWY1oxdVRBZXZQWnZncWY1d0RjY3d0VVctMFlEUFFidDJURVBQTm1EbF9Hbl8tTVdQN0Q3WTRxYnFseS10QjFvR1FvVzNjNXpRQUhES1Yy?oc=5",
@@ -263,20 +284,6 @@
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0zVC05eDdiTVNNU3F6TXFCSGNwb1dSS09qMUJLQ0dTN1JrUGs0Q2xBRU5kLTVqMm01YURRMmFZR2pKSVhuVmk5SVd0bWtGR3pQLV9lMHoxVzZRME1oakdzemNMQ0J1WnBTODRHUEdORmtmeHVZQVEw?oc=5",
    "published": "2026-12-27T07:01:17.000Z",
    "feed": "Treasury yields"
-  },
-  {
-   "headline": "U.S. TelePacific's confirmed plan had not taken effect by Nov. 30; government claims due Dec. 28",
-   "source": "ElevenFlo",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sOFZtZFNuYXptdGZfME83a1NiWEpIWml2OVktWm42TzY2eXdscXJUcXNhZDFkSVp3eXJZSlJhNEZRZ0taZndQSEhOcXprM0s5Q0tqYVhfdlFEbXcxZWhfSlpuSjVlci1mSFE4cm5UWTI?oc=5",
-   "published": "2026-12-27T06:52:34.000Z",
-   "feed": "Restructuring"
-  },
-  {
-   "headline": "Is FRFZX a Strong Bond Fund Right Now?",
-   "source": "NewsBreak: Local News & Alerts",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYjNfWEpwTEc4ZGNZWWNkREhWWERzMUkxLWI5UFpSTWk3UmU4SUNUV3ZpZllpUFVqM2NFbUVOOGZER0lROW9aQV81b2Uyb0N6WDNGRjlQWWZPZmozejNfVGZLSjZ3N21BVHRyclJFQlFKLUlfdnRfWEd5a3NQMTdfWXJhb1hLMTluRFFJTHdyVFJFUkN6MklMYVozMl9hTFBhSENXT0t6QnMzcXg5SFpmZVFMMA?oc=5",
-   "published": "2026-12-27T03:25:02.000Z",
-   "feed": "High-yield bonds"
   },
   {
    "headline": "RDNT 8-K & SEC Filings - Yahoo Finance",
@@ -298,13 +305,6 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU3R4NFhubTJLaHJ2THFEYkJGLUxMRm10LXhONmJnYzRUX2NLTVR0STg3clN1QXcyaFgzdHotUWk1Rnk1a1kzTDBjUk9KWnBEcnBUcVF0Z1ctN2c5NS1DNXM5SnhnM0RneUpYRWk4NlhpTmV3T1FpQy1nZE5ET3BPOFI2b0R1QWMtelVTSlc2OHQzWDJSMnVTRC00MGdocG1xOGk0RGloZw?oc=5",
    "published": "2026-12-26T23:00:00.000Z",
    "feed": "High-yield bonds"
-  },
-  {
-   "headline": "Billionaire Nelson Peltz's Firm Slashed One Financial Stock by 83% After Helping Take a Rival Private",
-   "source": "24/7 Wall St.",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZFIxTmR0NVhTZnhxMTBJWHNwN1JsVzF3RF81cU5CMEU1dm54ZWJzZ1ZLZnVWYXpKeWNFZFhGcGl3N0IyMUxMUFhrTkw4RkpIamZRVURGcG1QNENsYlJ5RW9fZFJTZEtUcmNjN045eG5jNG9zYlBYdF9mMXhkQ29FdFFmLTNVTEk1R0JyZV8xVU0yNkwwYWoyQnQ0M1ctVWl0Ynd4M3FGVTJGcXRhV2Y0QndaTkk1VWdrTnlyTWV4cDE1QmJpWnFKT1YtekcwVnhLNEhDVmlCUHM2TXc?oc=5",
-   "published": "2026-12-26T21:35:00.000Z",
-   "feed": "LBOs"
   }
  ]
 }
