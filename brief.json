@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generatedAt": "2026-12-28T20:38:19.777Z",
+ "generatedAt": "2026-12-28T22:17:12.923Z",
  "databaseSaved": true,
  "stories": [
   {
@@ -11,7 +11,7 @@
    "connections": [],
    "slot": "slok",
    "date": "2026-12-28",
-   "published": "2026-12-28T20:35:03.511Z",
+   "published": "2026-12-28T22:16:00.556Z",
    "tags": [
     "rates"
    ],
@@ -26,22 +26,66 @@
   {
    "id": "c5825b47a1dfe67cb2e1",
    "headline": "A roundup of the best stuff that got made in 2026...",
-   "summary": "Morning Brew's December 2026 update highlights the best products made in 2026 while providing daily business insights spanning Wall Street to Silicon Valley.",
-   "facts": [
-    "Morning Brew's December 2026 update highlights the best products made in 2026 while providing daily business insights spanning Wall Street to Silicon Valley."
-   ],
-   "connections": [
-    "This overview of annual business trends offers little direct relevance to macroeconomic interest rates, credit markets, or active deal-making."
-   ],
+   "summary": "",
+   "facts": [],
+   "connections": [],
    "slot": "brew",
    "date": "2026-12-28",
-   "published": "2026-12-28T20:35:03.919Z",
+   "published": "2026-12-28T22:16:01.213Z",
    "tags": [],
    "feed": "Morning Brew",
    "sources": [
     {
      "name": "Morning Brew",
      "url": "https://www.morningbrew.com/issues/latest"
+    }
+   ]
+  },
+  {
+   "id": "59dac465d314148d17cd",
+   "headline": "Medical Properties Trust, Inc. (MPT) Extends Bank Debt Maturities to December 2029",
+   "summary": "Medical Properties Trust completed a new $866 million three-year credit facility—consisting of a $430 million term loan and a $436 million undrawn revolver—extending bank debt maturities to December 2029 and reducing borrowings by $100 million.",
+   "facts": [
+    "Medical Properties Trust completed a new $866 million three-year credit facility—consisting of a $430 million term loan and a $436 million undrawn revolver—extending bank debt maturities to December 2029 and reducing borrowings by $100 million."
+   ],
+   "connections": [
+    "This balance-sheet refinancing reduces near-term refinancing risk and lowers outstanding bank debt, signaling progress on the company's deleveraging objectives."
+   ],
+   "slot": "credit",
+   "date": "2026-12-28",
+   "published": "2026-12-28T21:30:00.000Z",
+   "tags": [
+    "refi"
+   ],
+   "feed": "Refinancing",
+   "sources": [
+    {
+     "name": "TradingView",
+     "url": "https://www.tradingview.com/news/tradingview:46bd9b00cdd58:0-medical-properties-trust-inc-mpt-extends-bank-debt-maturities-to-december-2029/"
+    }
+   ]
+  },
+  {
+   "id": "a9f419ca92a24ce50fec",
+   "headline": "Issue 2026-12-28: One yen for Kakaku.com, ¥1.65tn for fuel",
+   "summary": "Kamgras 1 raised its Kakaku.com buyout offer by one yen to ¥3,751 per share (totaling ¥457.3bn), extending the close to January 18, 2027. Meanwhile, Japan allocated ¥1.65tn for six-month fuel subsidies and proposed four new critical materials under the Economic Security Promotion Act.",
+   "facts": [
+    "Kamgras 1 raised its Kakaku.com buyout offer by one yen to ¥3,751 per share (totaling ¥457.3bn), extending the close to January 18, 2027. Meanwhile, Japan allocated ¥1.65tn for six-month fuel subsidies and proposed four new critical materials under the Economic Security Promotion Act."
+   ],
+   "connections": [
+    "This highlights ongoing Japanese public M&A takeover defenses, sovereign fiscal policy interventions in energy markets, and supply-chain state support relevant to credit and deal-making."
+   ],
+   "slot": "credit",
+   "date": "2026-12-28",
+   "published": "2026-12-28T13:54:43.000Z",
+   "tags": [
+    "lbo"
+   ],
+   "feed": "LBOs",
+   "sources": [
+    {
+     "name": "Tokyo Brief",
+     "url": "https://tokyobrief.com/email/issue-2026-12-28"
     }
    ]
   },
@@ -64,8 +108,8 @@
    "feed": "Federal Reserve",
    "sources": [
     {
-     "name": "The Hill",
-     "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/"
+     "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
+     "name": "The Hill"
     }
    ]
   },
@@ -88,8 +132,8 @@
    "feed": "LBOs",
    "sources": [
     {
-     "name": "AOL.co.uk",
-     "url": "https://www.aol.co.uk/articles/elon-musk-tipped-invest-man-201505000.html"
+     "url": "https://www.aol.co.uk/articles/elon-musk-tipped-invest-man-201505000.html",
+     "name": "AOL.co.uk"
     }
    ]
   },
@@ -112,8 +156,8 @@
    "feed": "Restructuring",
    "sources": [
     {
-     "name": "Yellowhammer News",
-     "url": "https://yellowhammernews.com/1819-news-files-for-chapter-11-bankruptcy-says-it-will-keep-publishing-after-7-million-defamation-verdict/"
+     "url": "https://yellowhammernews.com/1819-news-files-for-chapter-11-bankruptcy-says-it-will-keep-publishing-after-7-million-defamation-verdict/",
+     "name": "Yellowhammer News"
     }
    ]
   },
@@ -136,56 +180,8 @@
    "feed": "Leveraged loans",
    "sources": [
     {
-     "name": "Asset Securitization Report",
-     "url": "https://asreport.americanbanker.com/news/arbitrage-clo-from-symphony-raises-457-2-million"
-    }
-   ]
-  },
-  {
-   "id": "56241e04ce78f580a89c",
-   "headline": "Canada ETF Inflows Top $200 Billion, Equity & Income Funds Lead",
-   "summary": "Canada's ETF industry surpassed $1 trillion in AUM with over $200 billion in year-to-date inflows. Equity funds captured $120 billion (over 60%), while income strategies like covered-call ETFs reached $50 billion in assets.",
-   "facts": [
-    "Canada's ETF industry surpassed $1 trillion in AUM with over $200 billion in year-to-date inflows. Equity funds captured $120 billion (over 60%), while income strategies like covered-call ETFs reached $50 billion in assets."
-   ],
-   "connections": [
-    "Floating-rate CLO ETFs with low duration and yields near 5% attract investors managing interest rate risk and credit market exposure."
-   ],
-   "slot": "credit",
-   "date": "2026-12-28",
-   "published": "2026-12-28T17:25:27.000Z",
-   "tags": [
-    "clo"
-   ],
-   "feed": "CLOs",
-   "sources": [
-    {
-     "name": "ETF Database",
-     "url": "https://etfdb.com/etfs-in-canada-content-hub/equity-income-funds-lead-canada-etf-inflows/"
-    }
-   ]
-  },
-  {
-   "id": "c76ba8a2f71aa75ef421",
-   "headline": "Here's Why Investors Should Hold Houlihan Lokey Stock for Now",
-   "summary": "Houlihan Lokey (HLI) holds a Zacks Rank #3 (Hold), outperforming its industry with a 0.8% three-month gain and a forward P/E of 15.23X. Fiscal 2027 consensus estimates project $7.24 EPS and $2.7 billion in revenue.",
-   "facts": [
-    "Houlihan Lokey (HLI) holds a Zacks Rank #3 (Hold), outperforming its industry with a 0.8% three-month gain and a forward P/E of 15.23X. Fiscal 2027 consensus estimates project $7.24 EPS and $2.7 billion in revenue."
-   ],
-   "connections": [
-    "Its business model benefits from fluctuating market conditions, leveraging a recovery in M&A activity alongside sustained demand for restructuring and liability management."
-   ],
-   "slot": "credit",
-   "date": "2026-12-28",
-   "published": "2026-12-28T16:42:00.000Z",
-   "tags": [
-    "sponsors"
-   ],
-   "feed": "Houlihan Lokey",
-   "sources": [
-    {
-     "name": "TradingView",
-     "url": "https://www.tradingview.com/news/zacks:53d297e44094b:0-here-s-why-investors-should-hold-houlihan-lokey-stock-for-now/"
+     "url": "https://asreport.americanbanker.com/news/arbitrage-clo-from-symphony-raises-457-2-million",
+     "name": "Asset Securitization Report"
     }
    ]
   }
@@ -199,25 +195,18 @@
  },
  "latest": [
   {
-   "headline": "Elon Musk tipped to invest in Man Utd amid trend and after billionaire's admission",
-   "source": "AOL.co.uk",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlXzRQNVJwM05OLVZBVUt6Y21ELThqc3duZGQ0M1o0SGozVDlBdko3cXpJdTE3WE1VQmlyRGdxQjlndG9GODJQaHVfQjYycjJSQ1V5ZjlqVDJoWTZYemZjcmhpSGRSU0paREFuZnVrMmdYb0VPRlpQYndwVnp3UQ?oc=5",
-   "published": "2026-12-28T20:15:05.000Z",
-   "feed": "LBOs"
+   "headline": "Medical Properties Trust, Inc. (MPT) Extends Bank Debt Maturities to December 2029",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZl9xZEFoZlF5M1hPNzVlaUxOYzVPSWtNN0kxdVgxcWQxcm9YSDN2eGt4NWZvN0JTdktpTEViM3ZyR0l1THNKd3p4NXVSOEZfSDZSTnhTSE9WTnNfeTNKTk9WMUR4VFkxeG9JcXhSZV9NbU4tUFJYUHVyNjVfbHAtQnFzaC1oc3JzRFctUU5Cclh4Y1I5T19RRU1Uc1REM21pTDk0NWdFVzZTOFJ6X3dFWmlpZUtZSjBTOTY0d015bGwzSnhJc3d4bTVuVm5pdG4wQmFjMWREMA?oc=5",
+   "published": "2026-12-28T21:30:00.000Z",
+   "feed": "Refinancing"
   },
   {
-   "headline": "1819 News files for Chapter 11 bankruptcy, says it will keep publishing after $7 million defamation verdict",
-   "source": "Yellowhammer News",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeW1oTkpjXzJJdzM2aTltM2JvX2JLdVRWLWxnWUllVlpKNjVPOGFhTGNTNEN5MFBOLVRFcVVaeDBxNnJ5b3JNUTRkaTNxSVc1M0xtMWNYYzNjTXhFOWthNktJRFZmSmhsVHRlYjdkRGFSY3JHT2ZIbUc5MDFROXJocnJoSm9scnRfdW9BNjFzdGZmamhxMGpieWpkVlczYlpiV0czYUJCWGZhc21xZS1JN3IxT1lMVWlYLXBnWnBXS0FiVnRQWlBENmF6QU5vbkZj?oc=5",
-   "published": "2026-12-28T19:40:47.000Z",
-   "feed": "Restructuring"
-  },
-  {
-   "headline": "Indoor golf operator in St. Pete files for bankruptcy",
-   "source": "The Business Journals",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVDVJdkdmTVRzdXljWFBYdHJKbWdQWnY3Q01Ub3JtVWFsMl9UeUJSZnYwOG1MTmxEdzRFNmY1WHpOZ0VYazU5aDk1Vkl6NndDblU5d1E3azhlTDlfZERNOF8wNFlYWEFrUDdMbGo0dENpeFB6WWpScmprY0Z6Tk9Qd3BxOWliTVg5cTcxUkxYUmljWkE?oc=5",
-   "published": "2026-12-28T18:41:00.000Z",
-   "feed": "Restructuring"
+   "headline": "US Treasury Yields Rise After Weak Auction Demand",
+   "source": "Finimize",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMmtiWEhRN3FFdWlIeVdwNGhBRGIzNU5MQUs3U2NzR0k5bVJNaTF5OTMtYzVUbjZNeHByYUh1T2xnY1p4bUt0cUt5bmpaNjZ4UFlCS2hzQXBUeHhJaTVBTlBWQTlSX2ZpXzlraHJsYWkzQl82QnViQlhma3RYZU43Q1AyLWM?oc=5",
+   "published": "2026-12-28T20:07:30.000Z",
+   "feed": "Treasury yields"
   },
   {
    "headline": "Ares $22 billion private credit fund redemption requests decline in fourth quarter",
@@ -248,13 +237,6 @@
    "feed": "CLOs"
   },
   {
-   "headline": "Here's Why Investors Should Hold Houlihan Lokey Stock for Now",
-   "source": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbkFzLVpCeEVJSVFpbEJnejBzMk1ubzEtZVpRZ3JBaWktZ1VOY0dQeC1XVFJWR0J6d0lTaGZsUmxDcVFIVnV4Mk1tU2JxaExtVmZOTi1TUkQzR2phNEpuRUdtWExjcnhqUXM0UHFCRmVBRVhVWXhiXzAxal9DQjFoYkJmODUza2ozZzk2R2hERTBOUDZlWFI1ZDRkemwzMWF0b3Jxa2hFUkR4bzFXVHd5X1VkQ2ZBLVBh?oc=5",
-   "published": "2026-12-28T16:42:00.000Z",
-   "feed": "Houlihan Lokey"
-  },
-  {
    "headline": "Trump calls Federal Reserve the US's 'biggest, most dangerous enemy'",
    "source": "Yahoo Finance",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSzUyblNJeHZWZy1VMzhlbmx1YzFlRmNaTV96dlZGMnZuaWZXbFQ0NktmZ1NSV3lmZmR5TEJUaHdlNnRUN3J4aE9LajdfTGJFa3ZPcGdZRHFPemFKYXRqdklxcHBJVmZFNFlvSEdpdHdiVWxiTlpDRk1rVXo5SFgxWk9FMmYzWnZ6YUNWWnRNRGhKRVJRU0tqYXVEcnlIQlgwWDJaNzN1RWEtTy1OSVBDX2hvdEkyTGJ3WWY2ZWRHMlJvU1V1REdB?oc=5",
@@ -262,32 +244,11 @@
    "feed": "Federal Reserve"
   },
   {
-   "headline": "Treasury Yields Edge Lower After Cuba Attack",
-   "source": "Finimize",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE45WXF6QVhQWDRMS0NIcUdESnBKZ3ZTb202Z3cxdnZzUVJaeFdCNjRibXJKdjNxcGEwUjFva1dtMlFyNFhzM2xSUDdiM0ttX0FUZzZ3ZG5lTTZscmNxTHBESmxhT3ZtdGU2ZE1QU2xySXhTTmI1V2JJVHk2bWNYdw?oc=5",
-   "published": "2026-12-28T16:02:20.000Z",
-   "feed": "Treasury yields"
-  },
-  {
-   "headline": "Cornerstone Building Brands Eyes Chapter 11 to Cut $4.5 Billion in Debt",
-   "source": "USGlass Magazine",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPODR2THpJUUFzckZGVjBlY2pDMmd2SkszYU85TXlhbEd6VmwyNE4xMGVsMnRkaGNPZ1JBWXNaa1dKZ3FaYmFnZk1zbzNGWXV3RDE5OGxVT1FyeXdSUFplQTNzVE43SFVrSV9MZjJreGN5Z3lIUHZMUjlzSXBfQkpNZHliWlRtSTJfUmduMndGMC1ZV0pGWWhCWHkyaXVIWlU?oc=5",
-   "published": "2026-12-28T16:00:09.000Z",
-   "feed": "Restructuring"
-  },
-  {
-   "headline": "® ABB Bank offers high-yield bonds in AZN and USD through an auction for the first time",
-   "source": "Azərtac",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNa3NlNC1EMUtoRXA1RUJIQXZFcTZPNXlPbm44c0JzUkhGNXFKX3ktcTg0SG9WbWtydUdBVzJGV1dSdDZDbWNBQ1U2WElZbERsY1laTDBYaWRyQUhna05JUTIwdzdyQS1tX29qWEdZbkJDMTJQeElTLTJqVDR6N19nTzJzQnRCNnAxYWpXSDJPRlNITjIwR0R0NktROG1FNklhZnc4ZTNZZzFxc1B5WHBLaktFcGJ0bVpfY3l2MGI3UQ?oc=5",
-   "published": "2026-12-28T15:40:00.000Z",
-   "feed": "High-yield bonds"
-  },
-  {
-   "headline": "The Takeaway: A Q&A With Christian Keller on Navigating the New European Private Equity Market",
-   "source": "Houlihan Lokey",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTkliX1J3ckJFNjZ5SWVDbzdCbGF0SjdWeWQzRzJsd3hWcTJ4WkpKUmROYVVlXzJEYXBIVXl2ZEt1Rm1hMUY0eFNoVnJGRHkwS0xMWVFrb3NReDlsTGR1TTdrUXNKbmhMRl9FUlQ3QnRmWTFFUFBEdG4xQlhIQ0c5d0R3eTRwcTMtbVBTaXNHVzJxMkdOWUVBNXZrcV83cEV4WVlfOU9qd01qNmd0dk9HUUlLZlVUS0h1U0g4SlRCWkJUSnpSWHFTR0xB?oc=5",
-   "published": "2026-12-28T14:37:05.000Z",
-   "feed": "Houlihan Lokey"
+   "headline": "CLO Market’s ‘Next Version’ Fueled by Wall Street-Backed Startup",
+   "source": "Asset Securitization Report",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaFI5aG9YR3cxV005QXR5b2VZcnFjbENZYVNLOEZTRHh3UFg5UUpURllnZVJMOW9Xb0IwUU9WU09odEhmSVlnUk5NTlc2V0cwWjUtY0d0TUtzTmF0NlZnMUQ5RTA4cDUwLVRTbEJLa25IalNnXzRWZE11LW1jc1pQdk5fWWlsaExlQ21oN2R3TmRfQi12VTBVUTJVM1h1OGtlWWtKTFVSQTR3Zk5WYkRrZ2lsMVpHQQ?oc=5",
+   "published": "2026-12-28T14:44:12.000Z",
+   "feed": "Leveraged loans"
   },
   {
    "headline": "How a Haveli Take-Private and an Ares Buyout Lit up Christmas Eve Trading",
@@ -304,11 +265,46 @@
    "feed": "Private credit"
   },
   {
+   "headline": "Issue 2026-12-28: One yen for Kakaku.com, ¥1.65tn for fuel",
+   "source": "Tokyo Brief",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4R3VSdmJMTm9DTWxHYXRDSUdSR2RzbHJfdmxrWHk3LVZuTV9hd19OS1JGenZfSGltWlB4Y09NcHlWbC10YnJsNnFTWkJDMkMzVFdXSS0zYk4?oc=5",
+   "published": "2026-12-28T13:54:43.000Z",
+   "feed": "LBOs"
+  },
+  {
    "headline": "Mountain Point closes second quant-driven CLO backed by Octaura data - Bloomberg",
    "source": "Investing.com India",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUkhXRHY0MDYyRkJCYkt5dk5jSVh6ZXVHQkpIRXdHckRDYXRmS1dCWTZoV0t2VWtTUmY0NVRjTlY3OHdydU01TnFCSUY1TFViamQ5XzZjcFN5SlozdFZwcGctZHBtRm1SdHgyX3hvZjBwMGNaNEJzMm1MWFBlR2Y1RTBOTHEwQnRTSTNILU03VlVvdDhVY1BzV1BfdVNua0lrRTdlNWxxczkxS0R5ajFLd0p4ZGRCTExCODRMT2ZGc2E3Y0wyOGxVVHlpUTh0dEoxcnlDSVB3?oc=5",
    "published": "2026-12-28T13:32:22.000Z",
    "feed": "CLOs"
+  },
+  {
+   "headline": "Fitch North American Credit Outlook: AI Investment, Rates and Risks - News and Statistics",
+   "source": "IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNM2pzRl81RG9NaXpQaTFHUE5KYjNwUGFhVmhhQWtIaVNweGRwbmZYaDd0R3hoZERsRHhvcF9DaENBSWtEMVJxUzJ1OUk5THBtSmVNN1FBX2o4dG1PeEtaUGJyQzk2djQ5V0Q5cF85QXA2Sk9MSm1yVWVuWU1CMkc1U2xUbk1DLVRXZl9MdFlpOVd0QkJpUUY0a0pjb2RkQzEwOGkzalRwQXlxS0dOUU0yYw?oc=5",
+   "published": "2026-12-28T12:25:42.000Z",
+   "feed": "Leveraged loans"
+  },
+  {
+   "headline": "YUM! BRANDS, INC. Enters into Refinancing Amendment No. 8 to Credit Agreement",
+   "source": "Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWG80SkpBenZzRXBsSnVtcVB5SHhiWWM2eVN1ME11UG1IRXdfcXM3cWJYeW9xTlBVSllRSkJhWEY1Qy1zaEhQd2tvMUJyNGR1Z2lVZ21kd1ZaeUNIZFR3UU5DaDVUSlQ3XzJQa25uUUQtWHhjc3p6QlpwT196OWx4T0czZ0pNQ0FiZEo2ZUY0NVA0RU9OMWtnRW81aEVMdw?oc=5",
+   "published": "2026-12-28T11:38:00.000Z",
+   "feed": "Refinancing"
+  },
+  {
+   "headline": "The Annual List of Lists",
+   "source": "Morning Brew",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jbGtYWmg5bVd3R3RSRWQ1LWFENDBIblJsVy1Ib1JiX3NkQnZLWFRIUEV0NHlCeWsxSDdmUGtEdzQ3RW5vZ1JWMjZHYjJfR19IU0NmRnBSZlRnWlVCdkxTM0tWWUV4OFNuSGJn?oc=5",
+   "published": "2026-12-28T11:01:06.000Z",
+   "feed": "Morning Brew"
+  },
+  {
+   "headline": "Economists Raise 2027 Inflation, Interest Rate Fears Ahead of New Year",
+   "source": "Newsweek",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSmdYanNNdWhWMHFSSWpHOWdxc05uNm4wTTZjY0htYTRuQUR1X19Oai1PUk8tVWpueDkzZWlfcGtWRk9qUVFuaTZzdk83SEFGc3Fkb2ljY1NPNlNfOWNBb2RxU09HX3NoZDF1ZmZpTFB5QnJRSndqeHJOUlZwQkNES3l0T1huZHlXM3JuUGgxM1FfX1pSdUpDTmVBZmhhemVaTzdFTUV3?oc=5",
+   "published": "2026-12-28T10:49:00.000Z",
+   "feed": "Inflation"
   }
  ]
 }
