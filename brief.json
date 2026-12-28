@@ -1,6 +1,6 @@
 {
- "date": "2026-12-27",
- "generatedAt": "2026-12-27T17:57:22.500Z",
+ "date": "2026-12-28",
+ "generatedAt": "2026-12-28T11:01:25.801Z",
  "databaseSaved": true,
  "stories": [
   {
@@ -10,8 +10,8 @@
    "facts": [],
    "connections": [],
    "slot": "slok",
-   "date": "2026-12-27",
-   "published": "2026-12-27T17:57:15.020Z",
+   "date": "2026-12-28",
+   "published": "2026-12-28T11:01:00.913Z",
    "tags": [
     "rates"
    ],
@@ -25,13 +25,17 @@
   },
   {
    "id": "c5825b47a1dfe67cb2e1",
-   "headline": "What you thought would come true in 2026…",
-   "summary": "",
-   "facts": [],
-   "connections": [],
+   "headline": "A roundup of the best stuff that got made in 2026...",
+   "summary": "Morning Brew’s December 2026 year-end newsletter delivers daily business updates spanning Wall Street to Silicon Valley.",
+   "facts": [
+    "Morning Brew’s December 2026 year-end newsletter delivers daily business updates spanning Wall Street to Silicon Valley."
+   ],
+   "connections": [
+    "This daily roundup offers general business insights, but lacks specific economic data needed to impact interest rates, credit markets, or deal-making."
+   ],
    "slot": "brew",
-   "date": "2026-12-27",
-   "published": "2026-12-27T17:57:15.323Z",
+   "date": "2026-12-28",
+   "published": "2026-12-28T11:01:01.310Z",
    "tags": [],
    "feed": "Morning Brew",
    "sources": [
@@ -42,269 +46,245 @@
    ]
   },
   {
-   "id": "f560ab59e2fef7970122",
-   "headline": "Icahn Enterprises: More Worried About What Comes After (NASDAQ:IEP)",
-   "summary": "Icahn Enterprises can likely cover its $1.4 billion May 2027 debt maturity, but ongoing asset depletion and costly refinancing threaten its future debt repayment and compounding abilities.",
+   "id": "7da1c8003f1a57617287",
+   "headline": "SoftBank, Huarong 2.0 and Asia’s junk bond revival: here’s to 2027",
+   "summary": "SoftBank is vulnerable due to its low cash flow relative to debt-service obligations and its highly concentrated portfolio.",
    "facts": [
-    "Icahn Enterprises can likely cover its $1.4 billion May 2027 debt maturity, but ongoing asset depletion and costly refinancing threaten its future debt repayment and compounding abilities."
+    "SoftBank is vulnerable due to its low cash flow relative to debt-service obligations and its highly concentrated portfolio."
    ],
    "connections": [
-    "It highlights how expensive refinancing and asset erosion create credit and solvency risks for leveraged holding companies facing upcoming debt walls."
+    "This highlights credit risk and debt sustainability issues relevant to corporate finance and credit markets."
    ],
    "slot": "credit",
-   "date": "2026-12-27",
-   "published": "2026-12-27T12:32:00.000Z",
-   "tags": [
-    "refi"
-   ],
-   "feed": "Refinancing",
-   "sources": [
-    {
-     "name": "Seeking Alpha",
-     "url": "https://seekingalpha.com/article/4980441-icahn-enterprises-more-worried-about-what-comes-after"
-    }
-   ]
-  },
-  {
-   "id": "f929fe131b8b0c1c5b2a",
-   "headline": "RNDC bankruptcy: liquidation plan took effect December 2, and administrative claims are due January 4, 2027",
-   "summary": "RNDC’s Chapter 11 liquidation plan took effect December 2, 2026, setting a January 4, 2027 deadline for administrative claims. Unsecured creditors share litigation trust proceeds and $20 million in fixed cash, while lenders hold prepetition ABL/FILO claims of $49,670,170 plus interest.",
-   "facts": [
-    "RNDC’s Chapter 11 liquidation plan took effect December 2, 2026, setting a January 4, 2027 deadline for administrative claims. Unsecured creditors share litigation trust proceeds and $20 million in fixed cash, while lenders hold prepetition ABL/FILO claims of $49,670,170 plus interest."
-   ],
-   "connections": [
-    "It highlights recovery waterfalls, administrative claim priority, and asset liquidation mechanics in distressed credit markets."
-   ],
-   "slot": "credit",
-   "date": "2026-12-27",
-   "published": "2026-12-27T12:29:35.000Z",
-   "tags": [
-    "distressed"
-   ],
-   "feed": "Restructuring",
-   "sources": [
-    {
-     "name": "ElevenFlo",
-     "url": "https://elevenflo.com/cases/republic-national-distributing-company-llc-17752/analysis"
-    }
-   ]
-  },
-  {
-   "id": "9908429afcd10141c5d7",
-   "headline": "He Inherited Family Money, Wrote Science Fiction in Tahiti and Set One Goal in 1995: Live on His Dividends. They Paid About $14,200 That Year and $86,600 in 2017",
-   "summary": "In 1995, Hayford Peirce aimed to live off portfolio dividends. Starting with $14,200, his holdings grew by about 9% annually to reach $86,612 by 2017.",
-   "facts": [
-    "In 1995, Hayford Peirce aimed to live off portfolio dividends. Starting with $14,200, his holdings grew by about 9% annually to reach $86,612 by 2017."
-   ],
-   "connections": [
-    "It illustrates how dividend growth and inflation impact required capital and income strategies across varying portfolio yields."
-   ],
-   "slot": "credit",
-   "date": "2026-12-26",
-   "published": "2026-12-26T18:05:00.000Z",
+   "date": "2026-12-28",
+   "published": "2026-12-28T08:06:00.000Z",
    "tags": [
     "hy"
    ],
    "feed": "High-yield bonds",
    "sources": [
     {
-     "name": "24/7 Wall St.",
-     "url": "https://247wallst.com/personal-finance/2026/12/26/he-inherited-family-money-wrote-science-fiction-in-tahiti-and-set-one-goal-in-1995-live-on-his-dividends-they-paid-about-14200-that-year-and-86600-in-2017/"
+     "name": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/commentary/2026/12/28/japan/softbank-huarong-asia-junk-bonds/"
     }
    ]
   },
   {
-   "id": "e07c01e3d591698092dd",
-   "headline": "A Bond Ladder Built to Pay $50,000 a Year for a Decade, Rung by Rung",
-   "summary": "A hypothetical retiree uses a $387,700 Treasury bond ladder yielding 4.77% to 5.04% to generate $50,000 annually for a decade without selling stocks, though inflation, taxes, and reinvestment risk remain.",
+   "id": "be1a88d462cfc0337ca6",
+   "headline": "Private Credit Expands into Obscure Niche Assets, Buying Everything from B-Movies and Garbage Trucks to Whiskey Barrels",
+   "summary": "Private credit firms are expanding into Asset-Based Lending for niche assets like B-movies, video games (including MEP's $30M facility to Balor Games), and whiskey barrels to escape shrinking spreads in traditional direct lending.",
    "facts": [
-    "A hypothetical retiree uses a $387,700 Treasury bond ladder yielding 4.77% to 5.04% to generate $50,000 annually for a decade without selling stocks, though inflation, taxes, and reinvestment risk remain."
+    "Private credit firms are expanding into Asset-Based Lending for niche assets like B-movies, video games (including MEP's $30M facility to Balor Games), and whiskey barrels to escape shrinking spreads in traditional direct lending."
    ],
    "connections": [
-    "It illustrates how fixed-income pricing, duration, and inflation-protected securities interact to structure cash flows and manage sequence-of-returns risk."
-   ],
-   "slot": "rates",
-   "date": "2026-12-27",
-   "published": "2026-12-27T15:53:00.000Z",
-   "tags": [
-    "treasuries"
-   ],
-   "feed": "Treasury yields",
-   "sources": [
-    {
-     "url": "https://247wallst.com/personal-finance/2026/12/27/a-bond-ladder-built-to-pay-50000-a-year-for-a-decade-rung-by-rung/",
-     "name": "24/7 Wall St."
-    }
-   ]
-  },
-  {
-   "id": "5133bd97e49783520dcc",
-   "headline": "Real World Economics: A primer on the Federal Reserve, Part II",
-   "summary": "The article states that the economy is better off with the Federal Reserve System than without it, referencing no other specific monetary data or numbers.",
-   "facts": [
-    "The article states that the economy is better off with the Federal Reserve System than without it, referencing no other specific monetary data or numbers."
-   ],
-   "connections": [
-    "This perspective supports central bank stability, which underpins predictable interest rates and capital allocation in credit markets."
-   ],
-   "slot": "rates",
-   "date": "2026-12-27",
-   "published": "2026-12-27T15:04:21.000Z",
-   "tags": [
-    "fed"
-   ],
-   "feed": "Federal Reserve",
-   "sources": [
-    {
-     "url": "https://www.twincities.com/2026/12/27/real-world-economics-a-primer-on-the-federal-reserve-part-ii/",
-     "name": "Pioneer Press"
-    }
-   ]
-  },
-  {
-   "id": "c4210aa6c548000f4cb6",
-   "headline": "Net income of Coller Private Credit Secondaries Class I Shares – NASDAQ:CPCIX",
-   "summary": "The article provides quarterly and annual net income statistics for Coller Private Credit Secondaries Class I Shares (NASDAQ:CPCIX), sourcing financial data from ICE Data Services, FactSet, and Quartr, with no specific income figures mentioned.",
-   "facts": [
-    "The article provides quarterly and annual net income statistics for Coller Private Credit Secondaries Class I Shares (NASDAQ:CPCIX), sourcing financial data from ICE Data Services, FactSet, and Quartr, with no specific income figures mentioned."
-   ],
-   "connections": [
-    "This financial data tracks private credit fund performance, which is essential for analyzing trends in alternative asset deal-making and credit markets."
+    "This highlights heightened yield-seeking behavior and liquidity risks in alternative credit markets as traditional lending competition intensifies."
    ],
    "slot": "credit",
    "date": "2026-12-27",
-   "published": "2026-12-27T14:24:38.000Z",
+   "published": "2026-12-28T04:16:58.000Z",
    "tags": [
     "private-credit"
    ],
    "feed": "Private credit",
    "sources": [
     {
-     "url": "https://www.tradingview.com/symbols/NASDAQ-CPCIX/financials-income-statement/net-income/",
-     "name": "TradingView"
+     "name": "WEEX",
+     "url": "https://www.weex.com/news/detail/private-credit-expands-into-obscure-niche-assets-buying-everything-from-b-movies-and-garbage-trucks-to-whiskey-barrels-jlq8sxx1ivocd5gusf7g7kxo"
+    }
+   ]
+  },
+  {
+   "id": "185810dfb426f5dd3a11",
+   "headline": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
+   "summary": "US President Trump attacked the Federal Reserve as a greater enemy than China or Russia, demanding lower interest rates to boost economic growth. National debt interest payments reached $1.1 trillion in 2026.",
+   "facts": [
+    "US President Trump attacked the Federal Reserve as a greater enemy than China or Russia, demanding lower interest rates to boost economic growth. National debt interest payments reached $1.1 trillion in 2026."
+   ],
+   "connections": [
+    "This political pressure threatens central bank independence, which directly impacts benchmark borrowing costs, credit markets, and corporate deal-making valuations."
+   ],
+   "slot": "rates",
+   "date": "2026-12-27",
+   "published": "2026-12-28T04:02:30.000Z",
+   "tags": [
+    "fed"
+   ],
+   "feed": "Federal Reserve",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia"
+    }
+   ]
+  },
+  {
+   "id": "585623e9afc6247cf8bd",
+   "headline": "Investors Facing Credit Loan Maturities... How Can They Secure Repayment Funds?",
+   "summary": "Securities firms are shortening credit loan maturities to 90 days amid stock market volatility, forcing investors to secure repayment funds or use refinancing options like the 5% annual interest rate \"All New Stock Loan.\"",
+   "facts": [
+    "Securities firms are shortening credit loan maturities to 90 days amid stock market volatility, forcing investors to secure repayment funds or use refinancing options like the 5% annual interest rate \"All New Stock Loan.\""
+   ],
+   "connections": [
+    "It highlights how tightening retail credit terms and alternative refinancing products impact borrowing costs and liquidity in retail margin lending."
+   ],
+   "slot": "credit",
+   "date": "2026-12-27",
+   "published": "2026-12-28T03:34:00.000Z",
+   "tags": [
+    "refi"
+   ],
+   "feed": "Refinancing",
+   "sources": [
+    {
+     "name": "아시아경제",
+     "url": "https://www.asiae.co.kr/en/article/2026122410494203678"
+    }
+   ]
+  },
+  {
+   "id": "923c7daf47f5d52e69b4",
+   "headline": "Manchester United must beat Nottingham Forest today: What happens if they don’t",
+   "summary": "Manchester United faces severe sporting distress under over £1 billion of debt accumulated from a Glazer leveraged buyout and failed INEOS management, risking historical relegation.",
+   "facts": [
+    "Manchester United faces severe sporting distress under over £1 billion of debt accumulated from a Glazer leveraged buyout and failed INEOS management, risking historical relegation."
+   ],
+   "connections": [
+    "This highlights how poor corporate governance, high debt loads, and failed operational turnarounds can devastate a marquee asset's credit profile and market valuation."
+   ],
+   "slot": "credit",
+   "date": "2026-12-27",
+   "published": "2026-12-27T15:08:51.000Z",
+   "tags": [
+    "lbo"
+   ],
+   "feed": "LBOs",
+   "sources": [
+    {
+     "name": "LiveScore",
+     "url": "https://www.livescore.com/en/news/football/premier-league/manchester-united-must-beat-nottingham-forest-today-what-happens-if-they-dont-red-devil-armada/"
     }
    ]
   }
  ],
  "quote": {
-  "date": "2026-12-27",
-  "quote": "That which is a hindrance is made a furtherance to an act; and that which is an obstacle on the road helps us on this road.",
-  "author": "Marcus Aurelius",
-  "source": "Meditations V.20, George Long translation (1862)",
-  "theme": "The obstacle helps"
+  "date": "2026-12-28",
+  "quote": "Natural desires are limited; but those which spring from false opinion can have no stopping-point.",
+  "author": "Seneca",
+  "source": "Moral Letters to Lucilius, Letter 16, Richard M. Gummere translation",
+  "theme": "Know your real needs"
  },
  "latest": [
   {
-   "headline": "Federal Reserve raises interest rates, citing persistent inflation",
-   "source": "Mahomet Daily",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0xQaGtXYzhOMElNSjB5YU1kSjA4ak5hcmhhdEZuNzlqWDBmNTdtYXQ5TDZYal9WVXhBSkN4WlAtR0FvY3dFbHU4bDZma1dhZDMyWFlpQ2JMRFREQ1k2NlZTMUotZlRiMU1SWENsMFhqc1k3SE1DTFhneWp2NUJXaDR3aElxd2JJODhVNThTQnhCYmpoa1E?oc=5",
-   "published": "2026-12-27T15:59:32.000Z",
-   "feed": "Federal Reserve"
-  },
-  {
-   "headline": "A Bond Ladder Built to Pay $50,000 a Year for a Decade, Rung by Rung",
-   "source": "24/7 Wall St.",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWlgwdjlESUJYR0FzQV93cnlVRkxKYkE1d3FtenprOFRfY2NlTHBiUWg1N3RQTjRnNENNbXZsSDVzM3ZCaTRseGFrS2VXTWxDUVYzMzVtNEN5MjJfZUQ2bnMxU0FWd2ViSU92R2U1dllzSHp4MXBjeF9iNjUzeVNaZjlhVi13akh4WUVPZFQ2Rmh2dzNfeGVJdUdPTEFiSzJkUmxCcExUU2ZLSHdyenJiZmVlVXJYNWM?oc=5",
-   "published": "2026-12-27T15:53:00.000Z",
-   "feed": "Treasury yields"
-  },
-  {
-   "headline": "Real World Economics: A primer on the Federal Reserve, Part II",
-   "source": "Pioneer Press",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX2xkeGlfZk1TTDQ1RW1vbWYyTUNTWDlBb0NhSHFQVXZKZnpyVkZFVjFhQXh1S0pBSjV3amJQY1gxRUJ3b1liSzZaMXdRYUlLUEJyNVB6M2l4UWZkSDdHa0R6WUdZM1Q5WWVYdkRPekc3SFJUVy1YY0ZlQnh3c0xNckxNMEhWWDlaZlR3b2l4WTZPNUUwWFZ3RjIxQ21NU3Bn?oc=5",
-   "published": "2026-12-27T15:04:21.000Z",
-   "feed": "Federal Reserve"
-  },
-  {
-   "headline": "Net income of Coller Private Credit Secondaries Class I Shares – NASDAQ:CPCIX",
-   "source": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX3FXY2VoWmNTSUNlNDV1TWtzVkhnUjF6NUhKUEQyaXFGOHY2MWhhaUlZejlMY3JGLUJxZmRFZVJkQWt1VVFtbHZmandOVVBXeEpqdzgyd3NWNmFBRnZvRnVObDRiTTd2eHJmYzhvc0R5WVRMM1BudkgtVDEtM1ZfVFBjMndnUjE2bHY3czFQUHZzdw?oc=5",
-   "published": "2026-12-27T14:24:38.000Z",
-   "feed": "Private credit"
-  },
-  {
-   "headline": "Florida sourdough pizza chain that grew from a tent to three restaurants has filed for Chapter 11 after i",
-   "source": "The Times of India",
-   "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxPS3lDelU0UmtqdTBBMC0xQTJtQVBmTDNpOGxzS28zUC1POHBJcG5CQlFIaHQyanZVd1VrcF9lRFpieFBJYXZ6WjJEeGRqa2tMRHR0RmR4UElNQWFOMlB1Szc4OVFBVHJoUDc5ck1FMFJGOUh6SmY2LWhyeUlUWWQ3Zi1vUFJ1WVhyQ0VnTGJFSlVjUXhZeWVISXI0NXhveUxxbkJ0b0pDUU1UZFVhZHEwbkhyM3psS1Q0ZU5raWwyRWlCYXlncThaaDRJWElhWmJ0ZmFBNGZEdURMR0RrakZ6THBmcHRlM2k3NmVNVFpMd0xmMFNmVUxiVTE2UGtuWHlDNUE2OG51R2NmNE5zU3lKcnVuM0E0NmlCNEduSlk3UUo3X1p4elhobjlFVGpXU09wVEhFYWhpZlJfa0s3Xy1VZVRHX3pnNVozaG5YVWR2WFRoM0VvS0l0U0lMdkE5Y3E2T001czgxODhlY2c0ZFp2Mmo2NlhibHhvVXIwb3k3eVlya2N6TTdPTkVHenZ5SUZTb1U2MEJtOFBaZEd1NmQ0SVQ2V3dicHMzQXhVeENMa0NCOFY3eHUxWUNsRFAwbm84RGRSai1QMURzNlZvSkFOMl9n0gHXA0FVX3lxTFByWE4wOTRYVEpVSDdtWUxsNjJKdV9jYUN4dnVlUHZUNGUzYXFNWEtuWkdZS0JDVjNhVDk3My1vNWM1ajZIbC1fcTFnOUtDT3JtaUI1aVZkbVFnQk5KZWdYREpRN2FreGRVQ1Vyb3FxVHNIMHo3b2M4THI4ZldOU19mVkZDdm5Hc3NLR04zd3ROTjFLdlpmd3U3cUlTQzBnLU5KT2o4R2NRcTJyNVBqUU1hN1Z5M2RUUlNsVGJPdW1IY0d0THZHY3hkcFN0TVd6VDQyR3BxZS05MFRldEpyOVVvUFdPUHk5dXB3cFN0bDd4WUlPM21jaVZ2SmRFTFR6dVUtSC1ITmY5SjlXeU8tem9FVTFHamFPdl9HVVpJQmpFMV9uUW91UFFCQnZLNU1hMWllaEtwZjVQbVByWl9YaUhrQ0ZwMzQzM0toaTNLYnprN01HSnlFNmlZcV9Wd3VjU0V6Q2N1bEFObGVpOTllNVZtSHltcW5XNjhueF9lVVNXUHpIVlFvN3pjQW1YZEg4bkRKcmVZa1FRU1VVY2ZDN240LVhmeWRhUWx5Vmt2dXNPenFiUUNrNlVqSnhmaXZfeFR3RVZYNEgwczhrX1FjcTFNOWpfMURyOA?oc=5",
-   "published": "2026-12-27T13:31:00.000Z",
-   "feed": "Restructuring"
-  },
-  {
-   "headline": "Icahn Enterprises: More Worried About What Comes After (NASDAQ:IEP)",
-   "source": "Seeking Alpha",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd1pYa1YySVpOUW1Rd2hSdGc1ejM0RThnV3dvM0JFeTNGaVRXcE51Y0tIMEVjc2lMdjdRd3h5ZXlCOEw4aWJ3RE5ub2xvUnRkN2Q0cWpTcGJ1R3R6N0JudnQzZ01hWVdDT00xbDRaN3oxQ2hfWkxibnNBa3RrQVpZQmhLbmtWN2FjekpNdzc4ODM4WW1BTm1ieGNn?oc=5",
-   "published": "2026-12-27T12:32:00.000Z",
-   "feed": "Refinancing"
-  },
-  {
-   "headline": "RNDC bankruptcy: liquidation plan took effect December 2, and administrative claims are due January 4, 2027",
-   "source": "ElevenFlo",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQjYxbjlESHBtZHpLWndtTG1SQ1ZfVkNCRUVCMG9PZ291ZndCTF9IeWpnWlA4VVZzVmYyMWN5cld2X3VYQnRCellTNVNwb0h4cUZyajZPVVdPUVJudW5PYUZPaEhlRmJtQUJpNFJWZE4zSmRHYkFUZWZvV1VNa0NOUUZpdnpEX2dDZkV5bXVR?oc=5",
-   "published": "2026-12-27T12:29:35.000Z",
-   "feed": "Restructuring"
-  },
-  {
-   "headline": "BDC Weekly Review: Santa Delivers Private Credit Outlooks",
-   "source": "Seeking Alpha",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWG9mV2lrSkVELUVuNzk0R0Rnd2lNYkp5OVZSSUVha1Y0Mng1YkpYeUtISUtlV183NmUzYUxnLVlYQ290TTFmZWRRZjhNV0RNMVFUQlptck5NMFlveEtoQVYyT3lKWXdncHdGSUQ0Sk1NQndDRElqMFY5QTlpcmpaUUliaXBIWmQ2bXJ5bjFoLXpPUldUQm51N1ZIVDM2QQ?oc=5",
-   "published": "2026-12-27T11:52:55.000Z",
-   "feed": "Private credit"
-  },
-  {
-   "headline": "Predictions Brew",
-   "source": "Morning Brew",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9scG41WFZndFJ2UlNyNkJoX1RKTG02M0tFQmtWcUN3b0VZbF9OUWFlOFFDSDNPRXc1V1UwMW9FVnh5dDlCYU4yUXdqdnFmcG5qeXUzNUVHdG9ETTllalNWbUllRHI?oc=5",
-   "published": "2026-12-27T11:03:06.000Z",
-   "feed": "Morning Brew"
-  },
-  {
-   "headline": "Private Credit Wants to Back Cult Movies, Garbage Trucks and Whiskey",
-   "source": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWEs2N1E0aDR0elRTd2FzQXJYNndkOWZ2Ymh3QUFsRDJuYjdxcGRIQ2VjUmdrZ0d4cW0zdDhiWm9odXFXUEVhYnJVZHZMMFk1b2dpQ3p4NVJnSTFQc2s3aEhhUmdMUWphbkxyMlM3V2NzUjN1WnkwUVYwVUpqd2lYN25fODZHb1pCV3F3N3Zlc0pmVmM1VmxpcFhBWGVIWllEUVdHX3ZPQWpNMXhGSkVNdEhNeUE?oc=5",
-   "published": "2026-12-27T10:30:00.000Z",
-   "feed": "Private credit"
-  },
-  {
-   "headline": "U.S. inflation up 3.8% in November, GDP 3.4%",
-   "source": "Livingston Parish News",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa1Q4aERqeWdxTVVTSVg0ZFBHSnFJNmQ1VV9yR21yUnRxbC1wbXM4VUdLT1g4SXptbnlVUVlqNGdiUENodUp0MkJRQ09HVHRETHFmNGNENDItVmFIM3lLUmU0dkhrakR0SUdIdlBNTlNUcDIyNnhtcEpWaHhnUUdmaHQ3amlpUFhoelF1RFBHSV9POTQ?oc=5",
-   "published": "2026-12-27T10:00:00.000Z",
+   "headline": "Economists Raise 2027 Inflation, Interest Rate Fears Ahead of New Year",
+   "source": "Newsweek",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSmdYanNNdWhWMHFSSWpHOWdxc05uNm4wTTZjY0htYTRuQUR1X19Oai1PUk8tVWpueDkzZWlfcGtWRk9qUVFuaTZzdk83SEFGc3Fkb2ljY1NPNlNfOWNBb2RxU09HX3NoZDF1ZmZpTFB5QnJRSndqeHJOUlZwQkNES3l0T1huZHlXM3JuUGgxM1FfX1pSdUpDTmVBZmhhemVaTzdFTUV3?oc=5",
+   "published": "2026-12-28T10:49:00.000Z",
    "feed": "Inflation"
   },
   {
-   "headline": "The Fed is expected to continue raising interest rates in 2027",
-   "source": "SteelRadar",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVm5HdTd3blpqTGFsMmFYdm13bUZTdTF6ZEZVTkM3UnUwUlBUVlZNSlRRWkI0YU9HdlJDREZEbUQwb2laZzZGekQ3Ni1BQzBDc2xWY1oxdVRBZXZQWnZncWY1d0RjY3d0VVctMFlEUFFidDJURVBQTm1EbF9Hbl8tTVdQN0Q3WTRxYnFseS10QjFvR1FvVzNjNXpRQUhES1Yy?oc=5",
-   "published": "2026-12-27T08:05:04.000Z",
-   "feed": "Federal Reserve"
-  },
-  {
-   "headline": "Will a Fed Pivot Spike Long-Term Yields?",
-   "source": "Robin J Brooks | Substack",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0zVC05eDdiTVNNU3F6TXFCSGNwb1dSS09qMUJLQ0dTN1JrUGs0Q2xBRU5kLTVqMm01YURRMmFZR2pKSVhuVmk5SVd0bWtGR3pQLV9lMHoxVzZRME1oakdzemNMQ0J1WnBTODRHUEdORmtmeHVZQVEw?oc=5",
-   "published": "2026-12-27T07:01:17.000Z",
+   "headline": "Treasury yields are slightly lower as traders return from holidays",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jallXYVpHMVA4SGdXZm5wcFp3c19GLURwTjZtcTJiX0JzeUJjbGJxTFNIdTB5blFoOXB4RlEyZklhNjlrVm5UaFNOREVlSU5tMWhIQVlMTUhqYm9TNWpHZ2Q0SGdSNWZ1U3lRSnRWRmJicFXSAXhBVV95cUxQT2NDSFByYWpBa1liOElhSTBIbkNjcjlXQ2lTX0xnbFZ4ZkFzR21WZU1yZHdTUWNYblo2c1h2VkpTYUR4VG16VUczZXlETkNjcDRvaU4zQlhOeW8wMTJ5dV95V09OeV9ETHBsdE4zNUdubzNaenR5cmM?oc=5",
+   "published": "2026-12-28T09:26:12.000Z",
    "feed": "Treasury yields"
   },
   {
-   "headline": "RDNT 8-K & SEC Filings - Yahoo Finance",
-   "source": "Yahoo! Finance Canada",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ENVZhTElkSE5OOVlyYTROOGhYaUdSa3RsaVNVREVxeHBaUkdVN2EwNFR6dm1yaUF4QnJCdGNlTWtBMGVZQ21hZlVPaUFVWlN6MDUwVzBpdm9ER2poanh6MjQ5Y18zXzItaTJjeWxQaXRQNF96cTd3b3NfVEc?oc=5",
-   "published": "2026-12-27T01:40:46.000Z",
+   "headline": "Trump: Fed is the 'biggest' enemy of the US, ahead of China and Russia",
+   "source": "Euronews.com",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcllzQ2ktUGZ6MGpxLXRzZzNXMlNfdlFLSU9WVHJXNzBMTDMzTVlPRU9JRmVoSG1tai1XakswNVZJNnA5cW1Udng5Wld1MnYxYmZ1M2V3MU5UV3FsNnpFYTJJbVR4UW54VzFtM2gyZFhxcjBrTm85TjJtaXRNa1hfdzM1MzU3TUM2a3c4QkdwckFpOUdWZ0xWVTdQY1BwREVLWldVeGhfTXV0SDViR2ZNZWNDbTN0TnllNl9DYVo4YU5KbU00?oc=5",
+   "published": "2026-12-28T09:23:18.000Z",
+   "feed": "Federal Reserve"
+  },
+  {
+   "headline": "SoftBank, Huarong 2.0 and Asia’s junk bond revival: here’s to 2027",
+   "source": "The Japan Times",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOG53a2NyNFdpa3FhX0laVFpmeFRrZUNPb1FnU0RJeUFsUXhaa3pRbEtsMGcxbi04YnA0WjFWb2F3emZISzVUTXQ1UmUtWkpaMWw5NmNrd3lOTW05U0tOaXpzd1dGZzNBel9DQThFdzctaXNPaldDME9JQjBoMkRyWFhHZFNmX010LXhEX0lZT0UtbzVu?oc=5",
+   "published": "2026-12-28T08:06:00.000Z",
+   "feed": "High-yield bonds"
+  },
+  {
+   "headline": "US Dollar Fatigue Builds Ahead of CPI, AUD/USD and USD/CHF Signal a Turn",
+   "source": "Forex.com",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMUJJTEJIMEpwdXRDQzBoSFdUNFVJTXJzbndpeEQ5ZDZsYjZ3YldCdnVxWUFMYVpEVlZqakxKcFdkSzdzVm9EclVVbzRKdlkyOGY5UjhMclBsMk5INVJwZ2MyQ3poRUw2Nk5zS2RvaTYwcnVCZE15N2Nxb3hWUlB0UzRKNlNCN0NIRkNqN3c3QVRFRUdSVDVQUU9IZTd6ZXZqSXZuSWF3OEFiUjQ1THdMaTBSb2VlNWhJNVE?oc=5",
+   "published": "2026-12-28T06:47:12.000Z",
+   "feed": "Inflation"
+  },
+  {
+   "headline": "Morning briefing: The US treasury yields have dipped",
+   "source": "FXStreet",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX3ctS25hbjE5d2tsV2syLVQ0WnI3M3Q1SGRQVUVCUmVydTg2Tzg1bC02SXlJVUl5bE9jSWNxclhHNmdxSzB4WndKRVFqNUt2WDRjbjRPMXFTQlozeGxwRUItbHVGa2c2VXdCeUoyWkw0WmUwRll5OHlDSUwtUFM2SlV4dlhTUlYwbmpZY1pkQ1FsNGJIS1ByMS1ISkoyOHM?oc=5",
+   "published": "2026-12-28T04:37:14.000Z",
+   "feed": "Treasury yields"
+  },
+  {
+   "headline": "Private Credit Expands into Obscure Niche Assets, Buying Everything from B-Movies and Garbage Trucks to Whiskey Barrels",
+   "source": "WEEX",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPNXM3WFdQX2tHa3p5Q0JaUENCSnppeEliSEZ5SEw0Vm0tUVdxX0tybm9jM3pubmUxNEdSaDlWQWx2MElmZzMtUmFPa3pPNnlybEVxcnNXRnpZd2UyZmFkajJ6OTJ5LXlOQ3FHa3dzTFVVNHFFT2tqaEh0MDRSbExEeTlCV1FzVG52YVlpTGw1d2JPOFJxRnd6QlhsV2xUaURlWW05NEliRmVWeURTUTUyb1lYcmZsNjNVbldYYTk1UjB6RnlXLUFVaUFKZXBBek01LXNWWjBvSTY5ZEZwN2g3UkQ1MEt3RUhIellqUldGdHRMcEh0NWJ3eWctSlJhTVlfeHdwVmR4QQ?oc=5",
+   "published": "2026-12-28T04:16:58.000Z",
+   "feed": "Private credit"
+  },
+  {
+   "headline": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
+   "source": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOElEMEhRMnhUNUZ2end1dFF4NGwwd1gwYW4tUlYwNlVOaGZVWjRqOUFmZWQ0NXBIQm1SVjZxS2k2M0FrUUxQTUhheGloVFdUbTl6YmNvempoOE84eXB0cmtIaVRiS0FJZkNZZmo0bV84RlBFUVlJU0Qzc2tQb01kem8wZTVBX1pPRVlYTkd5LS0yX3NFcHFiWUVHdjBWcVA0ZkRuZlFtbE5TNUJ3RWNYOThiUkdoY1XSAbwBQVVfeXFMTmN2T3dZQ0o5NWlsSXFWRk5rRVIzZlZiNk9aUGVQVHNMWGVZNUloZ2VIOWs5blhUd3g0MFo2WXRkd0htWXNDekNFeXpfendQbTJhak1XX2cxVzNPdkttN2M0d0RaRzk5Wl90dzZoTTdPMVNSLU15eGtrUlNkbVRwTnJ0MEFXcjhxeEV2eWlWRVYwUENEcDBMRFVBeWlGSF9tU2YwczlhaTlUSlRIYWF1eFBrYk5qa3lDcTZmQVA?oc=5",
+   "published": "2026-12-28T04:02:30.000Z",
+   "feed": "Federal Reserve"
+  },
+  {
+   "headline": "Investors Facing Credit Loan Maturities... How Can They Secure Repayment Funds?",
+   "source": "아시아경제",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FYjdqS0pFYjRRRzRnU05zRG1Zc2w2NVllX2kwSDJjVUhIbENTQ1UzSXhqZTNxdDdvcGUwc1REemxseTJNVFhlbVdBUldueWJ3ckR5R3RGNUd2VFVyLU9KaTdQN28?oc=5",
+   "published": "2026-12-28T03:34:00.000Z",
    "feed": "Refinancing"
   },
   {
-   "headline": "Western Asset Diversified Income Fund Inc. Q3 2026 Commentary (WDI)",
-   "source": "Seeking Alpha",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdzJwVU51dkU5cF80X2R4V01pX3BFcXRFbWZTX3k2R0VxdENXbFQwOVE1OXpxSzRjYW54Q2kzbzRFQ0FMRzk4N0NfYUZTX0kzQ2JLRGwyMVYtSFJXNlZYaHZsSWc4czhIQWVLdHFnQ1VOZEJwaG9sTWszVUd1OXYyRllLSldrM0JJQWNYVjRzcnBJa21ESEMxU0JDNk90QkVBdWE4?oc=5",
-   "published": "2026-12-27T00:10:00.000Z",
-   "feed": "CLOs"
+   "headline": "Middle Market Debt Weekly: The 10-Year Closes the Week Above 5%",
+   "source": "ABF Journal",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOX1NIeXVGdl82MTh6RzVhdzA4T2RiNkxFMFp4QlZwOTJ0Wk1rV3FXUEZyNXFGNGo4Q0xpeDAwVHoybW9PUDhMM0ZpZ0NSMmFlQ1k4Tmk1OTRxN1U4bDIzazJxU0N3Ri1tZjFmTVpUQ3FHWm9Ed0RlQkVlVm9fYnZlclFpdWk5bFBxUVIzdjdWbWJXSlk?oc=5",
+   "published": "2026-12-28T03:30:24.000Z",
+   "feed": "Refinancing"
   },
   {
-   "headline": "From AI to high-yield bonds: Five investment themes to watch in 2027",
-   "source": "The Business Times",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU3R4NFhubTJLaHJ2THFEYkJGLUxMRm10LXhONmJnYzRUX2NLTVR0STg3clN1QXcyaFgzdHotUWk1Rnk1a1kzTDBjUk9KWnBEcnBUcVF0Z1ctN2c5NS1DNXM5SnhnM0RneUpYRWk4NlhpTmV3T1FpQy1nZE5ET3BPOFI2b0R1QWMtelVTSlc2OHQzWDJSMnVTRC00MGdocG1xOGk0RGloZw?oc=5",
-   "published": "2026-12-26T23:00:00.000Z",
-   "feed": "High-yield bonds"
+   "headline": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QRUViWUEzVTJnVnZJbFVTOVJ3RFVYRkJENEFWNDcwMjBUT3VMN1h0NUl1QWo5MExEcDg1T1VWenVQcndoMk5kNjdhVEtfUFZLN0ZBWG10Y1RVWFRWd2tINzlZbVRJVDFoZV9MYmtzblZHcmlvV1BB0gF8QVVfeXFMTTZjQWJxVmN5X0U3cXduNFJRbE5QQ2F6X1BXcVdEVWR4YVlsQzlVUld3dENJY2EzN2xQSVpwU0cwUzdyYlo2Wjhpc2VrVHBVZ2pjYUw4TWlXM3JONV9yQkVJaHVkNEhRNl9uVmFzQ3RFc0I3NXdhS3RyTU9YYg?oc=5",
+   "published": "2026-12-28T02:28:00.000Z",
+   "feed": "Federal Reserve"
+  },
+  {
+   "headline": "Navigating three credit scenarios in 2027",
+   "source": "KLSE Screener",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObFU4OVdWYTZYM0hlbl9OLXcxSlZseEFtNldQQnlzUFZtQ1E3TnNuSjdBQzlSMEJfd0oxQWh4aHpTdHpCN2hISXFHUlBjV08yLUdVdGFIVXRBX1NlaE1Jck1VNmtyTEdBTVhVdFdmWXJlSjFHTWRITVBhQ1FweWhYbUZ1bUFkbWJVR01HUnJwY21rbVYyMUE?oc=5",
+   "published": "2026-12-28T00:08:03.000Z",
+   "feed": "Leveraged loans"
+  },
+  {
+   "headline": "How credit investors can navigate three key scenarios for 2027",
+   "source": "Borneo Bulletin",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY0hselRMTEdTNjlMYVhnQ24xYTJxLUxrVDlveVBQZ2FLVkJJeEdFSHRrLVZLckhyTVBhY3VqS3BmUTVDd0k0WUlZT01EUDBlZWhvdVc4elR1Tl9JT3F5VldMV0U0UlJmUUpQVjU0NDVuSDJ3dXRHZE5mLVI2STRyTm9LVXVtekZqOUJ4VEdESU5FTlQ5WFFDRA?oc=5",
+   "published": "2026-12-27T21:01:54.000Z",
+   "feed": "Leveraged loans"
+  },
+  {
+   "headline": "Samson Resources - Oil and gas producer",
+   "source": "yespress.io",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBzbUFnUnVxZTFreEFHbmZTYTBoUVNvbmRKeVM2VXpyYWdDMTNFdUxfNnIwY3dfSmRISjRuUTNycnhxYmpTSmxvZVZDZmQ?oc=5",
+   "published": "2026-12-27T19:44:00.000Z",
+   "feed": "LBOs"
+  },
+  {
+   "headline": "20",
+   "source": "PitchBook",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DdGZCbmo4UnoySUwwU21WcmpKNFZkd2QxeTcwUjVwWUduZEdpaFE4ZTNmTWxpNTJlR3BtYnhxbFpKWlJuQ2J5SS1QRlZfVVJKX2RUUnM3VFVHUVJp?oc=5",
+   "published": "2026-12-27T19:35:50.000Z",
+   "feed": "PitchBook News"
+  },
+  {
+   "headline": "Be Like a Duck: Looking Back and Ahead on Private Credit",
+   "source": "KKR: A Leading Global Investment Firm",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OaTJqNFBEMF9RZmVkS25mRDVKRG5vc1BHNU04dURFOHNPOUpxeldsUEJvcFFZZkxZTmc0SzFQM1pyZElSampPTVVtdjB2bFFLMG5TVDhfb0FHS2dPT3lpNUQwYmJ4dkh6cFgyR2xOOA?oc=5",
+   "published": "2026-12-27T18:11:27.000Z",
+   "feed": "Private credit"
   }
  ]
 }
