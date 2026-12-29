@@ -79,6 +79,7 @@ header.top{display:flex; align-items:center; gap:14px; flex-wrap:wrap; padding-b
   background:#ffffff; border:1px solid var(--line); border-radius:8px;
 }
 .searchbox input::placeholder{color:var(--ink-3)}
+.searchbox input{-webkit-appearance:none; appearance:none}
 .searchbox input:focus{border-color:var(--line-2); outline:none; box-shadow:0 0 0 3px rgba(106,75,196,.13)}
 .searchbox svg{position:absolute; left:10px; top:50%; transform:translateY(-50%); color:var(--ink-3)}
 
