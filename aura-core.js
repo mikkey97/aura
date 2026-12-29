@@ -2018,7 +2018,11 @@ $("#tabs").addEventListener("pointercancel", ()=>endTabDrag(true));
 $("#tabs").addEventListener("contextmenu", e=>{ if(e.target.closest("button[data-v]")) e.preventDefault(); });
 $("#tabs").addEventListener("touchmove", e=>{ if(tabDrag.active) e.preventDefault(); }, {passive:false});
 document.addEventListener("keydown", e=>{ if(e.key==="Escape" && tabDrag.active) endTabDrag(true); });
-$("#q").addEventListener("input", e=>runSearch(e.target.value));
+$("#q").addEventListener("input", e=>{
+  // a browser's password autofill can drop the sign-in email in here without Mike touching it: ignore that
+  if(document.activeElement!==e.target){ e.target.value=""; $("#searchres").hidden=true; return; }
+  runSearch(e.target.value);
+});
 document.addEventListener("click", e=>{
   const f=e.target.closest("[data-asf]"); if(f){ asFilter=f.dataset.asf; renderAssignments(); return; }
   const ed=e.target.closest("[data-aed]"); if(ed){ const a=assignments.find(x=>x.id===ed.dataset.aed); if(a){ openAsForm(a); $("#as-form").scrollIntoView({block:"nearest"}); } return; }
