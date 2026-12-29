@@ -1228,7 +1228,9 @@ function renderMarkets(){
   // keep the header short; the full sourcing note stays on hover
   const asOf = String(markets.asOf||"");
   const short = asOf.split(/\.\s/)[0].replace(/\.$/,"");
-  $("#mkt-as").textContent = asOf ? `As of ${clip(short,48)}` : "";
+  // header shows the day the 6 AM job refreshed the card; each number's own data date stays in its hover note
+  const upd = markets.updated ? new Intl.DateTimeFormat("en-CA",{timeZone:"America/New_York"}).format(new Date(markets.updated)) : "";
+  $("#mkt-as").textContent = upd===TODAY ? `Updated today · ${niceDate(TODAY)}` : upd ? `Updated ${niceDate(upd)}` : (asOf ? `As of ${clip(short,48)}` : "");
   $("#mkt-as").title = [asOf, markets.source].filter(Boolean).join(" — ");
 }
 
