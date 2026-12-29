@@ -474,6 +474,7 @@ h2.h-bio::before{content:""; width:8px; height:8px; border-radius:2px; backgroun
 .ev-scope label{display:flex; gap:6px; align-items:center; font-size:12.5px; cursor:pointer}
 .ev-scope .lbl{width:100%}
 .tl-free.add{cursor:pointer}
+.tl-free.blank{background:transparent;border-color:transparent}   /* Looking Ahead: empty time stays empty */
 .tl-free.add:hover{border-color:rgba(37,99,201,.6); color:var(--blue); background:rgba(37,99,201,.06)}
 .tlm-row.click{cursor:pointer}
 
