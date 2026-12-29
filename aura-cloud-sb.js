@@ -541,7 +541,7 @@
     if (!btn || document.getElementById('sy-gkey') || !window.AuraCloud || !window.AuraCloud.geminiKey) return false;
     var box = document.createElement('div'); box.id = 'sy-gkey'; box.className = 'lbl';
     box.style.cssText = 'display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:8px 0';
-    box.innerHTML = '<span>Gemini key</span><input type="password" id="sy-gkey-in" autocomplete="off" placeholder="Paste your free Gemini API key" style="flex:1 1 220px;font:inherit;padding:6px 9px;border:1px solid var(--line);border-radius:8px">' +
+    box.innerHTML = '<span>Gemini key</span><input type="password" id="sy-gkey-in" autocomplete="off" data-1p-ignore data-lpignore="true" placeholder="Paste your free Gemini API key" style="flex:1 1 220px;font:inherit;padding:6px 9px;border:1px solid var(--line);border-radius:8px">' +
       '<button type="button" class="abtn ghost" id="sy-gkey-save">Save key</button><span id="sy-gkey-st"></span>' +
       '<a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Get your key</a>';
     var anchor = btn.closest('.aformbtns') || btn.parentNode; anchor.parentNode.insertBefore(box, anchor);
