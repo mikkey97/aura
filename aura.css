@@ -830,13 +830,13 @@ mark{background:rgba(180,83,9,.25); color:var(--ink); padding:0 2px; border-radi
 .tag.att-rel,.tag.att-leisure{color:var(--vio)} .tag.att-open{color:var(--good)}
 
 /* ---------- side menu (three-line button opens the list of tabs) ---------- */
-.menu-btn{display:inline-flex; align-items:center; gap:10px; height:40px; padding:0 14px 0 11px; border:1px solid var(--line); border-radius:10px;
+.menu-btn{display:inline-flex; align-items:center; gap:10px; height:40px; width:40px; padding:0; justify-content:center; flex:none; border:1px solid var(--line); border-radius:10px;
   background:var(--panel); color:var(--ink-2); cursor:pointer; font-family:var(--mono); font-size:10.5px; font-weight:500; letter-spacing:.12em; text-transform:uppercase; max-width:46vw}
 .menu-btn:hover{border-color:var(--line-2); color:var(--ink)}
 .menu-btn .bars{display:flex; flex-direction:column; gap:4px; flex:none}
 .menu-btn .bars i{display:block; width:18px; height:2px; border-radius:2px; background:var(--ink)}
-.menu-btn .cur-view{white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
-@media (max-width:640px){ .menu-btn{height:38px; padding:0 11px 0 9px; gap:8px} }
+.menu-btn .cur-view{display:none}
+@media (max-width:640px){ .menu-btn{height:38px; width:38px} }
 .drawer-scrim{position:fixed; inset:0; z-index:900; background:rgba(40,20,50,.32)}
 .drawer{position:fixed; top:0; left:0; bottom:0; z-index:901; width:min(290px,84vw); box-sizing:border-box;
   display:flex; flex-direction:column; padding:16px 14px calc(18px + env(safe-area-inset-bottom)); overflow-y:auto;
