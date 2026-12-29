@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generatedAt": "2026-12-28T22:17:12.923Z",
+ "generatedAt": "2026-12-29T00:08:14.150Z",
  "databaseSaved": true,
  "stories": [
   {
@@ -11,7 +11,7 @@
    "connections": [],
    "slot": "slok",
    "date": "2026-12-28",
-   "published": "2026-12-28T22:16:00.556Z",
+   "published": "2026-12-29T00:08:03.190Z",
    "tags": [
     "rates"
    ],
@@ -26,18 +26,118 @@
   {
    "id": "c5825b47a1dfe67cb2e1",
    "headline": "A roundup of the best stuff that got made in 2026...",
-   "summary": "",
-   "facts": [],
-   "connections": [],
+   "summary": "This Morning Brew newsletter from December 2026 provides quick business updates from Wall Street to Silicon Valley. The text contains no specific data or key numbers.",
+   "facts": [
+    "This Morning Brew newsletter from December 2026 provides quick business updates from Wall Street to Silicon Valley. The text contains no specific data or key numbers."
+   ],
+   "connections": [
+    "It lacks specific macroeconomic or financial data, offering no actionable insights for interest rates, credit markets, or deal-making."
+   ],
    "slot": "brew",
    "date": "2026-12-28",
-   "published": "2026-12-28T22:16:01.213Z",
+   "published": "2026-12-29T00:08:03.649Z",
    "tags": [],
    "feed": "Morning Brew",
    "sources": [
     {
      "name": "Morning Brew",
      "url": "https://www.morningbrew.com/issues/latest"
+    }
+   ]
+  },
+  {
+   "id": "f5ed6ab653fa27a1ce05",
+   "headline": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
+   "summary": "President Trump publicly labeled the Federal Reserve as the U.S.'s \"biggest and most dangerous enemy,\" demanding lower interest rates despite the central bank raising rates twice in the past three months.",
+   "facts": [
+    "President Trump publicly labeled the Federal Reserve as the U.S.'s \"biggest and most dangerous enemy,\" demanding lower interest rates despite the central bank raising rates twice in the past three months."
+   ],
+   "connections": [
+    "This political pressure challenges central bank independence, directly threatening volatility in borrowing costs, credit markets, and macro-driven deal-making."
+   ],
+   "slot": "rates",
+   "date": "2026-12-28",
+   "published": "2026-12-28T23:37:49.000Z",
+   "tags": [
+    "fed"
+   ],
+   "feed": "Federal Reserve",
+   "sources": [
+    {
+     "name": "ABC News - Breaking News, Latest News and Videos",
+     "url": "https://abcnews.com/Business/trump-federal-reserve-biggest-dangerous-enemy-us/story?id=139219725"
+    }
+   ]
+  },
+  {
+   "id": "6463a3a33191b0983c0a",
+   "headline": "NSSK Invests ¥66 Billion Before Committing to a Kobayashi Buyout",
+   "summary": "Japanese PE firm NSSK acquired an 11.89% voting stake in Kobayashi Pharmaceutical for ¥66.16 billion through block purchases, advancing a potential take-private transaction.",
+   "facts": [
+    "Japanese PE firm NSSK acquired an 11.89% voting stake in Kobayashi Pharmaceutical for ¥66.16 billion through block purchases, advancing a potential take-private transaction."
+   ],
+   "connections": [
+    "It illustrates strategic deal-making where acquiring a major block and securing shareholder cooperation agreements precedes a full buyout."
+   ],
+   "slot": "credit",
+   "date": "2026-12-28",
+   "published": "2026-12-29T00:01:32.000Z",
+   "tags": [
+    "lbo"
+   ],
+   "feed": "LBOs",
+   "sources": [
+    {
+     "name": "CEOWORLD magazine",
+     "url": "https://ceoworld.biz/2026/12/29/nssk-invests-%C2%A566-billion-before-committing-to-a-kobayashi-buyout/"
+    }
+   ]
+  },
+  {
+   "id": "471ce8ed2308f17fd28e",
+   "headline": "MPT Completes $866 Million Bank Credit Facility Refinancing",
+   "summary": "Medical Properties Trust refinanced its bank debt into an $866 million three-year facility, extending maturities to December 2029, reducing borrowings by about $100 million, and adding an undrawn $436 million revolving credit facility.",
+   "facts": [
+    "Medical Properties Trust refinanced its bank debt into an $866 million three-year facility, extending maturities to December 2029, reducing borrowings by about $100 million, and adding an undrawn $436 million revolving credit facility."
+   ],
+   "connections": [
+    "It showcases corporate liquidity management, debt maturity extension, and the high-cost pricing environment of credit markets using Term SOFR spreads."
+   ],
+   "slot": "credit",
+   "date": "2026-12-28",
+   "published": "2026-12-28T22:32:44.000Z",
+   "tags": [
+    "refi"
+   ],
+   "feed": "Refinancing",
+   "sources": [
+    {
+     "name": "Quantisnow",
+     "url": "https://www.quantisnow.com/insight/mpt-completes-866-million-bank-credit-facility-refinancing-6841448"
+    }
+   ]
+  },
+  {
+   "id": "fd2455e3cb5c17905ea5",
+   "headline": "Ares limits private credit fund redemptions to 5% of shares outstanding (ARES)",
+   "summary": "Ares Strategic Income Fund capped redemptions at 5% of shares after receiving tender requests for 11.9%, fulfilling 42.1% of those requests. This marks the fourth straight quarter of capped withdrawals, though tendered shares fell from 13.1% previously.",
+   "facts": [
+    "Ares Strategic Income Fund capped redemptions at 5% of shares after receiving tender requests for 11.9%, fulfilling 42.1% of those requests. This marks the fourth straight quarter of capped withdrawals, though tendered shares fell from 13.1% previously."
+   ],
+   "connections": [
+    "It highlights the illiquid nature of private credit, where asset-liability mismatches create redemption pressures and liquidity constraints for investors."
+   ],
+   "slot": "credit",
+   "date": "2026-12-28",
+   "published": "2026-12-28T16:58:47.000Z",
+   "tags": [
+    "private-credit"
+   ],
+   "feed": "Private credit",
+   "sources": [
+    {
+     "name": "Seeking Alpha",
+     "url": "https://seekingalpha.com/news/4686964-ares-limits-private-credit-fund-redemptions-to-5-of-shares-outstanding"
     }
    ]
   },
@@ -60,8 +160,8 @@
    "feed": "Refinancing",
    "sources": [
     {
-     "name": "TradingView",
-     "url": "https://www.tradingview.com/news/tradingview:46bd9b00cdd58:0-medical-properties-trust-inc-mpt-extends-bank-debt-maturities-to-december-2029/"
+     "url": "https://www.tradingview.com/news/tradingview:46bd9b00cdd58:0-medical-properties-trust-inc-mpt-extends-bank-debt-maturities-to-december-2029/",
+     "name": "TradingView"
     }
    ]
   },
@@ -84,104 +184,8 @@
    "feed": "LBOs",
    "sources": [
     {
-     "name": "Tokyo Brief",
-     "url": "https://tokyobrief.com/email/issue-2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "5ab60247eb59bd0e28bf",
-   "headline": "Trump says Fed a bigger enemy to US than China, Russia",
-   "summary": "President Trump criticized the Federal Reserve for raising interest rates, declaring it a worse enemy than China or Russia, despite the FOMC hiking rates twice by a quarter point this year.",
-   "facts": [
-    "President Trump criticized the Federal Reserve for raising interest rates, declaring it a worse enemy than China or Russia, despite the FOMC hiking rates twice by a quarter point this year."
-   ],
-   "connections": [
-    "It highlights intense political pressure on monetary policy, directly threatening higher borrowing costs and tighter credit conditions for debt markets."
-   ],
-   "slot": "rates",
-   "date": "2026-12-28",
-   "published": "2026-12-28T17:42:00.000Z",
-   "tags": [
-    "fed"
-   ],
-   "feed": "Federal Reserve",
-   "sources": [
-    {
-     "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
-     "name": "The Hill"
-    }
-   ]
-  },
-  {
-   "id": "105c57d6261e46e17fe4",
-   "headline": "Elon Musk tipped to invest in Man Utd amid trend and after billionaire's admission",
-   "summary": "Manchester United may seek minority investment by 2027 to help fund a new £2bn stadium, amid £1.29bn of debt and a wider Premier League trend. Elon Musk is tipped as a potential consortium investor.",
-   "facts": [
-    "Manchester United may seek minority investment by 2027 to help fund a new £2bn stadium, amid £1.29bn of debt and a wider Premier League trend. Elon Musk is tipped as a potential consortium investor."
-   ],
-   "connections": [
-    "It highlights how mega-cap sports infrastructure projects require complex private equity and high-net-worth deal-making structures to access capital markets."
-   ],
-   "slot": "credit",
-   "date": "2026-12-28",
-   "published": "2026-12-28T20:15:05.000Z",
-   "tags": [
-    "lbo"
-   ],
-   "feed": "LBOs",
-   "sources": [
-    {
-     "url": "https://www.aol.co.uk/articles/elon-musk-tipped-invest-man-201505000.html",
-     "name": "AOL.co.uk"
-    }
-   ]
-  },
-  {
-   "id": "92a044274767fcc5a2dc",
-   "headline": "1819 News files for Chapter 11 bankruptcy, says it will keep publishing after $7 million defamation verdict",
-   "summary": "1819 News filed for Subchapter V Chapter 11 bankruptcy to unfreeze bank accounts and maintain operations following a $7 million defamation judgment, which included $1 million in compensatory and $6 million in punitive damages.",
-   "facts": [
-    "1819 News filed for Subchapter V Chapter 11 bankruptcy to unfreeze bank accounts and maintain operations following a $7 million defamation judgment, which included $1 million in compensatory and $6 million in punitive damages."
-   ],
-   "connections": [
-    "It shows how sudden liabilities force firms into bankruptcy to halt creditor account garnishments and unfreeze funds to pay vendors."
-   ],
-   "slot": "credit",
-   "date": "2026-12-28",
-   "published": "2026-12-28T19:40:47.000Z",
-   "tags": [
-    "distressed"
-   ],
-   "feed": "Restructuring",
-   "sources": [
-    {
-     "url": "https://yellowhammernews.com/1819-news-files-for-chapter-11-bankruptcy-says-it-will-keep-publishing-after-7-million-defamation-verdict/",
-     "name": "Yellowhammer News"
-    }
-   ]
-  },
-  {
-   "id": "cf23f3d535b639f4aaff",
-   "headline": "Arbitrage CLO from Symphony raises $457.2 million",
-   "summary": "Symphony Alternative Asset Management raised $457.2 million through a CLO backed by senior secured leveraged loans, arranged by SMBC Nikko Securities across nine tranches, with senior A1 notes offering a 6.00% interest rate.",
-   "facts": [
-    "Symphony Alternative Asset Management raised $457.2 million through a CLO backed by senior secured leveraged loans, arranged by SMBC Nikko Securities across nine tranches, with senior A1 notes offering a 6.00% interest rate."
-   ],
-   "connections": [
-    "It highlights active structured finance deal-making and credit market liquidity via tiered, rated tranches backed by leveraged loan portfolios."
-   ],
-   "slot": "credit",
-   "date": "2026-12-28",
-   "published": "2026-12-28T18:04:18.000Z",
-   "tags": [
-    "lev-loans"
-   ],
-   "feed": "Leveraged loans",
-   "sources": [
-    {
-     "url": "https://asreport.americanbanker.com/news/arbitrage-clo-from-symphony-raises-457-2-million",
-     "name": "Asset Securitization Report"
+     "url": "https://tokyobrief.com/email/issue-2026-12-28",
+     "name": "Tokyo Brief"
     }
    ]
   }
@@ -195,10 +199,24 @@
  },
  "latest": [
   {
-   "headline": "Medical Properties Trust, Inc. (MPT) Extends Bank Debt Maturities to December 2029",
-   "source": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZl9xZEFoZlF5M1hPNzVlaUxOYzVPSWtNN0kxdVgxcWQxcm9YSDN2eGt4NWZvN0JTdktpTEViM3ZyR0l1THNKd3p4NXVSOEZfSDZSTnhTSE9WTnNfeTNKTk9WMUR4VFkxeG9JcXhSZV9NbU4tUFJYUHVyNjVfbHAtQnFzaC1oc3JzRFctUU5Cclh4Y1I5T19RRU1Uc1REM21pTDk0NWdFVzZTOFJ6X3dFWmlpZUtZSjBTOTY0d015bGwzSnhJc3d4bTVuVm5pdG4wQmFjMWREMA?oc=5",
-   "published": "2026-12-28T21:30:00.000Z",
+   "headline": "NSSK Invests ¥66 Billion Before Committing to a Kobayashi Buyout",
+   "source": "CEOWORLD magazine",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRVhOSkJDalZiNzdyaGN1R1RsZHhuNzNNc1AyTkRxNEI3V0xoazNPc0x4OTlKUXBYRndBUzJpVlh5Yjd6dFpDdVZEM0ZVcXNpM3hibmk4V2FraXBRVV9kbHNCYWprUDV6Q1c1cU4xMXpsYzhwTkFCQWEyOVNaMnVXS0hSSHEtNVhNRHNtUTJ4OG1ZeFNrV0hkOEM1TVZtZzRDNUtVaw?oc=5",
+   "published": "2026-12-29T00:01:32.000Z",
+   "feed": "LBOs"
+  },
+  {
+   "headline": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSW9VWDRaVjBWaTlZeVZTd0tEaFJvaXVmdkI4X2hRenlaQzYzTHR2Z2IyYU5RaFN4N1RxanZmRUtUMkpGSzlVVXp1V2ZYV2syVXZJTEtZSFZVT0NYd3BWN2VlUGRLN2xqb3VyVGZ0ekhhR0Vha2tBTkNONUFYQnBfZHI4T2U2NzhWTkNkeW5rcW1wNFI2QVNhVmpUODHSAaIBQVVfeXFMTXprS1FCQUxHV0w4c2hjUkpvN2pDb0Q0UG93eVVSTEVPdDVMMG50OWQ1VC1GRVZWYk1mMlQyeUdKS0dVYm9kS3JZZVdoT20wVGpRUTZoUnJneFJYVV9yQ2hHUGFoQnJRek9fSHN0SlhZY3NWM1VoNEVRY0dNMmxiNE9OcFFjcndZWm82Y3dXbDVlOTJlUjh3N193THRRZzFtcTV3?oc=5",
+   "published": "2026-12-28T23:37:49.000Z",
+   "feed": "Federal Reserve"
+  },
+  {
+   "headline": "MPT Completes $866 Million Bank Credit Facility Refinancing",
+   "source": "Quantisnow",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeGN0ZlR2ejNwMktEbllUTkZ6UGZwMlRCczVmX01IUmZUNTFVRlA2ZGpQanZTR3BkM1RkM3doUEsxWmhqOElRSkZtOVVabXpjSXFhQndkSVJ2QlNmWjQwV1ByUUhZbnFGQWZkNXNCOGN4QWVOWlh1LWhkdnIxWnZKZFo2VkdOOUZSRDBOM0xvT3NrTFQzUGN5NVpWcmQ1dXRDbFln?oc=5",
+   "published": "2026-12-28T22:32:44.000Z",
    "feed": "Refinancing"
   },
   {
@@ -230,11 +248,18 @@
    "feed": "Federal Reserve"
   },
   {
-   "headline": "Canada ETF Inflows Top $200 Billion, Equity & Income Funds Lead",
-   "source": "ETF Database",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTXBzWk13SEMzYTBTbnhyVEdJQ3VFS01CbXlYN1NTTDJ1eWtlUW92T29MVHlTaXRSSlNqNldhSWEzUDRFM3o0NmZzTDFMWER4U0hIZUpKZlp5azRCWmNXN1FwZHB2NjFGcXJEWEF0dTU0cFcyeUhhR1dBVUZ1d0RLRENLdVJqeW5Iby03eUEwNHpaUkE?oc=5",
-   "published": "2026-12-28T17:25:27.000Z",
-   "feed": "CLOs"
+   "headline": "Ares limits private credit fund redemptions to 5% of shares outstanding (ARES)",
+   "source": "Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUVQ4ME5oSEFSRjJURDhCc0RUZWMtQkFKSmlka0VYX3RRc3BReW9Qa1Nub0lQYTByaHB2RE55TmlLR05fZHU4SzF5NWgtbVNHdnJjb0pmWS1qZEZEMGVraWw1MTctUHduTEpwZVlNc245MGlraUFXeEliaXJCZ2M5RGJLNG82T01RTU83dURJVmJXTXBDMVIzWmtxbFp1YWdKdkh0VUN6NS1qaDBy?oc=5",
+   "published": "2026-12-28T16:58:47.000Z",
+   "feed": "Private credit"
+  },
+  {
+   "headline": "Here's Why Investors Should Hold Houlihan Lokey Stock for Now",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbkFzLVpCeEVJSVFpbEJnejBzMk1ubzEtZVpRZ3JBaWktZ1VOY0dQeC1XVFJWR0J6d0lTaGZsUmxDcVFIVnV4Mk1tU2JxaExtVmZOTi1TUkQzR2phNEpuRUdtWExjcnhqUXM0UHFCRmVBRVhVWXhiXzAxal9DQjFoYkJmODUza2ozZzk2R2hERTBOUDZlWFI1ZDRkemwzMWF0b3Jxa2hFUkR4bzFXVHd5X1VkQ2ZBLVBh?oc=5",
+   "published": "2026-12-28T16:42:00.000Z",
+   "feed": "Houlihan Lokey"
   },
   {
    "headline": "Trump calls Federal Reserve the US's 'biggest, most dangerous enemy'",
@@ -244,11 +269,18 @@
    "feed": "Federal Reserve"
   },
   {
-   "headline": "CLO Market’s ‘Next Version’ Fueled by Wall Street-Backed Startup",
-   "source": "Asset Securitization Report",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaFI5aG9YR3cxV005QXR5b2VZcnFjbENZYVNLOEZTRHh3UFg5UUpURllnZVJMOW9Xb0IwUU9WU09odEhmSVlnUk5NTlc2V0cwWjUtY0d0TUtzTmF0NlZnMUQ5RTA4cDUwLVRTbEJLa25IalNnXzRWZE11LW1jc1pQdk5fWWlsaExlQ21oN2R3TmRfQi12VTBVUTJVM1h1OGtlWWtKTFVSQTR3Zk5WYkRrZ2lsMVpHQQ?oc=5",
-   "published": "2026-12-28T14:44:12.000Z",
-   "feed": "Leveraged loans"
+   "headline": "® ABB Bank offers high-yield bonds in AZN and USD through an auction for the first time",
+   "source": "Azərtac",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNa3NlNC1EMUtoRXA1RUJIQXZFcTZPNXlPbm44c0JzUkhGNXFKX3ktcTg0SG9WbWtydUdBVzJGV1dSdDZDbWNBQ1U2WElZbERsY1laTDBYaWRyQUhna05JUTIwdzdyQS1tX29qWEdZbkJDMTJQeElTLTJqVDR6N19nTzJzQnRCNnAxYWpXSDJPRlNITjIwR0R0NktROG1FNklhZnc4ZTNZZzFxc1B5WHBLaktFcGJ0bVpfY3l2MGI3UQ?oc=5",
+   "published": "2026-12-28T15:40:00.000Z",
+   "feed": "High-yield bonds"
+  },
+  {
+   "headline": "The Takeaway: A Q&A With Christian Keller on Navigating the New European Private Equity Market",
+   "source": "Houlihan Lokey",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTkliX1J3ckJFNjZ5SWVDbzdCbGF0SjdWeWQzRzJsd3hWcTJ4WkpKUmROYVVlXzJEYXBIVXl2ZEt1Rm1hMUY0eFNoVnJGRHkwS0xMWVFrb3NReDlsTGR1TTdrUXNKbmhMRl9FUlQ3QnRmWTFFUFBEdG4xQlhIQ0c5d0R3eTRwcTMtbVBTaXNHVzJxMkdOWUVBNXZrcV83cEV4WVlfOU9qd01qNmd0dk9HUUlLZlVUS0h1U0g4SlRCWkJUSnpSWHFTR0xB?oc=5",
+   "published": "2026-12-28T14:37:05.000Z",
+   "feed": "Houlihan Lokey"
   },
   {
    "headline": "How a Haveli Take-Private and an Ares Buyout Lit up Christmas Eve Trading",
@@ -265,20 +297,6 @@
    "feed": "Private credit"
   },
   {
-   "headline": "Issue 2026-12-28: One yen for Kakaku.com, ¥1.65tn for fuel",
-   "source": "Tokyo Brief",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4R3VSdmJMTm9DTWxHYXRDSUdSR2RzbHJfdmxrWHk3LVZuTV9hd19OS1JGenZfSGltWlB4Y09NcHlWbC10YnJsNnFTWkJDMkMzVFdXSS0zYk4?oc=5",
-   "published": "2026-12-28T13:54:43.000Z",
-   "feed": "LBOs"
-  },
-  {
-   "headline": "Mountain Point closes second quant-driven CLO backed by Octaura data - Bloomberg",
-   "source": "Investing.com India",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUkhXRHY0MDYyRkJCYkt5dk5jSVh6ZXVHQkpIRXdHckRDYXRmS1dCWTZoV0t2VWtTUmY0NVRjTlY3OHdydU01TnFCSUY1TFViamQ5XzZjcFN5SlozdFZwcGctZHBtRm1SdHgyX3hvZjBwMGNaNEJzMm1MWFBlR2Y1RTBOTHEwQnRTSTNILU03VlVvdDhVY1BzV1BfdVNua0lrRTdlNWxxczkxS0R5ajFLd0p4ZGRCTExCODRMT2ZGc2E3Y0wyOGxVVHlpUTh0dEoxcnlDSVB3?oc=5",
-   "published": "2026-12-28T13:32:22.000Z",
-   "feed": "CLOs"
-  },
-  {
    "headline": "Fitch North American Credit Outlook: AI Investment, Rates and Risks - News and Statistics",
    "source": "IndexBox",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNM2pzRl81RG9NaXpQaTFHUE5KYjNwUGFhVmhhQWtIaVNweGRwbmZYaDd0R3hoZERsRHhvcF9DaENBSWtEMVJxUzJ1OUk5THBtSmVNN1FBX2o4dG1PeEtaUGJyQzk2djQ5V0Q5cF85QXA2Sk9MSm1yVWVuWU1CMkc1U2xUbk1DLVRXZl9MdFlpOVd0QkJpUUY0a0pjb2RkQzEwOGkzalRwQXlxS0dOUU0yYw?oc=5",
@@ -291,20 +309,6 @@
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWG80SkpBenZzRXBsSnVtcVB5SHhiWWM2eVN1ME11UG1IRXdfcXM3cWJYeW9xTlBVSllRSkJhWEY1Qy1zaEhQd2tvMUJyNGR1Z2lVZ21kd1ZaeUNIZFR3UU5DaDVUSlQ3XzJQa25uUUQtWHhjc3p6QlpwT196OWx4T0czZ0pNQ0FiZEo2ZUY0NVA0RU9OMWtnRW81aEVMdw?oc=5",
    "published": "2026-12-28T11:38:00.000Z",
    "feed": "Refinancing"
-  },
-  {
-   "headline": "The Annual List of Lists",
-   "source": "Morning Brew",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jbGtYWmg5bVd3R3RSRWQ1LWFENDBIblJsVy1Ib1JiX3NkQnZLWFRIUEV0NHlCeWsxSDdmUGtEdzQ3RW5vZ1JWMjZHYjJfR19IU0NmRnBSZlRnWlVCdkxTM0tWWUV4OFNuSGJn?oc=5",
-   "published": "2026-12-28T11:01:06.000Z",
-   "feed": "Morning Brew"
-  },
-  {
-   "headline": "Economists Raise 2027 Inflation, Interest Rate Fears Ahead of New Year",
-   "source": "Newsweek",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSmdYanNNdWhWMHFSSWpHOWdxc05uNm4wTTZjY0htYTRuQUR1X19Oai1PUk8tVWpueDkzZWlfcGtWRk9qUVFuaTZzdk83SEFGc3Fkb2ljY1NPNlNfOWNBb2RxU09HX3NoZDF1ZmZpTFB5QnJRSndqeHJOUlZwQkNES3l0T1huZHlXM3JuUGgxM1FfX1pSdUpDTmVBZmhhemVaTzdFTUV3?oc=5",
-   "published": "2026-12-28T10:49:00.000Z",
-   "feed": "Inflation"
   }
  ]
 }
