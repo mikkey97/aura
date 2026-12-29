@@ -4,8 +4,9 @@
    Where things come from:
    - Emerging problems: the 6 AM job reads your problem-spotting Google Alerts (config/oppfeeds),
      sorts real asks from noise and groups them (state/opps). Only real saved posts back a problem.
-   - Research: the Supabase function "opps-research" (holds the Gemini key; Google Search grounding)
-     returns a card only if 2+ independent verified sources back it and one is from the last 90 days.
+   - Research: the Supabase function "opps-research" (holds the Gemini key). On the free tier there is no
+     web search: evidence is only the real posts your alerts collected, and competitors are marked "not checked".
+     It returns a card only if 2+ independent sites back it and one post is from the last 90 days.
    - What leaves AURA: the problem sentence, public post links, and your research profile
      (likes, dislikes, skills, hours, ideas to skip). Never your name, money, classes, calendar or people.
    Data (your account only): opps/<id>, oppasks/<id>, state/opps, state/oppusage, prefs/opps, config/oppfeeds.
@@ -138,6 +139,16 @@
   function skipList() { return opps.filter(function (o) { return o.status === 'dismissed' || o.status === 'saved' || o.status === 'dev'; }).map(function (o) { return o.title; }).slice(0, 30); }
 
   /* ---------- research ---------- */
+  /* The real posts your alerts collected in the last 45 days (public links + one-line problem). */
+  function collectedPosts() {
+    if (!DB) return Promise.resolve([]);
+    var cut = new Date(Date.now() - 45 * 864e5).toISOString();
+    return DB.collection('oppasks').get().then(function (s) {
+      return list(s).filter(function (a) { return a.verdict === 'ask' && (a.published || a.firstSeen || '') >= cut; })
+        .sort(function (a, b) { return String(b.published || b.firstSeen).localeCompare(String(a.published || a.firstSeen)); }).slice(0, 120)
+        .map(function (a) { return { url: a.url, title: a.title, snippet: a.snippet, published: a.published, problem: a.problem }; });
+    }).catch(function () { return []; });
+  }
   function invoke(body) {
     if (!window.AuraCloud || !window.AuraCloud.invoke) return Promise.reject(new Error('This AURA build can\'t reach the research function yet. Reload the page.'));
     return window.AuraCloud.invoke(FN, body);
@@ -151,7 +162,9 @@
     var d = etDate();
     save('state/oppusage', { date: d, research: usedToday() + 1, total: (usage.total || 0) + 1, lastAt: new Date().toISOString() }).catch(function () {});
     var profile = { likes: prof.likes || '', dislikes: prof.dislikes || '', skills: prof.skills || '', hours: prof.hours || null, skip: skipList() };
-    invoke({ mode: 'research', problem: problem, asks: asks || [], profile: profile }).then(function (res) {
+    collectedPosts().then(function (pool) {
+      return invoke({ mode: 'research', problem: problem, asks: asks || [], pool: pool, profile: profile });
+    }).then(function (res) {
       busy = null;
       if (!res || !res.ok) { flash = { cls: 'bad', msg: (res && res.error) || 'Research failed.' }; render(); return; }
       if (!res.card) {
@@ -190,8 +203,8 @@
     return '<div class="card pad sec"><div class="op-head"><div><h1>Opportunities</h1>' + statusLine() + '</div></div>' +
       '<form class="op-form" id="op-form"><input id="op-q" maxlength="400" placeholder="Research a problem, e.g. “landlords chasing late rent by text”" autocomplete="off"' + (busy ? ' disabled' : '') + '>' +
       '<button class="op-btn go" type="submit"' + (busy || left <= 0 ? ' disabled' : '') + '>Research</button></form>' +
-      '<div class="op-note" style="color:var(--ink-3)">' + left + ' of ' + DAILY_LIMIT + ' research runs left today · each takes about a minute · free Gemini tier</div>' +
-      (busy ? '<div class="op-note"><span class="spin"></span>Researching “' + esc(busy.problem.slice(0, 90)) + '” — searching, then checking every source…</div>' : '') +
+      '<div class="op-note" style="color:var(--ink-3)">' + left + ' of ' + DAILY_LIMIT + ' research runs left today · uses only posts your alerts collected (no web search, free)</div>' +
+      (busy ? '<div class="op-note"><span class="spin"></span>Researching “' + esc(busy.problem.slice(0, 90)) + '” — matching your collected posts, then checking each link…</div>' : '') +
       (flash ? '<div class="op-note ' + flash.cls + '">' + esc(flash.msg) + '</div>' : '') + '</div>';
   }
   function discoveryCard() {
@@ -226,7 +239,9 @@
       return '<div>' + esc(WL[p.k]) + ' <span style="color:var(--ink-3)">' + p.v + '/5' + (note ? ' · ' + esc(note) : '') + '</span></div><div>' + p.pts + ' / ' + p.max + '</div>'; }).join('') + '</div>';
     if ((o.evidence || []).length) h += '<div class="op-sec"><h4>Evidence people have this problem</h4><ul>' + o.evidence.map(function (e) { return '<li>' + lab(e.type) + esc(e.point) + srcRef(o, e.src) + '</li>'; }).join('') + '</ul></div>';
     if ((o.payment || []).length) h += '<div class="op-sec"><h4>Willingness to pay</h4><ul>' + o.payment.map(function (e) { return '<li>' + lab(e.type) + esc(e.point) + (e.src ? srcRef(o, e.src) : '') + '</li>'; }).join('') + '</ul></div>';
-    if ((o.competitors || []).length) h += '<div class="op-sec"><h4>Competitors</h4><ul>' + o.competitors.map(function (c) { var s = c.src && (o.sources || [])[c.src - 1]; return '<li><b>' + (s ? link(s.url, c.name) : esc(c.name)) + '</b> · ' + esc(c.price) + (c.gap ? ' — ' + esc(c.gap) : '') + '</li>'; }).join('') + '</ul></div>';
+    if ((o.competitors || []).length) h += '<div class="op-sec"><h4>Competitors</h4><ul>' + o.competitors.map(function (c) { var s = c.src && (o.sources || [])[c.src - 1];
+      return '<li>' + (s ? '' : '<span class="lab assume">Not checked</span>') + '<b>' + (s ? link(s.url, c.name) : esc(c.name)) + '</b>' + (s && c.price ? ' · ' + esc(c.price) : '') + (c.gap ? ' — ' + esc(c.gap) : '') + '</li>'; }).join('') + '</ul>' +
+      (o.competitors.some(function (c) { return !c.src; }) ? '<div class="op-src">From Gemini\'s general knowledge, not looked up. Check before relying on it.</div>' : '') + '</div>';
     if (o.solution) h += '<div class="op-sec"><h4>Simplest product</h4><p><span class="lab ai">AI interpretation</span>' + esc(o.solution) + '</p></div>';
     if (o.distribution) h += '<div class="op-sec"><h4>Reaching users without selling</h4><p><span class="lab ai">AI interpretation</span>' + esc(o.distribution) + '</p></div>';
     if (o.whyFits) h += '<div class="op-sec"><h4>Why it fits you</h4><p><span class="lab ai">AI interpretation</span>' + esc(o.whyFits) + '</p></div>';
