@@ -1900,7 +1900,35 @@ function show(v){
   document.querySelectorAll("#tabs button").forEach(b=>b.setAttribute("aria-selected", String(b.dataset.v===v)));
   document.querySelectorAll(".panel").forEach(p=>p.hidden = p.id!=="v-"+v);
   try{ localStorage.setItem("pos.view", v); }catch(e){}
+  setCurView(v);
+  closeDrawer();
 }
+/* ---------- side menu: the three-line button opens the list of tabs ---------- */
+function setCurView(v){
+  const b=document.querySelector('#tabs button[data-v="'+v+'"]'), el=$("#cur-view");
+  if(!el) return;
+  let t=""; if(b){ b.childNodes.forEach(n=>{ if(n.nodeType===3) t+=n.textContent; }); }
+  el.textContent = t.trim() || "Menu";
+}
+function dragOn(){ try{ return !!tabDrag.active; }catch(e){ return false; } }
+function openDrawer(){
+  document.body.classList.add("drawer-open");
+  $("#drawer-scrim").hidden=false; $("#drawer").setAttribute("aria-hidden","false");
+  $("#menu-btn").setAttribute("aria-expanded","true");
+  const cur=document.querySelector('#tabs button[aria-selected="true"]')||document.querySelector("#tabs button");
+  setTimeout(()=>{ try{ cur && cur.focus({preventScroll:true}); }catch(e){} }, 60);
+}
+function closeDrawer(){
+  if(!document.body.classList.contains("drawer-open")) return;
+  if(dragOn()) return;
+  document.body.classList.remove("drawer-open");
+  $("#drawer-scrim").hidden=true; $("#drawer").setAttribute("aria-hidden","true");
+  $("#menu-btn").setAttribute("aria-expanded","false");
+}
+$("#menu-btn").addEventListener("click", ()=>document.body.classList.contains("drawer-open") ? closeDrawer() : openDrawer());
+$("#drawer-x").addEventListener("click", closeDrawer);
+$("#drawer-scrim").addEventListener("click", closeDrawer);
+document.addEventListener("keydown", e=>{ if(e.key==="Escape" && !dragOn()) closeDrawer(); });
 $("#tabs").addEventListener("click", e=>{
   const b=e.target.closest("button[data-v]");
   if(b && b===tabDrag.dropped){ tabDrag.dropped=null; return; }   // the click that ends a drag isn't a tab switch
@@ -1957,15 +1985,15 @@ $("#tabs").addEventListener("pointermove", e=>{
   const nav=$("#tabs"), me=tabDrag.el;
   const others=[...nav.querySelectorAll("button[data-v]")].filter(b=>b!==me);
   // drop before the first tab whose centre is past the pointer (works when tabs wrap or scroll)
+  // the tabs are a vertical list in the side menu: drop before the first tab whose middle is below the pointer
   let target=null;
   for(const o of others){ const r=o.getBoundingClientRect();
-    const sameRow = e.clientY>=r.top-12 && e.clientY<=r.bottom+12;
-    if((sameRow && e.clientX < r.left+r.width/2) || e.clientY < r.top-12){ target=o; break; } }
+    if(e.clientY < r.top+r.height/2){ target=o; break; } }
   if(target){ if(me.nextElementSibling!==target) nav.insertBefore(me, target); }
   else if(nav.lastElementChild!==me) nav.appendChild(me);
-  // keep the lifted tab in view on a narrow, scrolling tab bar
-  const nr=nav.getBoundingClientRect();
-  if(e.clientX < nr.left+30) nav.scrollLeft -= 12; else if(e.clientX > nr.right-30) nav.scrollLeft += 12;
+  // keep the lifted tab in view in a long, scrolling menu
+  const dr=$("#drawer"), drr=dr.getBoundingClientRect();
+  if(e.clientY < drr.top+40) dr.scrollTop -= 12; else if(e.clientY > drr.bottom-40) dr.scrollTop += 12;
 });
 $("#tabs").addEventListener("pointerup", ()=>endTabDrag(true));
 $("#tabs").addEventListener("pointercancel", ()=>endTabDrag(true));
