@@ -1925,8 +1925,26 @@ function closeDrawer(){
   $("#drawer-scrim").hidden=true; $("#drawer").setAttribute("aria-hidden","true");
   $("#menu-btn").setAttribute("aria-expanded","false");
 }
-$("#menu-btn").addEventListener("click", ()=>document.body.classList.contains("drawer-open") ? closeDrawer() : openDrawer());
-$("#drawer-x").addEventListener("click", closeDrawer);
+/* on a computer (900px and wider) the button turns a docked menu on and off; on a phone it slides in */
+const deskMQ = window.matchMedia("(min-width:900px)");
+function setSide(on){
+  document.body.classList.toggle("side-on", on);
+  try{ localStorage.setItem("pos.side", on?"1":"0"); }catch(e){}
+  syncMenuAria();
+}
+function syncMenuAria(){
+  const open = deskMQ.matches ? document.body.classList.contains("side-on") : document.body.classList.contains("drawer-open");
+  $("#menu-btn").setAttribute("aria-expanded", String(open));
+  $("#drawer").setAttribute("aria-hidden", String(!open));
+}
+try{ if(localStorage.getItem("pos.side")==="1") document.body.classList.add("side-on"); }catch(e){}
+syncMenuAria();
+deskMQ.addEventListener("change", ()=>{ if(deskMQ.matches) closeDrawer(); syncMenuAria(); });
+$("#menu-btn").addEventListener("click", ()=>{
+  if(deskMQ.matches) return setSide(!document.body.classList.contains("side-on"));
+  document.body.classList.contains("drawer-open") ? closeDrawer() : openDrawer();
+});
+$("#drawer-x").addEventListener("click", ()=>{ if(deskMQ.matches) setSide(false); else closeDrawer(); });
 $("#drawer-scrim").addEventListener("click", closeDrawer);
 document.addEventListener("keydown", e=>{ if(e.key==="Escape" && !dragOn()) closeDrawer(); });
 $("#tabs").addEventListener("click", e=>{
