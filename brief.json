@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generatedAt": "2026-12-29T01:38:17.006Z",
+ "generatedAt": "2026-12-29T01:42:56.661Z",
  "databaseSaved": true,
  "stories": [
   {
@@ -11,7 +11,7 @@
    "connections": [],
    "slot": "slok",
    "date": "2026-12-28",
-   "published": "2026-12-29T01:38:12.856Z",
+   "published": "2026-12-29T01:42:51.366Z",
    "tags": [
     "rates"
    ],
@@ -26,16 +26,12 @@
   {
    "id": "c5825b47a1dfe67cb2e1",
    "headline": "A roundup of the best stuff that got made in 2026...",
-   "summary": "SKIP",
-   "facts": [
-    "SKIP"
-   ],
-   "connections": [
-    "SKIP"
-   ],
+   "summary": "",
+   "facts": [],
+   "connections": [],
    "slot": "brew",
    "date": "2026-12-28",
-   "published": "2026-12-29T01:38:13.120Z",
+   "published": "2026-12-29T01:42:51.698Z",
    "tags": [],
    "feed": "Morning Brew",
    "sources": [
@@ -64,8 +60,8 @@
    "feed": "Restructuring",
    "sources": [
     {
-     "name": "WBOC TV",
-     "url": "https://www.wboc.com/online_features/press_releases/chapter-11-bankruptcy-how-to-protect-your-business-from-unpaid-invoices/article_b9eb901d-3120-583d-b85b-cedffd574eb5.html"
+     "url": "https://www.wboc.com/online_features/press_releases/chapter-11-bankruptcy-how-to-protect-your-business-from-unpaid-invoices/article_b9eb901d-3120-583d-b85b-cedffd574eb5.html",
+     "name": "WBOC TV"
     }
    ]
   },
@@ -234,18 +230,18 @@
    "feed": "Restructuring"
   },
   {
-   "headline": "Chapter 11 Bankruptcy: How to Protect Your Business From Unpaid Invoices",
-   "source": "WBOC TV",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQeWkwOTM5QjBBTWJCWGNGb1E2MG51OW9KVjQtbEVTa2xqSDJ2SE5KQjA2V0tQeHk5TTNyUWthT2liVXVQVDJlelMtc1pmYUJQMkdvR1Y3TzEwdDNDYk1zQ1oyQWp3TDlkZVo2Rlo4Q1NwaTN2RWF2cEMxdTltbDFCakJUdTAzeXhPZ1A1RlNlWng1V2FIYkF2TGdXTXpBc0t5M0RKajBzVmc1XzlaN0dUWXdwdFlvWkR6ZjhtLWtLTlhRNjFTdFFqSUk2Wlo5LVdHUmhoQ01lMlY2YVFtaW5fOU96V01yTU92dFJvZ2FJaVdmWnd1QnlDUFMzOW8wdmNsVmtj?oc=5",
-   "published": "2026-12-28T20:46:00.000Z",
-   "feed": "Restructuring"
-  },
-  {
    "headline": "US Treasury Yields Rise After Weak Auction Demand",
    "source": "Finimize",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMmtiWEhRN3FFdWlIeVdwNGhBRGIzNU5MQUs3U2NzR0k5bVJNaTF5OTMtYzVUbjZNeHByYUh1T2xnY1p4bUt0cUt5bmpaNjZ4UFlCS2hzQXBUeHhJaTVBTlBWQTlSX2ZpXzlraHJsYWkzQl82QnViQlhma3RYZU43Q1AyLWM?oc=5",
    "published": "2026-12-28T20:07:30.000Z",
    "feed": "Treasury yields"
+  },
+  {
+   "headline": "1819 News files for Chapter 11 bankruptcy, says it will keep publishing after $7 million defamation verdict",
+   "source": "Yellowhammer News",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeW1oTkpjXzJJdzM2aTltM2JvX2JLdVRWLWxnWUllVlpKNjVPOGFhTGNTNEN5MFBOLVRFcVVaeDBxNnJ5b3JNUTRkaTNxSVc1M0xtMWNYYzNjTXhFOWthNktJRFZmSmhsVHRlYjdkRGFSY3JHT2ZIbUc5MDFROXJocnJoSm9scnRfdW9BNjFzdGZmamhxMGpieWpkVlczYlpiV0czYUJCWGZhc21xZS1JN3IxT1lMVWlYLXBnWnBXS0FiVnRQWlBENmF6QU5vbkZj?oc=5",
+   "published": "2026-12-28T19:40:47.000Z",
+   "feed": "Restructuring"
   },
   {
    "headline": "Reston Government Services Company Files Chapter 11",
