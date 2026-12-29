@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generatedAt": "2026-12-29T17:44:36.237Z",
+ "generatedAt": "2026-12-29T19:53:05.929Z",
  "databaseSaved": true,
  "stories": [
   {
@@ -11,7 +11,7 @@
    "connections": [],
    "slot": "slok",
    "date": "2026-12-29",
-   "published": "2026-12-29T17:41:28.625Z",
+   "published": "2026-12-29T19:52:43.192Z",
    "tags": [
     "rates"
    ],
@@ -31,13 +31,85 @@
    "connections": [],
    "slot": "brew",
    "date": "2026-12-29",
-   "published": "2026-12-29T17:41:28.970Z",
+   "published": "2026-12-29T19:52:43.512Z",
    "tags": [],
    "feed": "Morning Brew",
    "sources": [
     {
      "name": "Morning Brew",
      "url": "https://www.morningbrew.com/issues/latest"
+    }
+   ]
+  },
+  {
+   "id": "effa9b4085762a0151e2",
+   "headline": "Key questions facing the Federal Reserve in 2027, from inflation to interest rates",
+   "summary": "The Federal Reserve plans two more rate hikes in 2027 to lower stubborn inflation currently at 3.7%, despite facing political pressure from President Trump to cut rates.",
+   "facts": [
+    "The Federal Reserve plans two more rate hikes in 2027 to lower stubborn inflation currently at 3.7%, despite facing political pressure from President Trump to cut rates."
+   ],
+   "connections": [
+    "This policy conflict directly impacts borrowing costs, credit availability, and the valuation environment for corporate deal-making."
+   ],
+   "slot": "rates",
+   "date": "2026-12-29",
+   "published": "2026-12-29T19:29:14.000Z",
+   "tags": [
+    "fed"
+   ],
+   "feed": "Federal Reserve",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/fed-rate-hikes-2027-inflation-jobs/"
+    }
+   ]
+  },
+  {
+   "id": "ba6cae0ff66fc26a869b",
+   "headline": "Inflation Expectations Diverge to Nearly Four-Year High as Wall Street Bets on Cooling While Americans Fear Stagflation",
+   "summary": "Wall Street and consumers diverge sharply on US inflation, with 1-year swap contracts at 1.6% and consumer expectations at 3.5%, driven by falling oil prices and persistent cost-of-living anxieties.",
+   "facts": [
+    "Wall Street and consumers diverge sharply on US inflation, with 1-year swap contracts at 1.6% and consumer expectations at 3.5%, driven by falling oil prices and persistent cost-of-living anxieties."
+   ],
+   "connections": [
+    "This widening gap signals potential stagflation risks that could create upward pressure on interest rates and downward pressure on equities."
+   ],
+   "slot": "rates",
+   "date": "2026-12-29",
+   "published": "2026-12-29T18:16:00.000Z",
+   "tags": [
+    "inflation"
+   ],
+   "feed": "Inflation",
+   "sources": [
+    {
+     "name": "BigGo Finance",
+     "url": "https://finance.biggo.com/news/e881fcba-b280-443c-8830-130b62d3cbb2"
+    }
+   ]
+  },
+  {
+   "id": "d85cd109731236056ae6",
+   "headline": "Medical Properties Trust Secures $866M Credit",
+   "summary": "Medical Properties Trust refinanced its bank credit with an $866 million, three-year facility extending maturities to December 2029 and reducing borrowings by $100 million.",
+   "facts": [
+    "Medical Properties Trust refinanced its bank credit with an $866 million, three-year facility extending maturities to December 2029 and reducing borrowings by $100 million."
+   ],
+   "connections": [
+    "It extends debt maturities and aids the company's balance sheet deleveraging strategy amid credit market risks."
+   ],
+   "slot": "credit",
+   "date": "2026-12-29",
+   "published": "2026-12-29T14:15:00.000Z",
+   "tags": [
+    "refi"
+   ],
+   "feed": "Refinancing",
+   "sources": [
+    {
+     "name": "Briefs Finance",
+     "url": "https://www.briefs.co/news/medical-properties-trust-secures-866m-bank-package-to-extend/"
     }
    ]
   },
@@ -60,8 +132,8 @@
    "feed": "Federal Reserve",
    "sources": [
     {
-     "name": "Nasdaq",
-     "url": "https://www.nasdaq.com/articles/prediction-fed-will-raise-interest-rates-again-2027-heres-what-history-says-investors"
+     "url": "https://www.nasdaq.com/articles/prediction-fed-will-raise-interest-rates-again-2027-heres-what-history-says-investors",
+     "name": "Nasdaq"
     }
    ]
   },
@@ -84,8 +156,8 @@
    "feed": "Private credit",
    "sources": [
     {
-     "name": "Risk & Insurance",
-     "url": "https://riskandinsurance.com/navigating-the-state-of-private-management-liability-capital-constraints-credit-risks-and-the-ai-factor/"
+     "url": "https://riskandinsurance.com/navigating-the-state-of-private-management-liability-capital-constraints-credit-risks-and-the-ai-factor/",
+     "name": "Risk & Insurance"
     }
    ]
   },
@@ -108,80 +180,8 @@
    "feed": "Restructuring",
    "sources": [
     {
-     "name": "Whatnow",
-     "url": "https://whatnow.com/news/bankruptcy/san-francisco-based-fertility-finance-firm-files-for-chapter-11-bankruptcy-after-announcing-400-million-financing-program/"
-    }
-   ]
-  },
-  {
-   "id": "dd00cc72a8bcb6ef6363",
-   "headline": "Marelli Wins Court Approval for Chapter 11 Restructuring Plan",
-   "summary": "Auto parts maker Marelli secured U.S. court approval for its Chapter 11 restructuring plan, which will eliminate over €4 billion in debt and inject €1.3 billion in fresh liquidity.",
-   "facts": [
-    "Auto parts maker Marelli secured U.S. court approval for its Chapter 11 restructuring plan, which will eliminate over €4 billion in debt and inject €1.3 billion in fresh liquidity."
-   ],
-   "connections": [
-    "This major corporate restructuring significantly impacts credit markets by resolving a multi-billion-dollar default and deleveraging a major manufacturing firm."
-   ],
-   "slot": "credit",
-   "date": "2026-12-29",
-   "published": "2026-12-29T15:06:20.000Z",
-   "tags": [
-    "distressed"
-   ],
-   "feed": "Restructuring",
-   "sources": [
-    {
-     "name": "Global Banking & Finance Review",
-     "url": "https://www.globalbankingandfinance.com/auto-parts-maker-marelli-closer-exiting-bankruptcy-us-court/"
-    }
-   ]
-  },
-  {
-   "id": "f6dbf5fa6ebbd0c86b41",
-   "headline": "Beyond Fed Expectations: What Drives Treasury Yields?",
-   "summary": "The article explains that Treasury yields reflect more than Fed policy expectations, incorporating term premiums and risk factors. Using ACM and DKW models, it notes 10-year yields rose from under 1% in 2020 to over 5% in September 2026.",
-   "facts": [
-    "The article explains that Treasury yields reflect more than Fed policy expectations, incorporating term premiums and risk factors. Using ACM and DKW models, it notes 10-year yields rose from under 1% in 2020 to over 5% in September 2026."
-   ],
-   "connections": [
-    "Separating rate expectations from risk premiums is vital for accurately pricing debt, assessing borrowing costs, and managing refinancing risk."
-   ],
-   "slot": "rates",
-   "date": "2026-12-29",
-   "published": "2026-12-29T12:06:53.000Z",
-   "tags": [
-    "treasuries"
-   ],
-   "feed": "Treasury yields",
-   "sources": [
-    {
-     "name": "Federal Reserve Bank of St. Louis",
-     "url": "https://www.stlouisfed.org/on-the-economy/2026/dec/what-drives-treasury-yields"
-    }
-   ]
-  },
-  {
-   "id": "ab30ffa798347aaa0493",
-   "headline": "Goldman Sachs Private Credit Completes $500.5 Million Static CLO Via Morgan Stanley",
-   "summary": "Goldman Sachs Private Credit completed a $500.5 million static CLO issued by subsidiary GSCR CLO 1 via Morgan Stanley, backed primarily by first-lien commercial loans maturing in January 2037.",
-   "facts": [
-    "Goldman Sachs Private Credit completed a $500.5 million static CLO issued by subsidiary GSCR CLO 1 via Morgan Stanley, backed primarily by first-lien commercial loans maturing in January 2037."
-   ],
-   "connections": [
-    "It illustrates active private credit securitization and risk retention compliance alongside peer activity in middle-market CLO issuance."
-   ],
-   "slot": "credit",
-   "date": "2026-12-29",
-   "published": "2026-12-29T11:49:01.000Z",
-   "tags": [
-    "clo"
-   ],
-   "feed": "CLOs",
-   "sources": [
-    {
-     "name": "Pulse 2.0",
-     "url": "https://pulse2.com/goldman-sachs-private-credit-completes-500-5-million-static-clo-via-morgan-stanley/"
+     "url": "https://whatnow.com/news/bankruptcy/san-francisco-based-fertility-finance-firm-files-for-chapter-11-bankruptcy-after-announcing-400-million-financing-program/",
+     "name": "Whatnow"
     }
    ]
   }
@@ -194,6 +194,27 @@
   "theme": "Get up for the work"
  },
  "latest": [
+  {
+   "headline": "Key questions facing the Federal Reserve in 2027, from inflation to interest rates",
+   "source": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSSFlVamRIbDZtN29oNFlQWWY2Y2xMNXRtZmUyc1liYU5XRmVQRzNTX3ZBdHN1V0RjeFRidGh1ZDZGUm5DSkQ4VV9MTDgwM2dpQTAtMjhNZUYwN1lFVGtzdnhSNl9iSk1TZ1dRNmN0Wjl3Zw?oc=5",
+   "published": "2026-12-29T19:29:14.000Z",
+   "feed": "Federal Reserve"
+  },
+  {
+   "headline": "My Classified Ads in Tampa files for Chapter 11 bankruptcy",
+   "source": "The Business Journals",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd2gzTFF0eFBSVVluQlJ6OEw1bUhhUzExdGswUnF0Skc3WFVDWnJEaEh3b2pNc0ZEWkFBWHhobXc4dUJUZmRhc0d6TU92eFdJaUczY0tZSFAyREd3R2Mwd1I4d3JwdXA3dlRrVDBXdkdrM0ZwWmhRVkNuM3d5VUFsS0EwcFhfX3ZhaU0xSXU4MlVSbXVlSGh3ZXFB?oc=5",
+   "published": "2026-12-29T19:13:00.000Z",
+   "feed": "Restructuring"
+  },
+  {
+   "headline": "Inflation Expectations Diverge to Nearly Four-Year High as Wall Street Bets on Cooling While Americans Fear Stagflation",
+   "source": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MRUJEQVhXSGFKY3ZwLXV6LXV6TUhfanBqbDI0anhZdzkyT0pYOS1tNlV5MFIySHpwSTBhWHpqNmJ0aTNPLXpfNWJGbUoxOU1jdHM3REV4aXBDdzgtSDFDdm1CQ0R0bkt6b3VYcVVkQWFEbXAyc3c?oc=5",
+   "published": "2026-12-29T18:16:00.000Z",
+   "feed": "Inflation"
+  },
   {
    "headline": "Marelli moves closer to Chapter 11 exit after court approval (KKR)",
    "source": "Seeking Alpha",
@@ -216,13 +237,6 @@
    "feed": "PitchBook News"
   },
   {
-   "headline": "San Francisco-Based Fertility Finance Firm Files for Chapter 11 Bankruptcy After Announcing $400 Million Financing Program",
-   "source": "Whatnow",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSVZ4MHN4VVRpdXl6NFBoVGxXSkM3SGluNUJiV2xmYXQ3STlZZEJvSkJQY0hRR3BRV0JOaGVCakNWak1VNGJHTzVnVG1yQThESk4tbkVBNC1Mem02X2s0ajV6NG9nMnJ5cEQ2cW9WOHFJV2xma2FmLUZTWm5tYzJSTmFSR05lNXowaThraUVoaTgxYi1iV2dxb2paREZtV21wbHRTMlBzUmtheEktU1k4ZXQya0gyTDhwUWZKdm0xV1NUaVFWRFJ1WG9zdjlMcldBaFB2dDFpRXhVSTdsdnNQXzBuVk9ZdDJlR0dXZUVaVQ?oc=5",
-   "published": "2026-12-29T15:21:12.000Z",
-   "feed": "Restructuring"
-  },
-  {
    "headline": "Marelli Wins Court Approval for Chapter 11 Restructuring Plan",
    "source": "Global Banking & Finance Review",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYVNLWmVvaWlZLV84VzRVdkduRDlqcHllMmFhOFdXeUlGa0pNSXpja0MySXZSMDhlbWZPMnJTMURuYzJ5RzZZeVo5WnBPNi1iWExfbzNFS1dMTFNobVJfVTVYUXRmVU5ON2J0RDItUGZMWW5iMW52X2JjdzAwbGRXX3R5TjhJWmVMME9HVlB4Y2gzWWlLMk5DUm9XRGdKRlNTdFE?oc=5",
@@ -230,11 +244,25 @@
    "feed": "Restructuring"
   },
   {
+   "headline": "Medical Properties Trust Secures $866M Credit",
+   "source": "Briefs Finance",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORmpXX2Riand2VmR4cWZmMzViS1UxY1d4eDBIekU1S0ZONUxVMndva1RXOWhOaVNYbTJjUmpmWE5ZRjZFVFo5QmlKZzcxd3p6ZlRCNjBFM0tUdVVwQ3hOS1RaTEx3VEIycTNoUlZCX1R5VF9kUHpOUUlKQWM1VVhOZ0w3eEhhTVZfRC1TWHFRQ2RDdw?oc=5",
+   "published": "2026-12-29T14:15:00.000Z",
+   "feed": "Refinancing"
+  },
+  {
    "headline": "Prediction: The Fed Will Raise Interest Rates Again in 2027. Here's What History Says Investors Should Do Right Now.",
    "source": "Nasdaq",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMjBUZzZHY1haQTBrWUN1Z04zZUo0aVItTkdVSGJRZXF2c3UzcW5xbGM4U3pObjZlZGlQMHI5VFVOWHRUVDVhX3F0a1BqR3dGckhEb1VYc1piRFFiSkFwLUg0UjJyNUxXSHFkSFdrdzh0b05ldk1lbFFtZVgybDd0eVNOS3p6dGF0cklEOWdFaVlkaWJNeVdMem5QWHJaUUVQeGIxcDE1WWNvRDBoNWVQajBnUDhSMl96?oc=5",
    "published": "2026-12-29T14:05:00.000Z",
    "feed": "Federal Reserve"
+  },
+  {
+   "headline": "NEWS - PitchBook",
+   "source": "PitchBook",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQWm85ZFJNSTBCS3BXYlpzVzE3dzJsMk5UZnl6MUF5Y3M1bmt0aXlvTjZ2T05jNTU3eDlRWWwtLXdOZ1RDREl5cUh4bTFRNEhYMWJMUk5VcllMeWxJMnNRemxTa1MwazFyQ1U4T0t2TWhSWXVnZzNBZElZZUxLaUp6ZUh5MC1vMmNEYVFyNzM1SVppMzRUUTRYbktRcEdablZDcXU4SkdpVmZXNy1KeG44WXpUdXNHSTFVODBmTnFfeUxsVWN5SlBtUWhRSVgzY1V1SmNnR3RsZ2ZGVmI0dE1ia0VDQk9ieS16MGxSc1ZoS2tzNjFlNmlxLVFPY3lyNjhwWGlWMkg3WQ?oc=5",
+   "published": "2026-12-29T13:01:06.000Z",
+   "feed": "PitchBook News"
   },
   {
    "headline": "Beyond Fed Expectations: What Drives Treasury Yields?",
@@ -249,13 +277,6 @@
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUnA0ajVhc29LUmtBU0N2VHcwci10WUtEby1MNXFZYlZINXlVdncxb3ExeHNtNHAzMWlyQUdmMVJNaE92SGtDM1RUczd2ZkNxS2h5V0JqaTRpM2oxcXAtUzM3b1pnaFlObmtkY2pnZXNPUXA0TlhqVjN6c1hBeHpVbFd3X2daWVg1QmFsczdmbGJiSXF2TU80WGR1UlIwb05zS0tpQQ?oc=5",
    "published": "2026-12-29T11:49:01.000Z",
    "feed": "CLOs"
-  },
-  {
-   "headline": "Local Expert Explains Increased Interest Rate From Federal Reserve",
-   "source": "Raccoon Valley Radio",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZjd1VGZWRDVKT1VfWHpOT1V6dmg0eGxJa2RGVWZUWlFneVJXNVRTVnpjY09GaG4ta1B1VGlncm9DQzYwc28tejZsNUVGVkVMdkJ1YXdjc3dlZXZzNjg1b3J5Uy1OR2ZiTnhkQ0FSZW5aamM3YzdnV2QxaUJWQ3dMNmpfbTlwMlBFTmNELUtTYmZOS2NVUDgxbWEwNTM2ZHVoQkZCcVBTTmNBcmM5QWRqMEdIRQ?oc=5",
-   "published": "2026-12-29T11:35:54.000Z",
-   "feed": "Federal Reserve"
   },
   {
    "headline": "Medical Properties Trust Refinances $866M Credit Facility, Cuts Bank Debt by $100M",
@@ -284,27 +305,6 @@
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tdFVBOHJWU2NneXl4clNXYkpCS3pwbjhZYlRubkU3ZkphYV9XbE5lSmdqY1FuOEU0U1U0MGpvdHFTWTJNX0YwdllpNjVzU2M2MGJJNFRVOGZwdDkxUVJkQWZoOUlfZWFXdXZlYQ?oc=5",
    "published": "2026-12-29T08:37:46.000Z",
    "feed": "LBOs"
-  },
-  {
-   "headline": "- PitchBook",
-   "source": "PitchBook",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbV85Tk9Nb09nblJUVUtSSU1TXzRNQmwwTGFQdUNBWEllTHRxQ2k5eXVkSmdEMlRNS25XbUo4akNmc2RQMnhzVXdYdzR5M0JtMThhbVp2OVpldWhOdHRIWmlNSU5EOVVhN2xZSjFYWjM4UEp2QXpNYXJpTGF0aUpHUDkxOGRxSXQ0SDRySDFQWXNzNU1yTXQ3cllpU1Q3eXVfV3lOSXA3eGF1V1doWDl5ZDRxZWg0cnUxakxUTHdSTUx2UC1lY2UxV1hSbmNLeXpqdkdYX0FsNjdDZExST1ZjSVN0WE9jRjhUbnNHQWhHX0FhRWN5?oc=5",
-   "published": "2026-12-29T07:08:13.000Z",
-   "feed": "PitchBook News"
-  },
-  {
-   "headline": "Ellison family eyes Skydance take-private deal amid mounting debt",
-   "source": "IDNFinancials",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMzljeHl5MWoxMnRDcEl0QjlXR2hIMnpUM195UjFyNHRzMUR5VUlSUG9YdlJUd1FfT1NqdExFWEloNWdzbHVzdF80akhnalItQ1NSXzl2LXRMaTV3M2s3NEplYUx6VXNtRU0zTkc4RE01U0NITVA1NU51WjlHVHJfT2JNWFp6a3FkZzVSSjR3LVZJQnloRlJTRDV1Q0QxRU1ob29YMHZPNi03UQ?oc=5",
-   "published": "2026-12-29T03:00:00.000Z",
-   "feed": "LBOs"
-  },
-  {
-   "headline": "Gold Bears May Be Running Out of Road Ahead of US PCE",
-   "source": "Forex.com",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSW5fWjF4M0VQeV9ZQ2QteVVNMFFBdTdReFJhQWdidk5VR1JPRmZITGNvMkZEMXQyWXQ2elR3N3BfU2FNbTZGZ1R6aDRpVWFxdXRxZ3BQdE5xbWF4U1RfV25scGVOZi03d0ZrUmN6dFk0UHFkaHdNYXBtZHBtV091VWZ0eFBONGIxWDMydkp0RWNqbTlscXZ0RFhfT0l1YlBGRFE?oc=5",
-   "published": "2026-12-29T01:35:34.000Z",
-   "feed": "Inflation"
   }
  ]
 }
