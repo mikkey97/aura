@@ -95,7 +95,7 @@ nav.tabs.reordering{overflow-x:visible}
 nav.tabs button.lifted{transform:scale(1.06); box-shadow:0 8px 20px -6px rgba(110,60,140,.45); border-color:var(--mag) !important; color:var(--mag); z-index:2; position:relative; cursor:grabbing}
 nav.tabs.reordering button:not(.lifted){opacity:.75}
 .tabhint:empty{display:none}
-.tabhint{font-family:var(--mono); font-size:9.5px; letter-spacing:.06em; color:var(--ink-3); margin:-12px 0 14px; min-height:12px}
+.tabhint{font-family:var(--mono); font-size:9.5px; letter-spacing:.06em; color:var(--ink-3); margin:8px 4px 0; min-height:12px}
 nav.tabs button[aria-selected="true"]{
   color:var(--ink); border-color:rgba(214,4,122,.5);
   background:linear-gradient(180deg, rgba(214,4,122,.22), rgba(106,75,196,.14));
@@ -828,3 +828,29 @@ mark{background:rgba(180,83,9,.25); color:var(--ink); padding:0 2px; border-radi
 .tag.att{border-color:currentColor}
 .tag.att-deep{color:var(--mag)} .tag.att-light{color:var(--blue)} .tag.att-low{color:var(--ink-3)}
 .tag.att-rel,.tag.att-leisure{color:var(--vio)} .tag.att-open{color:var(--good)}
+
+/* ---------- side menu (three-line button opens the list of tabs) ---------- */
+.menu-btn{display:inline-flex; align-items:center; gap:10px; height:40px; padding:0 14px 0 11px; border:1px solid var(--line); border-radius:10px;
+  background:var(--panel); color:var(--ink-2); cursor:pointer; font-family:var(--mono); font-size:10.5px; font-weight:500; letter-spacing:.12em; text-transform:uppercase; max-width:46vw}
+.menu-btn:hover{border-color:var(--line-2); color:var(--ink)}
+.menu-btn .bars{display:flex; flex-direction:column; gap:4px; flex:none}
+.menu-btn .bars i{display:block; width:18px; height:2px; border-radius:2px; background:var(--ink)}
+.menu-btn .cur-view{white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+@media (max-width:640px){ .menu-btn{height:38px; padding:0 11px 0 9px; gap:8px} }
+.drawer-scrim{position:fixed; inset:0; z-index:900; background:rgba(40,20,50,.32)}
+.drawer{position:fixed; top:0; left:0; bottom:0; z-index:901; width:min(290px,84vw); box-sizing:border-box;
+  display:flex; flex-direction:column; padding:16px 14px calc(18px + env(safe-area-inset-bottom)); overflow-y:auto;
+  background:var(--panel); border-right:1px solid var(--line); box-shadow:12px 0 40px -18px rgba(60,20,80,.45);
+  transform:translateX(-105%); visibility:hidden; transition:transform .22s ease, visibility 0s linear .22s}
+body.drawer-open .drawer{transform:none; visibility:visible; transition:transform .22s ease}
+body.drawer-open{overflow:hidden}
+.drawer-head{display:flex; align-items:center; justify-content:space-between; padding:2px 4px 12px; margin-bottom:8px; border-bottom:1px solid var(--line-3)}
+.drawer-head span{font-family:var(--mono); font-size:10px; letter-spacing:.16em; text-transform:uppercase; color:var(--ink-3)}
+.drawer-x{width:36px; height:36px; border-radius:9px; border:1px solid var(--line-3); background:transparent; color:var(--ink-2); font-size:22px; line-height:1; cursor:pointer}
+.drawer-x:hover{color:var(--ink); border-color:var(--line)}
+.drawer nav.tabs{flex-direction:column; gap:4px; overflow:visible; margin:0; padding:0}
+.drawer nav.tabs button{width:100%; text-align:left; display:flex; align-items:center; justify-content:space-between; padding:12px 14px; font-size:11.5px; border-color:transparent; background:transparent}
+.drawer nav.tabs button:hover{background:var(--panel-2); border-color:var(--line-3)}
+.drawer nav.tabs button[aria-selected="true"]{border-color:rgba(214,4,122,.5)}
+.drawer-foot{margin-top:auto; padding:14px 4px 0; font-size:11px; color:var(--ink-3)}
+@media (prefers-reduced-motion:reduce){ .drawer, body.drawer-open .drawer{transition:none} }
