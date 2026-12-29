@@ -3,6 +3,7 @@
    2. Reads your Google Alerts feeds (saved in AURA under Today → Manage alerts) and saves new hits as Alerts.
    3. Runs the Google News searches in news-sources.json and saves new articles as News stories.
    4. Puts today's newest stories in the Morning Brief card on Today.
+   5. Saves the Rates & credit and stock index numbers (FRED, Yahoo Finance).
    Alerts older than 14 days are cleaned out; nothing else is deleted. Run it by hand from the repo's Actions tab → "AURA daily news" → Run workflow. */
 import { readFileSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
@@ -175,6 +176,67 @@ async function pruneAlerts() {
   if (names.length) console.log(`Removed ${names.length} old or hidden alerts`);
 }
 
+/* ---------- Markets: rates and credit spreads from FRED, stock indexes from Yahoo Finance (no keys) ----------
+   Writes state/markets (Rates & credit card) and state/equities (S&P 500 / Nasdaq / Dow card). These used to come from the
+   old Claude Morning Brief; since Dec 2026 this job writes them every morning. A failed source keeps yesterday's numbers. */
+const isoDaysAgo = n => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10);
+const niceD = iso => new Date(iso + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+async function fredSeries(id) {
+  const r = await fetch(`https://fred.stlouisfed.org/graph/fredgraph.csv?id=${id}&cosd=${isoDaysAgo(21)}`, { headers: { 'user-agent': UA, accept: 'text/csv,*/*' } });
+  if (!r.ok) throw new Error(`FRED ${id}: HTTP ${r.status}`);
+  const pts = (await r.text()).trim().split(/\r?\n/).slice(1).map(l => l.split(','))
+    .filter(p => /^\d{4}-\d\d-\d\d$/.test(p[0]) && p[1] && p[1] !== '.' && !isNaN(+p[1])).map(p => ({ d: p[0], v: +p[1] }));
+  if (!pts.length) throw new Error(`FRED ${id}: no recent data`);
+  return pts;
+}
+async function yahooDaily(sym) {
+  const r = await fetch(`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?range=1y&interval=1d`, { headers: { 'user-agent': 'Mozilla/5.0', accept: 'application/json' } });
+  if (!r.ok) throw new Error(`Yahoo ${sym}: HTTP ${r.status}`);
+  const res = (await r.json())?.chart?.result?.[0];
+  const ts = res?.timestamp || [], cl = res?.indicators?.quote?.[0]?.close || [];
+  const pts = ts.map((t, i) => ({ d: dateET(new Date(t * 1000)), v: cl[i] })).filter(p => typeof p.v === 'number' && isFinite(p.v));
+  if (pts.length < 3) throw new Error(`Yahoo ${sym}: no data`);
+  return pts;
+}
+const r2 = x => Math.round(x * 100) / 100;
+async function updateMarkets() {
+  const rows = [], dates = [];
+  const rate = async (k, id, note) => { const p = await fredSeries(id); const a = p[p.length - 1], b = p[p.length - 2];
+    rows.push({ k, v: a.v.toFixed(2) + '%', chg: b ? Math.round((a.v - b.v) * 100) : null, unit: 'bp', note: `${note} · FRED ${id}, ${niceD(a.d)}` }); dates.push(a.d); };
+  const spread = async (k, id, note) => { const p = await fredSeries(id); const a = p[p.length - 1], b = p[p.length - 2];
+    rows.push({ k, v: Math.round(a.v * 100) + ' bp', chg: b ? Math.round((a.v - b.v) * 100) : null, unit: 'bp', note: `${note} · FRED ${id}, ${niceD(a.d)}` }); dates.push(a.d); };
+  const jobs = [
+    () => rate('UST 10Y', 'DGS10', 'U.S. 10-year Treasury yield'),
+    () => rate('SOFR', 'SOFR', 'Secured Overnight Financing Rate'),
+    () => spread('HY OAS', 'BAMLH0A0HYM2', 'ICE BofA US High Yield option-adjusted spread'),
+    () => spread('CCC OAS', 'BAMLH0A3HYC', 'ICE BofA CCC & Lower option-adjusted spread'),
+    () => spread('IG OAS', 'BAMLC0A0CM', 'ICE BofA US Corporate option-adjusted spread'),
+    async () => { const [lo, hi] = await Promise.all([fredSeries('DFEDTARL'), fredSeries('DFEDTARU')]);
+      const l = lo[lo.length - 1], u = hi[hi.length - 1];
+      rows.push({ k: 'Fed funds', v: `${l.v.toFixed(2)}–${u.v.toFixed(2)}%`, chg: null, note: `Target range · FRED, ${niceD(u.d)}` }); }
+  ];
+  for (const j of jobs) { try { await j(); } catch (e) { console.warn('Markets:', e.message); } }
+  if (rows.length >= 3) {
+    const latest = dates.sort().pop() || todayET;
+    await setDoc('state/markets', { asOf: `${niceD(latest)} close. Rates and spreads from FRED (St. Louis Fed); each row's date is in its note`,
+      source: 'FRED: DGS10, SOFR, BAMLH0A0HYM2, BAMLH0A3HYC, BAMLC0A0CM, DFEDTARL/DFEDTARU', rows, auto: true, updated: new Date().toISOString() });
+    console.log(`Markets: saved ${rows.length} rates & credit rows (latest ${latest}): ` + rows.map(r => `${r.k} ${r.v}`).join(', '));
+  } else console.warn(`Markets: only ${rows.length} rows, kept the saved snapshot`);
+  const eq = [];
+  for (const [k, sym] of [['S&P 500', '^GSPC'], ['Nasdaq', '^IXIC'], ['Dow Jones', '^DJI']]) {
+    try {
+      const p = await yahooDaily(sym); const a = p[p.length - 1], b = p[p.length - 2];
+      const base = [...p].reverse().find(x => x.d.slice(0, 4) < a.d.slice(0, 4));   // last close of the previous year
+      eq.push({ k, v: r2(a.v), d1Pts: r2(a.v - b.v), d1Pct: r2((a.v / b.v - 1) * 100),
+        ytdPts: base ? r2(a.v - base.v) : null, ytdPct: base ? r2((a.v / base.v - 1) * 100) : null, date: a.d });
+    } catch (e) { console.warn('Equities:', e.message); }
+  }
+  if (eq.length) {
+    await setDoc('state/equities', { asOf: eq[0].date, rows: eq, source: 'Yahoo Finance daily closes', auto: true, updated: new Date().toISOString() });
+    console.log('Equities: saved ' + eq.map(r => `${r.k} ${r.v} (${r.ytdPct}% YTD)`).join(', '));
+  } else console.warn('Equities: none fetched, kept the saved snapshot');
+}
+
 async function main() {
   // Scheduled runs before 6:00 AM ET do nothing (one schedule line covers both winter and summer time).
   const hourET = Number(new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', hour: 'numeric', hourCycle: 'h23' }).format(new Date()));
@@ -196,6 +258,7 @@ async function main() {
   const fresh = d => { const t = Date.parse(d); return !isNaN(t) && now - t <= maxAge; };
 
   try { await pruneAlerts(); } catch (e) { console.warn('Alert cleanup failed:', e.message); }
+  try { await updateMarkets(); } catch (e) { console.warn('Markets step failed:', e.message); }
 
   // 1) Google Alerts
   const feedsDoc = await getDoc('state/alertfeeds');
