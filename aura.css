@@ -854,3 +854,12 @@ body.drawer-open{overflow:hidden}
 .drawer nav.tabs button[aria-selected="true"]{border-color:rgba(214,4,122,.5)}
 .drawer-foot{margin-top:auto; padding:14px 4px 0; font-size:11px; color:var(--ink-3)}
 @media (prefers-reduced-motion:reduce){ .drawer, body.drawer-open .drawer{transition:none} }
+/* on a computer the menu can stay docked on the left (turned on/off with the three-line button) */
+@media (min-width:900px){
+  .drawer{width:270px}
+  body.side-on .drawer{transform:none; visibility:visible; transition:transform .22s ease; box-shadow:none}
+  body.side-on{padding-left:270px}
+  body{transition:padding-left .22s ease}
+  body.side-on .drawer-scrim{display:none}
+}
+@media (min-width:900px) and (prefers-reduced-motion:reduce){ body{transition:none} }
