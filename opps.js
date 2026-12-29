@@ -55,6 +55,11 @@
     '#v-opps .op-prob:first-child{border-top:none;padding-top:0}',
     '#v-opps .op-prob .t{font-size:13.5px;font-weight:500}',
     '#v-opps .op-prob .s{font-size:11.5px;color:var(--ink-3);margin-top:3px}',
+    '#v-opps .op-pacts{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end;align-items:center;max-width:330px}',
+    '#v-opps .op-btn.op-mk-liked[aria-pressed=true]{color:#fff;background:var(--good);border-color:var(--good)}',
+    '#v-opps .op-btn.op-mk-maybe[aria-pressed=true]{color:#fff;background:#6a3fd1;border-color:#6a3fd1}',
+    '#v-opps .op-btn.op-mk-dismissed[aria-pressed=true]{color:#fff;background:var(--ink-3);border-color:var(--ink-3)}',
+    '@media (max-width:640px){#v-opps .op-prob{flex-direction:column}#v-opps .op-pacts{justify-content:flex-start;max-width:none}}',
     '#v-opps .op-wait{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);border:1px dashed var(--line-2);border-radius:8px;padding:7px 9px;white-space:nowrap}',
     '#v-opps .op-prob .links{font-size:11.5px;margin-top:4px;display:flex;flex-wrap:wrap;gap:4px 10px}',
     '#v-opps a{color:#6a3fd1;text-decoration:none}#v-opps a:hover{text-decoration:underline}',
@@ -225,27 +230,62 @@
     return '<div class="card pad sec"><div class="cardhead"><h2>Today\'s discovery</h2></div>' +
       '<div class="op-empty">Off for now. The daily pick turns on after you\'ve tested manual research (your rule: no automatic research until it\'s verified).</div></div>';
   }
+  /* ---------- emerging problems: Liked / Maybe / Dismissed ----------
+     The 6 AM job regroups posts every morning, so a problem's wording can change. A mark is saved with a copy
+     of the problem (state/opps.marks) and follows it by its posts: same wording OR any post in common. */
+  var MARKS = { liked: 'Liked', maybe: 'Maybe', dismissed: 'Dismissed' };
+  function marksMap() {
+    var m = Object.assign({}, st.marks || {});
+    Object.keys(st.dismissedProblems || {}).forEach(function (k) { if (!m[k]) m[k] = { mark: 'dismissed', at: st.dismissedProblems[k], label: '' }; });   // old "Hide"
+    return m;
+  }
+  function markOf(c) {
+    var m = marksMap(), k = hash(c.label);
+    if (m[k]) return Object.assign({ key: k }, m[k]);
+    var ids = c.askIds || [];
+    for (var key in m) { if ((m[key].askIds || []).some(function (id) { return ids.indexOf(id) >= 0; })) return Object.assign({ key: key }, m[key]); }
+    return null;
+  }
+  /* For a marked problem, the newest version of it in this morning's groups (more posts, maybe a 2nd site). */
+  function liveOf(mk) {
+    var cl = st.clusters || [];
+    return cl.filter(function (c) { var x = markOf(c); return x && x.key === mk.key; })[0] || null;
+  }
+  function probRow(c, k, mark) {
+    var btn = function (m) {
+      var on = mark === m;
+      return '<button class="op-btn ' + (on ? '' : 'ghost') + ' op-mk-' + m + '" data-op="mark" data-m="' + m + '" data-k="' + k + '" aria-pressed="' + on + '"' +
+        ' aria-label="' + (on ? 'Remove from ' : 'Move to ') + MARKS[m] + ': ' + esc(c.label.slice(0, 60)) + '">' + (m === 'dismissed' ? 'Dismiss' : MARKS[m]) + '</button>';
+    };
+    return '<div class="op-prob"><div style="min-width:0"><div class="t">' + esc(c.label) + '</div>' +
+      '<div class="s">' + (c.count || 0) + ' post' + (c.count > 1 ? 's' : '') + ' · ' + (c.independent || 0) + ' independent site' + (c.independent > 1 ? 's' : '') + ' (' + esc((c.hosts || []).join(', ')) + ')' + (c.last ? ' · latest ' + nice(c.last) : '') + '</div>' +
+      '<div class="links" id="op-l-' + k + '"></div>' +
+      (busy && busy.k === k ? '<div class="op-note"><span class="spin"></span>Researching… matching posts and checking each link (about 10 seconds)</div>' : '') +
+      (flash && flash.k === k ? '<div class="op-note ' + flash.cls + '">' + esc(flash.msg) + '</div>' : '') + '</div>' +
+      '<div class="op-pacts">' +
+      (c.independent >= 2 ? '<button class="op-btn go" data-op="rc" data-k="' + k + '"' + (busy ? ' disabled' : '') + '>Research</button>'
+        : '<span class="op-wait" title="A card needs people on at least 2 different sites. AURA checks again every morning.">Needs a 2nd site</span>') +
+      btn('liked') + btn('maybe') + btn('dismissed') + '</div></div>';
+  }
+  var rowSrc = {};   // key -> problem shown in that row (for Research and marking)
   function problemsCard() {
     var cl = (st.clusters || []), done = st.researched || {};
-    var dismissedP = (st.dismissedProblems || {});
-    var shown = cl.filter(function (c) { var k = hash(c.label); return !(done[k] && done[k].card) && !dismissedP[k]; }).slice(0, 5);
-    var asksById = {};
-    var body = shown.length ? shown.map(function (c) {
-      var k = hash(c.label);
-      return '<div class="op-prob"><div style="min-width:0"><div class="t">' + esc(c.label) + '</div>' +
-        '<div class="s">' + c.count + ' post' + (c.count > 1 ? 's' : '') + ' · ' + c.independent + ' independent site' + (c.independent > 1 ? 's' : '') + ' (' + esc((c.hosts || []).join(', ')) + ')' + (c.last ? ' · latest ' + nice(c.last) : '') +
-        '</div>' +
-        '<div class="links" id="op-l-' + k + '"></div>' +
-        (busy && busy.k === k ? '<div class="op-note"><span class="spin"></span>Researching… matching posts and checking each link (about 10 seconds)</div>' : '') +
-        (flash && flash.k === k ? '<div class="op-note ' + flash.cls + '">' + esc(flash.msg) + '</div>' : '') + '</div>' +
-        '<div style="display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end">' +
-        (c.independent >= 2 ? '<button class="op-btn" data-op="rc" data-k="' + k + '"' + (busy ? ' disabled' : '') + '>Research</button>'
-          : '<span class="op-wait" title="A card needs people on at least 2 different sites. AURA checks again every morning.">Needs a 2nd site</span>') +
-        '<button class="op-btn ghost" data-op="hide" data-k="' + k + '" aria-label="Hide this problem">Hide</button></div></div>';
-    }).join('') : '<div class="op-empty">' + (st.status ? 'No problems backed by real posts yet. New posts are sorted every morning at 6.' : 'The first check runs at 6 AM.') + '</div>';
+    var shown = cl.filter(function (c) { var k = hash(c.label); return !(done[k] && done[k].card) && !markOf(c); }).slice(0, 5);
+    var body = shown.length ? shown.map(function (c) { var k = hash(c.label); rowSrc[k] = c; return probRow(c, k, ''); }).join('')
+      : '<div class="op-empty">' + (st.status ? (cl.length ? 'Nothing new to sort. New posts arrive every morning at 6.' : 'No problems backed by real posts yet. New posts are sorted every morning at 6.') : 'The first check runs at 6 AM.') + '</div>';
     var ready = shown.filter(function (c) { return c.independent >= 2; }).length;
     var head = shown.length && !ready ? '<div class="op-note" style="margin:0 0 10px;color:var(--ink-3)">None of these has posts from 2 different sites yet, so none can become a card yet. AURA adds new posts every morning; Research turns on by itself when a second site shows up.</div>' : '';
     return '<div class="card pad sec"><div class="cardhead"><h2>Emerging problems</h2></div>' + head + body + '</div>';
+  }
+  function markedRows(mark) {
+    var m = marksMap();
+    return Object.keys(m).filter(function (k) { return m[k].mark === mark && m[k].label; })
+      .sort(function (a, b) { return String(m[b].at).localeCompare(String(m[a].at)); })
+      .map(function (k) { var mk = Object.assign({ key: k }, m[k]); var live = liveOf(mk); var c = live || mk; rowSrc[k] = c; return probRow(c, k, mark); });
+  }
+  function markedCard(mark, title, empty) {
+    var rows = markedRows(mark);
+    return '<div class="card pad sec"><div class="cardhead"><h2>' + title + ' (' + rows.length + ')</h2></div>' + (rows.length ? rows.join('') : '<div class="op-empty">' + empty + '</div>') + '</div>';
   }
   function lab(t) { var m = { fact: ['fact', 'Fact'], report: ['report', 'Report'], estimate: ['est', 'Estimate'] }[t] || ['report', 'Report']; return '<span class="lab ' + m[0] + '">' + m[1] + '</span>'; }
   function srcRef(c, n) { var s = (c.sources || [])[n - 1]; return s ? ' <span class="op-src">— ' + link(s.url, s.host) + (s.date ? ', ' + nice(s.date) : '') + '</span>' : ''; }
@@ -290,7 +330,9 @@
     return '<div class="card pad sec"><div class="cardhead"><h2>' + esc(title) + '</h2></div>' + (items.length ? items.map(card).join('') : '<div class="op-empty">' + esc(empty) + '</div>') + '</div>';
   }
   function dismissedCard(items) {
-    return '<details class="card pad sec op-fold"><summary><div class="cardhead" style="margin:0"><h2>Dismissed (' + items.length + ')</h2></div><span style="font-size:11px;color:var(--ink-3)">show</span></summary><div style="margin-top:10px">' +
+    var probs = markedRows('dismissed');
+    return '<details class="card pad sec op-fold"' + (disOpen ? ' open' : '') + ' id="op-dis-d"><summary><div class="cardhead" style="margin:0"><h2>Dismissed (' + (items.length + probs.length) + ')</h2></div><span style="font-size:11px;color:var(--ink-3)">show</span></summary><div style="margin-top:10px">' +
+      (probs.length ? '<div class="op-note" style="margin:0 0 6px;color:var(--ink-3)">Problems — tap Dismiss again to put one back</div>' + probs.join('') + '<div class="op-note" style="margin:12px 0 6px;color:var(--ink-3)">Ideas</div>' : '') +
       (items.length ? items.map(function (o) {
         return '<div class="op-dis"><div><div>' + esc(o.title) + '</div><div class="r">' + esc(o.dismissReason || 'No reason given') + (o.dismissedAt ? ' · ' + nice(o.dismissedAt) : '') + '</div></div>' +
           (o.seeded ? '' : '<button class="op-btn ghost" data-op="undo" data-id="' + esc(o.id) + '">Undo</button>') + '</div>'; }).join('') : '<div class="op-empty">Nothing dismissed.</div>') + '</div></details>';
@@ -304,14 +346,17 @@
       '<label>Hours a week you could spend<input name="hours" type="number" min="0" max="80" value="' + esc(prof.hours || '') + '"></label>' +
       '<div><button class="op-btn" type="submit">Save profile</button></div></form></details>';
   }
-  var profOpen = false;
+  var profOpen = false, disOpen = false;
   function render() {
     var active = document.activeElement, keepQ = $('op-q') ? $('op-q').value : '', focusQ = active && active.id === 'op-q';
     if (active && sec.contains(active) && /TEXTAREA|SELECT/.test(active.tagName) || (active && active.closest && active.closest('#op-prof'))) return;   // don't redraw under your typing
     var fresh = opps.filter(function (o) { return o.status === 'new'; }).sort(function (a, b) { return String(b.createdAt).localeCompare(String(a.createdAt)); });
     var saved = opps.filter(function (o) { return o.status === 'saved'; }).sort(function (a, b) { return (b.score || 0) - (a.score || 0); });
     var dis = opps.filter(function (o) { return o.status === 'dismissed'; }).sort(function (a, b) { return String(b.dismissedAt).localeCompare(String(a.dismissedAt)); });
+    rowSrc = {};
     sec.innerHTML = headCard() + discoveryCard() + problemsCard() +
+      markedCard('liked', 'Liked problems', 'Tap Liked on a problem to keep it here.') +
+      markedCard('maybe', 'Maybe', 'Tap Maybe on a problem to park it here.') +
       section('New research', fresh, 'Research a problem above, or pick one from Emerging problems.') +
       section('Saved', saved, 'Nothing saved yet. Saving creates no obligation.') +
       profileCard() + dismissedCard(dis);
@@ -322,8 +367,8 @@
   /* Source links for each emerging problem (read from oppasks) */
   var askCache = {};
   function loadLinks() {
-    (st.clusters || []).slice(0, 25).forEach(function (c) {
-      var el = $('op-l-' + hash(c.label)); if (!el) return;
+    Object.keys(rowSrc).forEach(function (k) {
+      var c = rowSrc[k], el = $('op-l-' + k); if (!el) return;
       Promise.all((c.askIds || []).slice(0, 4).map(getAsk)).then(function (as) {
         el.innerHTML = as.filter(Boolean).map(function (a) { return link(a.url, a.host + (a.published ? ' · ' + nice(a.published) : '')); }).join('');
       });
@@ -345,7 +390,7 @@
         .then(function () { flash = { cls: '', msg: 'Research profile saved.' }; document.activeElement && document.activeElement.blur(); render(); });
     }
   });
-  sec.addEventListener('toggle', function (e) { if (e.target.id === 'op-prof-d') profOpen = e.target.open; }, true);
+  sec.addEventListener('toggle', function (e) { if (e.target.id === 'op-prof-d') profOpen = e.target.open; if (e.target.id === 'op-dis-d') disOpen = e.target.open; }, true);
   sec.addEventListener('click', function (e) {
     var b = e.target.closest('[data-op]'); if (!b) return;
     var op = b.dataset.op, id = b.dataset.id, o = opps.filter(function (x) { return x.id === id; })[0];
@@ -360,9 +405,16 @@
     else if (op === 'note') { editingNote[id] = true; render(); var t = $('op-note-' + id); if (t) t.focus(); }
     else if (op === 'cancelnote') { delete editingNote[id]; if (document.activeElement) document.activeElement.blur(); render(); }
     else if (op === 'savenote' && o) { var v = ($('op-note-' + id) || {}).value || ''; delete editingNote[id]; if (document.activeElement) document.activeElement.blur(); patch('opps/' + id, { notes: v.slice(0, 4000) }).then(render); }
-    else if (op === 'rc' || op === 'hide') {
-      var c = (st.clusters || []).filter(function (x) { return hash(x.label) === b.dataset.k; })[0]; if (!c) return;
-      if (op === 'hide') { var o2 = {}; o2[b.dataset.k] = new Date().toISOString(); patch('state/opps', { dismissedProblems: Object.assign({}, st.dismissedProblems || {}, o2) }); return; }
+    else if (op === 'mark') {
+      var pc = rowSrc[b.dataset.k]; if (!pc) return;
+      var m = marksMap(), cur = m[b.dataset.k], want = b.dataset.m;
+      if (cur && cur.mark === want) delete m[b.dataset.k];          // tapping the active one puts it back in Emerging problems
+      else m[b.dataset.k] = { mark: want, at: new Date().toISOString(), label: pc.label, hosts: pc.hosts || [], count: pc.count || 0, independent: pc.independent || 0, askIds: (pc.askIds || []).slice(0, 20), last: pc.last || '' };
+      var dp = Object.assign({}, st.dismissedProblems || {}); delete dp[b.dataset.k];
+      patch('state/opps', { marks: m, dismissedProblems: dp });
+    }
+    else if (op === 'rc') {
+      var c = rowSrc[b.dataset.k]; if (!c) return;
       Promise.all((c.askIds || []).slice(0, 8).map(getAsk)).then(function (as) {
         research(c.label, as.filter(Boolean).map(function (a) { return { url: a.url, title: a.title, snippet: a.snippet, published: a.published }; }), b.dataset.k, c.hosts);
       });
