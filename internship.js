@@ -80,6 +80,7 @@
     '.in-hero .div{color:var(--ink-2);font-size:13px;margin-top:2px}',
     '.in-hero .meta{color:var(--ink-3);font-size:12px;margin-top:6px}',
     '.in-count{text-align:right}.in-count b{display:block;font-size:30px;line-height:1;color:#6a3fd1}.in-count span{font-size:11px;color:var(--ink-3);text-transform:uppercase;letter-spacing:.1em;font-family:var(--mono)}',
+    '.in-sum{cursor:pointer;border-radius:10px}.in-sum:focus-visible{outline:2px solid rgba(106,63,209,.5);outline-offset:4px}',
     '.in-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:14px}',
     '.in-kpi{background:var(--panel-2);border-radius:10px;padding:10px 12px}.in-kpi b{display:block;font-size:18px}.in-kpi span{font-size:11.5px;color:var(--ink-3)}',
     '.in-form{display:flex;flex-wrap:wrap;gap:6px;align-items:center}',
@@ -188,15 +189,13 @@
   function weekHours(today) { var m = monday(today), s = addDays(m, 6); return studylog.filter(function (x) { return x.date >= m && x.date <= s; }).reduce(function (t, x) { return t + (+x.hours || 0); }, 0); }
 
   /* ---------- BEFORE view ---------- */
-  function renderBefore() {
-    var el = $('in-before'); if (!el) return;
-    if (!plan) { el.innerHTML = '<div class="card pad"><div class="empty">Loading your prep plan…</div></div>'; return; }
-    var today = todayET();
-    var req = plan.courses.filter(function (c) { return c.required; }), opt = plan.courses.filter(function (c) { return !c.required; });
+  /* the plan summary (firm, countdown, 4 numbers): shown on the Internship tab and on Today */
+  function summaryHTML(today) {
+    var req = plan.courses.filter(function (c) { return c.required; });
     var reqH = req.reduce(function (t, c) { return t + courseHours(c.id); }, 0), reqB = req.reduce(function (t, c) { return t + (c.budget || 0); }, 0);
     var reqDone = req.filter(courseDone).length, daysTo = d2n(START) - d2n(today);
     var cur = currentCourse(today);
-    var hero = '<div class="card pad sec"><div class="in-hero"><div><div class="lbl">Summer 2027 internship preparation plan</div>' +
+    return '<div class="in-hero"><div><div class="lbl">Summer 2027 internship preparation plan</div>' +
       '<div class="firm">' + esc(FIRM) + '</div><div class="div">' + esc(DIVISION) + '</div>' +
       '<div class="meta">Prep ' + nice(PREP_START) + ' – ' + nice(PREP_END, true) + ' · Internship starts ' + nice(START, true) + '</div></div>' +
       '<div class="in-count"><b>' + (daysTo > 0 ? daysTo : 0) + '</b><span>' + (daysTo > 0 ? 'days to June 1' : 'internship started') + '</span></div></div>' +
@@ -205,7 +204,17 @@
         '<div class="in-kpi"><b>' + hrs(reqH) + ' / ' + hrs(reqB) + '</b><span>study hours on required courses</span></div>' +
         '<div class="in-kpi"><b>' + hrs(weekHours(today)) + '</b><span>studied this week</span></div>' +
         '<div class="in-kpi"><b>' + esc(cur ? cur.name : 'All done') + '</b><span>' + (cur ? 'focus now' : 'every course complete') + '</span></div>' +
-      '</div></div>';
+      '</div>';
+  }
+  function renderBefore() {
+    var el = $('in-before'); if (!el) return;
+    if (!plan) { el.innerHTML = '<div class="card pad"><div class="empty">Loading your prep plan…</div></div>'; return; }
+    var today = todayET();
+    var req = plan.courses.filter(function (c) { return c.required; }), opt = plan.courses.filter(function (c) { return !c.required; });
+    var reqH = req.reduce(function (t, c) { return t + courseHours(c.id); }, 0), reqB = req.reduce(function (t, c) { return t + (c.budget || 0); }, 0);
+    var reqDone = req.filter(courseDone).length, daysTo = d2n(START) - d2n(today);
+    var hero = '<div class="card pad sec">' + summaryHTML(today) + '</div>';
+    var cur = currentCourse(today);
 
     var opts = plan.courses.map(function (c) { return '<option value="' + esc(c.id) + '"' + (cur && cur.id === c.id ? ' selected' : '') + '>' + esc(c.name) + '</option>'; }).join('');
     var logForm = '<div class="card pad sec"><div class="cardhead"><h2>Log a study session</h2><span class="rule"></span></div>' +
@@ -388,11 +397,13 @@
     var card = $('in-todaycard');
     if (!card) { card = document.createElement('div'); card.id = 'in-todaycard'; card.className = 'card pad sec in-today'; card.hidden = true; var anchor = $('money-summary'); t.insertBefore(card, anchor ? anchor.nextSibling : null); }
     var html = '';
+    // the plan summary sits on Today until the internship starts; tapping it opens the Internship tab
+    if (plan && today < START) html += '<div class="in-sum" data-goto="before" role="link" tabindex="0" title="Open the internship plan">' + summaryHTML(today) + '</div>';
     if (plan && today >= PREP_START && today <= PREP_END) {
       var c = currentCourse(today);
       if (c) {
         var p = pace(c, today);
-        html += '<div class="cardhead"><h2>Internship prep</h2><span class="rule"></span><button class="in-link" type="button" data-goto="before">Log hours</button></div>' +
+        html += '<div class="cardhead"' + (html ? ' style="margin-top:18px"' : '') + '><h2>Internship prep</h2><span class="rule"></span><button class="in-link" type="button" data-goto="before">Log hours</button></div>' +
           '<div class="in-ch"><div><div class="t">' + esc(c.name) + '</div><div class="s">' + (c.modules.length ? modsDone(c) + ' / ' + c.modules.length + ' modules · ' : '') + hrs(courseHours(c.id)) + (c.budget ? ' / ' + hrs(c.budget) : '') + ' · ' + hrs(weekHours(today)) + ' this week</div></div>' +
           '<span class="st ' + p.cls + '">' + esc(p.label) + '</span></div><div class="in-bar"><i style="width:' + Math.round(progress(c) * 100) + '%"></i></div>';
       }
