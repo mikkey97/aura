@@ -560,6 +560,32 @@ function busyItems(iso){
   out.sort((a,b)=>mins(a.s)-mins(b.s) || mins(a.e)-mins(b.e));
   return out;
 }
+/* ---- Attention types (Dec 2026): what kind of time each block is, not just whether it's empty ----
+   deep = demanding work · light = interruptible tasks · low = admin only · rel / leisure = protected (never offered work)
+   open = an unplanned gap (optional suggestions only) · busy = committed (class, gym, meetings, getting ready) */
+const ATT = {deep:"Deep focus", light:"Interruptible", low:"Low energy", rel:"Relationship", leisure:"Leisure", open:"Unplanned", busy:"Committed"};
+function attentionOf(x, iso){
+  const t = String(x.title||"").toLowerCase(), s = mins(x.s);
+  // gaps: weekends are protected free time (Mike's schedule keeps Saturday afternoons and Sunday evenings free)
+  if(x.kind==="free") return s >= 21*60 ? "low" : (iso && [0,6].includes(weekdayIdx(iso))) ? "leisure" : "open";
+  if(x.kind==="gym" || x.kind==="class") return "busy";
+  if(x.kind==="call" || /call (mom|dad)|\bline\b|king|family/.test(t)) return "rel";
+  if(x.kind==="meeting" || /naba|meeting/.test(t)) return "busy";
+  if(/meal prep/.test(t)) return "busy";
+  if(/wind down|weekly planning|errands|clean room|grocer|bills?\b|admin/.test(t)) return "low";
+  if(/fisher ambassador|light review|office hours|financial news/.test(t)) return "light";
+  if(/personal time|relax|\bbreak\b|dinner|lunch|\brest\b|book reading|leisure/.test(t)) return "leisure";
+  if(/shower|breakfast|get ready|wake up/.test(t)) return "busy";
+  if(x.kind==="hw" || /wall street prep|homework|study|\bprep\b|online|review|exam/.test(t)) return s >= 21*60+15 ? "low" : "deep";
+  return "busy";
+}
+function attentionSplit(items, iso){
+  const m = {deep:0, light:0, low:0, rel:0, leisure:0, open:0, busy:0};
+  items.forEach(x=>{ m[attentionOf(x, iso)] += Math.max(0, mins(x.e)-mins(x.s)); });
+  return m;
+}
+function hmTxt(m){ return m>=60 ? `${Math.floor(m/60)}h${m%60?" "+(m%60)+"m":""}` : `${m}m`; }
+
 function scheduleFor(iso){
   const out = busyItems(iso);
 
@@ -714,8 +740,9 @@ function renderStats(){
     {l:"Focus", v:String(focus.length), s: focus.length ? clip(focus[0].course+" "+focus[0].name, 42) : "Nothing needs attention today",
      cls: b.overdue.length ? "alert" : (focus.length?"accent":"")},
     {l:"Next", v:nextV, s:clip(nextS,46), small: nextV.length>4},
-    {l:"Free time", v: freeMin>=60 ? `${Math.floor(freeMin/60)}h ${freeMin%60?String(freeMin%60)+"m":""}`.trim() : `${freeMin}m`,
-     s: free.length ? `Longest ${(()=>{const m=Math.max(...free.map(f=>mins(f.e)-mins(f.s)));return m>=60?`${Math.floor(m/60)}h ${m%60?m%60+"m":""}`.trim():m+"m";})()} · ${t12(free.sort((x,y)=>(mins(y.e)-mins(y.s))-(mins(x.e)-mins(x.s)))[0].s)}` : "No gaps of 45m or more"}
+    (()=>{ const at = attentionSplit(items, TODAY), prot = at.rel+at.leisure;
+      const parts = [at.light?`Light ${hmTxt(at.light)}`:"", at.low?`Admin ${hmTxt(at.low)}`:"", prot?`Protected ${hmTxt(prot)}`:"", at.open?`Unplanned ${hmTxt(at.open)}`:""].filter(Boolean);
+      return {l:"Deep focus", v: hmTxt(at.deep), s: parts.join(" · ") || "Nothing planned today"}; })()
   ];
   $("#stats").innerHTML = cards.map(c=>`
     <div class="card stat ${c.cls||""}">
@@ -1640,11 +1667,12 @@ function renderDay(){
   const longest = free.length ? free.reduce((a,b)=>(mins(b.e)-mins(b.s))>(mins(a.e)-mins(a.s))?b:a) : null;
   $("#day-sum").innerHTML = `<b>${busy.length}</b> on the calendar · <b>${durTxt(freeMin)}</b> free between 8 AM and 10 PM`
     + (longest?` · longest gap ${durTxt(mins(longest.e)-mins(longest.s))} at ${t12(longest.s)}`:"")
-    + (clash.length?` · <span style="color:var(--warn)">overlap on the calendar</span>`:"");
+    + (clash.length?` · <span style="color:var(--warn)">overlap on the calendar</span>`:"")
+    + (()=>{ const at = attentionSplit(items, iso); return ` · deep focus <b>${hmTxt(at.deep)}</b> · protected <b>${hmTxt(at.rel+at.leisure)}</b>`; })();
   const due = dueOn(iso);
   let list = busy.map((x,i)=>`<div class="drow k-${kindClass(x.kind)}${ccCls(x)}" style="${ccSty(x)}">
       <div class="t">${esc(t12(x.s))}<br>${esc(t12(x.e))}</div>
-      <div style="min-width:0"><div class="ti">${esc(x.title)}${x.src==="ev"?`<span class="tag mine">yours</span>`:""}${x.recurring?`<span class="tag">repeats</span>`:""}</div>
+      <div style="min-width:0"><div class="ti">${esc(x.title)}${attentionOf(x, iso)!=="busy"?`<span class="tag att att-${attentionOf(x, iso)}">${ATT[attentionOf(x, iso)]}</span>`:""}${x.src==="ev"?`<span class="tag mine">yours</span>`:""}${x.recurring?`<span class="tag">repeats</span>`:""}</div>
         <div class="mt">${esc([x.meta, x.notes, x.src==="ev"?x.rtext:x.cal].filter(Boolean).join(" · "))}</div></div>
       <button class="ed" type="button" data-calocc="${i}">Edit</button></div>`).join("");
   list = `<div class="day-hint">Tap an item above to edit or remove it, or tap a free block to add something there.</div>` + list;
