@@ -1,17 +1,17 @@
 {
- "date": "2026-12-28",
- "generatedAt": "2026-12-29T01:42:56.661Z",
+ "date": "2026-12-29",
+ "generatedAt": "2026-12-29T11:02:56.644Z",
  "databaseSaved": true,
  "stories": [
   {
-   "id": "58fc2f4300db477736ac",
-   "headline": "Japan's Life Insurers Are Positioning for a Weaker Yen",
-   "summary": "Since the Fed started raising interest rates in 2022, hedging dollar exposure back into yen has become significantly more expensive. Subscribe for daily updates.",
+   "id": "966d5a6fbea7610ee704",
+   "headline": "Europe Has 5% of Global AI Compute. Can It Get to 15%?",
+   "summary": "Europe currently accounts for about 5% of global AI compute, compared with 78% for the US and 11% for China. Subscribe for daily updates.",
    "facts": [],
    "connections": [],
    "slot": "slok",
-   "date": "2026-12-28",
-   "published": "2026-12-29T01:42:51.366Z",
+   "date": "2026-12-29",
+   "published": "2026-12-29T11:02:33.702Z",
    "tags": [
     "rates"
    ],
@@ -19,19 +19,19 @@
    "sources": [
     {
      "name": "Apollo · The Daily Spark",
-     "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/japans-life-insurers-are-positioning-for-a-weaker-yen"
+     "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/europe-has-5-percent-of-global-ai-compute-can-it-get-to-15-percent"
     }
    ]
   },
   {
    "id": "c5825b47a1dfe67cb2e1",
-   "headline": "A roundup of the best stuff that got made in 2026...",
+   "headline": "The images that defined 2026...",
    "summary": "",
    "facts": [],
    "connections": [],
    "slot": "brew",
-   "date": "2026-12-28",
-   "published": "2026-12-29T01:42:51.698Z",
+   "date": "2026-12-29",
+   "published": "2026-12-29T11:02:34.137Z",
    "tags": [],
    "feed": "Morning Brew",
    "sources": [
@@ -42,158 +42,235 @@
    ]
   },
   {
-   "id": "1dcb2526a0c442ec5ae0",
-   "headline": "Chapter 11 Bankruptcy: How to Protect Your Business From Unpaid Invoices",
-   "summary": "Chapter 11 filings surged 67% year-over-year in February 2026 to 814 cases, creating high risks for unsecured creditors facing frozen assets and low recovery rates during prolonged bankruptcies.",
+   "id": "68a45e60d16f62f11914",
+   "headline": "Treasury yields rise as investors await Fed Minutes",
+   "summary": "U.S. Treasury yields rose on Tuesday, with the 10-year yield up 6 basis points to 5.096%, ahead of a $44 billion seven-year note auction and the Federal Reserve's December meeting minutes. Recent PCE inflation came in above forecasts at 3.8%.",
    "facts": [
-    "Chapter 11 filings surged 67% year-over-year in February 2026 to 814 cases, creating high risks for unsecured creditors facing frozen assets and low recovery rates during prolonged bankruptcies."
+    "U.S. Treasury yields rose on Tuesday, with the 10-year yield up 6 basis points to 5.096%, ahead of a $44 billion seven-year note auction and the Federal Reserve's December meeting minutes. Recent PCE inflation came in above forecasts at 3.8%."
    ],
    "connections": [
-    "High interest rates and tighter lending drive corporate distress, forcing finance teams to abandon slow collection cycles to protect cash flow."
-   ],
-   "slot": "credit",
-   "date": "2026-12-28",
-   "published": "2026-12-28T20:46:00.000Z",
-   "tags": [
-    "distressed"
-   ],
-   "feed": "Restructuring",
-   "sources": [
-    {
-     "url": "https://www.wboc.com/online_features/press_releases/chapter-11-bankruptcy-how-to-protect-your-business-from-unpaid-invoices/article_b9eb901d-3120-583d-b85b-cedffd574eb5.html",
-     "name": "WBOC TV"
-    }
-   ]
-  },
-  {
-   "id": "3090c9e4176a90af07aa",
-   "headline": "Medical Properties Trust, Inc. Completes $866 Million Bank Credit Facility Refinancing",
-   "summary": "Medical Properties Trust refinanced an $866 million bank credit facility, extending maturities to December 2029 while reducing aggregate credit exposure by 36%.",
-   "facts": [
-    "Medical Properties Trust refinanced an $866 million bank credit facility, extending maturities to December 2029 while reducing aggregate credit exposure by 36%."
-   ],
-   "connections": [
-    "It illustrates corporate debt restructuring, covenant modifications, and secured borrowing terms in credit markets."
-   ],
-   "slot": "credit",
-   "date": "2026-12-28",
-   "published": "2026-12-29T00:28:00.000Z",
-   "tags": [
-    "refi"
-   ],
-   "feed": "Refinancing",
-   "sources": [
-    {
-     "url": "https://www.nasdaq.com/articles/medical-properties-trust-inc-completes-866-million-bank-credit-facility-refinancing",
-     "name": "Nasdaq"
-    }
-   ]
-  },
-  {
-   "id": "db41da7cb3bbf783736f",
-   "headline": "Technology leads pool backing $400 million from Regatta CLO",
-   "summary": "Regatta 38 Funding is issuing a $400 million arbitrage cash flow CLO backed by first-lien, senior secured leveraged loans, with technology software companies forming the largest industry concentration at 10%.",
-   "facts": [
-    "Regatta 38 Funding is issuing a $400 million arbitrage cash flow CLO backed by first-lien, senior secured leveraged loans, with technology software companies forming the largest industry concentration at 10%."
-   ],
-   "connections": [
-    "It highlights current credit market issuance trends, portfolio credit quality averaging B/B+, and a weighted average recovery rate of 73.31%."
-   ],
-   "slot": "credit",
-   "date": "2026-12-28",
-   "published": "2026-12-29T00:15:09.000Z",
-   "tags": [
-    "lev-loans"
-   ],
-   "feed": "Leveraged loans",
-   "sources": [
-    {
-     "url": "https://asreport.americanbanker.com/news/technology-leads-pool-backing-400-million-from-regatta-clo",
-     "name": "Asset Securitization Report"
-    }
-   ]
-  },
-  {
-   "id": "cf524dc15b7ea2cf0e80",
-   "headline": "Reston Government Services Company Files Chapter 11",
-   "summary": "COREONYX Government Solutions filed for Chapter 11 bankruptcy after reporting a $1.7 million net loss, $4.84 million in revenue, and over $7 million in liabilities against roughly $502,000 in property.",
-   "facts": [
-    "COREONYX Government Solutions filed for Chapter 11 bankruptcy after reporting a $1.7 million net loss, $4.84 million in revenue, and over $7 million in liabilities against roughly $502,000 in property."
-   ],
-   "connections": [
-    "It highlights credit risk and how ongoing litigation and confessed judgments from lenders can force distressed small businesses into debt restructuring."
-   ],
-   "slot": "credit",
-   "date": "2026-12-28",
-   "published": "2026-12-28T18:47:35.000Z",
-   "tags": [
-    "distressed"
-   ],
-   "feed": "Restructuring",
-   "sources": [
-    {
-     "url": "https://patch.com/virginia/reston/reston-government-services-company-files-chapter-11",
-     "name": "Patch"
-    }
-   ]
-  },
-  {
-   "id": "f5ed6ab653fa27a1ce05",
-   "headline": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
-   "summary": "President Trump publicly labeled the Federal Reserve as the U.S.'s \"biggest and most dangerous enemy,\" demanding lower interest rates despite the central bank raising rates twice in the past three months.",
-   "facts": [
-    "President Trump publicly labeled the Federal Reserve as the U.S.'s \"biggest and most dangerous enemy,\" demanding lower interest rates despite the central bank raising rates twice in the past three months."
-   ],
-   "connections": [
-    "This political pressure challenges central bank independence, directly threatening volatility in borrowing costs, credit markets, and macro-driven deal-making."
+    "It highlights strong expectations for further Federal Reserve rate hikes in 2027, driven by persistent inflation and heavy debt issuance concerns."
    ],
    "slot": "rates",
-   "date": "2026-12-28",
-   "published": "2026-12-28T23:37:49.000Z",
+   "date": "2026-12-29",
+   "published": "2026-12-29T09:23:15.000Z",
    "tags": [
-    "fed"
+    "treasuries"
    ],
-   "feed": "Federal Reserve",
+   "feed": "Treasury yields",
    "sources": [
     {
-     "url": "https://abcnews.com/Business/trump-federal-reserve-biggest-dangerous-enemy-us/story?id=139219725",
-     "name": "ABC News - Breaking News, Latest News and Videos"
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
     }
    ]
   },
   {
-   "id": "6463a3a33191b0983c0a",
-   "headline": "NSSK Invests ¥66 Billion Before Committing to a Kobayashi Buyout",
-   "summary": "Japanese PE firm NSSK acquired an 11.89% voting stake in Kobayashi Pharmaceutical for ¥66.16 billion through block purchases, advancing a potential take-private transaction.",
+   "id": "456317666c24073fa348",
+   "headline": "Daedong M&A price talks expected to face hurdles over 842.7 billion won in short-term debt and internal transactions",
+   "summary": "Chairman Kim Joon-sik is selling his 34.6% stake in Daedong for over 100 billion won, but buyers face near-term liabilities totaling 842.7 billion won in short-term debt out of 1.0027 trillion won in total borrowings, amid rehabilitation proceedings.",
    "facts": [
-    "Japanese PE firm NSSK acquired an 11.89% voting stake in Kobayashi Pharmaceutical for ¥66.16 billion through block purchases, advancing a potential take-private transaction."
+    "Chairman Kim Joon-sik is selling his 34.6% stake in Daedong for over 100 billion won, but buyers face near-term liabilities totaling 842.7 billion won in short-term debt out of 1.0027 trillion won in total borrowings, amid rehabilitation proceedings."
    ],
    "connections": [
-    "It illustrates strategic deal-making where acquiring a major block and securing shareholder cooperation agreements precedes a full buyout."
+    "Heavy short-term debt maturity and rehabilitation filings complicate valuation and deal execution, limiting options for leveraged buyouts and strategic buyers."
    ],
    "slot": "credit",
-   "date": "2026-12-28",
-   "published": "2026-12-29T00:01:32.000Z",
+   "date": "2026-12-29",
+   "published": "2026-12-29T08:37:46.000Z",
    "tags": [
     "lbo"
    ],
    "feed": "LBOs",
    "sources": [
     {
-     "url": "https://ceoworld.biz/2026/12/29/nssk-invests-%C2%A566-billion-before-committing-to-a-kobayashi-buyout/",
-     "name": "CEOWORLD magazine"
+     "name": "머니투데이",
+     "url": "https://www.mt.co.kr/en/stock/2026/12/29/2026122916252715649"
+    }
+   ]
+  },
+  {
+   "id": "571870924fd85ce8fbea",
+   "headline": "China Vanke Drops After Builder Proposed Overall Onshore Debt Restructuring",
+   "summary": "China Vanke shares fell 3.3% after proposing an overall onshore debt restructuring for 13 corporate bonds and notes totaling CNY13 billion following failed extension talks.",
+   "facts": [
+    "China Vanke shares fell 3.3% after proposing an overall onshore debt restructuring for 13 corporate bonds and notes totaling CNY13 billion following failed extension talks."
+   ],
+   "connections": [
+    "It highlights deepening distress in China's property sector, signaling rising default risks and stricter creditor resistance in credit markets."
+   ],
+   "slot": "credit",
+   "date": "2026-12-29",
+   "published": "2026-12-29T05:00:48.000Z",
+   "tags": [
+    "distressed"
+   ],
+   "feed": "Restructuring",
+   "sources": [
+    {
+     "name": "Yicai Global",
+     "url": "https://www.yicaiglobal.com/news/china-vanke-drops-after-builder-proposed-overall-onshore-debt-restructuring"
+    }
+   ]
+  },
+  {
+   "id": "b49e3652135f99c33d35",
+   "headline": "Ellison family eyes Skydance take-private deal amid mounting debt",
+   "summary": "The Ellison family is considering taking Skydance private after its $111 billion acquisition of Warner Bros Discovery left it with $79 billion in net debt, a declining share price, and a market capitalization just over $30 billion.",
+   "facts": [
+    "The Ellison family is considering taking Skydance private after its $111 billion acquisition of Warner Bros Discovery left it with $79 billion in net debt, a declining share price, and a market capitalization just over $30 billion."
+   ],
+   "connections": [
+    "This highlights how high leverage, falling equity values, and declining traditional TV revenues can severely constrain deal-making and force take-private restructurings."
+   ],
+   "slot": "credit",
+   "date": "2026-12-28",
+   "published": "2026-12-29T03:00:00.000Z",
+   "tags": [
+    "lbo"
+   ],
+   "feed": "LBOs",
+   "sources": [
+    {
+     "name": "IDNFinancials",
+     "url": "https://www.idnfinancials.com/news/73840/ellison-family-eyes-skydance-take-private-deal-amid-mounting-debt"
+    }
+   ]
+  },
+  {
+   "id": "d23b528a6fb31664801f",
+   "headline": "He Puts $400,000 Into a Private Credit Fund at 70. When He Needs a Nursing Home, Medicaid Counts Every Dollar, and the Fund Caps Withdrawals at 5% a Quarter",
+   "summary": "A 70-year-old investor puts $400,000 into a private credit fund yielding high returns, but faces a 5% quarterly redemption cap. When he needs a nursing home costing roughly $32,394 a quarter, Medicaid counts the illiquid assets at full value, barring him from benefits.",
+   "facts": [
+    "A 70-year-old investor puts $400,000 into a private credit fund yielding high returns, but faces a 5% quarterly redemption cap. When he needs a nursing home costing roughly $32,394 a quarter, Medicaid counts the illiquid assets at full value, barring him from benefits."
+   ],
+   "connections": [
+    "It highlights how illiquidity and redemption gates in retail-targeted private credit can trap seniors needing immediate capital for long-term care."
+   ],
+   "slot": "credit",
+   "date": "2026-12-28",
+   "published": "2026-12-29T02:01:00.000Z",
+   "tags": [
+    "private-credit"
+   ],
+   "feed": "Private credit",
+   "sources": [
+    {
+     "name": "24/7 Wall St.",
+     "url": "https://247wallst.com/personal-finance/2026/12/28/he-puts-400000-into-a-private-credit-fund-at-70-when-he-needs-a-nursing-home-medicaid-counts-every-dollar-and-the-fund-lets-out-5-a-quarter/"
+    }
+   ]
+  },
+  {
+   "id": "c5a9cb1609ab9f3f0c66",
+   "headline": "Gold Bears May Be Running Out of Road Ahead of US PCE",
+   "summary": "Gold faces pressure from a 5% 10-year Treasury yield, a strong dollar, and a hawkish Fed, but futures positioning, a falling wedge pattern ($3,594.8 support), and favorable year-end seasonality suggest limited downside ahead of US PCE inflation.",
+   "facts": [
+    "Gold faces pressure from a 5% 10-year Treasury yield, a strong dollar, and a hawkish Fed, but futures positioning, a falling wedge pattern ($3,594.8 support), and favorable year-end seasonality suggest limited downside ahead of US PCE inflation."
+   ],
+   "connections": [
+    "This data directly reflects shifting market expectations regarding inflation prints, Fed rate hikes, and Treasury yields, which dictate broader borrowing costs."
+   ],
+   "slot": "rates",
+   "date": "2026-12-28",
+   "published": "2026-12-29T01:35:34.000Z",
+   "tags": [
+    "inflation"
+   ],
+   "feed": "Inflation",
+   "sources": [
+    {
+     "name": "Forex.com",
+     "url": "https://www.forex.com/en-au/news-and-analysis/gold-bears-may-be-running-out-of-road-ahead-of-us-pce/"
     }
    ]
   }
  ],
  "quote": {
-  "date": "2026-12-28",
-  "quote": "Natural desires are limited; but those which spring from false opinion can have no stopping-point.",
-  "author": "Seneca",
-  "source": "Moral Letters to Lucilius, Letter 16, Richard M. Gummere translation",
-  "theme": "Know your real needs"
+  "date": "2026-12-29",
+  "quote": "In the morning when thou risest unwillingly, let this thought be present: I am rising to the work of a human being.",
+  "author": "Marcus Aurelius",
+  "source": "Meditations V.1, George Long translation (1862)",
+  "theme": "Get up for the work"
  },
  "latest": [
+  {
+   "headline": "Treasury yields rise as investors await Fed Minutes",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hYnhlVmdsRzBiYzN1NHpnd3VFRmdscm1wUXBaeFdiVEJQeEhpQlRKN0RkMk5mNkQ0a3RMdEFHcm9GNnhvRXZLd2FFMUxvQ1MyREdDRzlUQzBQdWV6UDM2ZmtOWkZMZDltUkZ4Nk1JMDYxb0HSAXhBVV95cUxNMC03ZG1SeWk2Nkk5ZFlaRHluRnJ4WDVtQzJVX21YMTZVNWR6clFGWVdPSktyQnduYWdnanBzdk5BWkluTTdSWUJ3cUxNMS1TdEppbGdnbVZYTmhsR3JDWU1XNTNXSXpDLXo2WnVadlRWdmE0WW9SY1o?oc=5",
+   "published": "2026-12-29T09:23:15.000Z",
+   "feed": "Treasury yields"
+  },
+  {
+   "headline": "Why capital alone will not be enough to drive European private credit growth in 2027",
+   "source": "Funds Europe",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQS1fbE9ySXQ4dEFFSEZqN1dyU3VDUjgyQUw4UkxrUjZUWmRTZTFZdXlnRWpubG9lTS1fTVVOczBraHFoWHNnei1PWmNubDd5b2pRemlKdXA5VHcyRmN5ODdJdFFwLU1CT3hXTmpTbUxjaXJGVjJYN1pnRXVnLXFPVVFuX3QwQ0JHbjZhRncydW84TExHeklBSE11V0xMT195RWxfY0FZWmRDX0Zsdm9N?oc=5",
+   "published": "2026-12-29T09:05:27.000Z",
+   "feed": "Private credit"
+  },
+  {
+   "headline": "Daedong M&A price talks expected to face hurdles over 842.7 billion won in short-term debt and internal transactions",
+   "source": "머니투데이",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tdFVBOHJWU2NneXl4clNXYkpCS3pwbjhZYlRubkU3ZkphYV9XbE5lSmdqY1FuOEU0U1U0MGpvdHFTWTJNX0YwdllpNjVzU2M2MGJJNFRVOGZwdDkxUVJkQWZoOUlfZWFXdXZlYQ?oc=5",
+   "published": "2026-12-29T08:37:46.000Z",
+   "feed": "LBOs"
+  },
+  {
+   "headline": "- PitchBook",
+   "source": "PitchBook",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQSUVHM1FsY0cyTTJsb19oOVdLR3B1bXRuTmJhNEw5QWNQWW9kYThtWTcxa0REVm91Z2NrcE5ZQl9Edy1NSmsyWm5xUUZBZkVRaU5BTTJBWHF4STQ3WTczUi0xcHBVU3BSVjNpXzQ4aWJnc1VONzVDWFFlR1ZyNjFUQlhNdXJLUzRDM1lkUHBkLWIzQUh3QUhxWkdEUWpONXNqa0JWenVkOXQ5QzRKR0ItZ1h4OHotVnktRS13VHZwVkMycFdGUk8xdEFWMXB5N3R0Q0ZkY2hicUxPZWhob1pDNW4wbEhteWc4a2hweDFGNGNkMUNFakI0UkdwdUNwSEVpMXp5aG5NWQ?oc=5",
+   "published": "2026-12-29T06:50:31.000Z",
+   "feed": "PitchBook News"
+  },
+  {
+   "headline": "3 U.S. Dividend Stocks That Look Stronger as Treasury Yields Stay Higher",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUE4yQ09LNWdIYTJjQXJ3RmYyZllVQ1hmQkhSUWFYT1h1VERSSXgyTE05X2tpSEhLaU9RdFZFM1pSSGwxdGlEREFfOVNUWUlYb1pkY1gzLVduSjBtSFhWNmgtcTlnUkhwVEEzblVNYktNdjFIQV9JSkdweVFVbWdoVmVRb3lYVnVuOFJ5WURLNm5ieGc?oc=5",
+   "published": "2026-12-29T05:09:00.000Z",
+   "feed": "Treasury yields"
+  },
+  {
+   "headline": "China Vanke Drops After Builder Proposed Overall Onshore Debt Restructuring",
+   "source": "Yicai Global",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTkNVdmE2dHluMFNSMkpuSEM2VXhNd0lvUmVjdU10Mlk5NU12c2xxUzByT2k2MTJMUUYyWmNyM3gyQmZfMXJYVEZTRTJvdGxUUmxzbFpKUV9qa1MzcFNTNGZVMHhOTmNacHdMSnRaT3p0QWd3Y1dBd0RyZUlEUS1vZFdxdHpHbTc3TnZaTmxUVF9TWVItdGZsV0kyNTRHbXBfLWlOYTZtcG5ZLUdv?oc=5",
+   "published": "2026-12-29T05:00:48.000Z",
+   "feed": "Restructuring"
+  },
+  {
+   "headline": "China Vanke shares hit record low on $1.9bn debt restructuring plan",
+   "source": "Nikkei Asia",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTW9GWVNFcjBsdTVHdk8wb1A2YnFPWnR1SGxaX3dMdUlyODBfSkpwMVc1RDZqT2gxYzZMYnBvNzdXNnNxRVBaTXFrVzRvQ2tqNHpwMldKQ2FfMC1ZNnpVRmU3cHR4cHRveWRSZ2ZsNlRDSU9iYWVFVWdUTzE0MUNIa1lWTnpLcWRNTm1US0VodzMxbmpHUUFXaG0xWkZINnBzZ1FzbUVuRUpxdVZJMnNGbW5iZ0UzcWRHZnJDNlJHVmFqSnc?oc=5",
+   "published": "2026-12-29T04:19:00.000Z",
+   "feed": "Restructuring"
+  },
+  {
+   "headline": "Ellison family eyes Skydance take-private deal amid mounting debt",
+   "source": "IDNFinancials",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMzljeHl5MWoxMnRDcEl0QjlXR2hIMnpUM195UjFyNHRzMUR5VUlSUG9YdlJUd1FfT1NqdExFWEloNWdzbHVzdF80akhnalItQ1NSXzl2LXRMaTV3M2s3NEplYUx6VXNtRU0zTkc4RE01U0NITVA1NU51WjlHVHJfT2JNWFp6a3FkZzVSSjR3LVZJQnloRlJTRDV1Q0QxRU1ob29YMHZPNi03UQ?oc=5",
+   "published": "2026-12-29T03:00:00.000Z",
+   "feed": "LBOs"
+  },
+  {
+   "headline": "He Puts $400,000 Into a Private Credit Fund at 70. When He Needs a Nursing Home, Medicaid Counts Every Dollar, and the Fund Caps Withdrawals at 5% a Quarter",
+   "source": "24/7 Wall St.",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPVWRxV25HdWoyUWp0c2VTQ1RDMkJybzVmWnlJRVRYdWo2WVFuWUJ3TndEN0xUaWNwdU1QNU5ZRGJZLXNTMC1MVzFLNGdDandLaHVnRmdGVjZfRE11Q2FCb0dCMnB2d0dNUFdhVGk1RlN0V0dkNU9lMEhoRFZkLWZ1aE5Ba1ltUmJLVWtTQy1CSVdGRFF6bE5XTjhFS2pGWndaMkVjbWNfd0puc3huTk1QUTRmSXVNWWlFVnNOckZhalFiR0ZoZXRHOWFpbk95dWZWU0RvdXpzX2pTR2hqVm43YXdhelgwS0p2eUZJUkVIdFdtTC1BNkw3eGRBdVRTZnNobS14MHVKLTY3OHZtWUZKS1ByMTg4ckNSV3c?oc=5",
+   "published": "2026-12-29T02:01:00.000Z",
+   "feed": "Private credit"
+  },
+  {
+   "headline": "Gold Bears May Be Running Out of Road Ahead of US PCE",
+   "source": "Forex.com",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSW5fWjF4M0VQeV9ZQ2QteVVNMFFBdTdReFJhQWdidk5VR1JPRmZITGNvMkZEMXQyWXQ2elR3N3BfU2FNbTZGZ1R6aDRpVWFxdXRxZ3BQdE5xbWF4U1RfV25scGVOZi03d0ZrUmN6dFk0UHFkaHdNYXBtZHBtV091VWZ0eFBONGIxWDMydkp0RWNqbTlscXZ0RFhfT0l1YlBGRFE?oc=5",
+   "published": "2026-12-29T01:35:34.000Z",
+   "feed": "Inflation"
+  },
+  {
+   "headline": "Wall Street Faces Inflation Crucible After Record Highs: July CPI Above Forecasts Could Spark Sell-Off",
+   "source": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RZ25GQzJjS1JfM2ZMM1BuZmpLOERndWFzVHptMzlKajZJeFRSZ1c3bksteDBnSTAzNEotY3NuU2VkQ1dRa3U3SWE3WWtMYUtmTHNyQzc1T3NzUUtHaGVTdVhiNEIyNERhaFRXTG1hOVgzRVJQVHc?oc=5",
+   "published": "2026-12-29T01:12:15.000Z",
+   "feed": "Inflation"
+  },
   {
    "headline": "Technology leads pool backing $400 million from Regatta CLO",
    "source": "Asset Securitization Report",
@@ -202,17 +279,10 @@
    "feed": "Leveraged loans"
   },
   {
-   "headline": "NSSK Invests ¥66 Billion Before Committing to a Kobayashi Buyout",
-   "source": "CEOWORLD magazine",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRVhOSkJDalZiNzdyaGN1R1RsZHhuNzNNc1AyTkRxNEI3V0xoazNPc0x4OTlKUXBYRndBUzJpVlh5Yjd6dFpDdVZEM0ZVcXNpM3hibmk4V2FraXBRVV9kbHNCYWprUDV6Q1c1cU4xMXpsYzhwTkFCQWEyOVNaMnVXS0hSSHEtNVhNRHNtUTJ4OG1ZeFNrV0hkOEM1TVZtZzRDNUtVaw?oc=5",
-   "published": "2026-12-29T00:01:32.000Z",
-   "feed": "LBOs"
-  },
-  {
    "headline": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
    "source": "ABC News - Breaking News, Latest News and Videos",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSW9VWDRaVjBWaTlZeVZTd0tEaFJvaXVmdkI4X2hRenlaQzYzTHR2Z2IyYU5RaFN4N1RxanZmRUtUMkpGSzlVVXp1V2ZYV2syVXZJTEtZSFZVT0NYd3BWN2VlUGRLN2xqb3VyVGZ0ekhhR0Vha2tBTkNONUFYQnBfZHI4T2U2NzhWTkNkeW5rcW1wNFI2QVNhVmpUODHSAaIBQVVfeXFMTXprS1FCQUxHV0w4c2hjUkpvN2pDb0Q0UG93eVVSTEVPdDVMMG50OWQ1VC1GRVZWYk1mMlQyeUdKS0dVYm9kS3JZZVdoT20wVGpRUTZoUnJneFJYVV9yQ2hHUGFoQnJRek9fSHN0SlhZY3NWM1VoNEVRY0dNMmxiNE9OcFFjcndZWm82Y3dXbDVlOTJlUjh3N193THRRZzFtcTV3?oc=5",
-   "published": "2026-12-28T23:37:49.000Z",
+   "published": "2026-12-28T23:40:29.000Z",
    "feed": "Federal Reserve"
   },
   {
@@ -230,81 +300,11 @@
    "feed": "Restructuring"
   },
   {
-   "headline": "US Treasury Yields Rise After Weak Auction Demand",
-   "source": "Finimize",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMmtiWEhRN3FFdWlIeVdwNGhBRGIzNU5MQUs3U2NzR0k5bVJNaTF5OTMtYzVUbjZNeHByYUh1T2xnY1p4bUt0cUt5bmpaNjZ4UFlCS2hzQXBUeHhJaTVBTlBWQTlSX2ZpXzlraHJsYWkzQl82QnViQlhma3RYZU43Q1AyLWM?oc=5",
-   "published": "2026-12-28T20:07:30.000Z",
-   "feed": "Treasury yields"
-  },
-  {
-   "headline": "1819 News files for Chapter 11 bankruptcy, says it will keep publishing after $7 million defamation verdict",
-   "source": "Yellowhammer News",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeW1oTkpjXzJJdzM2aTltM2JvX2JLdVRWLWxnWUllVlpKNjVPOGFhTGNTNEN5MFBOLVRFcVVaeDBxNnJ5b3JNUTRkaTNxSVc1M0xtMWNYYzNjTXhFOWthNktJRFZmSmhsVHRlYjdkRGFSY3JHT2ZIbUc5MDFROXJocnJoSm9scnRfdW9BNjFzdGZmamhxMGpieWpkVlczYlpiV0czYUJCWGZhc21xZS1JN3IxT1lMVWlYLXBnWnBXS0FiVnRQWlBENmF6QU5vbkZj?oc=5",
-   "published": "2026-12-28T19:40:47.000Z",
-   "feed": "Restructuring"
-  },
-  {
-   "headline": "Reston Government Services Company Files Chapter 11",
-   "source": "Patch",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQX0F4b2F3Sm5rbUd1WHh6N2ZueG96RXFqZ0dGYzNUNkdJVTByNkRDZ3ROOFJldXljS016MWNGbTdsM21pYnVFdWNONVU4WE43WFRuTmJhMU5DTEI4emxVT2dzX0FUSkE0T0pBbWI1cnl6cFFybGxBNW01cEhQMi0wOVV0QmVfWW5LM0pMNkJR0gGfAUFVX3lxTE1vRzhwblF4VHdnSFcyMnZfc1kxbXE3aUJ2MERIUzlXWktWY1dYOWFOOFQybk1RVkxlQ0dMdEJpV3lKZ3o1dFFCVkxLZTVHcV9JcnFVWV83dVR6a0lZYUtmbm5BWjU4U3NQdVFtTnZYNGxCWGFjQXZQTVpScC1adV8zN1g2MzBxeml6NUliSDNGUmpwRzNMVmVDOWJNbzEtVQ?oc=5",
-   "published": "2026-12-28T18:47:35.000Z",
-   "feed": "Restructuring"
-  },
-  {
    "headline": "Ares $22 billion private credit fund redemption requests decline in fourth quarter",
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQmwtMUNoMVo2TVEyZTlSaVdRc1I0dDdvR1dHVDlISm5VTzd3bUhYclpyODJoMGxyVDRVRWRSSDFCVHFrY0xWTlhMelJDOWFRallYQVRFQm9FNWMyWWZ3WThabTlyQmlaV3dtMy1HRkV4MFdfMEFpamF3TWlQN0U0dmstc05DUWdUa09qeTQxUWZ2bHpLUURCRGRzOGNrZGNfd2lmYTZORzFWQ3lhT1JmaHlJZ2thSlR5bGZuQ0pJWEstWGdGNk5BNW9qQVpnVXM?oc=5",
    "published": "2026-12-28T18:35:31.000Z",
    "feed": "Private credit"
-  },
-  {
-   "headline": "Arbitrage CLO from Symphony raises $457.2 million",
-   "source": "Asset Securitization Report",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOY1BCQ2YxUWNyRUg1QVhMSnhNZkJROFdvaTlVUXdkaGFGeUFtelZtTGE1aW82T1k0UGhUMm92Tzhyd081TlBPMTJ0UmF0b012QVNDT2VtVVZFWmUwVDVESEpHWWhPdUltSkgtbS04SkRFaWJlUHVxTzkxbU1DdU1qT2p0OVVWQTlvZGFUSmFNakg5SGs?oc=5",
-   "published": "2026-12-28T18:04:18.000Z",
-   "feed": "Leveraged loans"
-  },
-  {
-   "headline": "Trump says Fed a bigger enemy to US than China, Russia",
-   "source": "The Hill",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZkxlZ2YtWkdqSnBVdzFVa3ZYYXM3VzBORDRZS0F5cFZiclpQaEg0ME00Tko0UGZ5NElJdmNoQnNDUHM1SlFaVmZGNUJBeWh5RGJsUjNFYnhxaVRia1dnWGdXaWFsSjVyZ3c4UnFmOEFhcm9yU2hLOElFcXh2THItaU9IUnRYSFI5WTlaeUVpMzBVRGowYWxrcHFfUTgzSUFwR05vbNIBqgFBVV95cUxOaVlMS0hIdzRCRUdMN2RRSmpYNE1IY3lQbVBablF0TnFRd2FsZ0o0Q2xuajRWZE5ScnlxUGRqYnlxVFY4RmZ1NW1JcFVOQm52Vm9YdXZRd0VvaTltYWVQRjNvRnVnUGZjY1ljeTllU2J0YzJUcmpabHkxeElkc1ZnSV90N1VLWS1rQ05BNXF3eEhIMjZNMXh4Qlg0MFE4Z0JLdDFuaUU2anhCZw?oc=5",
-   "published": "2026-12-28T17:42:00.000Z",
-   "feed": "Federal Reserve"
-  },
-  {
-   "headline": "Canada ETF Inflows Top $200 Billion, Equity & Income Funds Lead",
-   "source": "ETF Database",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTXBzWk13SEMzYTBTbnhyVEdJQ3VFS01CbXlYN1NTTDJ1eWtlUW92T29MVHlTaXRSSlNqNldhSWEzUDRFM3o0NmZzTDFMWER4U0hIZUpKZlp5azRCWmNXN1FwZHB2NjFGcXJEWEF0dTU0cFcyeUhhR1dBVUZ1d0RLRENLdVJqeW5Iby03eUEwNHpaUkE?oc=5",
-   "published": "2026-12-28T17:25:27.000Z",
-   "feed": "CLOs"
-  },
-  {
-   "headline": "Ares limits private credit fund redemptions to 5% of shares outstanding (ARES)",
-   "source": "Seeking Alpha",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUVQ4ME5oSEFSRjJURDhCc0RUZWMtQkFKSmlka0VYX3RRc3BReW9Qa1Nub0lQYTByaHB2RE55TmlLR05fZHU4SzF5NWgtbVNHdnJjb0pmWS1qZEZEMGVraWw1MTctUHduTEpwZVlNc245MGlraUFXeEliaXJCZ2M5RGJLNG82T01RTU83dURJVmJXTXBDMVIzWmtxbFp1YWdKdkh0VUN6NS1qaDBy?oc=5",
-   "published": "2026-12-28T16:58:47.000Z",
-   "feed": "Private credit"
-  },
-  {
-   "headline": "Here's Why Investors Should Hold Houlihan Lokey Stock for Now",
-   "source": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbkFzLVpCeEVJSVFpbEJnejBzMk1ubzEtZVpRZ3JBaWktZ1VOY0dQeC1XVFJWR0J6d0lTaGZsUmxDcVFIVnV4Mk1tU2JxaExtVmZOTi1TUkQzR2phNEpuRUdtWExjcnhqUXM0UHFCRmVBRVhVWXhiXzAxal9DQjFoYkJmODUza2ozZzk2R2hERTBOUDZlWFI1ZDRkemwzMWF0b3Jxa2hFUkR4bzFXVHd5X1VkQ2ZBLVBh?oc=5",
-   "published": "2026-12-28T16:42:00.000Z",
-   "feed": "Houlihan Lokey"
-  },
-  {
-   "headline": "Trump calls Federal Reserve the US's 'biggest, most dangerous enemy'",
-   "source": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSzUyblNJeHZWZy1VMzhlbmx1YzFlRmNaTV96dlZGMnZuaWZXbFQ0NktmZ1NSV3lmZmR5TEJUaHdlNnRUN3J4aE9LajdfTGJFa3ZPcGdZRHFPemFKYXRqdklxcHBJVmZFNFlvSEdpdHdiVWxiTlpDRk1rVXo5SFgxWk9FMmYzWnZ6YUNWWnRNRGhKRVJRU0tqYXVEcnlIQlgwWDJaNzN1RWEtTy1OSVBDX2hvdEkyTGJ3WWY2ZWRHMlJvU1V1REdB?oc=5",
-   "published": "2026-12-28T16:26:24.000Z",
-   "feed": "Federal Reserve"
-  },
-  {
-   "headline": "® ABB Bank offers high-yield bonds in AZN and USD through an auction for the first time",
-   "source": "Azərtac",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNa3NlNC1EMUtoRXA1RUJIQXZFcTZPNXlPbm44c0JzUkhGNXFKX3ktcTg0SG9WbWtydUdBVzJGV1dSdDZDbWNBQ1U2WElZbERsY1laTDBYaWRyQUhna05JUTIwdzdyQS1tX29qWEdZbkJDMTJQeElTLTJqVDR6N19nTzJzQnRCNnAxYWpXSDJPRlNITjIwR0R0NktROG1FNklhZnc4ZTNZZzFxc1B5WHBLaktFcGJ0bVpfY3l2MGI3UQ?oc=5",
-   "published": "2026-12-28T15:40:00.000Z",
-   "feed": "High-yield bonds"
   }
  ]
 }
