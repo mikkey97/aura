@@ -822,3 +822,8 @@ mark{background:rgba(180,83,9,.25); color:var(--ink); padding:0 2px; border-radi
 .mini-strip .b.cc{background:var(--cc)}
 .mini-list .mr.cc,.day-list .drow.cc{border-left-color:var(--cc)}
 .cal-chip.cc{border-left-color:var(--cc);background:color-mix(in srgb,var(--cc) 15%,transparent)}
+
+/* Attention types on the day list (see attentionOf in aura-core.js) */
+.tag.att{border-color:currentColor}
+.tag.att-deep{color:var(--mag)} .tag.att-light{color:var(--blue)} .tag.att-low{color:var(--ink-3)}
+.tag.att-rel,.tag.att-leisure{color:var(--vio)} .tag.att-open{color:var(--good)}
