@@ -1912,6 +1912,7 @@ function tabOrder(){ return [...document.querySelectorAll("#tabs button[data-v]"
 function applyTabOrder(order){
   if(!Array.isArray(order)) return;
   order = order.map(v=>v==="know"?"studio":v);   // Knowledge tab was replaced by Studio
+  if(!order.includes("opps") && document.querySelector('#tabs button[data-v="opps"]')){ order=order.slice(); const i=order.indexOf("today"); order.splice(i<0?0:i+1,0,"opps"); }
   if(!order.includes("gym")){ order=order.slice(); const i=order.indexOf("assign"); order.splice(i<0?Math.min(2,order.length):i,0,"gym"); }
   const nav=$("#tabs"), byV={};
   nav.querySelectorAll("button[data-v]").forEach(b=>byV[b.dataset.v]=b);
