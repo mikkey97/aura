@@ -256,11 +256,20 @@ async function gemJSON(prompt) {
           generationConfig: { temperature: 0.1, maxOutputTokens: 8192, responseMimeType: 'application/json' } }) });
       if (!r.ok) { console.warn(`Opportunities Gemini ${model}: ${r.status}`); continue; }
       const j = await r.json();
-      const t = ((j.candidates?.[0]?.content?.parts) || []).filter(x => !x.thought).map(x => x.text || '').join('');
-      return JSON.parse(t);
+      const t = ((j.candidates?.[0]?.content?.parts) || []).filter(x => !x.thought).map(x => x.text || '').join('').trim();
+      try { return JSON.parse(t.replace(/^```(?:json)?\s*/i, '').replace(/```\s*$/, '')); }
+      catch (e) { console.warn(`Opportunities Gemini ${model}: reply wasn't JSON: ${t.slice(0, 160)}`); continue; }
     } catch (e) { console.warn(`Opportunities Gemini ${model} failed:`, e.message); }
   }
   return null;
+}
+/** The list in a Gemini JSON reply, whatever it was called ({items:[...]}, {results:[...]}, or a bare [...]). */
+function listIn(out, key) {
+  if (Array.isArray(out)) return out;
+  if (out && Array.isArray(out[key])) return out[key];
+  const any = out && typeof out === 'object' ? Object.values(out).find(Array.isArray) : null;
+  if (!any) console.warn(`Opportunities: unexpected Gemini reply: ${JSON.stringify(out).slice(0, 200)}`);
+  return any || null;
 }
 async function collectOpps() {
   if (DBDOWN || !AUTH) return;
@@ -290,9 +299,10 @@ async function collectOpps() {
     const out = await gemJSON(`For each post decide if it is a real person describing a problem they have or asking for a tool/app that would solve it (ask=true), ` +
       `or not (ads, app landing pages, listicles, news, product announcements, off-topic) (ask=false). For asks, restate the problem in one neutral sentence with no names, usernames or places, ` +
       `name a short category, and who has the problem.\n<posts>\n${posts}\n</posts>\nReturn JSON: {"items":[{"i":number,"ask":boolean,"problem":string,"category":string,"who":string}]}`);
-    if (!out || !Array.isArray(out.items)) { status.gemini = 'failed'; break; }
-    for (const x of out.items) {
-      const a = batch[x.i]; if (!a) continue;
+    const items = listIn(out, 'items');
+    if (!items) { status.gemini = 'failed'; break; }
+    for (const x of items) {
+      const a = batch[Number(x.i ?? x.index ?? x.id)]; if (!a) continue;
       await updateDoc('oppasks/' + a.id, x.ask ? { verdict: 'ask', problem: String(x.problem || '').slice(0, 240), category: String(x.category || '').slice(0, 40), who: String(x.who || '').slice(0, 80) } : { verdict: 'noise' });
       status.labelled++;
     }
@@ -305,8 +315,9 @@ async function collectOpps() {
     const out = await gemJSON(`Group these problem statements into themes where the SAME underlying problem is described. Only group items that truly match. ` +
       `<posts>\n${list.map((a, k) => `#${k}: ${a.problem} (${a.category})`).join('\n')}\n</posts>\n` +
       `Return JSON: {"groups":[{"label": one-sentence neutral problem statement, "members":[numbers]}]}. Include groups of 1.`);
-    if (out && Array.isArray(out.groups)) {
-      clusters = out.groups.map(g => {
+    const groups = listIn(out, 'groups');
+    if (groups) {
+      clusters = groups.map(g => {
         const m = (g.members || []).map(n => list[n]).filter(Boolean); if (!m.length) return null;
         const hosts = [...new Set(m.map(a => a.host.split('.').slice(-2).join('.')))];
         const dates = m.map(a => a.published || a.firstSeen).filter(Boolean).sort();
