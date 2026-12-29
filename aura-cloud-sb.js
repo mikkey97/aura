@@ -370,7 +370,16 @@
     geminiKey: function () { return ready.then(geminiKey); },
     setGeminiKey: function (k) { return ready.then(function () { return wrapDoc('config/gemini').set({ apiKey: k, updated: new Date().toISOString() }); }); },
     status: function () { return { uid: uid, synced: synced, lastSync: lastSync, docs: mem.size, live: !!channel }; },
-    resync: function () { return syncChanges(); }
+    resync: function () { return syncChanges(); },
+    /* Calls one of your Supabase server functions as you (e.g. Opportunities research). Returns its JSON. */
+    invoke: function (name, body) {
+      return authed.then(function () { return sb.functions.invoke(name, { body: body }); }).then(function (res) {
+        if (!res.error) return res.data;
+        var ctx = res.error.context;
+        if (ctx && typeof ctx.json === 'function') return ctx.json().catch(function () { return { ok: false, error: 'Server error ' + (ctx.status || '') }; });
+        return { ok: false, error: /fetch|network|Failed to send/i.test(res.error.message || '') ? 'Couldn\'t reach the research function. Is it set up in Supabase?' : (res.error.message || 'Server error') };
+      });
+    }
   };
 
   /* ---------------- sign-in screen ---------------- */
