@@ -35,7 +35,7 @@
       '</form>' +
       '<div class="am-key" id="am-key" hidden>' +
         '<div>Add your free Gemini key to start (the same key the syllabus reader uses). <a href="https://aistudio.google.com/app/apikey" target="_blank" rel="noopener">Get your key</a></div>' +
-        '<div class="am-keyrow"><input type="password" id="am-keyin" placeholder="Paste your Gemini key"><button type="button" id="am-keysave">Save key</button></div>' +
+        '<div class="am-keyrow"><input type="password" id="am-keyin" placeholder="Paste your Gemini key" autocomplete="off" data-1p-ignore data-lpignore="true"><button type="button" id="am-keysave">Save key</button></div>' +
       '</div>' +
     '</div>';
   var moneySec = document.getElementById('v-money');
