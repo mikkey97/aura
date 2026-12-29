@@ -55,6 +55,7 @@
     '#v-opps .op-prob:first-child{border-top:none;padding-top:0}',
     '#v-opps .op-prob .t{font-size:13.5px;font-weight:500}',
     '#v-opps .op-prob .s{font-size:11.5px;color:var(--ink-3);margin-top:3px}',
+    '#v-opps .op-wait{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);border:1px dashed var(--line-2);border-radius:8px;padding:7px 9px;white-space:nowrap}',
     '#v-opps .op-prob .links{font-size:11.5px;margin-top:4px;display:flex;flex-wrap:wrap;gap:4px 10px}',
     '#v-opps a{color:#6a3fd1;text-decoration:none}#v-opps a:hover{text-decoration:underline}',
     '#v-opps .op-card{border:1px solid var(--line-2);border-radius:14px;padding:16px;margin-top:12px;background:#fff}',
@@ -139,6 +140,20 @@
   function skipList() { return opps.filter(function (o) { return o.status === 'dismissed' || o.status === 'saved' || o.status === 'dev'; }).map(function (o) { return o.title; }).slice(0, 30); }
 
   /* ---------- research ---------- */
+  /* Plain-language versions of what the research function says. */
+  function explain(res, hosts) {
+    var r = String((res && (res.reason || res.error)) || '');
+    var where = hosts && hosts.length ? ' (' + hosts.join(', ') + ')' : '';
+    if (/independent/.test(r)) return hosts && hosts.length >= 2
+      ? 'Not enough proof yet: some of the posts about this could no longer be opened or didn\'t really match, so fewer than 2 different sites back it. AURA keeps collecting every morning; try again when more posts show up.'
+      : 'Not enough proof yet: everyone asking about this is on the same site' + where + '. A card needs people on at least 2 different sites. AURA keeps collecting every morning and will show it again when a second site turns up.';
+    if (/last 90 days/.test(r)) return 'Not enough proof yet: the posts about this are more than 90 days old.';
+    if (/No collected posts/.test(r)) return 'None of the posts AURA has collected talk about this yet. It collects new ones every morning, so try again in a few days, or pick one of the problems below.';
+    if (/slow|time limit|50[234]|busy/i.test(r)) return 'Google\'s AI is overloaded right now. Wait a few minutes and try again.';
+    if (/limit is used up|429/.test(r)) return 'Today\'s free Gemini allowance is used up. It resets tomorrow.';
+    if (/reach|fetch|network/i.test(r)) return 'Couldn\'t reach the research service. Check your connection and try again.';
+    return r || 'Research failed for an unknown reason. Try again.';
+  }
   /* The real posts your alerts collected in the last 45 days (public links + one-line problem). */
   function collectedPosts() {
     if (!DB) return Promise.resolve([]);
@@ -153,12 +168,12 @@
     if (!window.AuraCloud || !window.AuraCloud.invoke) return Promise.reject(new Error('This AURA build can\'t reach the research function yet. Reload the page.'));
     return window.AuraCloud.invoke(FN, body);
   }
-  function research(problem, asks, fromCluster) {
+  function research(problem, asks, fromCluster, hosts) {
     if (busy) return;
     problem = String(problem || '').trim();
     if (problem.length < 8) { flash = { cls: 'warn', msg: 'Describe the problem in a sentence first.' }; render(); return; }
     if (usedToday() >= DAILY_LIMIT) { flash = { cls: 'warn', msg: 'You\'ve used today\'s ' + DAILY_LIMIT + ' research runs. They reset tomorrow.' }; render(); return; }
-    busy = { problem: problem, started: Date.now() }; flash = null; render();
+    busy = { problem: problem, started: Date.now(), k: fromCluster || '' }; flash = null; render();
     var d = etDate();
     save('state/oppusage', { date: d, research: usedToday() + 1, total: (usage.total || 0) + 1, lastAt: new Date().toISOString() }).catch(function () {});
     var profile = { likes: prof.likes || '', dislikes: prof.dislikes || '', skills: prof.skills || '', hours: prof.hours || null, skip: skipList() };
@@ -166,14 +181,13 @@
       return invoke({ mode: 'research', problem: problem, asks: asks || [], pool: pool, profile: profile });
     }).then(function (res) {
       busy = null;
-      if (!res || !res.ok) { flash = { cls: 'bad', msg: (res && res.error) || 'Research failed.' }; render(); return; }
+      if (!res || !res.ok) { flash = { cls: 'bad', msg: explain(res, hosts), k: fromCluster || '' }; render(); return; }
       if (!res.card) {
-        flash = { cls: 'warn', msg: 'No card: ' + (res.reason || 'not enough evidence') + ' (checked ' + (res.checkedSources || 0) + ' sources, ' + (res.verifiedSources || 0) + ' verified).' };
-        if (fromCluster) patch('state/opps', { researched: Object.assign({}, st.researched || {}, (function () { var o = {}; o[fromCluster] = { at: new Date().toISOString(), card: false }; return o; })()) }).catch(function () {});
+        flash = { cls: 'warn', msg: explain(res, hosts), k: fromCluster || '' };
         render(); return;
       }
       var c = res.card, dup = opps.filter(function (o) { return norm(o.title) === norm(c.title) || (c.duplicateOf && norm(o.title) === norm(c.duplicateOf)); })[0];
-      if (dup) { flash = { cls: 'warn', msg: 'This looks the same as “' + dup.title + '”, which you already have (' + dup.status + '). Not added twice.' }; render(); return; }
+      if (dup) { flash = { cls: 'warn', msg: 'This looks the same as “' + dup.title + '”, which you already have (' + dup.status + '). Not added twice.', k: fromCluster || '' }; render(); return; }
       var id = 'o' + Date.now().toString(36);
       var doc = Object.assign({}, c, { status: 'new', createdAt: new Date().toISOString(), query: problem, source: fromCluster ? 'emerging' : 'manual', cluster: fromCluster || '' });
       doc.score = scoreOf(doc).total;
@@ -181,7 +195,7 @@
         if (fromCluster) { var o = {}; o[fromCluster] = { at: new Date().toISOString(), card: id }; patch('state/opps', { researched: Object.assign({}, st.researched || {}, o) }).catch(function () {}); }
         flash = { cls: '', msg: 'Added “' + c.title + '” · ' + doc.score + '/100 · ' + c.independentSources + ' independent sources.' }; render();
       }).catch(function (e) { flash = { cls: 'bad', msg: 'Couldn\'t save the card: ' + (e && e.message || e) }; render(); });
-    }).catch(function (e) { busy = null; flash = { cls: 'bad', msg: String(e && e.message || e) }; render(); });
+    }).catch(function (e) { busy = null; flash = { cls: 'bad', msg: explain({ error: String(e && e.message || e) }), k: fromCluster || '' }; render(); });
   }
 
   /* ---------- rendering ---------- */
@@ -204,8 +218,8 @@
       '<form class="op-form" id="op-form"><input id="op-q" maxlength="400" placeholder="Research a problem, e.g. “landlords chasing late rent by text”" autocomplete="off"' + (busy ? ' disabled' : '') + '>' +
       '<button class="op-btn go" type="submit"' + (busy || left <= 0 ? ' disabled' : '') + '>Research</button></form>' +
       '<div class="op-note" style="color:var(--ink-3)">' + left + ' of ' + DAILY_LIMIT + ' research runs left today · uses only posts your alerts collected (no web search, free)</div>' +
-      (busy ? '<div class="op-note"><span class="spin"></span>Researching “' + esc(busy.problem.slice(0, 90)) + '” — matching your collected posts, then checking each link…</div>' : '') +
-      (flash ? '<div class="op-note ' + flash.cls + '">' + esc(flash.msg) + '</div>' : '') + '</div>';
+      (busy && !busy.k ? '<div class="op-note"><span class="spin"></span>Researching “' + esc(busy.problem.slice(0, 90)) + '” — matching your collected posts, then checking each link…</div>' : '') +
+      (flash && !flash.k ? '<div class="op-note ' + flash.cls + '">' + esc(flash.msg) + '</div>' : '') + '</div>';
   }
   function discoveryCard() {
     return '<div class="card pad sec"><div class="cardhead"><h2>Today\'s discovery</h2></div>' +
@@ -214,18 +228,24 @@
   function problemsCard() {
     var cl = (st.clusters || []), done = st.researched || {};
     var dismissedP = (st.dismissedProblems || {});
-    var shown = cl.filter(function (c) { var k = hash(c.label); return !done[k] && !dismissedP[k]; }).slice(0, 5);
+    var shown = cl.filter(function (c) { var k = hash(c.label); return !(done[k] && done[k].card) && !dismissedP[k]; }).slice(0, 5);
     var asksById = {};
     var body = shown.length ? shown.map(function (c) {
       var k = hash(c.label);
       return '<div class="op-prob"><div style="min-width:0"><div class="t">' + esc(c.label) + '</div>' +
         '<div class="s">' + c.count + ' post' + (c.count > 1 ? 's' : '') + ' · ' + c.independent + ' independent site' + (c.independent > 1 ? 's' : '') + ' (' + esc((c.hosts || []).join(', ')) + ')' + (c.last ? ' · latest ' + nice(c.last) : '') +
-        (c.independent < 2 ? ' · needs a second source' : '') + '</div>' +
-        '<div class="links" id="op-l-' + k + '"></div></div>' +
-        '<div style="display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end"><button class="op-btn" data-op="rc" data-k="' + k + '"' + (busy ? ' disabled' : '') + '>Research</button>' +
+        '</div>' +
+        '<div class="links" id="op-l-' + k + '"></div>' +
+        (busy && busy.k === k ? '<div class="op-note"><span class="spin"></span>Researching… matching posts and checking each link (about 10 seconds)</div>' : '') +
+        (flash && flash.k === k ? '<div class="op-note ' + flash.cls + '">' + esc(flash.msg) + '</div>' : '') + '</div>' +
+        '<div style="display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end">' +
+        (c.independent >= 2 ? '<button class="op-btn" data-op="rc" data-k="' + k + '"' + (busy ? ' disabled' : '') + '>Research</button>'
+          : '<span class="op-wait" title="A card needs people on at least 2 different sites. AURA checks again every morning.">Needs a 2nd site</span>') +
         '<button class="op-btn ghost" data-op="hide" data-k="' + k + '" aria-label="Hide this problem">Hide</button></div></div>';
     }).join('') : '<div class="op-empty">' + (st.status ? 'No problems backed by real posts yet. New posts are sorted every morning at 6.' : 'The first check runs at 6 AM.') + '</div>';
-    return '<div class="card pad sec"><div class="cardhead"><h2>Emerging problems</h2></div>' + body + '</div>';
+    var ready = shown.filter(function (c) { return c.independent >= 2; }).length;
+    var head = shown.length && !ready ? '<div class="op-note" style="margin:0 0 10px;color:var(--ink-3)">None of these has posts from 2 different sites yet, so none can become a card yet. AURA adds new posts every morning; Research turns on by itself when a second site shows up.</div>' : '';
+    return '<div class="card pad sec"><div class="cardhead"><h2>Emerging problems</h2></div>' + head + body + '</div>';
   }
   function lab(t) { var m = { fact: ['fact', 'Fact'], report: ['report', 'Report'], estimate: ['est', 'Estimate'] }[t] || ['report', 'Report']; return '<span class="lab ' + m[0] + '">' + m[1] + '</span>'; }
   function srcRef(c, n) { var s = (c.sources || [])[n - 1]; return s ? ' <span class="op-src">— ' + link(s.url, s.host) + (s.date ? ', ' + nice(s.date) : '') + '</span>' : ''; }
@@ -344,7 +364,7 @@
       var c = (st.clusters || []).filter(function (x) { return hash(x.label) === b.dataset.k; })[0]; if (!c) return;
       if (op === 'hide') { var o2 = {}; o2[b.dataset.k] = new Date().toISOString(); patch('state/opps', { dismissedProblems: Object.assign({}, st.dismissedProblems || {}, o2) }); return; }
       Promise.all((c.askIds || []).slice(0, 8).map(getAsk)).then(function (as) {
-        research(c.label, as.filter(Boolean).map(function (a) { return { url: a.url, title: a.title, snippet: a.snippet, published: a.published }; }), b.dataset.k);
+        research(c.label, as.filter(Boolean).map(function (a) { return { url: a.url, title: a.title, snippet: a.snippet, published: a.published }; }), b.dataset.k, c.hosts);
       });
     }
   });
