@@ -810,8 +810,10 @@ function drawDay(iso, deskSel, mobSel, editable){
   html += `<div class="tl-lane">` + free.map(f=>{
     const dur = mins(f.e)-mins(f.s); const big = dur>=60;
     const w = pos(mins(f.e))-pos(mins(f.s));
-    return `<div class="tl-free ${big?"big":""} ${editable?"add":""}" style="left:${pos(mins(f.s))}%;width:${w}%"
-      ${editable?`data-calfree="${esc(f.s+"|"+f.e)}"`:""}
+    // Looking Ahead (editable): empty time stays blank — no "Free" label — but you can still tap it to add an event
+    if(editable) return `<div class="tl-free add blank" style="left:${pos(mins(f.s))}%;width:${w}%" data-calfree="${esc(f.s+"|"+f.e)}"
+      data-tt="${esc("Add an event · "+t12(f.s)+"–"+t12(f.e))}" tabindex="0" role="button" aria-label="${esc("Add an event between "+t12(f.s)+" and "+t12(f.e))}"></div>`;
+    return `<div class="tl-free ${big?"big":""}" style="left:${pos(mins(f.s))}%;width:${w}%"
       data-tt="${esc("Free — "+t12(f.s)+"–"+t12(f.e))}" data-tm="${esc((dur>=60?Math.floor(dur/60)+"h "+(dur%60?dur%60+"m":""):dur+"m").trim())}"
       tabindex="0" role="button">${w>7?esc(big?"FREE "+(dur>=60?Math.floor(dur/60)+"h"+(dur%60?" "+dur%60+"m":""):dur+"m"):"free"):""}</div>`;
   }).join("") + `</div>`;
@@ -831,7 +833,7 @@ function drawDay(iso, deskSel, mobSel, editable){
   $(deskSel).innerHTML = html;
 
   // mobile: the same data as a vertical track
-  $(mobSel).innerHTML = items.map(it=>{
+  $(mobSel).innerHTML = items.filter(it=>!(editable && it.kind==="free")).map(it=>{
     const isFree = it.kind==="free";
     const live = isToday && !isFree && mins(it.s)<=nm && nm<mins(it.e);
     const col = (!isFree && ccSty(it)) ? courseInfo(it.title).c : KIND_COL[isFree?"free":kindClass(it.kind)];
@@ -1665,8 +1667,7 @@ function renderDay(){
   const freeMin = free.reduce((n,f)=>n+(mins(f.e)-mins(f.s)),0);
   const clash = overlapsIn(items);
   const longest = free.length ? free.reduce((a,b)=>(mins(b.e)-mins(b.s))>(mins(a.e)-mins(a.s))?b:a) : null;
-  $("#day-sum").innerHTML = `<b>${busy.length}</b> on the calendar · <b>${durTxt(freeMin)}</b> free between 8 AM and 10 PM`
-    + (longest?` · longest gap ${durTxt(mins(longest.e)-mins(longest.s))} at ${t12(longest.s)}`:"")
+  $("#day-sum").innerHTML = `<b>${busy.length}</b> on the calendar`
     + (clash.length?` · <span style="color:var(--warn)">overlap on the calendar</span>`:"")
     + (()=>{ const at = attentionSplit(items, iso); return ` · deep focus <b>${hmTxt(at.deep)}</b> · protected <b>${hmTxt(at.rel+at.leisure)}</b>`; })();
   const due = dueOn(iso);
@@ -1675,8 +1676,8 @@ function renderDay(){
       <div style="min-width:0"><div class="ti">${esc(x.title)}${attentionOf(x, iso)!=="busy"?`<span class="tag att att-${attentionOf(x, iso)}">${ATT[attentionOf(x, iso)]}</span>`:""}${x.src==="ev"?`<span class="tag mine">yours</span>`:""}${x.recurring?`<span class="tag">repeats</span>`:""}</div>
         <div class="mt">${esc([x.meta, x.notes, x.src==="ev"?x.rtext:x.cal].filter(Boolean).join(" · "))}</div></div>
       <button class="ed" type="button" data-calocc="${i}">Edit</button></div>`).join("");
-  list = `<div class="day-hint">Tap an item above to edit or remove it, or tap a free block to add something there.</div>` + list;
-  if(!busy.length) list = `<div class="empty">Nothing scheduled. Tap “+ Add event” or a free block above.</div>`;
+  list = `<div class="day-hint">Tap an item above to edit or remove it, or tap an empty spot to add something there.</div>` + list;
+  if(!busy.length) list = `<div class="empty">Nothing scheduled. Tap “+ Add event” or an empty spot above.</div>`;
   if(due.length) list += `<div class="dsec">Assignments due</div>` + due.map(a=>`<div class="duerow"><span class="c">${courseTag(a.course)}</span><span style="${a.done?"text-decoration:line-through;color:var(--ink-3)":""}">${esc(a.name||"")}</span></div>`).join("");
   $("#day-list").innerHTML = list;
 }
