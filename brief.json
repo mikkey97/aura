@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generatedAt": "2026-12-29T01:30:35.194Z",
+ "generatedAt": "2026-12-29T01:38:17.006Z",
  "databaseSaved": true,
  "stories": [
   {
@@ -11,7 +11,7 @@
    "connections": [],
    "slot": "slok",
    "date": "2026-12-28",
-   "published": "2026-12-29T01:29:05.134Z",
+   "published": "2026-12-29T01:38:12.856Z",
    "tags": [
     "rates"
    ],
@@ -26,18 +26,46 @@
   {
    "id": "c5825b47a1dfe67cb2e1",
    "headline": "A roundup of the best stuff that got made in 2026...",
-   "summary": "",
-   "facts": [],
-   "connections": [],
+   "summary": "SKIP",
+   "facts": [
+    "SKIP"
+   ],
+   "connections": [
+    "SKIP"
+   ],
    "slot": "brew",
    "date": "2026-12-28",
-   "published": "2026-12-29T01:29:05.432Z",
+   "published": "2026-12-29T01:38:13.120Z",
    "tags": [],
    "feed": "Morning Brew",
    "sources": [
     {
      "name": "Morning Brew",
      "url": "https://www.morningbrew.com/issues/latest"
+    }
+   ]
+  },
+  {
+   "id": "1dcb2526a0c442ec5ae0",
+   "headline": "Chapter 11 Bankruptcy: How to Protect Your Business From Unpaid Invoices",
+   "summary": "Chapter 11 filings surged 67% year-over-year in February 2026 to 814 cases, creating high risks for unsecured creditors facing frozen assets and low recovery rates during prolonged bankruptcies.",
+   "facts": [
+    "Chapter 11 filings surged 67% year-over-year in February 2026 to 814 cases, creating high risks for unsecured creditors facing frozen assets and low recovery rates during prolonged bankruptcies."
+   ],
+   "connections": [
+    "High interest rates and tighter lending drive corporate distress, forcing finance teams to abandon slow collection cycles to protect cash flow."
+   ],
+   "slot": "credit",
+   "date": "2026-12-28",
+   "published": "2026-12-28T20:46:00.000Z",
+   "tags": [
+    "distressed"
+   ],
+   "feed": "Restructuring",
+   "sources": [
+    {
+     "name": "WBOC TV",
+     "url": "https://www.wboc.com/online_features/press_releases/chapter-11-bankruptcy-how-to-protect-your-business-from-unpaid-invoices/article_b9eb901d-3120-583d-b85b-cedffd574eb5.html"
     }
    ]
   },
@@ -60,8 +88,8 @@
    "feed": "Refinancing",
    "sources": [
     {
-     "name": "Nasdaq",
-     "url": "https://www.nasdaq.com/articles/medical-properties-trust-inc-completes-866-million-bank-credit-facility-refinancing"
+     "url": "https://www.nasdaq.com/articles/medical-properties-trust-inc-completes-866-million-bank-credit-facility-refinancing",
+     "name": "Nasdaq"
     }
    ]
   },
@@ -84,8 +112,8 @@
    "feed": "Leveraged loans",
    "sources": [
     {
-     "name": "Asset Securitization Report",
-     "url": "https://asreport.americanbanker.com/news/technology-leads-pool-backing-400-million-from-regatta-clo"
+     "url": "https://asreport.americanbanker.com/news/technology-leads-pool-backing-400-million-from-regatta-clo",
+     "name": "Asset Securitization Report"
     }
    ]
   },
@@ -108,8 +136,8 @@
    "feed": "Restructuring",
    "sources": [
     {
-     "name": "Patch",
-     "url": "https://patch.com/virginia/reston/reston-government-services-company-files-chapter-11"
+     "url": "https://patch.com/virginia/reston/reston-government-services-company-files-chapter-11",
+     "name": "Patch"
     }
    ]
   },
@@ -160,30 +188,6 @@
      "name": "CEOWORLD magazine"
     }
    ]
-  },
-  {
-   "id": "471ce8ed2308f17fd28e",
-   "headline": "MPT Completes $866 Million Bank Credit Facility Refinancing",
-   "summary": "Medical Properties Trust refinanced its bank debt into an $866 million three-year facility, extending maturities to December 2029, reducing borrowings by about $100 million, and adding an undrawn $436 million revolving credit facility.",
-   "facts": [
-    "Medical Properties Trust refinanced its bank debt into an $866 million three-year facility, extending maturities to December 2029, reducing borrowings by about $100 million, and adding an undrawn $436 million revolving credit facility."
-   ],
-   "connections": [
-    "It showcases corporate liquidity management, debt maturity extension, and the high-cost pricing environment of credit markets using Term SOFR spreads."
-   ],
-   "slot": "credit",
-   "date": "2026-12-28",
-   "published": "2026-12-28T22:32:44.000Z",
-   "tags": [
-    "refi"
-   ],
-   "feed": "Refinancing",
-   "sources": [
-    {
-     "url": "https://www.quantisnow.com/insight/mpt-completes-866-million-bank-credit-facility-refinancing-6841448",
-     "name": "Quantisnow"
-    }
-   ]
   }
  ],
  "quote": {
@@ -194,13 +198,6 @@
   "theme": "Know your real needs"
  },
  "latest": [
-  {
-   "headline": "Medical Properties Trust, Inc. Completes $866 Million Bank Credit Facility Refinancing",
-   "source": "Nasdaq",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQi1wamZmUGhBMW1EdFRib0xSc1lHM1VnWFdUb0pmZEJ3Z2hBcWRYUXU4RVlHaWZTcE9FUXhWa0ViZGFYd3Zndk5ERjlNWFZwSDBsRTFtbU15X3hPMEt5dG1HUXlHZHVoX0xCdDJINzhmVEU1TkI1dkhLc2dlZXNLRVdnNGhDdTl4QVpmLXlidHQ0dXh4UEM1ek9nUjd0VGRsQmw5VDJQRlhmdDF4Z213MEstU0wtUQ?oc=5",
-   "published": "2026-12-29T00:28:00.000Z",
-   "feed": "Refinancing"
-  },
   {
    "headline": "Technology leads pool backing $400 million from Regatta CLO",
    "source": "Asset Securitization Report",
@@ -237,25 +234,18 @@
    "feed": "Restructuring"
   },
   {
+   "headline": "Chapter 11 Bankruptcy: How to Protect Your Business From Unpaid Invoices",
+   "source": "WBOC TV",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQeWkwOTM5QjBBTWJCWGNGb1E2MG51OW9KVjQtbEVTa2xqSDJ2SE5KQjA2V0tQeHk5TTNyUWthT2liVXVQVDJlelMtc1pmYUJQMkdvR1Y3TzEwdDNDYk1zQ1oyQWp3TDlkZVo2Rlo4Q1NwaTN2RWF2cEMxdTltbDFCakJUdTAzeXhPZ1A1RlNlWng1V2FIYkF2TGdXTXpBc0t5M0RKajBzVmc1XzlaN0dUWXdwdFlvWkR6ZjhtLWtLTlhRNjFTdFFqSUk2Wlo5LVdHUmhoQ01lMlY2YVFtaW5fOU96V01yTU92dFJvZ2FJaVdmWnd1QnlDUFMzOW8wdmNsVmtj?oc=5",
+   "published": "2026-12-28T20:46:00.000Z",
+   "feed": "Restructuring"
+  },
+  {
    "headline": "US Treasury Yields Rise After Weak Auction Demand",
    "source": "Finimize",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMmtiWEhRN3FFdWlIeVdwNGhBRGIzNU5MQUs3U2NzR0k5bVJNaTF5OTMtYzVUbjZNeHByYUh1T2xnY1p4bUt0cUt5bmpaNjZ4UFlCS2hzQXBUeHhJaTVBTlBWQTlSX2ZpXzlraHJsYWkzQl82QnViQlhma3RYZU43Q1AyLWM?oc=5",
    "published": "2026-12-28T20:07:30.000Z",
    "feed": "Treasury yields"
-  },
-  {
-   "headline": "1819 News files for Chapter 11 bankruptcy, says it will keep publishing after $7 million defamation verdict",
-   "source": "Yellowhammer News",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeW1oTkpjXzJJdzM2aTltM2JvX2JLdVRWLWxnWUllVlpKNjVPOGFhTGNTNEN5MFBOLVRFcVVaeDBxNnJ5b3JNUTRkaTNxSVc1M0xtMWNYYzNjTXhFOWthNktJRFZmSmhsVHRlYjdkRGFSY3JHT2ZIbUc5MDFROXJocnJoSm9scnRfdW9BNjFzdGZmamhxMGpieWpkVlczYlpiV0czYUJCWGZhc21xZS1JN3IxT1lMVWlYLXBnWnBXS0FiVnRQWlBENmF6QU5vbkZj?oc=5",
-   "published": "2026-12-28T19:40:47.000Z",
-   "feed": "Restructuring"
-  },
-  {
-   "headline": "- PitchBook",
-   "source": "PitchBook",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOS2FfUThYOGxjRU0zbjl4MTR3QWpUSGdLXzY3QVlfQ0JPQTN5STh2eXZfb2xTQXVBaDMzdkRrblhRblVkRnFCMGFVQnJISGNBT2p5aW82S1I0bjlYVDVsYkcyTkVYNUdESldJWHRtWUpOUWh3X0x6cDUtOGM3RG1EMEJiaEtmM294LUhITDFmSm1UdVVTU0hKY1k3U01UXzZ1OEFqSG5HSE5aVXRRRFJaVWpybTJucDVCdlZndmlieWtOWFdPRnJSX0ZacF8yQV83bkRtcnpQU0h5bkQ0cE9PaDZLRjhXR0M4RjNKMGhpcGkxVnV3TzJyYk9lOFYwUQ?oc=5",
-   "published": "2026-12-28T18:58:22.000Z",
-   "feed": "PitchBook News"
   },
   {
    "headline": "Reston Government Services Company Files Chapter 11",
@@ -305,6 +295,20 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbkFzLVpCeEVJSVFpbEJnejBzMk1ubzEtZVpRZ3JBaWktZ1VOY0dQeC1XVFJWR0J6d0lTaGZsUmxDcVFIVnV4Mk1tU2JxaExtVmZOTi1TUkQzR2phNEpuRUdtWExjcnhqUXM0UHFCRmVBRVhVWXhiXzAxal9DQjFoYkJmODUza2ozZzk2R2hERTBOUDZlWFI1ZDRkemwzMWF0b3Jxa2hFUkR4bzFXVHd5X1VkQ2ZBLVBh?oc=5",
    "published": "2026-12-28T16:42:00.000Z",
    "feed": "Houlihan Lokey"
+  },
+  {
+   "headline": "Trump calls Federal Reserve the US's 'biggest, most dangerous enemy'",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSzUyblNJeHZWZy1VMzhlbmx1YzFlRmNaTV96dlZGMnZuaWZXbFQ0NktmZ1NSV3lmZmR5TEJUaHdlNnRUN3J4aE9LajdfTGJFa3ZPcGdZRHFPemFKYXRqdklxcHBJVmZFNFlvSEdpdHdiVWxiTlpDRk1rVXo5SFgxWk9FMmYzWnZ6YUNWWnRNRGhKRVJRU0tqYXVEcnlIQlgwWDJaNzN1RWEtTy1OSVBDX2hvdEkyTGJ3WWY2ZWRHMlJvU1V1REdB?oc=5",
+   "published": "2026-12-28T16:26:24.000Z",
+   "feed": "Federal Reserve"
+  },
+  {
+   "headline": "® ABB Bank offers high-yield bonds in AZN and USD through an auction for the first time",
+   "source": "Azərtac",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNa3NlNC1EMUtoRXA1RUJIQXZFcTZPNXlPbm44c0JzUkhGNXFKX3ktcTg0SG9WbWtydUdBVzJGV1dSdDZDbWNBQ1U2WElZbERsY1laTDBYaWRyQUhna05JUTIwdzdyQS1tX29qWEdZbkJDMTJQeElTLTJqVDR6N19nTzJzQnRCNnAxYWpXSDJPRlNITjIwR0R0NktROG1FNklhZnc4ZTNZZzFxc1B5WHBLaktFcGJ0bVpfY3l2MGI3UQ?oc=5",
+   "published": "2026-12-28T15:40:00.000Z",
+   "feed": "High-yield bonds"
   }
  ]
 }
