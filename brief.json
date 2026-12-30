@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generatedAt": "2026-12-30T11:01:49.657Z",
+ "generatedAt": "2026-12-30T17:33:27.950Z",
  "databaseSaved": true,
  "stories": [
   {
@@ -11,7 +11,7 @@
    "connections": [],
    "slot": "slok",
    "date": "2026-12-30",
-   "published": "2026-12-30T11:01:32.421Z",
+   "published": "2026-12-30T17:33:16.189Z",
    "tags": [
     "rates"
    ],
@@ -35,7 +35,7 @@
    ],
    "slot": "brew",
    "date": "2026-12-30",
-   "published": "2026-12-30T11:01:32.837Z",
+   "published": "2026-12-30T17:33:17.065Z",
    "tags": [],
    "feed": "Morning Brew",
    "sources": [
@@ -64,8 +64,8 @@
    "feed": "Private credit",
    "sources": [
     {
-     "name": "Legal 500",
-     "url": "https://www.legal500.com/intelligence/united-states/finance-and-banking/private-credit-funds-trips-and-traps-video"
+     "url": "https://www.legal500.com/intelligence/united-states/finance-and-banking/private-credit-funds-trips-and-traps-video",
+     "name": "Legal 500"
     }
    ]
   },
@@ -88,8 +88,8 @@
    "feed": "Treasury yields",
    "sources": [
     {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html"
+     "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+     "name": "CNBC"
     }
    ]
   },
@@ -112,8 +112,8 @@
    "feed": "Private credit",
    "sources": [
     {
-     "name": "Alternative Credit Investor",
-     "url": "https://alternativecreditinvestor.com/2026/12/30/private-credit-in-2027-abf-and-secondaries-tipped-to-lead-growth/"
+     "url": "https://alternativecreditinvestor.com/2026/12/30/private-credit-in-2027-abf-and-secondaries-tipped-to-lead-growth/",
+     "name": "Alternative Credit Investor"
     }
    ]
   },
@@ -136,8 +136,8 @@
    "feed": "Leveraged loans",
    "sources": [
     {
-     "name": "S&P Global",
-     "url": "https://www.spglobal.com/spdji/en/"
+     "url": "https://www.spglobal.com/spdji/en/",
+     "name": "S&P Global"
     }
    ]
   },
@@ -160,8 +160,8 @@
    "feed": "Restructuring",
    "sources": [
     {
-     "name": "Bondoro",
-     "url": "https://bondoro.com/healthy-md-clinical-filing-alert/"
+     "url": "https://bondoro.com/healthy-md-clinical-filing-alert/",
+     "name": "Bondoro"
     }
    ]
   },
@@ -184,8 +184,8 @@
    "feed": "Refinancing",
    "sources": [
     {
-     "name": "The Globe and Mail",
-     "url": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/9471650/medical-properties-trust-completes-866-million-credit-facility-refinancing/"
+     "url": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/9471650/medical-properties-trust-completes-866-million-credit-facility-refinancing/",
+     "name": "The Globe and Mail"
     }
    ]
   }
@@ -197,118 +197,5 @@
   "source": "Diogenes Laertius, Lives of Eminent Philosophers VII.23, R. D. Hicks translation (1925)",
   "theme": "Listen more"
  },
- "latest": [
-  {
-   "headline": "Themes of the Year: Managers turn capital to waste",
-   "source": "Infrastructure Investor",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRFRzdklJNy00eHJUS252ZkNidnozcGZNaXVXdG9ZWFBtQ0swd2oza2p4TUN6X1FKTWFHcHh0LTBlbXBRN3ZmSFpJZks0aU5YeVdlcXpIcVNmWGdQMGgwMER5VkJUZk1lbExSUjd6R2JINFpObm02UHhEdWNiUWtjLUZ2aWpUczZHSXN1TFBFelg1Uzg?oc=5",
-   "published": "2026-12-30T09:30:16.000Z",
-   "feed": "LBOs"
-  },
-  {
-   "headline": "US Dollar Fatigue Builds Ahead of CPI, AUD/USD and USD/CHF Signal a Turn",
-   "source": "Forex.com",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMUJJTEJIMEpwdXRDQzBoSFdUNFVJTXJzbndpeEQ5ZDZsYjZ3YldCdnVxWUFMYVpEVlZqakxKcFdkSzdzVm9EclVVbzRKdlkyOGY5UjhMclBsMk5INVJwZ2MyQ3poRUw2Nk5zS2RvaTYwcnVCZE15N2Nxb3hWUlB0UzRKNlNCN0NIRkNqN3c3QVRFRUdSVDVQUU9IZTd6ZXZqSXZuSWF3OEFiUjQ1THdMaTBSb2VlNWhJNVE?oc=5",
-   "published": "2026-12-30T08:50:27.000Z",
-   "feed": "Inflation"
-  },
-  {
-   "headline": "U.S. Treasury Yields Edge Higher Due to Geopolitical Uncertainty",
-   "source": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GWWp5WHREM1pQdDhMa045TGVkWS1TR1p6cjMzaEVzVV9uR2VmZDFrOEpBOVRRWXJIaFNyb250LTJaQ2t5Nm9IblNFQlhQM0k3SFhIdGhVeTgzQldka1JEM3R4ZDBEeFdVajhKSk03S2Ria3hQVDNVdGxsX3E?oc=5",
-   "published": "2026-12-30T08:43:00.000Z",
-   "feed": "Treasury yields"
-  },
-  {
-   "headline": "Private Credit Funds: Trips And Traps (Video)",
-   "source": "Legal 500",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaUFDQUtPbVh6OUJDRjBTbDhoWEdpS2tnT0RIZEQweFd3YXBUTVR3Nndra0xLczA2Qzc2eGtYT0Vpc05MaU1BaS01eUswYXlLUW8wb1EtbDRVQm40UXdyYWJfYlhnci05akRzeUd4VnJ6VzVWUTlVbTR3bUxTYnZUeU91YnNjU3FkbnpIMGpfaEpPRENJb0N6bGVFazdXd2p5U0I1QkVWZDRCTXhPX2JzMW1VN1o?oc=5",
-   "published": "2026-12-30T08:25:32.000Z",
-   "feed": "Private credit"
-  },
-  {
-   "headline": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-   "source": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53X1pic05teW5ya0xiYlkzZzNjU1huSjBVX2c2RXdfOUtWaEpsaGFuRnJCUFRhTVZJWUtKTDRXVUZNREdnbk5PdzBDVDVubS02Wi1yRHpPckpGV0hXV3Nia01raG5qMktCYTVVZ3g4WdIBdEFVX3lxTFB0dkZycGdzWjhqQ09kdndzNV9nbnJLQTZ5MnlTNklPZURnaDVyNWhBYjcwTDVGWFZ1cGtidGlwaGo3NERfQmNhSFB5QnZieTRvVHNYLU1NS1RfOEQzX2ctdUdDb2JsSHhJM0xjeEIwTHRua2Zt?oc=5",
-   "published": "2026-12-30T07:49:43.000Z",
-   "feed": "Treasury yields"
-  },
-  {
-   "headline": "Virtus Newfleet Senior Floating Rate Fund Q3 2026 Commentary (PSFRX)",
-   "source": "Seeking Alpha",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ2lwU1B4amlqTC16RFJ3eTA0N1VYSmxNTFVmbDVvRXR4TS1sd0dWNko1RzlyREt3N1BHY2NXUmtSZ180bExBN1VScjZEZ0JZZ0NNemZiSzMtem42YkJ4OW9Sejdubm5wZEFydy1GbFNaTVk3b3Bmc2NMeU10VTN4OVNTN1NENTR2U05yNVVRajlqTjd6azBCazJ1RTlNMGxwUTk0?oc=5",
-   "published": "2026-12-30T05:45:00.000Z",
-   "feed": "Leveraged loans"
-  },
-  {
-   "headline": "Private credit in 2027: ABF and secondaries tipped to lead growth",
-   "source": "Alternative Credit Investor",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVjUyWTFHNHYtSmRTWWx5Mk8zY04tdTJDMTM2alk4OHd3bjM5YkpKT0g1cnhXS3AtOGM1eGJhU0w3UnpTdzdEcW01ZHJ5OHVvSGhYRWI1TXZ1b1dlZmpGZXkyZkU5RE4zQjk3SmlUY0RIcGNmT3hwcXAtVVhyd2lxTTZ4dmZBY3diakJISy1TamhkQWduSWNlYkhBdVFqUkJjQTBvUjJkWXFSQ0U1YjMwcVZmUXA?oc=5",
-   "published": "2026-12-30T05:36:13.000Z",
-   "feed": "Private credit"
-  },
-  {
-   "headline": "S&P Dow Jones Indices",
-   "source": "S&P Global",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1XMTA2SzF2cDl1YXNGY3RGTG4tU0ZwWU1YLUlhSlNnUEhRNmJ3eEJPUDJ4VExzZDFJUWhQcW9naTcxWFRNZTNwNjdR?oc=5",
-   "published": "2026-12-30T05:03:55.000Z",
-   "feed": "Leveraged loans"
-  },
-  {
-   "headline": "MPT Completes $866MM Bank Credit Facility Refinancing with J.P. Morgan",
-   "source": "ABF Journal",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLUh0dVJmMnNxY2RhSEpVQVl4TmVVMWdMcWIzWTZsT3ZMQUUtMzk3X252aVU0ckhXdlplYlhYMUptbzVreVlhUk1XVmh2VjBWNmdWVjI4Q3RuekdpRm5ONklZMUctWndTMG40SDVPZW41eEhMRk1kUzdpU0RIblFQM3d3Q0ZZeGN5anFQaE5CMl9xb0FsS29SajFncG0?oc=5",
-   "published": "2026-12-30T04:25:41.000Z",
-   "feed": "Refinancing"
-  },
-  {
-   "headline": "Mall retail chain closes all stores, files Chapter 11 bankruptcy",
-   "source": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbWZVclZDSENlOVlMNlZvaXAxNlJYZ0ZEYWg0RUMxeGl6dkhvdHlnNXV6eDN6RlBpYzJKd20zWVk1NnpOTnJzTmlDTkFoaEdTZlZzMDVFckU1X1lWaEM2WGVBc3Q4WXE1TUtpakdaeXBhRFl3UFdpS3hzaFJJTWxGaThRdUoxZ3hxUzhjWmxuMnJCZmlERkloX3g3clU?oc=5",
-   "published": "2026-12-30T03:29:00.000Z",
-   "feed": "Restructuring"
-  },
-  {
-   "headline": "Filing Alert: Healthy MD Clinical Chapter 11",
-   "source": "Bondoro",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WeWhhanRCYkVUNFFKNW1Xd0pCemlNcmljR01BZm1rcm1LV2I0Vk9IeFFyaUVIcFBFY1phU19QZ29zSUhXdjZqTUhZUnQ3M3daa3doVzc5Q2ZKT19HeXVseTBHVQ?oc=5",
-   "published": "2026-12-30T01:58:14.000Z",
-   "feed": "Restructuring"
-  },
-  {
-   "headline": "Private credit manager Benefit Street sees no AI bubble contagion risk",
-   "source": "Nikkei Asia",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPck5qN0FMczhCM3JTMktrOW9aRlQyckVmNUhMdV9SSzEyRXpEZ01tbnFxM1BfckZTY3pMel9KRk1kVHo5cXNNSTdqdEpudFdQaEU1ZUVBSW0wNm81QU84a1JlbmQ4U3huVTJHMThzSEp1NURBeXRnZGZpalVXaXNEejJNT3Y4YVJMWHQ2c1oxeUI3dGtNQTAxMUtfNjdZOTVZeGJIUmtWQkJ5RzhTTll0QkgxcVdzeDUzQ240?oc=5",
-   "published": "2026-12-30T01:24:00.000Z",
-   "feed": "Private credit"
-  },
-  {
-   "headline": "Big 5 Sporting Goods",
-   "source": "yespress.io",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xSUpzU0YySHBzZ0xtZms0TFRzTW9HSzA5Ul9TZGVHSGloNXBTZVlQU3VnZnJ2M1JWRENPVnBrWWJQbnFTeGtJbGdCR2NPeTlWMWc?oc=5",
-   "published": "2026-12-30T00:52:24.000Z",
-   "feed": "LBOs"
-  },
-  {
-   "headline": "Medical Properties Trust Completes $866 Million Credit Facility Refinancing",
-   "source": "The Globe and Mail",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTWJTSjlkQUpZc0JsQU56dlRHTUtVbXlEOTBQU2l3ZEZnX09NODE3ZTUybnFKUHpOc3VzaUIyTHhmZHdtazdrZmNhZENEWnhJLVNlUHV5UkcyMEtGbDVOTVN6cEhmaHhpMmpZVVltTS1DQ0lkU2g4Y0tiZjQyRDBjT1A0eFNxc0pPcEpyUjRES280Wko0UjJ1Q1l4LW1URFNkd3JHSXk1ZVZLMm5OcEZwVk95Z1Q2TE16NFc3Y1ZFX1hVV3gtdUtBT1piUlVrRXB6YlhqamgzbmNlM2VrdTVJUk5uOU11RGhnRk1J?oc=5",
-   "published": "2026-12-29T22:34:25.000Z",
-   "feed": "Refinancing"
-  },
-  {
-   "headline": "UserTesting Investor Gets Revival of Suit Over Take-Private Deal",
-   "source": "Bloomberg Law News",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMjRrZ1lWSUdzSTY5V2JMSklsY0dOOHNkLU1kbVZkUlp5UnU1SUNnY3I3M0JydFZodloxUDV6ek5TZjJJMW5JOTBGQ0NvUmF2X3h2T3JJd1gzZ2Njakd3LW1WODEtOE9lVUkySFA1d3lubVMxSkJGRGFEcUxiR1lNenpNX19qVU5yQkg0akFqd3ZRVTVELXZiNEVtc3NROTg1TlFzbXZPbW9uSEtFS0E?oc=5",
-   "published": "2026-12-29T21:41:00.000Z",
-   "feed": "LBOs"
-  },
-  {
-   "headline": "The First US CPI Report of 2027 Covers December 2026",
-   "source": "StockTitan",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1QSEdfTUlITHEzNkgtT0hGdmxxajRXUE9UYTctSGw1NFFtQjJpT2JLc2RmNWRGb01heVFaQ2VWTXE0UzdFZmVrOXlob2pUTzB3cjVIRS1LcmFLRXJCLXRDYVA4dlM2WTkyVnc?oc=5",
-   "published": "2026-12-29T20:06:15.000Z",
-   "feed": "Inflation"
-  }
- ]
+ "latest": []
 }
