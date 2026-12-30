@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generatedAt": "2026-12-30T17:33:27.950Z",
+ "generatedAt": "2026-12-30T19:21:17.258Z",
  "databaseSaved": true,
  "stories": [
   {
@@ -11,7 +11,7 @@
    "connections": [],
    "slot": "slok",
    "date": "2026-12-30",
-   "published": "2026-12-30T17:33:16.189Z",
+   "published": "2026-12-30T19:20:42.260Z",
    "tags": [
     "rates"
    ],
@@ -26,16 +26,12 @@
   {
    "id": "c5825b47a1dfe67cb2e1",
    "headline": "It’s time for our annual games edition...",
-   "summary": "SKIP",
-   "facts": [
-    "SKIP"
-   ],
-   "connections": [
-    "SKIP"
-   ],
+   "summary": "",
+   "facts": [],
+   "connections": [],
    "slot": "brew",
    "date": "2026-12-30",
-   "published": "2026-12-30T17:33:17.065Z",
+   "published": "2026-12-30T19:20:42.585Z",
    "tags": [],
    "feed": "Morning Brew",
    "sources": [
@@ -46,146 +42,146 @@
    ]
   },
   {
-   "id": "7b93eb2176f5b999ab5e",
-   "headline": "Private Credit Funds: Trips And Traps (Video)",
-   "summary": "Akin Gump partners Barbara Niederkofler and James A. Deeken present a video series for fund managers from a global law firm with over 1,100 lawyers, analyzing private credit fund structuring, economics, valuations, and evergreen mechanics.",
+   "id": "0f52d3692a7e71b9a70e",
+   "headline": "Fed minutes: a couple of officials saw merit in a half-point December hike",
+   "summary": "Fed minutes report that while officials unanimously raised rates by a quarter point to a 4%–4.25% range, a couple favored a half-point hike due to stalled inflation progress, with core PCE at 3.3% in October.",
    "facts": [
-    "Akin Gump partners Barbara Niederkofler and James A. Deeken present a video series for fund managers from a global law firm with over 1,100 lawyers, analyzing private credit fund structuring, economics, valuations, and evergreen mechanics."
+    "Fed minutes report that while officials unanimously raised rates by a quarter point to a 4%–4.25% range, a couple favored a half-point hike due to stalled inflation progress, with core PCE at 3.3% in October."
    ],
    "connections": [
-    "It highlights critical structural and economic differences between private credit and private equity that impact fund operations and long-term deal-making success."
-   ],
-   "slot": "credit",
-   "date": "2026-12-30",
-   "published": "2026-12-30T08:25:32.000Z",
-   "tags": [
-    "private-credit"
-   ],
-   "feed": "Private credit",
-   "sources": [
-    {
-     "url": "https://www.legal500.com/intelligence/united-states/finance-and-banking/private-credit-funds-trips-and-traps-video",
-     "name": "Legal 500"
-    }
-   ]
-  },
-  {
-   "id": "61b4ce9ad02f825f0e78",
-   "headline": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-   "summary": "Treasury yields ticked up (10-year at 5.0785%, 30-year at 5.4739%) as traders awaited Fed minutes and weighed an expected January rate hike.",
-   "facts": [
-    "Treasury yields ticked up (10-year at 5.0785%, 30-year at 5.4739%) as traders awaited Fed minutes and weighed an expected January rate hike."
-   ],
-   "connections": [
-    "It highlights ongoing monetary tightening that directly impacts borrowing costs, mortgage rates, and capital market deal-making."
+    "It signals a more hawkish monetary stance than expected, driving up borrowing costs and tightening credit markets for corporate deal-making."
    ],
    "slot": "rates",
    "date": "2026-12-30",
-   "published": "2026-12-30T07:49:43.000Z",
+   "published": "2026-12-30T19:09:53.000Z",
    "tags": [
-    "treasuries"
+    "inflation"
    ],
-   "feed": "Treasury yields",
+   "feed": "Inflation",
    "sources": [
     {
-     "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-     "name": "CNBC"
+     "name": "MLQ.ai",
+     "url": "https://mlq.ai/news/fed-minutes-a-couple-of-officials-saw-merit-in-a-half-point-december-hike/"
     }
    ]
   },
   {
-   "id": "734328904ea1a4d8a0a2",
-   "headline": "Private credit in 2027: ABF and secondaries tipped to lead growth",
-   "summary": "Industry experts predict asset-based finance, NAV lending, and credit secondaries will drive private credit growth in 2027, with credit secondaries reaching $20.4bn in the first half of 2026.",
+   "id": "82b1905dafd51bf5f07b",
+   "headline": "Octagon Credit refinances $513.7 million in CLOs",
+   "summary": "Octagon Credit is refinancing all secured notes for Octagon 60, a $513.7 million arbitrage cash flow CLO backed primarily by first-lien senior secured leveraged loans with a 2040 maturity.",
    "facts": [
-    "Industry experts predict asset-based finance, NAV lending, and credit secondaries will drive private credit growth in 2027, with credit secondaries reaching $20.4bn in the first half of 2026."
+    "Octagon Credit is refinancing all secured notes for Octagon 60, a $513.7 million arbitrage cash flow CLO backed primarily by first-lien senior secured leveraged loans with a 2040 maturity."
    ],
    "connections": [
-    "This highlights a structural shift toward asset-backed lending and secondary transactions, offering new growth avenues amid tightening traditional bank financing."
+    "This deal highlights active refinancing activity in the CLO market, utilizing leveraged loans and managing credit risk profiles like tech software concentrations."
    ],
    "slot": "credit",
    "date": "2026-12-30",
-   "published": "2026-12-30T05:36:13.000Z",
-   "tags": [
-    "private-credit"
-   ],
-   "feed": "Private credit",
-   "sources": [
-    {
-     "url": "https://alternativecreditinvestor.com/2026/12/30/private-credit-in-2027-abf-and-secondaries-tipped-to-lead-growth/",
-     "name": "Alternative Credit Investor"
-    }
-   ]
-  },
-  {
-   "id": "06e552010a2a2578ef01",
-   "headline": "S&P Dow Jones Indices",
-   "summary": "S&P Dow Jones Indices reports global benchmark values, including the S&P 500 at 7,430.93 and the Dow Jones Industrial Average at 50,539.15.",
-   "facts": [
-    "S&P Dow Jones Indices reports global benchmark values, including the S&P 500 at 7,430.93 and the Dow Jones Industrial Average at 50,539.15."
-   ],
-   "connections": [
-    "These major indices and fixed income benchmarks provide critical valuation metrics for tracking credit market performance, asset pricing, and deal-making."
-   ],
-   "slot": "credit",
-   "date": "2026-12-30",
-   "published": "2026-12-30T05:03:55.000Z",
+   "published": "2026-12-30T18:45:35.000Z",
    "tags": [
     "lev-loans"
    ],
    "feed": "Leveraged loans",
    "sources": [
     {
-     "url": "https://www.spglobal.com/spdji/en/",
-     "name": "S&P Global"
+     "name": "Asset Securitization Report",
+     "url": "https://asreport.americanbanker.com/news/octagon-credit-refinances-513-7-million-in-clos"
     }
    ]
   },
   {
-   "id": "f5be3ad5d1b75be348c4",
-   "headline": "Filing Alert: Healthy MD Clinical Chapter 11",
-   "summary": "Healthy MD Clinical, LLC filed for Chapter 11 bankruptcy in the Southern District of Florida on December 29. The healthcare operator reports $1 million to $10 million in assets and $10 million to $50 million in liabilities.",
+   "id": "d1fbd9574c1957a9eb1b",
+   "headline": "Accelerant (NYSE:ARX) Stock Slips Today After Shareholders Approve $20.25 Cash Take-Private",
+   "summary": "Accelerant (NYSE:ARX) stock slipped 0.37% to $20.10 after shareholders overwhelmingly approved a $20.25 cash take-private deal by Thoma Bravo's Cherry Tree BidCo, leaving a 15-cent merger arbitrage gap.",
    "facts": [
-    "Healthy MD Clinical, LLC filed for Chapter 11 bankruptcy in the Southern District of Florida on December 29. The healthcare operator reports $1 million to $10 million in assets and $10 million to $50 million in liabilities."
+    "Accelerant (NYSE:ARX) stock slipped 0.37% to $20.10 after shareholders overwhelmingly approved a $20.25 cash take-private deal by Thoma Bravo's Cherry Tree BidCo, leaving a 15-cent merger arbitrage gap."
    ],
    "connections": [
-    "It highlights distressed credit risks and potential recoveries in the healthcare sector for unsecured creditors and distressed-debt markets."
+    "It illustrates classic merger arbitrage dynamics, where a stock trades slightly below the agreed acquisition price pending regulatory closing conditions."
    ],
    "slot": "credit",
-   "date": "2026-12-29",
-   "published": "2026-12-30T01:58:14.000Z",
+   "date": "2026-12-30",
+   "published": "2026-12-30T18:42:00.000Z",
+   "tags": [
+    "lbo"
+   ],
+   "feed": "LBOs",
+   "sources": [
+    {
+     "name": "kalkine.com",
+     "url": "https://kalkine.com/news/financial/accelerant-nysearx-stock-slips-today-after-shareholders-approve-2025-cash-take-private"
+    }
+   ]
+  },
+  {
+   "id": "348ac331f955ca180019",
+   "headline": "Mercer emerges from Chapter 11 bankruptcy",
+   "summary": "Mercer completed its financial reorganization and emerged from Chapter 11 bankruptcy, reducing net debt from $1.6 billion to $0.6 billion. The restructuring secured $600 million in new capital and extended note maturities to December 2031.",
+   "facts": [
+    "Mercer completed its financial reorganization and emerged from Chapter 11 bankruptcy, reducing net debt from $1.6 billion to $0.6 billion. The restructuring secured $600 million in new capital and extended note maturities to December 2031."
+   ],
+   "connections": [
+    "It shows how distressed debt workouts restructure balance sheets, lower cash interest obligations, and extend maturities to navigate adverse market cycles."
+   ],
+   "slot": "credit",
+   "date": "2026-12-30",
+   "published": "2026-12-30T18:29:24.000Z",
    "tags": [
     "distressed"
    ],
    "feed": "Restructuring",
    "sources": [
     {
-     "url": "https://bondoro.com/healthy-md-clinical-filing-alert/",
-     "name": "Bondoro"
+     "name": "Lesprom Network",
+     "url": "https://www.lesprom.com/en/news/Mercer_emerges_from_Chapter_11_bankruptcy_126160/"
     }
    ]
   },
   {
-   "id": "773b601e960a15f23750",
-   "headline": "Medical Properties Trust Completes $866 Million Credit Facility Refinancing",
-   "summary": "Medical Properties Trust completed an $866 million credit facility refinancing, reducing bank borrowings by $100 million and extending maturities to December 2029 while adding collateral and modifying covenants.",
+   "id": "d5553dce8931d41141a7",
+   "headline": "India’s private credit boom began to face reality in 2026",
+   "summary": "India’s $25bn private credit market faced a reality check in 2026 as high-return lenders encountered defaults, restructurings, and collateral enforcement, highlighted by Kotak seizing a 64.5% stake in Viney Corporation.",
    "facts": [
-    "Medical Properties Trust completed an $866 million credit facility refinancing, reducing bank borrowings by $100 million and extending maturities to December 2029 while adding collateral and modifying covenants."
+    "India’s $25bn private credit market faced a reality check in 2026 as high-return lenders encountered defaults, restructurings, and collateral enforcement, highlighted by Kotak seizing a 64.5% stake in Viney Corporation."
    ],
    "connections": [
-    "It illustrates how distressed REITs restructure capital structures and manage liquidity under higher interest rate environments."
+    "It proves that operating in a 16%-20% return space requires budgeting for inevitable credit costs and refinancing risks."
    ],
    "slot": "credit",
-   "date": "2026-12-29",
-   "published": "2026-12-29T22:34:25.000Z",
+   "date": "2026-12-30",
+   "published": "2026-12-30T15:18:17.000Z",
+   "tags": [
+    "private-credit"
+   ],
+   "feed": "Private credit",
+   "sources": [
+    {
+     "name": "9fin",
+     "url": "https://9fin.com/insights/india-private-credit-reality-check"
+    }
+   ]
+  },
+  {
+   "id": "6d95d0ad2e29c4177f8d",
+   "headline": "Journey Medical Secures Up To $65 Million Oaktree Credit Facility To Refinance Runway Growth Loan",
+   "summary": "Journey Medical secured a senior secured credit facility of up to $65 million from Oaktree, featuring a $32.5 million initial term loan used to fully repay its existing Runway Growth Finance loan and extend debt maturity to December 2031.",
+   "facts": [
+    "Journey Medical secured a senior secured credit facility of up to $65 million from Oaktree, featuring a $32.5 million initial term loan used to fully repay its existing Runway Growth Finance loan and extend debt maturity to December 2031."
+   ],
+   "connections": [
+    "This transaction highlights how life sciences firms utilize flexible private credit facilities to refinance debt, optimize capital structures, and extend their financial runway."
+   ],
+   "slot": "credit",
+   "date": "2026-12-30",
+   "published": "2026-12-30T11:09:39.000Z",
    "tags": [
     "refi"
    ],
    "feed": "Refinancing",
    "sources": [
     {
-     "url": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/9471650/medical-properties-trust-completes-866-million-credit-facility-refinancing/",
-     "name": "The Globe and Mail"
+     "name": "Pulse 2.0",
+     "url": "https://pulse2.com/journey-medical-secures-up-to-65-million-oaktree-credit-facility-to-refinance-runway-growth-loan/"
     }
    ]
   }
@@ -197,5 +193,118 @@
   "source": "Diogenes Laertius, Lives of Eminent Philosophers VII.23, R. D. Hicks translation (1925)",
   "theme": "Listen more"
  },
- "latest": []
+ "latest": [
+  {
+   "headline": "Fed minutes: a couple of officials saw merit in a half-point December hike",
+   "source": "MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTHBUYWFwbThGT2J0MndsTTJQWThzLXYwY2wweE90UDFnOHZaTXJKT1RsOVU0LVF5SHdhbV9EU2E3alp5RUdrbDQ4Z2IyaW9wSU5xMFNyV2FteDU5WmQ4VHpfanJGX2hNN2RRal9GaXNGSGNlMWVvc0k4eHdKNHl4Mmg3MFJJalpkV2ZZX2JuV01LWndHOEl3WHJn?oc=5",
+   "published": "2026-12-30T19:09:53.000Z",
+   "feed": "Inflation"
+  },
+  {
+   "headline": "Octagon Credit refinances $513.7 million in CLOs",
+   "source": "Asset Securitization Report",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcnpWR0huWFFyRkZNVlZpSE52ZHpKQUJfVWxsRzRMS2xXaEl6bDVWZDdqVjdMdGZQSkVlMjdNNGZvcHJGZFRrZkNDNGdCTFdtLVJKajgtdTRhV2U5TWJRWS14X2E5cXJXSnB6S19MQzdRaDFVbWg4eXphNzRaem5PcTk3RU1Na2xXNnljbFE1RVJFZw?oc=5",
+   "published": "2026-12-30T18:45:35.000Z",
+   "feed": "Leveraged loans"
+  },
+  {
+   "headline": "Accelerant (NYSE:ARX) Stock Slips Today After Shareholders Approve $20.25 Cash Take-Private",
+   "source": "kalkine.com",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVnJZUU5pMjQxSDEydlJPQkxHUlZ2dER5UnZQYlBlYllxZkZkUUpYdThtcWF6T1Z5U2I0a0xmMjdkRm1hZkJ1eTlHNnFabHVIZTdUVWxVSkZzdm5kU1BoRGtQQXlUT2NHVmlaNG51b3NISFRlY2dJNDV3b2JYN3BKXzRFeVFEZW40TG9jUHdHMlpseU9XbVBuRFhqZXFSZmRuM1ZVczN6OFBPdm5wYVpyd05LbGRpbTBIUVMtWkFR?oc=5",
+   "published": "2026-12-30T18:42:00.000Z",
+   "feed": "LBOs"
+  },
+  {
+   "headline": "Mercer emerges from Chapter 11 bankruptcy",
+   "source": "Lesprom Network",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUFFtWEFTQkx5X0Z4VEhYWWgyWVI4WU5iOTk3eWhidEJJaEt1Q0Q4VXVoYUp1am9Sdm04bl9hT2V3ekJnY3ZIdmxzNVVrU2R0RTA2bll0czlBYnExN3VXeUhXVXRHWnozN1YwSzJUTEkxZU9JWXBKZVRKX1lfT21aVVVXVF9Renlo?oc=5",
+   "published": "2026-12-30T18:29:24.000Z",
+   "feed": "Restructuring"
+  },
+  {
+   "headline": "Oxane Partners Expands Its Private Credit Footprint as Institutional Demand Grows",
+   "source": "Benzinga",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZ0hwR1BCbW5TZHE1b0pXc2lGcE9BQWdhaHJjMjg4VzhobUw0bDg4SjlLaVdzTDhkTGVsa2d0cUFoZDZ1TWdaY2lVOFEzb2xNS29VbXphcF9FUnN5Rlp2VDBwVVlmN2xrYWU5Tk9XOGM5bUFhR1NRbWxDalMxdFZiZmdoZTZuZmtFVFFSLTlYdlRiemNRR1Voc3RaTHN2NUF3Rm44aWZfQXFtUXpfWGc3azdnQThiTWxKVFdkMUdaYVhlRkVBUzYzaHZYWkNMZEdJTExwdVpMYkFxR1ZwM0E?oc=5",
+   "published": "2026-12-30T18:25:14.000Z",
+   "feed": "Private credit"
+  },
+  {
+   "headline": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
+   "source": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcER6SzdQVHR1N2NZY1FQOEdUX1hXVmNGWXdSNnEyQVctbXdES25Ga19ySF9hUzZaZzU2WnZRQW5MbjhRbDF5R0tSNVNtUmNNaTNVeDJ6djR5aEVWSHJxTnJoaUV1RU1TcjNHQkg4RzJZOWZZaEp1SUhseVVkRkk1Uzg3OV9GalZHN1BUU2xPdkJyV1dJNVdyX1A4WkQxajZRWlVzbGdiM3hCT2ozMUpiaVJR?oc=5",
+   "published": "2026-12-30T16:13:49.000Z",
+   "feed": "Treasury yields"
+  },
+  {
+   "headline": "India’s private credit boom began to face reality in 2026",
+   "source": "9fin",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WRUJicUNwU1VJcWdidGlIYXZ4ZnhpZWZPOTlWWjVmdmI1Zzg2MjFYcE83NV9Od0ptVUx4VEdqaFJHZGNMeUJqZDJDMGRkSV9kVnYtTC10X3puY3VIMDA4Zmlwa3VTTVZCdWlZaA?oc=5",
+   "published": "2026-12-30T15:18:17.000Z",
+   "feed": "Private credit"
+  },
+  {
+   "headline": "Is AGDCX a Strong Bond Fund Right Now?",
+   "source": "Eastern Progress",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQURMZ0ktYU9TZ21lLUw0TV9ZZ01kNnltOTRJQ2U2c19neE5saEkyZEpHU05JMFhJMTRZOWI3bXhvZDJEbWp1QUItOGZPRVZkemFLLW5Lb2ZjRUJ1ZFU2NmlyQ3E2ZU4tLUpyVXdvNDY3MUFUY2Q3Zm40Q1FRSlNxcUtwSFo3VDZNWXZkcnJJT3dwLURoVF9Vc3JTeWU5bXB6WG9xN3ZoamZ5S3VTN3djVkhvekNsU2Y0cmFR?oc=5",
+   "published": "2026-12-30T13:25:08.000Z",
+   "feed": "High-yield bonds"
+  },
+  {
+   "headline": "David Armstrong",
+   "source": "PitchBook",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WZXJ2bkJKdHVsRTVYcnJGX0J3WVVKSkxhZUc1ZHIzcm9IMGtfbk9XN0FUalF5VWhCNGlEemNMSm9FMEQ1b1lpZC1DUG5OZ0R3ZVJYeTlXdDNGS0ZnS3c?oc=5",
+   "published": "2026-12-30T11:40:48.000Z",
+   "feed": "PitchBook News"
+  },
+  {
+   "headline": "Let the games begin",
+   "source": "Morning Brew",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uTHhrTk1CUzJGcFM4QzRfRnluRk1iYjJsVkM4WlZMU2N6ZnJYaDYtTGtVRDBfZWotUmRIZl9WcW02dUlmYUl2SXE1WTl1SGtSOHpOZzlXZGtLcUM5bE9CNGpzNlE?oc=5",
+   "published": "2026-12-30T11:33:08.000Z",
+   "feed": "Morning Brew"
+  },
+  {
+   "headline": "Journey Medical Secures Up To $65 Million Oaktree Credit Facility To Refinance Runway Growth Loan",
+   "source": "Pulse 2.0",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRzRoVzV2a2FtQXdpQnRocVRsWFJ6XzBmZkpub1VNa2Vpd2tSclJOYlVSZDh4YjBfdVVMQkI1czRySThpQTJpN051Um9ZS2Mya25saDBXeWVEQkw1RHZzeUIxMmduck9UUXMzU3VoVm41bFJnSXhyZWJkYjA5R3JiZ0h1aUFRTFZncmdSV0xBemsyY3M0eEJzdEVZT1RWTWtreEtKNWZUZHV4MElOMk9TTDk5UG8xRVU?oc=5",
+   "published": "2026-12-30T11:09:39.000Z",
+   "feed": "Refinancing"
+  },
+  {
+   "headline": "Fed minutes to detail debate over inflation, longer-term economic changes",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
+   "published": "2026-12-30T11:03:44.000Z",
+   "feed": "Federal Reserve"
+  },
+  {
+   "headline": "Hartford AAA CLO ETF Q3 2026 Commentary",
+   "source": "Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYWlGRlExSXo4alFnbTlTV3VFeUNkMFBvWDZLeGMzd0djWUV0MVQzcjhHNnctczZJRGNvc2dEN2Q0Q3VDSGlDY2wxRXF3MURZUkhBZnFkS3Q5RjNPV0FXbmpfWF9tOFdJa0FGY093Nmo4c3pqbnNmdGdlWjQtekpHSmp1dzRMUHM?oc=5",
+   "published": "2026-12-30T09:52:00.000Z",
+   "feed": "CLOs"
+  },
+  {
+   "headline": "Themes of the Year: Managers turn capital to waste",
+   "source": "Infrastructure Investor",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRFRzdklJNy00eHJUS252ZkNidnozcGZNaXVXdG9ZWFBtQ0swd2oza2p4TUN6X1FKTWFHcHh0LTBlbXBRN3ZmSFpJZks0aU5YeVdlcXpIcVNmWGdQMGgwMER5VkJUZk1lbExSUjd6R2JINFpObm02UHhEdWNiUWtjLUZ2aWpUczZHSXN1TFBFelg1Uzg?oc=5",
+   "published": "2026-12-30T09:30:16.000Z",
+   "feed": "LBOs"
+  },
+  {
+   "headline": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027.",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMWFtb0w2LVVDRkVXQ01FdTUzOVNZQXNIZzAtcFVndElFM1lneE5GZWtiQ0h2bVhzeWlQdVNPVFpmS2xIeWY5UGU5UWtsZ2x1OFUwTUNCZXdLN0dKd3RqdmVmaXd4UHpvZmw5bE40RHJlMEttOVA5bGpQVVBYSmJMbVNTVmNvR2lOQnhhcVJULTNyNVhNQnc?oc=5",
+   "published": "2026-12-30T09:26:01.000Z",
+   "feed": "Federal Reserve"
+  },
+  {
+   "headline": "US Dollar Fatigue Builds Ahead of CPI, AUD/USD and USD/CHF Signal a Turn",
+   "source": "Forex.com",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMUJJTEJIMEpwdXRDQzBoSFdUNFVJTXJzbndpeEQ5ZDZsYjZ3YldCdnVxWUFMYVpEVlZqakxKcFdkSzdzVm9EclVVbzRKdlkyOGY5UjhMclBsMk5INVJwZ2MyQ3poRUw2Nk5zS2RvaTYwcnVCZE15N2Nxb3hWUlB0UzRKNlNCN0NIRkNqN3c3QVRFRUdSVDVQUU9IZTd6ZXZqSXZuSWF3OEFiUjQ1THdMaTBSb2VlNWhJNVE?oc=5",
+   "published": "2026-12-30T08:50:27.000Z",
+   "feed": "Inflation"
+  }
+ ]
 }
