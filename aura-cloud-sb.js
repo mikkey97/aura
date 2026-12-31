@@ -371,6 +371,15 @@
     setGeminiKey: function (k) { return ready.then(function () { return wrapDoc('config/gemini').set({ apiKey: k, updated: new Date().toISOString() }); }); },
     status: function () { return { uid: uid, synced: synced, lastSync: lastSync, docs: mem.size, live: !!channel }; },
     resync: function () { return syncChanges(); },
+    /* Kitchen: puts a file in your private "kitchen-media" storage folder (only your account can read it). */
+    upload: function (path, file) {
+      return authed.then(function () {
+        var full = uid + '/' + String(path).replace(/^\/+/, '').replace(/\.\./g, '');
+        return sb.storage.from('kitchen-media').upload(full, file, { contentType: file.type || 'application/octet-stream', upsert: false }).then(function (res) {
+          return res.error ? { ok: false, error: res.error.message || 'upload failed' } : { ok: true, path: full };
+        });
+      });
+    },
     /* Calls one of your Supabase server functions as you (e.g. Opportunities research). Returns its JSON. */
     invoke: function (name, body) {
       return authed.then(function () { return sb.functions.invoke(name, { body: body }); }).then(function (res) {
