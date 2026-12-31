@@ -106,3 +106,6 @@
   if (IDS.indexOf(start) >= 0 || start === 'growth') window.show(start);
   else setSec('gym');
 })();
+
+/* load the menu icons (tab-icons.js) without another change to index.html */
+(function () { if (document.querySelector('script[src="tab-icons.js"]')) return; var s = document.createElement('script'); s.src = 'tab-icons.js'; document.body.appendChild(s); })();
