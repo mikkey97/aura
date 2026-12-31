@@ -152,13 +152,21 @@ async function summarize(story, url, body) {
 /* ---------- Morning Brew: today's newsletter (morningbrew.com/issues/latest) ---------- */
 async function brewLatest() {
   const page = await getText('https://www.morningbrew.com/issues/latest');
-  const title = (meta(page, 'og:title') || text(tag(page, 'title'))).replace(/\s*\|\s*Morning Brew.*$/i, '').trim();
-  const summary = meta(page, 'og:description') || meta(page, 'description');
+  // Since Dec 2026 this page's title is just "Latest Issue", its link never changes, and its description is a fixed
+  // teaser ("Dec 31st, 2026 - Setting the growth stage..."). The issue's real name is the page's <h1>, and its date
+  // is at the start of the description.
+  let title = (meta(page, 'og:title') || text(tag(page, 'title'))).replace(/\s*\|\s*Morning Brew.*$/i, '').trim();
+  const h1 = text((page.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i) || [])[1] || '').replace(/[\u{1F300}-\u{1FAFF}\u2600-\u27BF\uFE0F]/gu, '').replace(/\s+/g, ' ').trim();
+  if ((!title || /^latest issue$/i.test(title)) && h1) title = h1;
+  if (/^latest issue$/i.test(title)) title = '';
+  const desc = meta(page, 'og:description') || meta(page, 'description') || '';
   const canon = (page.match(/<link[^>]+rel=["']canonical["'][^>]*href=["']([^"']+)["']/i) || [])[1] || meta(page, 'og:url') || 'https://www.morningbrew.com/issues/latest';
   const pubRaw = meta(page, 'article:published_time') || (page.match(/"datePublished"\s*:\s*"([^"]+)"/) || [])[1] || '';
-  const pub = pubRaw && !isNaN(Date.parse(pubRaw)) ? new Date(pubRaw) : new Date();
-  console.log(`Morning Brew latest: ${title ? 'found' : 'not found'}`);
-  return title ? { title, url: canon, summary, published: pub } : null;
+  const dm = desc.match(/^([A-Z][a-z]{2,8}) (\d{1,2})(?:st|nd|rd|th)?,? (\d{4})/);
+  let pub = pubRaw && !isNaN(Date.parse(pubRaw)) ? new Date(pubRaw) : dm && !isNaN(Date.parse(`${dm[1]} ${dm[2]}, ${dm[3]} 12:00 UTC`)) ? new Date(`${dm[1]} ${dm[2]}, ${dm[3]} 12:00 UTC`) : null;
+  console.log(`Morning Brew latest: ${title ? `found "${title}"` : 'not found'}${pub ? ', dated ' + pub.toISOString().slice(0, 10) : ', no date'}`);
+  // without a date we can't tell today's issue from an old one, so skip it (the Google News results fill the slot)
+  return title && pub ? { title, url: canon, summary: '', published: pub } : null;
 }
 const SLOT_OF = { 'Torsten Slok (Apollo)': 'slok', 'Morning Brew': 'brew', 'Federal Reserve': 'rates', 'Inflation': 'rates', 'Treasury yields': 'rates' };
 
@@ -419,11 +427,11 @@ async function main() {
   try {
     const mb = await brewLatest();
     if (mb && now - mb.published.getTime() < 3 * 864e5) {
-      brewId = idOf('brew ' + mb.url);
+      brewId = idOf('brew ' + mb.url + ' ' + dateET(mb.published));   // the link is the same every day, so the date makes each issue its own story
       const head = /^latest issue$/i.test(mb.title) && mb.summary ? mb.summary.replace(/^[A-Z][a-z]{2} \d{1,2}(st|nd|rd|th)?,? \d{4}\s*[-\u2013\u2014]\s*/, '') : mb.title;
       brewStory = { headline: head, summary: '', slot: 'brew', date: dateET(mb.published), published: mb.published.toISOString(),
         tags: [], feed: 'Morning Brew', sources: [{ name: 'Morning Brew', url: mb.url }], auto: true, added: todayET };
-      if (!(await createDoc('stories/' + brewId, brewStory))) await updateDoc('stories/' + brewId, { headline: head });
+      if (!(await createDoc('stories/' + brewId, brewStory))) await updateDoc('stories/' + brewId, { headline: head, date: brewStory.date, published: brewStory.published });
     }
   } catch (e) { console.warn('Morning Brew failed:', e.message); }
 
@@ -440,7 +448,8 @@ async function main() {
   // Fill up to 8 cards. Slok and Morning Brew always stay; every other card needs a real summary,
   // so stories whose article can't be read are swapped for the next one (then for fresh Google Alerts hits).
   const fixed = [slokId, brewId].filter(Boolean);
-  const pool = [...new Set([...pick.map(x => x.id), ...keep])].filter(id => !fixed.includes(id));
+  const oldBrew = idOf('brew https://www.morningbrew.com/issues/latest');   // the stuck pre-fix Morning Brew card (same id every day)
+  const pool = [...new Set([...pick.map(x => x.id), ...keep])].filter(id => !fixed.includes(id) && id !== oldBrew);
   const seenUrl = new Set();
   for (const a of alertPool.sort((x, y) => Date.parse(y.published) - Date.parse(x.published))) {
     if (seenUrl.has(a.url)) continue; seenUrl.add(a.url);
