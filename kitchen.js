@@ -1,4 +1,4 @@
-/* ===== AURA · Kitchen (V1, part A: the core) =====
+/* ===== AURA · Kitchen (V1, parts A + B: core + recipe reading) =====
    Save recipe links, keep a private cookbook, pick this week's two meals, tick what you already have
    (shared between both meals), and get a grocery list that updates by itself.
    Data (your account only):
@@ -194,6 +194,7 @@
      or you. Estimates wait for your OK. */
   function usable(i) { return i && canon(i.name) && (i.src !== 'estimated' || i.approved); }
   function statusOf(r) {
+    if (r && busy[r.id]) return { k: 'busy', t: busy[r.id], cls: 'acc' };
     var ings = (r && r.ingredients) || [];
     if (!ings.length) return { k: 'link', t: 'Link saved only', cls: 'warn' };
     if (ings.some(function (i) { return i.src === 'estimated' && !i.approved; })) return { k: 'review', t: 'Needs review', cls: 'warn' };
@@ -203,7 +204,7 @@
 
   /* ---------- state ---------- */
   var DB = null, recipes = [], plans = {}, lines = {}, kst = null, ready = { r: 0, p: 0, l: 0, s: 0 };
-  var view = 'week', cbFilter = 'all', cbSearch = '', msg = null, openSteps = {}, toastT = null;
+  var view = 'week', cbFilter = 'all', cbSearch = '', msg = null, openSteps = {}, toastT = null, busy = {};
 
   function activePlan() { var id = kst && kst.active; return id && plans[id] && plans[id].status === 'active' ? plans[id] : null; }
   function recipe(id) { for (var i = 0; i < recipes.length; i++) if (recipes[i].id === id) return recipes[i]; return null; }
@@ -294,14 +295,82 @@
     var guard = c.key + (version ? ':' + version : '');
     if (creating[guard]) return;   // a double tap or retry never makes two
     creating[guard] = 1;
-    var r = { id: 'r' + rid(), url: c.url, key: c.key, platform: c.platform, title: titleFromUrl(c), creator: '', ingredients: [], steps: [], notes: '',
+    var r = { id: 'r' + rid(), url: c.url, key: c.key, platform: c.platform, title: titleFromUrl(c), titleAuto: !!titleFromUrl(c), creator: '', ingredients: [], steps: [], notes: '',
       favorite: false, archived: false, createdAt: nowIso(), version: version || 1 };
+    if (!recipe(r.id)) recipes = recipes.concat([r]);
     saveRecipe(r).then(function () {
-      say('Saved. Add the ingredients when you\u2019re ready \u2014 the original link is kept either way.', 'good');
       var inp = $('k-link'); if (inp) inp.value = '';
-      sheetEdit(Object.assign({}, r));
+      if (r.platform === 'Instagram') { say('Saved. Instagram doesn\u2019t share captions, so add the ingredients (paste, type or dictate) or upload the video.', 'good'); sheetEdit(Object.assign({}, r)); }
+      else { say('Saved. Reading the recipe in the background \u2014 you can keep going.', 'good'); readLink(r.id); }
     }, function () { say('Couldn\u2019t save the link. Check your connection and try again.', 'bad'); })
       .then(function () { setTimeout(function () { delete creating[guard]; }, 1500); });
+  }
+
+  /* ---------- part B: reading a link or an uploaded video (Supabase function "kitchen-extract") ---------- */
+  function readLink(id) {
+    var r = recipe(id); if (!r || busy[id]) return;
+    if (!window.AuraCloud || !window.AuraCloud.invoke) { say('Recipe reading isn\u2019t available here. Add the ingredients yourself.', 'bad'); return; }
+    busy[id] = 'Reading\u2026'; render();
+    window.AuraCloud.invoke('kitchen-extract', { url: r.url }).then(function (res) { delete busy[id]; return applyResult(id, res || {}); },
+      function () { delete busy[id]; return applyResult(id, { ok: false, note: 'Couldn\u2019t reach the recipe reader. The link is saved; try again later or add the ingredients yourself.' }); });
+  }
+  function readVideo(id, file) {
+    var r = recipe(id); if (!r || busy[id]) return;
+    if (!file) return;
+    if (!/^video\//.test(file.type || '')) { toast('That file isn\u2019t a video.'); return; }
+    if (file.size > 50 * 1024 * 1024) { toast('That video is over 50 MB. Trim it or save a smaller copy.'); return; }
+    if (!window.AuraCloud || !window.AuraCloud.upload) { toast('Video upload isn\u2019t available here yet.'); return; }
+    var mime = file.type === 'video/x-m4v' ? 'video/mp4' : file.type, ext = (mime.split('/')[1] || 'mp4').replace('quicktime', 'mov');
+    busy[id] = 'Uploading video\u2026'; render();
+    window.AuraCloud.upload('kitchen-tmp/' + id + '-' + rid() + '.' + ext, file).then(function (up) {
+      if (!up || !up.ok) throw new Error((up && up.error) || 'upload failed');
+      busy[id] = 'Gemini is watching the video\u2026'; render();
+      return window.AuraCloud.invoke('kitchen-extract', { mode: 'video', path: up.path, mime: mime });
+    }).then(function (res) { delete busy[id]; return applyResult(id, res || {}, true); },
+      function (e) { delete busy[id]; render(); toast('The video couldn\u2019t be uploaded (' + ((e && e.message) || 'error') + '). Nothing else changed.'); });
+  }
+  /* Put what the reader found next to the recipe. Never overwrites ingredients or steps you already have:
+     it only fills empty ones, and a watched video only adds ingredients that aren't there yet. */
+  function applyResult(id, res, fromVideo) {
+    var r = recipe(id); if (!r) return Promise.resolve();
+    var found = [];
+    if (res.lines) found = parseIngredients(res.lines.join('\n')).map(function (i) { i.src = 'written'; return i; });
+    else if (res.ingredients) found = res.ingredients.map(function (i) { return { id: rid(), name: String(i.name || '').charAt(0).toUpperCase() + String(i.name || '').slice(1), amount: i.amount || '', src: i.src === 'written' ? 'written' : 'creator' }; }).filter(function (i) { return canon(i.name); });
+    var out = Object.assign({}, r);
+    var src = { at: nowIso(), method: res.method || 'none', watched: !!res.watched, note: res.note || res.error || '', servings: res.servings || '', finalUrl: res.finalUrl || '' };
+    if (res.ok) { src.ingredients = found.map(function (i) { return { name: i.name, amount: i.amount }; }); src.steps = res.steps || []; }
+    if (res.caption) src.caption = String(res.caption).slice(0, 2000);
+    out.source = src;
+    if ((!out.title || out.titleAuto) && res.title) { out.title = res.title; out.titleAuto = false; }
+    if (!out.creator && res.creator) out.creator = res.creator;
+    if (!out.thumb && res.thumb && /^https:\/\//.test(res.thumb)) out.thumb = res.thumb;
+    if (res.videoId && /^tiktok:/.test(out.key || '') && !/^tiktok:\d+$/.test(out.key)) {
+      var dup = recipes.filter(function (x) { return x.id !== id && x.key === 'tiktok:' + res.videoId && !x.deleted; })[0];
+      out.key = 'tiktok:' + res.videoId;
+      if (dup) src.note = 'You already saved this video on ' + niceDate(dup.createdAt) + ' (' + (dup.title || 'untitled') + '). ' + src.note;
+    }
+    var hadIngs = (out.ingredients || []).length, added = 0;
+    if (res.ok && found.length) {
+      if (!hadIngs) { out.ingredients = found; added = found.length; }
+      else if (fromVideo) { var have = {}; out.ingredients.forEach(function (i) { have[canon(i.name)] = 1; }); found.forEach(function (i) { if (!have[canon(i.name)]) { out.ingredients = out.ingredients.concat([i]); have[canon(i.name)] = 1; added++; } }); }
+      if (!(out.steps || []).length && (res.steps || []).length) out.steps = res.steps.slice(0, 60);
+      out.partial = !!res.partial && !fromVideo && !(r.source && r.source.watched);
+      if (res.watched) out.partial = false;
+    }
+    return saveRecipe(out).then(function () {
+      var name = out.title || 'the recipe';
+      if (res.ok) toast(added ? 'Found ' + added + ' ingredient' + (added > 1 ? 's' : '') + ' for ' + name + '.' : 'Read ' + name + '. Your own ingredients were kept.');
+      else toast((src.note || 'No recipe details found.').slice(0, 140));
+    }, function () { toast('Couldn\u2019t save what was found. Try again.'); });
+  }
+  function pickVideo(id) {
+    var inp = document.createElement('input'); inp.type = 'file'; inp.accept = 'video/*';
+    inp.onchange = function () { readVideo(id, inp.files && inp.files[0]); };
+    inp.click();
+  }
+  function provenance(r) {
+    var s = r.source; if (!s || !s.note) return '';
+    return '<div class="k-sub" style="margin-top:8px">' + esc(s.note) + '</div>';
   }
 
   function putInWeek(recipeId, slot) {
@@ -404,7 +473,7 @@
   /* Edit a recipe: title, creator, ingredients (typed, pasted or dictated), steps, private notes.
      The original link is never changed. Your edits are kept apart from anything a source said. */
   function sheetEdit(r) {
-    var ings = (r.ingredients || []).map(function (i) { return Object.assign({}, i); });
+    var ings = (r.ingredients || []).map(function (i) { return Object.assign({}, i); }), startedEmpty = !ings.length, stepsEmpty = !(r.steps || []).length;
     function rowsHtml() {
       if (!ings.length) return '<div class="k-sub" style="margin-top:6px">No ingredients yet.</div>';
       return ings.map(function (i, n) {
@@ -419,6 +488,7 @@
       '<label for="k-e-title">Name</label><input id="k-e-title" value="' + esc(r.title || '') + '" placeholder="e.g. Honey garlic chicken" maxlength="140">' +
       '<label for="k-e-creator">Creator (optional)</label><input id="k-e-creator" value="' + esc(r.creator || '') + '" placeholder="@creator" maxlength="80">' +
       '<label>Ingredients</label><div id="k-e-rows">' + rowsHtml() + '</div>' +
+      (r.platform !== 'Website' ? '<div class="k-sub" style="margin-top:10px">Have the video saved? <button class="k-btn sm" type="button" data-k="evid">Upload video</button> Gemini watches it and adds what it finds; the file is deleted after.</div>' : '') +
       '<label for="k-e-add">Add ingredients \u2014 type, paste the caption, or dictate</label><textarea id="k-e-add" placeholder="Chicken breast, broccoli, rice, honey, soy sauce and garlic powder"></textarea>' +
       '<div style="margin-top:6px"><button class="k-btn sm" type="button" data-k="parse">Add these</button></div>' +
       '<label for="k-e-steps">Steps (optional, one per line)</label><textarea id="k-e-steps">' + esc((r.steps || []).join('\n')) + '</textarea>' +
@@ -433,6 +503,7 @@
           el.querySelectorAll('[data-ing][data-f="name"]').forEach(function (x) { x.onchange = function () { var i = ings[Number(x.dataset.ing)]; if (i && i.src !== 'mike') { i.src = 'mike'; i.approved = true; } }; });
         }
         wire();
+        var ev = el.querySelector('[data-k="evid"]'); if (ev) ev.onclick = function () { closeSheet(); pickVideo(r.id); };
         el.querySelector('[data-k="parse"]').onclick = function () {
           sync(); var ta = el.querySelector('#k-e-add'), add = parseIngredients(ta.value);
           if (!add.length) { ta.focus(); return; }
@@ -441,12 +512,16 @@
         el.querySelector('[data-k="esave"]').onclick = function () {
           sync();
           var pending = parseIngredients(el.querySelector('#k-e-add').value); if (pending.length) ings = ings.concat(pending);
-          var t = el.querySelector('#k-e-title').value.trim();
+          var t = el.querySelector('#k-e-title').value.trim(), live = recipe(r.id) || r;
+          if (startedEmpty && !ings.length && (live.ingredients || []).length) ings = live.ingredients.map(function (i) { return Object.assign({}, i); });
+          var stepTxt = el.querySelector('#k-e-steps').value;
+          if (stepsEmpty && !stepTxt.trim() && (live.steps || []).length) stepTxt = live.steps.join('\n');
+          r = Object.assign({}, live, { title: r.title || live.title, creator: r.creator || live.creator });
           var out = Object.assign({}, r, {
-            title: t || r.title || '', creator: el.querySelector('#k-e-creator').value.trim().slice(0, 80),
+            title: t || r.title || '', creator: el.querySelector('#k-e-creator').value.trim().slice(0, 80) || r.creator || '',
             ingredients: ings.filter(function (i) { return canon(i.name); }).map(function (i) { return { id: i.id || rid(), name: String(i.name).trim().slice(0, 120), amount: String(i.amount || '').trim().slice(0, 40), src: i.src || 'mike', approved: i.src === 'estimated' ? !!i.approved : undefined }; }),
-            steps: el.querySelector('#k-e-steps').value.split(/\n+/).map(function (s) { return s.trim(); }).filter(Boolean).slice(0, 60),
-            notes: el.querySelector('#k-e-notes').value.slice(0, 4000), edited: true, updatedAt: nowIso()
+            steps: stepTxt.split(/\n+/).map(function (s) { return s.trim(); }).filter(Boolean).slice(0, 60),
+            notes: el.querySelector('#k-e-notes').value.slice(0, 4000), edited: true, updatedAt: nowIso(), titleAuto: !!(r.titleAuto && (!t || t === r.title))
           });
           out.ingredients.forEach(function (i) { if (i.approved === undefined) delete i.approved; });
           var b = el.querySelector('[data-k="esave"]'); b.disabled = true;
@@ -496,7 +571,14 @@
   }
 
   /* ---------- render ---------- */
-  function thumb(r) { var s = r.thumb && safeUrl(r.thumb); return s ? '<img class="k-thumb" src="' + esc(s) + '" alt="" loading="lazy" referrerpolicy="no-referrer">' : ''; }
+  function readBtns(r) {
+    if (busy[r.id]) return '';
+    var b = '';
+    if (r.platform !== 'Instagram' && statusOf(r).k === 'link') b += '<button class="k-btn sm ghost" data-k="read" data-id="' + esc(r.id) + '">Read link again</button>';
+    if (r.platform !== 'Website' && !(r.source && r.source.watched)) b += '<button class="k-btn sm ghost" data-k="vid" data-id="' + esc(r.id) + '">Upload video</button>';
+    return b;
+  }
+  function thumb(r) { var s = r.thumb && safeUrl(r.thumb); return s ? '<img class="k-thumb" src="' + esc(s) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">' : ''; }
   function origLink(r, cls) {
     var u = safeUrl(r.url); if (!u) return '';
     return '<a class="k-btn ' + (cls || 'sm') + '" href="' + esc(u) + '" target="_blank" rel="noopener noreferrer">' + (r.platform === 'Website' ? 'Open original recipe' : 'Watch original video') + '</a>';
@@ -515,7 +597,7 @@
     var pend = (r.ingredients || []).filter(function (i) { return i.src === 'estimated' && !i.approved; }).length;
     return '<div class="card k-meal"><div class="k-mhead">' + thumb(r) + '<div style="flex:1;min-width:0"><div class="k-mtitle">' + esc(r.title || 'Untitled recipe') + '</div>' +
       '<div class="k-sub">' + esc(r.platform) + (r.creator ? ' \u00b7 ' + esc(r.creator) : '') + '</div><span class="k-tag ' + s.cls + '">' + esc(s.t) + '</span></div></div>' +
-      '<div class="k-acts">' + origLink(r) + '</div>' +
+      '<div class="k-acts">' + origLink(r) + readBtns(r) + '</div>' + provenance(r) +
       (s.k === 'link' ? '<div class="k-msg bad">No ingredients yet, so nothing from this meal is on the grocery list. <button class="k-btn sm" data-k="edit" data-id="' + esc(r.id) + '">Add ingredients</button></div>' : '') +
       (pend ? '<div class="k-msg bad">' + pend + ' estimated ingredient' + (pend > 1 ? 's wait' : ' waits') + ' for your OK before going on the list.</div>' : '') +
       (ingHtml ? '<div class="k-hint">Check everything you already have at home</div>' + ingHtml : '') +
@@ -565,7 +647,7 @@
         return '<div class="card k-rc"><div class="k-mhead">' + thumb(r) + '<div style="flex:1;min-width:0"><div class="k-mtitle" style="font-size:15.5px">' + esc(r.title || 'Untitled recipe') + '</div>' +
           '<div class="k-sub">' + esc(r.platform) + (r.creator ? ' \u00b7 ' + esc(r.creator) : '') + ' \u00b7 saved ' + esc(niceDate(r.createdAt)) + '</div>' +
           '<span class="k-tag ' + s.cls + '">' + esc(s.t) + '</span>' + (r.favorite ? '<span class="k-tag acc">\u2605 Favorite</span>' : '') + '</div></div>' +
-          '<div class="k-acts">' + (r.archived ? '' : '<button class="k-btn sm" data-k="toweek" data-id="' + esc(r.id) + '">Add to this week</button>') + origLink(r) +
+          provenance(r) + '<div class="k-acts">' + (r.archived ? '' : '<button class="k-btn sm" data-k="toweek" data-id="' + esc(r.id) + '">Add to this week</button>') + origLink(r) + readBtns(r) +
           '<button class="k-btn sm ghost" data-k="edit" data-id="' + esc(r.id) + '">Edit</button>' +
           '<button class="k-btn sm ghost" data-k="fav" data-id="' + esc(r.id) + '" aria-pressed="' + !!r.favorite + '" aria-label="' + (r.favorite ? 'Remove from favorites' : 'Add to favorites') + '">' + (r.favorite ? '\u2605' : '\u2606') + '</button></div>' +
           '<details class="k-fold" style="margin-top:4px"><summary>More</summary><div class="k-acts" style="margin-top:4px">' +
@@ -625,6 +707,8 @@
     if (k === 'pick') { sheetPick(Number(b.dataset.slot)); return; }
     if (k === 'edit' && r) { sheetEdit(Object.assign({}, r)); return; }
     if (k === 'toweek' && r) { addToWeek(r.id); return; }
+    if (k === 'read' && r) { readLink(r.id); return; }
+    if (k === 'vid' && r) { pickVideo(r.id); return; }
     if (k === 'fav' && r) { saveRecipe(Object.assign({}, r, { favorite: !r.favorite })); return; }
     if (k === 'arch' && r) { saveRecipe(Object.assign({}, r, { archived: !r.archived })); toast(r.archived ? 'Back in your cookbook.' : 'Archived. Find it under Archived.'); return; }
     if (k === 'del' && r) {
