@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "generatedAt": "2026-12-31T17:12:06.870Z",
+ "generatedAt": "2026-12-31T17:42:04.408Z",
  "databaseSaved": true,
  "stories": [
   {
@@ -11,7 +11,7 @@
    "connections": [],
    "slot": "slok",
    "date": "2026-12-31",
-   "published": "2026-12-31T17:10:21.647Z",
+   "published": "2026-12-31T17:41:57.334Z",
    "tags": [
     "rates"
    ],
@@ -26,12 +26,12 @@
   {
    "id": "d88059e6312c0efc388e",
    "headline": "Level Up Brew",
-   "summary": "Morning Brew's December 31, 2026 update highlights business growth from Wall Street to Silicon Valley without providing specific numerical data.",
+   "summary": "Morning Brew provides daily, quick updates on the business world spanning Wall Street and Silicon Valley. The text contains no specific financial numbers.",
    "facts": [
-    "Morning Brew's December 31, 2026 update highlights business growth from Wall Street to Silicon Valley without providing specific numerical data."
+    "Morning Brew provides daily, quick updates on the business world spanning Wall Street and Silicon Valley. The text contains no specific financial numbers."
    ],
    "connections": [
-    "This broad market overview lacks the specific macroeconomic metrics necessary to analyze interest rates, credit markets, or deal-making."
+    "This daily business coverage has no direct impact on interest rates, credit markets, or deal-making."
    ],
    "slot": "brew",
    "date": "2026-12-31",
@@ -42,6 +42,30 @@
     {
      "name": "Morning Brew",
      "url": "https://www.morningbrew.com/issues/latest"
+    }
+   ]
+  },
+  {
+   "id": "525b84ac0d19e110be2e",
+   "headline": "After More Than Two Decades, a Stockbridge Italian Staple Files for Chapter 11 Bankruptcy",
+   "summary": "Serafino’s Italian Restaurant, LLC filed for Chapter 11 bankruptcy in Georgia on December 30, listing assets and liabilities between $100,000 and $500,000 while planning to continue operating.",
+   "facts": [
+    "Serafino’s Italian Restaurant, LLC filed for Chapter 11 bankruptcy in Georgia on December 30, listing assets and liabilities between $100,000 and $500,000 while planning to continue operating."
+   ],
+   "connections": [
+    "It illustrates how small businesses utilize court-supervised debt restructuring and asset-liability management during financial distress."
+   ],
+   "slot": "credit",
+   "date": "2026-12-31",
+   "published": "2026-12-31T11:22:26.000Z",
+   "tags": [
+    "distressed"
+   ],
+   "feed": "Restructuring",
+   "sources": [
+    {
+     "name": "Whatnow",
+     "url": "https://whatnow.com/news/bankruptcy/after-more-than-two-decades-a-stockbridge-italian-staple-files-for-chapter-11-bankruptcy/"
     }
    ]
   },
@@ -64,8 +88,8 @@
    "feed": "Refinancing",
    "sources": [
     {
-     "name": "Seeking Alpha",
-     "url": "https://seekingalpha.com/article/4981337-compass-diversified-the-recovery-is-priced-in-but-refinancing-risk-isnt"
+     "url": "https://seekingalpha.com/article/4981337-compass-diversified-the-recovery-is-priced-in-but-refinancing-risk-isnt",
+     "name": "Seeking Alpha"
     }
    ]
   },
@@ -88,8 +112,8 @@
    "feed": "LBOs",
    "sources": [
     {
-     "name": "Private Equity Wire",
-     "url": "https://privateequitywire.com/news/carlyle-backs-founder-led-take-private-of-italys-gpi-at-434-8m-valuation"
+     "url": "https://privateequitywire.com/news/carlyle-backs-founder-led-take-private-of-italys-gpi-at-434-8m-valuation",
+     "name": "Private Equity Wire"
     }
    ]
   },
@@ -112,8 +136,8 @@
    "feed": "Leveraged loans",
    "sources": [
     {
-     "name": "Asset Securitization Report",
-     "url": "https://asreport.americanbanker.com/news/clo-market-volatility-likely-ramping-up-in-2027"
+     "url": "https://asreport.americanbanker.com/news/clo-market-volatility-likely-ramping-up-in-2027",
+     "name": "Asset Securitization Report"
     }
    ]
   },
@@ -136,8 +160,8 @@
    "feed": "Restructuring",
    "sources": [
     {
-     "name": "Nasdaq",
-     "url": "https://www.nasdaq.com/articles/getty-images-gets-court-approval-restructuring-plan-expects-chapter-11-exit-january-2027"
+     "url": "https://www.nasdaq.com/articles/getty-images-gets-court-approval-restructuring-plan-expects-chapter-11-exit-january-2027",
+     "name": "Nasdaq"
     }
    ]
   },
@@ -160,32 +184,8 @@
    "feed": "Inflation",
    "sources": [
     {
-     "name": "WEEX",
-     "url": "https://www.weex.com/news/detail/report-says-ai-demand-is-pushing-us-core-pce-inflation-up-by-about-050-percentage-points-jn91e7i3tj51cscp4s85q8g3"
-    }
-   ]
-  },
-  {
-   "id": "f21a210482a64d469c7e",
-   "headline": "The Fed Is Preparing To Shatter Trump’s Interest Rate Dream",
-   "summary": "Despite pressure from President Trump to lower borrowing costs to reduce the $40 trillion national debt, the Federal Reserve is signaling multiple rate hikes for 2027 due to stalled inflation progress and solid economic growth.",
-   "facts": [
-    "Despite pressure from President Trump to lower borrowing costs to reduce the $40 trillion national debt, the Federal Reserve is signaling multiple rate hikes for 2027 due to stalled inflation progress and solid economic growth."
-   ],
-   "connections": [
-    "Persistent rate hikes increase borrowing costs, constraining corporate credit markets, business investments, and debt-reliant deal-making."
-   ],
-   "slot": "rates",
-   "date": "2026-12-31",
-   "published": "2026-12-31T14:36:00.000Z",
-   "tags": [
-    "fed"
-   ],
-   "feed": "Federal Reserve",
-   "sources": [
-    {
-     "name": "Newsweek",
-     "url": "https://www.newsweek.com/the-fed-is-preparing-to-shatter-trumps-interest-rate-dream-12903944"
+     "url": "https://www.weex.com/news/detail/report-says-ai-demand-is-pushing-us-core-pce-inflation-up-by-about-050-percentage-points-jn91e7i3tj51cscp4s85q8g3",
+     "name": "WEEX"
     }
    ]
   }
@@ -198,6 +198,13 @@
   "theme": "Stand firm"
  },
  "latest": [
+  {
+   "headline": "BKLN: Rising Credit Risk Challenges The Floating-Rate Income Premium In 2027",
+   "source": "Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSGhkeEhodEN0OVFSdVdOcTd2QWM2VU5LazlNUk9HMDVYMjVTci1kanc0NlB5N1oyNWpDOEpROGdDRFhNcVU3Z010aUV5b0NhQ0JuUFNiQ09NWF9hYU80VHBfYUhVRjNIQm1WVVNSX0h1Wjl3NDN1Mk02RmFKamx0U0xTY3FDalFiVVNEOE1xTTZSa1ZacjNqM2lqcG9tLVp4T21BNFBNU1c0dHZWNUQza3dNOWo1aG8?oc=5",
+   "published": "2026-12-31T17:08:09.000Z",
+   "feed": "Leveraged loans"
+  },
   {
    "headline": "Compass Diversified: The Recovery Is Priced In, But Refinancing Risk Isn't (NYSE:CODI)",
    "source": "Seeking Alpha",
@@ -232,6 +239,13 @@
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSUVNSlBYRS00dW9zeE5BWTVzNkxGWFNMWkdIRzNpclY3bk42V3N0b0Y4dG1rNi1Xa1hITWtYLWRBRS1tWG50eXlGSnNrZDhZemJYN2pHTk45TTFseTBtYUFOOUVod0NaaFpxc0ZaZ3ZzRVRJVi00VWVyV0NlMmlhWFM4SDJ3RWpFcl8zN0ZFQWZZZw?oc=5",
    "published": "2026-12-31T15:30:00.000Z",
    "feed": "Leveraged loans"
+  },
+  {
+   "headline": "NEWS - PitchBook",
+   "source": "PitchBook",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQWVRwM2xYaUlmd2VrSWszc0QwT2E0amk5c2JEcU1kT0g5Z21vaXFSbEZnVjBwdmtpRThTeTV4LXQ1Z2hra2pLejRRNDd6UUQ5cG1IOERmeFcyZ3JkY2FWUWlMSmJiSlQxa2tOTGFLWFI1eUZ5eVIxMV9DNlJ5S3RzUUlWVS0ySW11UzdtUWNuUUJKNzdCcmczTnMwcUZPQ0N3OEVOM0U5a1F6aHpGQjc3WUFLb0JpQzc4VHlPZXM3U2Y2Nm5CaVhLLVF3U0Z4SENDa3dVbnVoSGMxd09QVTVDUFU0dlNZajQxWVEtcTNFSGRyRGlhMGNlbnFfcVotUmI3elhfeFpGMA?oc=5",
+   "published": "2026-12-31T15:16:55.000Z",
+   "feed": "PitchBook News"
   },
   {
    "headline": "Getty Images to exit bankruptcy in January as court approves take-private plan",
@@ -276,10 +290,10 @@
    "feed": "Federal Reserve"
   },
   {
-   "headline": "Marelli wins US court approval for Chapter 11 proceedings",
-   "source": "Just Auto",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUktVeXFEUXFEeUk3QVFSRkRjTGtySFh4WURhbXdHb2V1RWxjaFd1Y1BMTmV2aHdJUFQ1UU4tbVVhc21KRExZeUFiQVlHQ3VrbnV2QnV6NF9HOVBweXdTOTc5N05vNW5uTEgwaGNwRkJTV1ZsNnZTRDMyNFgwdmQ1cHQ2RXUtZXM?oc=5",
-   "published": "2026-12-31T10:58:39.000Z",
+   "headline": "After More Than Two Decades, a Stockbridge Italian Staple Files for Chapter 11 Bankruptcy",
+   "source": "Whatnow",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMkFGQ1ZXMkxQUVRMRm1FYk9NSmZHRDZ5T2h2N1dOcVJNMThpTWVONmJiZTN2dENySVVrNXhqandoWFRWWDRxWnNLVTBkQzJtSThIak5HTDE0ODdZemlKeG0yRGRsbXZROFltaXdXeGg0NTJzSHVGbl9kNUZ3TGZjbVhfeDlTSUQwdUlEM0ZRWHhSRXl4NmFhV1htUGR1RzM2VzBGUFBYc1labkJvQ0xhNzhaNy14aGZrdjEzOVNBc3d0dXc?oc=5",
+   "published": "2026-12-31T11:22:26.000Z",
    "feed": "Restructuring"
   },
   {
@@ -295,20 +309,6 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13S21aQjdUSnRfQm9pVlBicER6QVBJX0N0TEJhZll5aERlMS04ZkdVUmJ2NzlBM0w2eHZhaVp1YVo3cVdCc3ZRSThTLUU0MVdXNkVxRVVfbWxmT2hUbzJqc2tHWWZjMnNFYVZDbW530gFzQVVfeXFMT3Jhd0Z0UElWM2pPTFo0OUwzQlZBaVpCZzBfOHA4bDZrQnlOQ3lSaWhsazZCT1dBMGNvOWtHczdKRENKUDM3eWw3dzZPV2lBenllcnY5ekRiTjF2UFNuVzVDSzlGbFZRekhheUdMSjFoZ1FKTQ?oc=5",
    "published": "2026-12-31T08:51:40.000Z",
    "feed": "Treasury yields"
-  },
-  {
-   "headline": "Masayoshi Son's Other Job: Unveiling the Hidden Side of SoftBank's Visionary Leader",
-   "source": "36Kr",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DRHJzeWdEZHRQLWZZYmtMTEpIZHgyU3c0UHNkLXcwVVh6UmJBb20yWEtvQnJiaUNJUzh5TldRd29XYUtQT21pWk5RR1A1QW1zdXp3?oc=5",
-   "published": "2026-12-31T08:40:54.000Z",
-   "feed": "High-yield bonds"
-  },
-  {
-   "headline": "Houlihan Lokey (HLI) Stock May Be 26% Undervalued On Equity Returns",
-   "source": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUGJxUENVWWpCVWNnbllYSndmdFR6Q0NXUE1uN1RkUDR6N21YbUpiMUxLTkJVUXk2VEJMekVaNzA4WmtJVkczR3hDcFJUc1RtNVlJcUQyT1MxWUxNSGNaU3NJTUVOWTZYZGJ2MHpXT3hiV2ZpOW5rUTE3UWYxWGdXVFQwajc0alJYRmJmbEtTbW1qNURzRHN6VA?oc=5",
-   "published": "2026-12-31T07:07:08.000Z",
-   "feed": "Houlihan Lokey"
   }
  ]
 }
