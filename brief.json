@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "generatedAt": "2026-12-31T19:44:25.156Z",
+ "generatedAt": "2026-12-31T20:59:47.319Z",
  "databaseSaved": true,
  "stories": [
   {
@@ -11,7 +11,7 @@
    "connections": [],
    "slot": "slok",
    "date": "2026-12-31",
-   "published": "2026-12-31T19:44:02.615Z",
+   "published": "2026-12-31T20:59:42.224Z",
    "tags": [
     "rates"
    ],
@@ -26,12 +26,12 @@
   {
    "id": "d88059e6312c0efc388e",
    "headline": "Level Up Brew",
-   "summary": "Morning Brew's December 31, 2026 article, titled \"Level Up Brew,\" outlines the company's efforts to set the growth stage by delivering daily quick and insightful business updates from Wall Street to Silicon Valley.",
+   "summary": "Morning Brew provides daily, quick updates on the business world spanning Wall Street and Silicon Valley. The text contains no specific financial numbers or growth data.",
    "facts": [
-    "Morning Brew's December 31, 2026 article, titled \"Level Up Brew,\" outlines the company's efforts to set the growth stage by delivering daily quick and insightful business updates from Wall Street to Silicon Valley."
+    "Morning Brew provides daily, quick updates on the business world spanning Wall Street and Silicon Valley. The text contains no specific financial numbers or growth data."
    ],
    "connections": [
-    "This publication is irrelevant to interest rates, credit markets, or deal-making."
+    "This publication overview lacks actionable data on interest rates, credit markets, or deal-making."
    ],
    "slot": "brew",
    "date": "2026-12-31",
@@ -42,6 +42,50 @@
     {
      "name": "Morning Brew",
      "url": "https://www.morningbrew.com/issues/latest"
+    }
+   ]
+  },
+  {
+   "id": "b2e11699aeab9181baa6",
+   "headline": "Rally or Roller Coaster? What Could Make or Break Markets in 2027.",
+   "summary": "Wall Street’s forecasts largely failed to anticipate the volatile market run in 2026. Here’s what strategists are saying about the year ahead.",
+   "facts": [],
+   "connections": [],
+   "slot": "dealbook",
+   "date": "2026-12-31",
+   "published": "2026-12-31T09:31:43.000Z",
+   "tags": [
+    "sponsors"
+   ],
+   "feed": "DealBook (NYT)",
+   "sources": [
+    {
+     "name": "The New York Times · DealBook",
+     "url": "https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html"
+    }
+   ]
+  },
+  {
+   "id": "06ef3cf35bc620e06705",
+   "headline": "Treasury Yields Snapshot: December 31, 2026",
+   "summary": "In 2026, the 10-year Treasury yield traded between 3.97% and 5.31%, closing the year at 5.21%—its first year-end close above 5% since 2001. Meanwhile, the 2-year note finished at 4.98%, and the 30-year fixed mortgage rate stood at 7.25%.",
+   "facts": [
+    "In 2026, the 10-year Treasury yield traded between 3.97% and 5.31%, closing the year at 5.21%—its first year-end close above 5% since 2001. Meanwhile, the 2-year note finished at 4.98%, and the 30-year fixed mortgage rate stood at 7.25%."
+   ],
+   "connections": [
+    "These elevated benchmark yields and borrowing costs dictate higher corporate credit pricing, tighter financing conditions, and stricter deal-making valuations."
+   ],
+   "slot": "rates",
+   "date": "2026-12-31",
+   "published": "2026-12-31T20:11:53.000Z",
+   "tags": [
+    "treasuries"
+   ],
+   "feed": "Treasury yields",
+   "sources": [
+    {
+     "name": "Advisor Perspectives",
+     "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/31/treasury-yields-snapshot-december-31-2026?topic=energy"
     }
    ]
   },
@@ -64,8 +108,8 @@
    "feed": "Refinancing",
    "sources": [
     {
-     "name": "Cryptonews.net",
-     "url": "https://cryptonews.net/news/mining/33968644/"
+     "url": "https://cryptonews.net/news/mining/33968644/",
+     "name": "Cryptonews.net"
     }
    ]
   },
@@ -140,54 +184,6 @@
      "name": "Private Equity Wire"
     }
    ]
-  },
-  {
-   "id": "7006bad3f25dca0c8feb",
-   "headline": "CLO market volatility likely ramping up in 2027",
-   "summary": "CLO market volatility is expected to worsen by 2027 as Fitch forecasts leveraged loan defaults to rise from 4.0% to between 5.5% and 6.0%. Meanwhile, managers face tight arbitrage, sector concerns, and an upcoming 2028 debt maturity wall.",
-   "facts": [
-    "CLO market volatility is expected to worsen by 2027 as Fitch forecasts leveraged loan defaults to rise from 4.0% to between 5.5% and 6.0%. Meanwhile, managers face tight arbitrage, sector concerns, and an upcoming 2028 debt maturity wall."
-   ],
-   "connections": [
-    "Rising defaults, spread compression, and a massive maturity wall directly threaten credit portfolio performance and debt refinancing conditions for CLO market participants."
-   ],
-   "slot": "credit",
-   "date": "2026-12-31",
-   "published": "2026-12-31T15:30:00.000Z",
-   "tags": [
-    "lev-loans"
-   ],
-   "feed": "Leveraged loans",
-   "sources": [
-    {
-     "url": "https://asreport.americanbanker.com/news/clo-market-volatility-likely-ramping-up-in-2027",
-     "name": "Asset Securitization Report"
-    }
-   ]
-  },
-  {
-   "id": "988ba1963fd2bc99b73b",
-   "headline": "Getty Images Gets Court Approval For Restructuring Plan, Expects Chapter 11 Exit In January 2027",
-   "summary": "Getty Images secured court approval for a reorganization plan funded by $533 million in new equity, targeting a Chapter 11 exit in January 2027.",
-   "facts": [
-    "Getty Images secured court approval for a reorganization plan funded by $533 million in new equity, targeting a Chapter 11 exit in January 2027."
-   ],
-   "connections": [
-    "It highlights debt reduction and equity restructuring dynamics within corporate credit markets."
-   ],
-   "slot": "credit",
-   "date": "2026-12-31",
-   "published": "2026-12-31T15:01:00.000Z",
-   "tags": [
-    "distressed"
-   ],
-   "feed": "Restructuring",
-   "sources": [
-    {
-     "url": "https://www.nasdaq.com/articles/getty-images-gets-court-approval-restructuring-plan-expects-chapter-11-exit-january-2027",
-     "name": "Nasdaq"
-    }
-   ]
   }
  ],
  "quote": {
@@ -199,17 +195,24 @@
  },
  "latest": [
   {
-   "headline": "US 10-Year Yields Set to End Year Above 5% for First Time in Quarter Century",
-   "source": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZzZwLXVqeExfR09OOEFBcWJYcjRaT2xEWk5lLXNkLU9XR2tBNXY2RUJ5TGdRcHo2Y3dJN2ttUUQ4aHB2TjZsQWlWZzBiYmxkaTRTN2pfSHVpdGd1UDh2aDdxLWFYNk5rU1BCYm1GdmtSWGFHd2U2Vkc0dXBhd1JSRmVlZnJJVDB2RmRKYzg1MEZJWkE3b1c1NUx1ZFJpYV9tOHNORnJHblQtaEZ4Mk9OcWYzXzlYZFBVdF9OMEZLam5Vd0pHMVVXZXRMNA?oc=5",
-   "published": "2026-12-31T19:28:04.000Z",
+   "headline": "Rally or Roller Coaster? What Could Make or Break Markets in 2027.",
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQODZSNG42amVNQUpZcTdmN0FRNHF1RmQ0YkN5QWNPcDBJUXRSbnRjcnR5b1oyTzE4TjZjSzVOS2ZhYndCNzJVaVBxVkRYb2Z3Tm1XY090TlJxSzRfTmZ5cW8wWUEtYjBOMERvNTV4dThJMldtZldHNDUyd0ZFNDJyd1NvSnBZT2lFam9qUTVR?oc=5",
+   "published": "2026-12-31T20:14:02.000Z",
+   "feed": "DealBook (NYT)"
+  },
+  {
+   "headline": "Treasury Yields Snapshot: December 31, 2026",
+   "source": "Advisor Perspectives",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMV9nc0lvcDd0QUNuUmg1OFRxUC1zbmdDX193cHV2R09YMG1xSm9LTWQ4dENEV3hhTk9DWEVzX1Y3eUdfeDBmNnNOdjg2WkozUXpBaUg3dTh2ZmduVjFqN3FTNjlJcHlUTTBtQ0JXRFY3T1JZSjJqWmZKdW1NNWJYZFJoMFR0bE1QdWJ0RXRlT3pNeDkxSkhNd0pHNVVQdjM0dkJpOHpiUFpLQmh3U0pOcWJ0d0pUX2c?oc=5",
+   "published": "2026-12-31T20:11:53.000Z",
    "feed": "Treasury yields"
   },
   {
    "headline": "Traders expect three Fed rate hikes by June as inflation risks rise",
-   "source": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUGladVIxdVhlTVNTWjFzdG1yRUsydXFPeGgzVlZNd0tjMVZadHdZLUhPMlBGN2NmM2U4VGdHVG56Q3ZqanpKVjdLaS1BRVdJZ0hCdnBfT1kwd1U4UnBxY2lpWmotQUdmaE4xa2xmdlZ3RWMtaXM4Tm03V3JnYm55a25uXzI4ZXFjVGFvSmVHUmtIZ0ktdVMzcEpn?oc=5",
-   "published": "2026-12-31T18:23:16.000Z",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
+   "published": "2026-12-31T19:20:48.000Z",
    "feed": "Federal Reserve"
   },
   {
@@ -232,6 +235,13 @@
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRkpxdG5uT0czXzF6S1ItTklLeHBzNGxaNzZ0RHh3ZjFIWHRMdUl0RFkxZkdveGJSdGZEczlIWkx4RTVVZGNzSjMzOVd3R0V5QlA4VmZXNzMyYXQ4X0hlemI3SElWQkdRSl9yT25YRkkyRkV1ZmdsM21GbWk1SXFpemJ1VDEzcTVCLVY5M1ZhTlVncEF1NmpvTm5PUkRGbldTcEVLYnNETTZBUUh2VkFNXzFR?oc=5",
    "published": "2026-12-31T16:46:44.000Z",
    "feed": "Refinancing"
+  },
+  {
+   "headline": "Private Credit Finds Opportunity in the AI Boom That Rattled It",
+   "source": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSVpPLTF6RXlQT24yQ0taN3JFa3RDaHVjMTU3V3NKQ3ktcExRNm1KUDlxbFYwaXdlSFRwNnBDc250YU9GTUU5eTVxY0YwV3NJc3dRVWNiOU9TUzRidWtQV2hVOV95eEZiaVRYNlZfaTYwdUtrRllta2ZHNHFrZ1NBZVIzcEkxQkVkd2lqc2R5Qk02aXJOOTFMUkd4WVJZVVFkVTBEbFRDMmw3Z19BQ29GSmZZM20?oc=5",
+   "published": "2026-12-31T16:03:14.000Z",
+   "feed": "Private credit"
   },
   {
    "headline": "Carlyle backs founder-led take-private of Italy's GPI at €434.8m valuation",
@@ -260,20 +270,6 @@
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTHkweXJsek8tRUxkWFVlZERBUmVMSHViZkVGQ2hmU045Q0o5bDNSUGFPTVU2dVlZd1FzdDRVTkVsQWR1WGFWYlVJd0hDcVRhZU1xSVBjejJlYlRTSG9EWTdEazdKYlB3eTVqYTFxd0RheEQ5RFl4WllyNUZtRWh6WlpKNmlYZFNhM2RKZ2R4T3NIOGlYTm5PNFFQdnVYQ0t3RlZHNUFSY05EQm9HRnNWUTlVVUNlZWFMdFFRSw?oc=5",
    "published": "2026-12-31T15:01:00.000Z",
    "feed": "Restructuring"
-  },
-  {
-   "headline": "Report Says AI Demand Is Pushing U.S. Core PCE Inflation Up by About 0.50 Percentage Points",
-   "source": "WEEX",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaVZZamRSdVZySVROcUxBdUtpMXNrX0VQQi1pY2gtZTVSdUQ4cXYwMU9aaTU5eGltNnZoWFdYNXQyQ1hQczdKQ2hIcUVqN1VNS0k2QnJLWHFmZWVMSFRrT2RKUC1ONnBFWDJrRFh4RWJfcVpNWGhYMUI0NktVdGZQS1ZKSEYwZGFiYVpJWDF2Y0lIajBzTmpuMzF0aWhwQ3R1cmJVc1pyTTBiY2loSDBGU0VjMFRzZU1ualNLMG5GbGp6QU9BSGVVcTlrY2xaa2JvbFdFYVYzV1RrcHBSTEFF?oc=5",
-   "published": "2026-12-31T15:00:56.000Z",
-   "feed": "Inflation"
-  },
-  {
-   "headline": "MS&AD Seeks 30-Fold Increase in Japan Private Credit Investment",
-   "source": "Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZEd1TTYwWXVVaUpfeEFaeUJmT1pSeHIwanVERnVMREI3cE5pT1RfTmh2RWw0bGZYeTZJYV9zWTNOT3pUb25FUGhRTGNmZG1fNXJrQlRPbHNHb1dDT3A2LW5sUU9WcjVudVIyNGNuOEVGRXh0RENrWnlsRGlEa2liVEVuczJVcGpKMDBTS1JRWmNQQjUzLXRseGptejc1dWlYdWtWbm5HQnVSdXdFSS1fSmlVb0JqcFI0TG1DS3BzdDhtSk5NMjdsdw?oc=5",
-   "published": "2026-12-31T15:00:01.000Z",
-   "feed": "Private credit"
   },
   {
    "headline": "Week Ahead for FX, Bonds: U.S. Jobs Data in Focus in First Trading Week of 2027",
