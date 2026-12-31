@@ -1027,15 +1027,15 @@ function BucketForm({ prefill = {}, onClose }) {
   const b0 = amt(budget);
   const delta = editing && b0 != null ? b0 - editing.total : 0;
   const build = () => {
-    const b = need(budget, 'a budget'); if (b == null) return null;
+    const b = budget === '' || budget == null ? 0 : need(budget, 'a budget');
     if (editing) return E.Commands.editBucket(store.state, { id: editing.id, name, budget: b, tripDate: trip || null, notes, date: store.today() }, L);
     return E.Commands.addBucket(store.state, { date: store.today(), name, budget: b, tripDate: trip || null, notes }, L);
   };
   return html`<${FormShell} title=${editing ? `Edit ${editing.name} bucket` : 'New savings bucket'} build=${build} onClose=${onClose}>
     <${Field} label="Name"><input id="b-name" type="text" value=${name} onInput=${e => setName(e.target.value)} placeholder="e.g. Japan" autofocus /><//>
-    <${Field} label="Budget" hint=${editing
+    <${Field} label=${editing ? 'Budget' : 'Starting amount (optional)'} hint=${editing
       ? (delta > 0 ? `${fmt(delta)} more moves from Primary (${fmt(L.primary)}) into this bucket.` : delta < 0 ? `${fmt(-delta)} goes back to Primary.` : `Already spent from it: ${fmt(editing.paid)}.`)
-      : `This money moves from your Wealthfront Primary (${fmt(L.primary)} now) into the bucket. Flights, Airbnb, meals.`}><${MoneyInput} id="b-budget" value=${budget} onInput=${setBudget} /><//>
+      : (b0 ? `${fmt(b0)} moves from your Wealthfront Primary (${fmt(L.primary)} now) into the bucket.` : `Leave empty to start at $0. Use "Add money" on the bucket to move money in from Primary (${fmt(L.primary)} now) whenever you want.`)}><${MoneyInput} id="b-budget" value=${budget} onInput=${setBudget} /><//>
     <${Field} label="Trip date (optional)"><input id="b-trip" type="date" value=${trip} onInput=${e => setTrip(e.target.value)} /><//>
     <${Field} label="Notes (optional)"><textarea value=${notes} onInput=${e => setNotes(e.target.value)}></textarea><//>
   <//>`;
@@ -1421,8 +1421,10 @@ function BucketCard({ c }) {
       ${c.overspent > 0 ? html`<span class="pill amber">${fmt(c.overspent)} over budget, paid from Primary</span>` : null}
       ${!open ? html`<span class="pill gray">Closed</span>` : null}
     </div>
+    ${open && !budget ? html`<div class="muted" style="font-size:12.5px">Empty for now. Tap <b>Add money</b> to move money in from Primary.</div>` : null}
     ${open ? html`<div class="actions">
-      <button class="btn primary sm" onClick=${() => bus.openForm('expense', { commitmentId: c.id, categoryId: 'cat_travel', title: `Pay with ${c.name} bucket` })}>Pay with bucket</button>
+      <button class="btn primary sm" onClick=${() => bus.openForm('bucketMove', { id: c.id, dir: 'in' })}>Add money</button>
+      ${left > 0 ? html`<button class="btn sm" onClick=${() => bus.openForm('expense', { commitmentId: c.id, categoryId: 'cat_travel', title: `Pay with ${c.name} bucket` })}>Pay with bucket</button>` : null}
       <button class="btn sm" onClick=${() => bus.openForm('bucketTransfer', { from: c.id })}>Move money</button>
       <button class="btn sm" onClick=${() => bus.openForm('bucketEdit', { id: c.id })}>Edit budget</button>
       <button class="btn sm" onClick=${() => closeBucket(c)}>Close bucket</button>
