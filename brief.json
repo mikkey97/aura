@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "generatedAt": "2026-12-31T11:02:03.159Z",
+ "generatedAt": "2026-12-31T17:12:06.870Z",
  "databaseSaved": true,
  "stories": [
   {
@@ -11,7 +11,7 @@
    "connections": [],
    "slot": "slok",
    "date": "2026-12-31",
-   "published": "2026-12-31T11:01:33.259Z",
+   "published": "2026-12-31T17:10:21.647Z",
    "tags": [
     "rates"
    ],
@@ -24,14 +24,18 @@
    ]
   },
   {
-   "id": "c5825b47a1dfe67cb2e1",
-   "headline": "Setting the growth stage...",
-   "summary": "",
-   "facts": [],
-   "connections": [],
+   "id": "d88059e6312c0efc388e",
+   "headline": "Level Up Brew",
+   "summary": "Morning Brew's December 31, 2026 update highlights business growth from Wall Street to Silicon Valley without providing specific numerical data.",
+   "facts": [
+    "Morning Brew's December 31, 2026 update highlights business growth from Wall Street to Silicon Valley without providing specific numerical data."
+   ],
+   "connections": [
+    "This broad market overview lacks the specific macroeconomic metrics necessary to analyze interest rates, credit markets, or deal-making."
+   ],
    "slot": "brew",
    "date": "2026-12-31",
-   "published": "2026-12-31T11:01:33.773Z",
+   "published": "2026-12-31T12:00:00.000Z",
    "tags": [],
    "feed": "Morning Brew",
    "sources": [
@@ -42,98 +46,146 @@
    ]
   },
   {
-   "id": "98dd3a904b0be1c01625",
-   "headline": "Treasury Rates Today: December 30, 2026",
-   "summary": "The article reports U.S. Treasury yields as of December 30, 2026, showing the 1-month T-bill at 4.33%, the 12-month T-bill at 4.74%, the 10-year note at 5.06%, and the 30-year bond at 5.47%.",
+   "id": "8b9120f282915ad1c62a",
+   "headline": "Compass Diversified: The Recovery Is Priced In, But Refinancing Risk Isn't (NYSE:CODI)",
+   "summary": "Compass Diversified shares have nearly doubled despite ongoing financial instability, and refinancing its debt at 8% could reduce adjusted EPS by almost half.",
    "facts": [
-    "The article reports U.S. Treasury yields as of December 30, 2026, showing the 1-month T-bill at 4.33%, the 12-month T-bill at 4.74%, the 10-year note at 5.06%, and the 30-year bond at 5.47%."
+    "Compass Diversified shares have nearly doubled despite ongoing financial instability, and refinancing its debt at 8% could reduce adjusted EPS by almost half."
    ],
    "connections": [
-    "These baseline sovereign yields dictate risk-free rates, pricing benchmarks, and capital costs across credit markets and corporate deal-making."
-   ],
-   "slot": "rates",
-   "date": "2026-12-31",
-   "published": "2026-12-31T09:33:36.000Z",
-   "tags": [
-    "treasuries"
-   ],
-   "feed": "Treasury yields",
-   "sources": [
-    {
-     "name": "Forbes",
-     "url": "https://www.forbes.com/advisor/investing/treasury-rates/"
-    }
-   ]
-  },
-  {
-   "id": "a5e50b2c1e8b5f13a853",
-   "headline": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
-   "summary": "U.S. 10-year Treasury yields jumped 8 basis points to 5.139%, hitting a year-end high not seen since 2000, as oil prices rallied over 4% following reports of potential U.S. strikes on Iran.",
-   "facts": [
-    "U.S. 10-year Treasury yields jumped 8 basis points to 5.139%, hitting a year-end high not seen since 2000, as oil prices rallied over 4% following reports of potential U.S. strikes on Iran."
-   ],
-   "connections": [
-    "Higher benchmark yields increase borrowing costs for loans, mortgages, and credit cards, and reflect growing geopolitical and inflation risks impacting capital markets."
-   ],
-   "slot": "rates",
-   "date": "2026-12-31",
-   "published": "2026-12-31T08:51:40.000Z",
-   "tags": [
-    "treasuries"
-   ],
-   "feed": "Treasury yields",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
-    }
-   ]
-  },
-  {
-   "id": "3f3effb82d8c78b15f79",
-   "headline": "Filing Alert: Montauk Renewables Chapter 11",
-   "summary": "Montauk Renewables, a biogas energy company, filed for Chapter 11 bankruptcy in the Southern District of Texas on December 30, reporting $491.0 million in assets and $216.4 million in liabilities.",
-   "facts": [
-    "Montauk Renewables, a biogas energy company, filed for Chapter 11 bankruptcy in the Southern District of Texas on December 30, reporting $491.0 million in assets and $216.4 million in liabilities."
-   ],
-   "connections": [
-    "This case matters for credit markets because unsecured creditors are expected to receive fund distributions from the available assets."
+    "It highlights how rising borrowing costs can severely impact the profitability and credit profiles of leveraged companies."
    ],
    "slot": "credit",
    "date": "2026-12-31",
-   "published": "2026-12-31T05:43:42.000Z",
+   "published": "2026-12-31T16:46:44.000Z",
    "tags": [
-    "distressed"
+    "refi"
    ],
-   "feed": "Restructuring",
+   "feed": "Refinancing",
    "sources": [
     {
-     "name": "Bondoro",
-     "url": "https://bondoro.com/montauk-renewables-filing-alert/"
+     "name": "Seeking Alpha",
+     "url": "https://seekingalpha.com/article/4981337-compass-diversified-the-recovery-is-priced-in-but-refinancing-risk-isnt"
     }
    ]
   },
   {
-   "id": "d8254cbd3ccf4e1236f0",
-   "headline": "CCC Stockholders Approve GTCR and Elliott Take-Private Offer at $7.75 a Share",
-   "summary": "CCC shareholders approved a $7.75-per-share all-cash take-private acquisition by GTCR and Elliott Investment Management, with the deal expected to close around January 4, 2027, resulting in a Nasdaq delisting.",
+   "id": "8f2c1147cefdd39697b4",
+   "headline": "Carlyle backs founder-led take-private of Italy's GPI at €434.8m valuation",
+   "summary": "Carlyle is backing a €434.8m take-private deal for Italian healthcare software provider GPI alongside founder Fausto Manzana, offering €15.05 per share to delist the company from the Milan stock exchange.",
    "facts": [
-    "CCC shareholders approved a $7.75-per-share all-cash take-private acquisition by GTCR and Elliott Investment Management, with the deal expected to close around January 4, 2027, resulting in a Nasdaq delisting."
+    "Carlyle is backing a €434.8m take-private deal for Italian healthcare software provider GPI alongside founder Fausto Manzana, offering €15.05 per share to delist the company from the Milan stock exchange."
    ],
    "connections": [
-    "This multibillion-dollar private equity buyout highlights ongoing deal-making activity and liquidity events in the technology sector despite customary regulatory conditions."
+    "This transaction highlights ongoing take-private activity in European public markets, combining private equity equity, debt financing, and debt refinancing for mid-market acquisitions."
    ],
    "slot": "credit",
-   "date": "2026-12-30",
-   "published": "2026-12-31T00:22:00.000Z",
+   "date": "2026-12-31",
+   "published": "2026-12-31T15:30:10.000Z",
    "tags": [
     "lbo"
    ],
    "feed": "LBOs",
    "sources": [
     {
-     "name": "Briefs Finance",
-     "url": "https://www.briefs.co/news/ccc-stockholders-approve-gtcr-and-elliott-take-private-offer/"
+     "name": "Private Equity Wire",
+     "url": "https://privateequitywire.com/news/carlyle-backs-founder-led-take-private-of-italys-gpi-at-434-8m-valuation"
+    }
+   ]
+  },
+  {
+   "id": "7006bad3f25dca0c8feb",
+   "headline": "CLO market volatility likely ramping up in 2027",
+   "summary": "CLO market volatility is expected to worsen by 2027 as Fitch forecasts leveraged loan defaults to rise from 4.0% to between 5.5% and 6.0%. Meanwhile, managers face tight arbitrage, sector concerns, and an upcoming 2028 debt maturity wall.",
+   "facts": [
+    "CLO market volatility is expected to worsen by 2027 as Fitch forecasts leveraged loan defaults to rise from 4.0% to between 5.5% and 6.0%. Meanwhile, managers face tight arbitrage, sector concerns, and an upcoming 2028 debt maturity wall."
+   ],
+   "connections": [
+    "Rising defaults, spread compression, and a massive maturity wall directly threaten credit portfolio performance and debt refinancing conditions for CLO market participants."
+   ],
+   "slot": "credit",
+   "date": "2026-12-31",
+   "published": "2026-12-31T15:30:00.000Z",
+   "tags": [
+    "lev-loans"
+   ],
+   "feed": "Leveraged loans",
+   "sources": [
+    {
+     "name": "Asset Securitization Report",
+     "url": "https://asreport.americanbanker.com/news/clo-market-volatility-likely-ramping-up-in-2027"
+    }
+   ]
+  },
+  {
+   "id": "988ba1963fd2bc99b73b",
+   "headline": "Getty Images Gets Court Approval For Restructuring Plan, Expects Chapter 11 Exit In January 2027",
+   "summary": "Getty Images secured court approval for a reorganization plan funded by $533 million in new equity, targeting a Chapter 11 exit in January 2027.",
+   "facts": [
+    "Getty Images secured court approval for a reorganization plan funded by $533 million in new equity, targeting a Chapter 11 exit in January 2027."
+   ],
+   "connections": [
+    "It highlights debt reduction and equity restructuring dynamics within corporate credit markets."
+   ],
+   "slot": "credit",
+   "date": "2026-12-31",
+   "published": "2026-12-31T15:01:00.000Z",
+   "tags": [
+    "distressed"
+   ],
+   "feed": "Restructuring",
+   "sources": [
+    {
+     "name": "Nasdaq",
+     "url": "https://www.nasdaq.com/articles/getty-images-gets-court-approval-restructuring-plan-expects-chapter-11-exit-january-2027"
+    }
+   ]
+  },
+  {
+   "id": "ac0a12bfddeaee46883f",
+   "headline": "Report Says AI Demand Is Pushing U.S. Core PCE Inflation Up by About 0.50 Percentage Points",
+   "summary": "Goldman Sachs reports AI data center demand is raising U.S. core PCE inflation by about 0.50 percentage points (0.30 from price increases and 0.20 from statistical bias), a pressure expected to ease to 0.15 by late 2027 and turn negative in 2028 as capacity grows.",
+   "facts": [
+    "Goldman Sachs reports AI data center demand is raising U.S. core PCE inflation by about 0.50 percentage points (0.30 from price increases and 0.20 from statistical bias), a pressure expected to ease to 0.15 by late 2027 and turn negative in 2028 as capacity grows."
+   ],
+   "connections": [
+    "Persistent inflation pressures could keep interest rates higher for longer, directly impacting borrowing costs, credit markets, and valuation multiples for deal-making."
+   ],
+   "slot": "rates",
+   "date": "2026-12-31",
+   "published": "2026-12-31T15:00:56.000Z",
+   "tags": [
+    "inflation"
+   ],
+   "feed": "Inflation",
+   "sources": [
+    {
+     "name": "WEEX",
+     "url": "https://www.weex.com/news/detail/report-says-ai-demand-is-pushing-us-core-pce-inflation-up-by-about-050-percentage-points-jn91e7i3tj51cscp4s85q8g3"
+    }
+   ]
+  },
+  {
+   "id": "f21a210482a64d469c7e",
+   "headline": "The Fed Is Preparing To Shatter Trump’s Interest Rate Dream",
+   "summary": "Despite pressure from President Trump to lower borrowing costs to reduce the $40 trillion national debt, the Federal Reserve is signaling multiple rate hikes for 2027 due to stalled inflation progress and solid economic growth.",
+   "facts": [
+    "Despite pressure from President Trump to lower borrowing costs to reduce the $40 trillion national debt, the Federal Reserve is signaling multiple rate hikes for 2027 due to stalled inflation progress and solid economic growth."
+   ],
+   "connections": [
+    "Persistent rate hikes increase borrowing costs, constraining corporate credit markets, business investments, and debt-reliant deal-making."
+   ],
+   "slot": "rates",
+   "date": "2026-12-31",
+   "published": "2026-12-31T14:36:00.000Z",
+   "tags": [
+    "fed"
+   ],
+   "feed": "Federal Reserve",
+   "sources": [
+    {
+     "name": "Newsweek",
+     "url": "https://www.newsweek.com/the-fed-is-preparing-to-shatter-trumps-interest-rate-dream-12903944"
     }
    ]
   }
@@ -147,18 +199,88 @@
  },
  "latest": [
   {
+   "headline": "Compass Diversified: The Recovery Is Priced In, But Refinancing Risk Isn't (NYSE:CODI)",
+   "source": "Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRkpxdG5uT0czXzF6S1ItTklLeHBzNGxaNzZ0RHh3ZjFIWHRMdUl0RFkxZkdveGJSdGZEczlIWkx4RTVVZGNzSjMzOVd3R0V5QlA4VmZXNzMyYXQ4X0hlemI3SElWQkdRSl9yT25YRkkyRkV1ZmdsM21GbWk1SXFpemJ1VDEzcTVCLVY5M1ZhTlVncEF1NmpvTm5PUkRGbldTcEVLYnNETTZBUUh2VkFNXzFR?oc=5",
+   "published": "2026-12-31T16:46:44.000Z",
+   "feed": "Refinancing"
+  },
+  {
+   "headline": "US 10-Year Yields Set to End Year Above 5% for First Time in Quarter Century",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZzZwLXVqeExfR09OOEFBcWJYcjRaT2xEWk5lLXNkLU9XR2tBNXY2RUJ5TGdRcHo2Y3dJN2ttUUQ4aHB2TjZsQWlWZzBiYmxkaTRTN2pfSHVpdGd1UDh2aDdxLWFYNk5rU1BCYm1GdmtSWGFHd2U2Vkc0dXBhd1JSRmVlZnJJVDB2RmRKYzg1MEZJWkE3b1c1NUx1ZFJpYV9tOHNORnJHblQtaEZ4Mk9OcWYzXzlYZFBVdF9OMEZLam5Vd0pHMVVXZXRMNA?oc=5",
+   "published": "2026-12-31T16:28:04.000Z",
+   "feed": "Treasury yields"
+  },
+  {
+   "headline": "Private Credit Finds Opportunity in the AI Boom That Rattled It",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSVpPLTF6RXlQT24yQ0taN3JFa3RDaHVjMTU3V3NKQ3ktcExRNm1KUDlxbFYwaXdlSFRwNnBDc250YU9GTUU5eTVxY0YwV3NJc3dRVWNiOU9TUzRidWtQV2hVOV95eEZiaVRYNlZfaTYwdUtrRllta2ZHNHFrZ1NBZVIzcEkxQkVkd2lqc2R5Qk02aXJOOTFMUkd4WVJZVVFkVTBEbFRDMmw3Z19BQ29GSmZZM20?oc=5",
+   "published": "2026-12-31T16:03:14.000Z",
+   "feed": "Private credit"
+  },
+  {
+   "headline": "Carlyle backs founder-led take-private of Italy's GPI at €434.8m valuation",
+   "source": "Private Equity Wire",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVTFiUm9ZVlF5YnhYM251dG1OOS1rcDlRRm1NMmdGamtyVnR2M1lSR0R4QUxPVnp4MkJ6c1N1WnBua1VJSi1nTEdCazVMX0xqOEJwajZWR3ZnN2g5dUxfTnlUcFJUVjBLejRBWk00V3plSkdMdVA5dzQxUGUzeTYyUVJyR21zR1kxbXFBbXhLN1VMWDhiTkhMelBiTmJSSnBDUkZtNFBlSC1qdDg?oc=5",
+   "published": "2026-12-31T15:30:10.000Z",
+   "feed": "LBOs"
+  },
+  {
+   "headline": "CLO market volatility likely ramping up in 2027",
+   "source": "Asset Securitization Report",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSUVNSlBYRS00dW9zeE5BWTVzNkxGWFNMWkdIRzNpclY3bk42V3N0b0Y4dG1rNi1Xa1hITWtYLWRBRS1tWG50eXlGSnNrZDhZemJYN2pHTk45TTFseTBtYUFOOUVod0NaaFpxc0ZaZ3ZzRVRJVi00VWVyV0NlMmlhWFM4SDJ3RWpFcl8zN0ZFQWZZZw?oc=5",
+   "published": "2026-12-31T15:30:00.000Z",
+   "feed": "Leveraged loans"
+  },
+  {
+   "headline": "Getty Images to exit bankruptcy in January as court approves take-private plan",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRTIxRHhKVUVNbUpDUTVZSmhHbFpXZUk4OW1NN0NOV28zaDdxc3d3SXdoOEl2YmtacF9Ta3kxb3B0ME5CWGFtZVFzVldfbEdmbW5ORXlVR1N4czJla3ZZYmFPeE1XbGJiVHotU1FDX2t3TWtYRWczM2VJZncwUVVCb2xEb2cxZDhkeXQxTXM5dHE2SUp5c3pRM0ctLXBkS3dXaVJaZ0lxRGZ3WGdKdGx2d1h5b241QVlrS0hSM0c4SQ?oc=5",
+   "published": "2026-12-31T15:16:28.000Z",
+   "feed": "LBOs"
+  },
+  {
+   "headline": "Getty Images Gets Court Approval For Restructuring Plan, Expects Chapter 11 Exit In January 2027",
+   "source": "Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTHkweXJsek8tRUxkWFVlZERBUmVMSHViZkVGQ2hmU045Q0o5bDNSUGFPTVU2dVlZd1FzdDRVTkVsQWR1WGFWYlVJd0hDcVRhZU1xSVBjejJlYlRTSG9EWTdEazdKYlB3eTVqYTFxd0RheEQ5RFl4WllyNUZtRWh6WlpKNmlYZFNhM2RKZ2R4T3NIOGlYTm5PNFFQdnVYQ0t3RlZHNUFSY05EQm9HRnNWUTlVVUNlZWFMdFFRSw?oc=5",
+   "published": "2026-12-31T15:01:00.000Z",
+   "feed": "Restructuring"
+  },
+  {
+   "headline": "Report Says AI Demand Is Pushing U.S. Core PCE Inflation Up by About 0.50 Percentage Points",
+   "source": "WEEX",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaVZZamRSdVZySVROcUxBdUtpMXNrX0VQQi1pY2gtZTVSdUQ4cXYwMU9aaTU5eGltNnZoWFdYNXQyQ1hQczdKQ2hIcUVqN1VNS0k2QnJLWHFmZWVMSFRrT2RKUC1ONnBFWDJrRFh4RWJfcVpNWGhYMUI0NktVdGZQS1ZKSEYwZGFiYVpJWDF2Y0lIajBzTmpuMzF0aWhwQ3R1cmJVc1pyTTBiY2loSDBGU0VjMFRzZU1ualNLMG5GbGp6QU9BSGVVcTlrY2xaa2JvbFdFYVYzV1RrcHBSTEFF?oc=5",
+   "published": "2026-12-31T15:00:56.000Z",
+   "feed": "Inflation"
+  },
+  {
+   "headline": "The Fed Is Preparing To Shatter Trump’s Interest Rate Dream",
+   "source": "Newsweek",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOUxRUTFrOVI3X2tGSXo5ZEh0cTRQLW04N2x5b0JwdERqamRONENtT1JzM0l5QW94aldjUVBieDhYUzJCaDY2ZUpMRENwM3B5OFpHYmxBQlVJMDNTRVZNYm1zYVR3SVQwd1IwcnB2ZXIyMmZTdDVrUUJnTkdmSWx2MWIwc1lLVUUxc21hUE5sQVVKN1pJaGtr?oc=5",
+   "published": "2026-12-31T14:36:00.000Z",
+   "feed": "Federal Reserve"
+  },
+  {
+   "headline": "Braemar Hotels & Resorts refinances Capital Hilton loan with USD 100 million facility",
+   "source": "PropNewsTime",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNM1BicWtyNFQ3Rl9iR2FCM2x2VzJaX240Tk9tVjdtZTlxREg3bmxvQmk1cDl4R2N4VkRkeE5EVWxyM29OeXJ4NURvWW13U0gyNy1zbk9wU25EMkF6VmdqVUMteUxMRUIyV2JZbHkzemRFdkFKTDEtS0wyR1Zwb2ExNVZjS2lsWExuT3h6eTlsQk4xQUlXalo2Y1B0eVFaVkhSTjNvS0swWTNTSGFPaXdsTGh3MkpkVi1Ic2Z4TUdZTy0zb1ljb0ZKVTZZUGI1WmdP?oc=5",
+   "published": "2026-12-31T13:00:00.000Z",
+   "feed": "Refinancing"
+  },
+  {
+   "headline": "Week Ahead for FX, Bonds: U.S. Jobs Data in Focus in First Trading Week of 2027",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcExMcFNZVW0zb3dWTlZyMEY4NkpsaFRXUmFKWUJNcHRNVk8zWHU0clNDdmRtYkd3dHhWbV9zN3ltd2FOYTBVWUc4RW5ZX0tWMF9od1lSZ0w1MmxzaGVjTHBvXzh0Y2dtZTFfY1ZQQThFdHNyRXc1SkdmcGFmUVJKQS1CTGpHS3ZBSFA0WU1BLWZSeS1ZZ0M5d3NteTNTR2UtQ1dBUV9VekxUODlZaTYxYUVMWWJrOXhnSUZpVE1uZElyRmU0Ulg1Nw?oc=5",
+   "published": "2026-12-31T11:52:00.000Z",
+   "feed": "Federal Reserve"
+  },
+  {
    "headline": "Marelli wins US court approval for Chapter 11 proceedings",
    "source": "Just Auto",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUktVeXFEUXFEeUk3QVFSRkRjTGtySFh4WURhbXdHb2V1RWxjaFd1Y1BMTmV2aHdJUFQ1UU4tbVVhc21KRExZeUFiQVlHQ3VrbnV2QnV6NF9HOVBweXdTOTc5N05vNW5uTEgwaGNwRkJTV1ZsNnZTRDMyNFgwdmQ1cHQ2RXUtZXM?oc=5",
    "published": "2026-12-31T10:58:39.000Z",
    "feed": "Restructuring"
-  },
-  {
-   "headline": "Treasury Rates Today: December 30, 2026",
-   "source": "Forbes",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yck9yOUFWR0FpdE9oMU00NGZWMVVrb25MOWxBWmRuU3Ztc1FvdGJZZlBMXzZwUnpPQVp5Mlg4UzFwX2VZTG00SUFUa3p0VVoxRFZOY2M3V2N3R1ZlLXhCdVVpWHNKd2s?oc=5",
-   "published": "2026-12-31T09:33:36.000Z",
-   "feed": "Treasury yields"
   },
   {
    "headline": "Private Credit Funds Had a Challenging Year. Therein Lies Opportunity—and High Yields.",
@@ -175,88 +297,18 @@
    "feed": "Treasury yields"
   },
   {
-   "headline": "Some ways AI use may be stunting your growth",
-   "source": "Morning Brew",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcVRMMnYwTXJXUXZCdkJ4UUNsb0JsaVBqbUl1WFh1aW1jcnBnRndyRVVPcVl4ak9rcmFBTUQyZDdfbTZaZE56UjViT2xDd2xzY1B4dWZoeWRtMEhPTVJHcVRlVERjc01MTFQ0US1TY3NKQ3h2dEl2VjV5bUctU2k0TnRMdUltNWs?oc=5",
-   "published": "2026-12-31T06:01:00.000Z",
-   "feed": "Morning Brew"
+   "headline": "Masayoshi Son's Other Job: Unveiling the Hidden Side of SoftBank's Visionary Leader",
+   "source": "36Kr",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DRHJzeWdEZHRQLWZZYmtMTEpIZHgyU3c0UHNkLXcwVVh6UmJBb20yWEtvQnJiaUNJUzh5TldRd29XYUtQT21pWk5RR1A1QW1zdXp3?oc=5",
+   "published": "2026-12-31T08:40:54.000Z",
+   "feed": "High-yield bonds"
   },
   {
-   "headline": "Think systems, not goals",
-   "source": "Morning Brew",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MWEV0emZMVWlMdDBMSGRrUXRMaUd2SG1GVGRFenM2SnlxVXd0ckF6Wm8tcWN0Ym9lVEEtcTI2S1ptckJCUWNJQVlOaDJsbENfNU5tU2dGczBfaDUwUE8wUlQ5X0xvMHdJVEtj?oc=5",
-   "published": "2026-12-31T06:01:00.000Z",
-   "feed": "Morning Brew"
-  },
-  {
-   "headline": "Gulf Private Credit Gains Ground Amid Regional Turmoil",
-   "source": "Global Finance Magazine",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM082dVBQZFZXZnQzRUNMUVRlQWJZU0tXaTczN1RtTm1LSzU4aVhfWUJDSWlETlpYRGZ2TVZvRzJjRjBuYnRCZENYWGloMGwya1RoRENqZXp0am9OcUJXaXFxaDA0WS01RkVuZlNGT0NJUnV2c3FHUnhLTngwNVMzS0lySW1TTXZyYkF4bE5iT2E1Zw?oc=5",
-   "published": "2026-12-31T06:00:00.000Z",
-   "feed": "Private credit"
-  },
-  {
-   "headline": "Filing Alert: Montauk Renewables Chapter 11",
-   "source": "Bondoro",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aV3FRYlVrWmtiaDBET18ycGpyM0dXblVfb2JkUjRDNHFBZDNBU3cyUlRNbkI2RDFqM3VjMjFkcGhKTWJyRUppVG1kN2l1RWtSMlo3LWtMR0xNVXVYMUZmS1Rn?oc=5",
-   "published": "2026-12-31T05:43:42.000Z",
-   "feed": "Restructuring"
-  },
-  {
-   "headline": "SIIC Environment Receives Take-Private Proposal",
-   "source": "Finimize",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZmRmLThKLVZucXF2eTJvT1p0Y1lSQ0ltU2pEU3lHMk4wLTBFU3FjTWVnM3ZBc1lhRWJCUGx5MUxpVDVtRk9hOXJWZXRnMm1wblp2Qnk1ZjgwUUh6WWo1VUdmU1ExXzlBZnVGWlFRNmd6RFE0S0U3OWwxa0M2MFF4cGhn?oc=5",
-   "published": "2026-12-31T05:12:31.000Z",
-   "feed": "LBOs"
-  },
-  {
-   "headline": "CCC Stockholders Approve GTCR and Elliott Take-Private Offer at $7.75 a Share",
-   "source": "Briefs Finance",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWjJ5N0d6bzhNbEdtdWFCOVhxN2N4Z19mck5aamgzdEFNbUw5bGFYYzFvMjgxMjFIZ1BWWTVOZ3BOZm1penFHdVRidXozb0xYcnFYdWxfQnF4OGw4NUd3SlU3LVMtcEFTWXlsOWM4aG9WTm9SNGVOanVaQTFLN3JnbkFuMTNGMWxGX20xX19RbDNTZw?oc=5",
-   "published": "2026-12-31T00:22:00.000Z",
-   "feed": "LBOs"
-  },
-  {
-   "headline": "San Diego mega ADU-developer files for bankruptcy with $22M in debt",
-   "source": "Times of San Diego",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTk56aTZfUG1jdm1RMzV3eldnX2oxSDBaNW95RGRScHotZmxRNllQMHpFT210UWJlQ1FoUW4yZXY0VURmTTkxWHBlTGVndG5WRWtKSWsxb3BzVlEtRjZtSXp0NWNPWTVsSXZXM2VmbXppcDVlSFVPVjFiMUgzdGNreWI4YmZVMVFqV2F1bm9URUZNdw?oc=5",
-   "published": "2026-12-30T23:35:18.000Z",
-   "feed": "Restructuring"
-  },
-  {
-   "headline": "CCC Shareholders Approve $7.75 Cash Take-Private by GTCR",
-   "source": "GuruFocus",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbmdkLWRLd2pGdElPZG0ta1p5VWxSYmtyT2g3a3FxUTJsel9oNU5fdWNPSjhMdGx5c0dkeW9VaWNEYzA2VzY2emJ6aFcxazdRSlAxZDZoNEhRaXZIU3VZRndsMkx1ZXRnOVh3VFI0LU40R2UyaGZETG1iYW9nLWtDTzh1bERRSng0aE92THJEOHNwdzNYTmhR?oc=5",
-   "published": "2026-12-30T21:34:42.000Z",
-   "feed": "LBOs"
-  },
-  {
-   "headline": "Fed officials see further rate hikes amid US inflation concern, minutes show",
-   "source": "The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMWFFb3J4UEs3VDRjVGxzVXJyWmR3czJxWVo1NlFKamhkSVRSbmptREhVV2Nka2ktdlEtUG5HMjFLcnc4dXR4bV9McmJWY3dFTW53SzdsNkV4Y3VtemYzTERmVDhBcU12UEhuRmV6Tkt2eFhRektheVA1S1QyZ0NFVUZuOGU5TlprNWxSUmRMVVlyOGthQ2Mw?oc=5",
-   "published": "2026-12-30T21:20:00.000Z",
-   "feed": "Federal Reserve"
-  },
-  {
-   "headline": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
-   "published": "2026-12-30T20:50:41.000Z",
-   "feed": "Federal Reserve"
-  },
-  {
-   "headline": "Fed officials see 'gradual' rate hikes, but jumbo hikes are on the table for 2027",
+   "headline": "Houlihan Lokey (HLI) Stock May Be 26% Undervalued On Equity Returns",
    "source": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPV0VzWE1ZWjh0OTFxYkd3S2UtbnVoZXJLbF9HZi1BVk0wS3BCRUFOM1RhSjlESi1QMjRRSl9FSnJJd25ZTzBJM2U1dTZxdWtYR1ZtMnQySF8yUmEtcWhqeVc2cVhyWGIxNl9reWpvQmNhNFJpc19WMFQ5R2hOQ3RkQ3hGb2w1bmhXYVhJbXotNFZyZkszQ09RUTVkMkJuSUtEYmF0U0NLS0VoVjZ1RGV6VzNwd0hiNlNjWlRQZDU4ZThJZVlWTVJGVFZxS25pWHZJ?oc=5",
-   "published": "2026-12-30T19:56:13.000Z",
-   "feed": "Federal Reserve"
-  },
-  {
-   "headline": "- Morning Brew",
-   "source": "Morning Brew",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRTUyYS10VldFQUc3TWx5azhrR0YyVWlGVl83WExJMTROeS0xOS1ma0VpREZxYVJKa2dTelNxcmhlcG5YY3MyZUtXWHNlTERlcFJNRGdqeGJuTVMxaVUyN0doZ0RzODM3YkJkN1VPSzR3UUNCX2lQZ1hNaGI1MEFZMHlhek9ZTHNYMmxMaTZNTmdKYkhZaDNjT2FEeTBfdDhfWnFfbTR3WERSVW55Z2hqLVB0Q1JQOUJ5ODRFSmdVRQ?oc=5",
-   "published": "2026-12-30T11:21:19.000Z",
-   "feed": "Morning Brew"
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUGJxUENVWWpCVWNnbllYSndmdFR6Q0NXUE1uN1RkUDR6N21YbUpiMUxLTkJVUXk2VEJMekVaNzA4WmtJVkczR3hDcFJUc1RtNVlJcUQyT1MxWUxNSGNaU3NJTUVOWTZYZGJ2MHpXT3hiV2ZpOW5rUTE3UWYxWGdXVFQwajc0alJYRmJmbEtTbW1qNURzRHN6VA?oc=5",
+   "published": "2026-12-31T07:07:08.000Z",
+   "feed": "Houlihan Lokey"
   }
  ]
 }
