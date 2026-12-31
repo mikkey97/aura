@@ -1,17 +1,17 @@
 {
- "date": "2026-12-30",
- "generatedAt": "2026-12-30T19:21:17.258Z",
+ "date": "2026-12-31",
+ "generatedAt": "2026-12-31T11:02:03.159Z",
  "databaseSaved": true,
  "stories": [
   {
-   "id": "46ae2b78034f569db810",
-   "headline": "Social Security: 86 Cents Back per Dollar for the 1990s Cohort",
-   "summary": "If Social Security pays only what it can afford after its trust funds run out, people born in the 1990s are projected to get back 86 cents for every dollar they paid in, compared with $1.15 for those born in the 1950s, see chart below. Subscribe for daily updates.",
+   "id": "51ba64f2018b60b779bd",
+   "headline": "Family Health Coverage Now Costs $28K a Year",
+   "summary": "The annual cost of an employer-sponsored family health plan has reached $28,303 in 2026, up from $22,186 in 2021, according to the Kaiser Family Foundation Employer Health Benefits Survey, see chart below. Subscribe for daily updates.",
    "facts": [],
    "connections": [],
    "slot": "slok",
-   "date": "2026-12-30",
-   "published": "2026-12-30T19:20:42.260Z",
+   "date": "2026-12-31",
+   "published": "2026-12-31T11:01:33.259Z",
    "tags": [
     "rates"
    ],
@@ -19,19 +19,19 @@
    "sources": [
     {
      "name": "Apollo · The Daily Spark",
-     "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/social-security-86-cents-back-per-dollar-for-the-1990s-cohort"
+     "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/family-health-coverage-now-costs-28k-a-year"
     }
    ]
   },
   {
    "id": "c5825b47a1dfe67cb2e1",
-   "headline": "It’s time for our annual games edition...",
+   "headline": "Setting the growth stage...",
    "summary": "",
    "facts": [],
    "connections": [],
    "slot": "brew",
-   "date": "2026-12-30",
-   "published": "2026-12-30T19:20:42.585Z",
+   "date": "2026-12-31",
+   "published": "2026-12-31T11:01:33.773Z",
    "tags": [],
    "feed": "Morning Brew",
    "sources": [
@@ -42,269 +42,221 @@
    ]
   },
   {
-   "id": "0f52d3692a7e71b9a70e",
-   "headline": "Fed minutes: a couple of officials saw merit in a half-point December hike",
-   "summary": "Fed minutes report that while officials unanimously raised rates by a quarter point to a 4%–4.25% range, a couple favored a half-point hike due to stalled inflation progress, with core PCE at 3.3% in October.",
+   "id": "98dd3a904b0be1c01625",
+   "headline": "Treasury Rates Today: December 30, 2026",
+   "summary": "The article reports U.S. Treasury yields as of December 30, 2026, showing the 1-month T-bill at 4.33%, the 12-month T-bill at 4.74%, the 10-year note at 5.06%, and the 30-year bond at 5.47%.",
    "facts": [
-    "Fed minutes report that while officials unanimously raised rates by a quarter point to a 4%–4.25% range, a couple favored a half-point hike due to stalled inflation progress, with core PCE at 3.3% in October."
+    "The article reports U.S. Treasury yields as of December 30, 2026, showing the 1-month T-bill at 4.33%, the 12-month T-bill at 4.74%, the 10-year note at 5.06%, and the 30-year bond at 5.47%."
    ],
    "connections": [
-    "It signals a more hawkish monetary stance than expected, driving up borrowing costs and tightening credit markets for corporate deal-making."
+    "These baseline sovereign yields dictate risk-free rates, pricing benchmarks, and capital costs across credit markets and corporate deal-making."
    ],
    "slot": "rates",
-   "date": "2026-12-30",
-   "published": "2026-12-30T19:09:53.000Z",
+   "date": "2026-12-31",
+   "published": "2026-12-31T09:33:36.000Z",
    "tags": [
-    "inflation"
+    "treasuries"
    ],
-   "feed": "Inflation",
+   "feed": "Treasury yields",
    "sources": [
     {
-     "name": "MLQ.ai",
-     "url": "https://mlq.ai/news/fed-minutes-a-couple-of-officials-saw-merit-in-a-half-point-december-hike/"
+     "name": "Forbes",
+     "url": "https://www.forbes.com/advisor/investing/treasury-rates/"
     }
    ]
   },
   {
-   "id": "82b1905dafd51bf5f07b",
-   "headline": "Octagon Credit refinances $513.7 million in CLOs",
-   "summary": "Octagon Credit is refinancing all secured notes for Octagon 60, a $513.7 million arbitrage cash flow CLO backed primarily by first-lien senior secured leveraged loans with a 2040 maturity.",
+   "id": "a5e50b2c1e8b5f13a853",
+   "headline": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
+   "summary": "U.S. 10-year Treasury yields jumped 8 basis points to 5.139%, hitting a year-end high not seen since 2000, as oil prices rallied over 4% following reports of potential U.S. strikes on Iran.",
    "facts": [
-    "Octagon Credit is refinancing all secured notes for Octagon 60, a $513.7 million arbitrage cash flow CLO backed primarily by first-lien senior secured leveraged loans with a 2040 maturity."
+    "U.S. 10-year Treasury yields jumped 8 basis points to 5.139%, hitting a year-end high not seen since 2000, as oil prices rallied over 4% following reports of potential U.S. strikes on Iran."
    ],
    "connections": [
-    "This deal highlights active refinancing activity in the CLO market, utilizing leveraged loans and managing credit risk profiles like tech software concentrations."
+    "Higher benchmark yields increase borrowing costs for loans, mortgages, and credit cards, and reflect growing geopolitical and inflation risks impacting capital markets."
    ],
-   "slot": "credit",
-   "date": "2026-12-30",
-   "published": "2026-12-30T18:45:35.000Z",
+   "slot": "rates",
+   "date": "2026-12-31",
+   "published": "2026-12-31T08:51:40.000Z",
    "tags": [
-    "lev-loans"
+    "treasuries"
    ],
-   "feed": "Leveraged loans",
+   "feed": "Treasury yields",
    "sources": [
     {
-     "name": "Asset Securitization Report",
-     "url": "https://asreport.americanbanker.com/news/octagon-credit-refinances-513-7-million-in-clos"
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
     }
    ]
   },
   {
-   "id": "d1fbd9574c1957a9eb1b",
-   "headline": "Accelerant (NYSE:ARX) Stock Slips Today After Shareholders Approve $20.25 Cash Take-Private",
-   "summary": "Accelerant (NYSE:ARX) stock slipped 0.37% to $20.10 after shareholders overwhelmingly approved a $20.25 cash take-private deal by Thoma Bravo's Cherry Tree BidCo, leaving a 15-cent merger arbitrage gap.",
+   "id": "3f3effb82d8c78b15f79",
+   "headline": "Filing Alert: Montauk Renewables Chapter 11",
+   "summary": "Montauk Renewables, a biogas energy company, filed for Chapter 11 bankruptcy in the Southern District of Texas on December 30, reporting $491.0 million in assets and $216.4 million in liabilities.",
    "facts": [
-    "Accelerant (NYSE:ARX) stock slipped 0.37% to $20.10 after shareholders overwhelmingly approved a $20.25 cash take-private deal by Thoma Bravo's Cherry Tree BidCo, leaving a 15-cent merger arbitrage gap."
+    "Montauk Renewables, a biogas energy company, filed for Chapter 11 bankruptcy in the Southern District of Texas on December 30, reporting $491.0 million in assets and $216.4 million in liabilities."
    ],
    "connections": [
-    "It illustrates classic merger arbitrage dynamics, where a stock trades slightly below the agreed acquisition price pending regulatory closing conditions."
+    "This case matters for credit markets because unsecured creditors are expected to receive fund distributions from the available assets."
    ],
    "slot": "credit",
-   "date": "2026-12-30",
-   "published": "2026-12-30T18:42:00.000Z",
-   "tags": [
-    "lbo"
-   ],
-   "feed": "LBOs",
-   "sources": [
-    {
-     "name": "kalkine.com",
-     "url": "https://kalkine.com/news/financial/accelerant-nysearx-stock-slips-today-after-shareholders-approve-2025-cash-take-private"
-    }
-   ]
-  },
-  {
-   "id": "348ac331f955ca180019",
-   "headline": "Mercer emerges from Chapter 11 bankruptcy",
-   "summary": "Mercer completed its financial reorganization and emerged from Chapter 11 bankruptcy, reducing net debt from $1.6 billion to $0.6 billion. The restructuring secured $600 million in new capital and extended note maturities to December 2031.",
-   "facts": [
-    "Mercer completed its financial reorganization and emerged from Chapter 11 bankruptcy, reducing net debt from $1.6 billion to $0.6 billion. The restructuring secured $600 million in new capital and extended note maturities to December 2031."
-   ],
-   "connections": [
-    "It shows how distressed debt workouts restructure balance sheets, lower cash interest obligations, and extend maturities to navigate adverse market cycles."
-   ],
-   "slot": "credit",
-   "date": "2026-12-30",
-   "published": "2026-12-30T18:29:24.000Z",
+   "date": "2026-12-31",
+   "published": "2026-12-31T05:43:42.000Z",
    "tags": [
     "distressed"
    ],
    "feed": "Restructuring",
    "sources": [
     {
-     "name": "Lesprom Network",
-     "url": "https://www.lesprom.com/en/news/Mercer_emerges_from_Chapter_11_bankruptcy_126160/"
+     "name": "Bondoro",
+     "url": "https://bondoro.com/montauk-renewables-filing-alert/"
     }
    ]
   },
   {
-   "id": "d5553dce8931d41141a7",
-   "headline": "India’s private credit boom began to face reality in 2026",
-   "summary": "India’s $25bn private credit market faced a reality check in 2026 as high-return lenders encountered defaults, restructurings, and collateral enforcement, highlighted by Kotak seizing a 64.5% stake in Viney Corporation.",
+   "id": "d8254cbd3ccf4e1236f0",
+   "headline": "CCC Stockholders Approve GTCR and Elliott Take-Private Offer at $7.75 a Share",
+   "summary": "CCC shareholders approved a $7.75-per-share all-cash take-private acquisition by GTCR and Elliott Investment Management, with the deal expected to close around January 4, 2027, resulting in a Nasdaq delisting.",
    "facts": [
-    "India’s $25bn private credit market faced a reality check in 2026 as high-return lenders encountered defaults, restructurings, and collateral enforcement, highlighted by Kotak seizing a 64.5% stake in Viney Corporation."
+    "CCC shareholders approved a $7.75-per-share all-cash take-private acquisition by GTCR and Elliott Investment Management, with the deal expected to close around January 4, 2027, resulting in a Nasdaq delisting."
    ],
    "connections": [
-    "It proves that operating in a 16%-20% return space requires budgeting for inevitable credit costs and refinancing risks."
+    "This multibillion-dollar private equity buyout highlights ongoing deal-making activity and liquidity events in the technology sector despite customary regulatory conditions."
    ],
    "slot": "credit",
    "date": "2026-12-30",
-   "published": "2026-12-30T15:18:17.000Z",
+   "published": "2026-12-31T00:22:00.000Z",
    "tags": [
-    "private-credit"
+    "lbo"
    ],
-   "feed": "Private credit",
+   "feed": "LBOs",
    "sources": [
     {
-     "name": "9fin",
-     "url": "https://9fin.com/insights/india-private-credit-reality-check"
-    }
-   ]
-  },
-  {
-   "id": "6d95d0ad2e29c4177f8d",
-   "headline": "Journey Medical Secures Up To $65 Million Oaktree Credit Facility To Refinance Runway Growth Loan",
-   "summary": "Journey Medical secured a senior secured credit facility of up to $65 million from Oaktree, featuring a $32.5 million initial term loan used to fully repay its existing Runway Growth Finance loan and extend debt maturity to December 2031.",
-   "facts": [
-    "Journey Medical secured a senior secured credit facility of up to $65 million from Oaktree, featuring a $32.5 million initial term loan used to fully repay its existing Runway Growth Finance loan and extend debt maturity to December 2031."
-   ],
-   "connections": [
-    "This transaction highlights how life sciences firms utilize flexible private credit facilities to refinance debt, optimize capital structures, and extend their financial runway."
-   ],
-   "slot": "credit",
-   "date": "2026-12-30",
-   "published": "2026-12-30T11:09:39.000Z",
-   "tags": [
-    "refi"
-   ],
-   "feed": "Refinancing",
-   "sources": [
-    {
-     "name": "Pulse 2.0",
-     "url": "https://pulse2.com/journey-medical-secures-up-to-65-million-oaktree-credit-facility-to-refinance-runway-growth-loan/"
+     "name": "Briefs Finance",
+     "url": "https://www.briefs.co/news/ccc-stockholders-approve-gtcr-and-elliott-take-private-offer/"
     }
    ]
   }
  ],
  "quote": {
-  "date": "2026-12-30",
-  "quote": "The reason why we have two ears and only one mouth is that we may listen the more and talk the less.",
-  "author": "Zeno of Citium",
-  "source": "Diogenes Laertius, Lives of Eminent Philosophers VII.23, R. D. Hicks translation (1925)",
-  "theme": "Listen more"
+  "date": "2026-12-31",
+  "quote": "Be like the promontory against which the waves continually break, but it stands firm and tames the fury of the water around it.",
+  "author": "Marcus Aurelius",
+  "source": "Meditations IV.49, George Long translation (1862)",
+  "theme": "Stand firm"
  },
  "latest": [
   {
-   "headline": "Fed minutes: a couple of officials saw merit in a half-point December hike",
-   "source": "MLQ.ai",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTHBUYWFwbThGT2J0MndsTTJQWThzLXYwY2wweE90UDFnOHZaTXJKT1RsOVU0LVF5SHdhbV9EU2E3alp5RUdrbDQ4Z2IyaW9wSU5xMFNyV2FteDU5WmQ4VHpfanJGX2hNN2RRal9GaXNGSGNlMWVvc0k4eHdKNHl4Mmg3MFJJalpkV2ZZX2JuV01LWndHOEl3WHJn?oc=5",
-   "published": "2026-12-30T19:09:53.000Z",
-   "feed": "Inflation"
-  },
-  {
-   "headline": "Octagon Credit refinances $513.7 million in CLOs",
-   "source": "Asset Securitization Report",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcnpWR0huWFFyRkZNVlZpSE52ZHpKQUJfVWxsRzRMS2xXaEl6bDVWZDdqVjdMdGZQSkVlMjdNNGZvcHJGZFRrZkNDNGdCTFdtLVJKajgtdTRhV2U5TWJRWS14X2E5cXJXSnB6S19MQzdRaDFVbWg4eXphNzRaem5PcTk3RU1Na2xXNnljbFE1RVJFZw?oc=5",
-   "published": "2026-12-30T18:45:35.000Z",
-   "feed": "Leveraged loans"
-  },
-  {
-   "headline": "Accelerant (NYSE:ARX) Stock Slips Today After Shareholders Approve $20.25 Cash Take-Private",
-   "source": "kalkine.com",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVnJZUU5pMjQxSDEydlJPQkxHUlZ2dER5UnZQYlBlYllxZkZkUUpYdThtcWF6T1Z5U2I0a0xmMjdkRm1hZkJ1eTlHNnFabHVIZTdUVWxVSkZzdm5kU1BoRGtQQXlUT2NHVmlaNG51b3NISFRlY2dJNDV3b2JYN3BKXzRFeVFEZW40TG9jUHdHMlpseU9XbVBuRFhqZXFSZmRuM1ZVczN6OFBPdm5wYVpyd05LbGRpbTBIUVMtWkFR?oc=5",
-   "published": "2026-12-30T18:42:00.000Z",
-   "feed": "LBOs"
-  },
-  {
-   "headline": "Mercer emerges from Chapter 11 bankruptcy",
-   "source": "Lesprom Network",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUFFtWEFTQkx5X0Z4VEhYWWgyWVI4WU5iOTk3eWhidEJJaEt1Q0Q4VXVoYUp1am9Sdm04bl9hT2V3ekJnY3ZIdmxzNVVrU2R0RTA2bll0czlBYnExN3VXeUhXVXRHWnozN1YwSzJUTEkxZU9JWXBKZVRKX1lfT21aVVVXVF9Renlo?oc=5",
-   "published": "2026-12-30T18:29:24.000Z",
+   "headline": "Marelli wins US court approval for Chapter 11 proceedings",
+   "source": "Just Auto",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUktVeXFEUXFEeUk3QVFSRkRjTGtySFh4WURhbXdHb2V1RWxjaFd1Y1BMTmV2aHdJUFQ1UU4tbVVhc21KRExZeUFiQVlHQ3VrbnV2QnV6NF9HOVBweXdTOTc5N05vNW5uTEgwaGNwRkJTV1ZsNnZTRDMyNFgwdmQ1cHQ2RXUtZXM?oc=5",
+   "published": "2026-12-31T10:58:39.000Z",
    "feed": "Restructuring"
   },
   {
-   "headline": "Oxane Partners Expands Its Private Credit Footprint as Institutional Demand Grows",
-   "source": "Benzinga",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZ0hwR1BCbW5TZHE1b0pXc2lGcE9BQWdhaHJjMjg4VzhobUw0bDg4SjlLaVdzTDhkTGVsa2d0cUFoZDZ1TWdaY2lVOFEzb2xNS29VbXphcF9FUnN5Rlp2VDBwVVlmN2xrYWU5Tk9XOGM5bUFhR1NRbWxDalMxdFZiZmdoZTZuZmtFVFFSLTlYdlRiemNRR1Voc3RaTHN2NUF3Rm44aWZfQXFtUXpfWGc3azdnQThiTWxKVFdkMUdaYVhlRkVBUzYzaHZYWkNMZEdJTExwdVpMYkFxR1ZwM0E?oc=5",
-   "published": "2026-12-30T18:25:14.000Z",
-   "feed": "Private credit"
-  },
-  {
-   "headline": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
-   "source": "Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcER6SzdQVHR1N2NZY1FQOEdUX1hXVmNGWXdSNnEyQVctbXdES25Ga19ySF9hUzZaZzU2WnZRQW5MbjhRbDF5R0tSNVNtUmNNaTNVeDJ6djR5aEVWSHJxTnJoaUV1RU1TcjNHQkg4RzJZOWZZaEp1SUhseVVkRkk1Uzg3OV9GalZHN1BUU2xPdkJyV1dJNVdyX1A4WkQxajZRWlVzbGdiM3hCT2ozMUpiaVJR?oc=5",
-   "published": "2026-12-30T16:13:49.000Z",
+   "headline": "Treasury Rates Today: December 30, 2026",
+   "source": "Forbes",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yck9yOUFWR0FpdE9oMU00NGZWMVVrb25MOWxBWmRuU3Ztc1FvdGJZZlBMXzZwUnpPQVp5Mlg4UzFwX2VZTG00SUFUa3p0VVoxRFZOY2M3V2N3R1ZlLXhCdVVpWHNKd2s?oc=5",
+   "published": "2026-12-31T09:33:36.000Z",
    "feed": "Treasury yields"
   },
   {
-   "headline": "India’s private credit boom began to face reality in 2026",
-   "source": "9fin",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WRUJicUNwU1VJcWdidGlIYXZ4ZnhpZWZPOTlWWjVmdmI1Zzg2MjFYcE83NV9Od0ptVUx4VEdqaFJHZGNMeUJqZDJDMGRkSV9kVnYtTC10X3puY3VIMDA4Zmlwa3VTTVZCdWlZaA?oc=5",
-   "published": "2026-12-30T15:18:17.000Z",
+   "headline": "Private Credit Funds Had a Challenging Year. Therein Lies Opportunity—and High Yields.",
+   "source": "Barron's",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa1hJd2dIdllmUE5SbzBlRE9iTnVSVVBRZ2RrbkdrazkyWnoyNGdvNFg5bmJpRzhNYmU1cnpmSG1FRmFEejhUMFQxUmZHOE16a2pDT3hMdUF0aV9xRXFsTzl1Q05xRFViN3VVb3FaVDg4LWpaWmVDNGY2MWM0NHp6MzJDTTRsdF9wdVNqanU3VEQwWVBOdzZpUlBQRWpqQVc2YTAwb20tS1o1SHdOZU5nRUNSNjlMb0hfQnZ0dDdTLVZZMk0?oc=5",
+   "published": "2026-12-31T09:30:00.000Z",
    "feed": "Private credit"
   },
   {
-   "headline": "Is AGDCX a Strong Bond Fund Right Now?",
-   "source": "Eastern Progress",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQURMZ0ktYU9TZ21lLUw0TV9ZZ01kNnltOTRJQ2U2c19neE5saEkyZEpHU05JMFhJMTRZOWI3bXhvZDJEbWp1QUItOGZPRVZkemFLLW5Lb2ZjRUJ1ZFU2NmlyQ3E2ZU4tLUpyVXdvNDY3MUFUY2Q3Zm40Q1FRSlNxcUtwSFo3VDZNWXZkcnJJT3dwLURoVF9Vc3JTeWU5bXB6WG9xN3ZoamZ5S3VTN3djVkhvekNsU2Y0cmFR?oc=5",
-   "published": "2026-12-30T13:25:08.000Z",
-   "feed": "High-yield bonds"
+   "headline": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13S21aQjdUSnRfQm9pVlBicER6QVBJX0N0TEJhZll5aERlMS04ZkdVUmJ2NzlBM0w2eHZhaVp1YVo3cVdCc3ZRSThTLUU0MVdXNkVxRVVfbWxmT2hUbzJqc2tHWWZjMnNFYVZDbW530gFzQVVfeXFMT3Jhd0Z0UElWM2pPTFo0OUwzQlZBaVpCZzBfOHA4bDZrQnlOQ3lSaWhsazZCT1dBMGNvOWtHczdKRENKUDM3eWw3dzZPV2lBenllcnY5ekRiTjF2UFNuVzVDSzlGbFZRekhheUdMSjFoZ1FKTQ?oc=5",
+   "published": "2026-12-31T08:51:40.000Z",
+   "feed": "Treasury yields"
   },
   {
-   "headline": "David Armstrong",
-   "source": "PitchBook",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WZXJ2bkJKdHVsRTVYcnJGX0J3WVVKSkxhZUc1ZHIzcm9IMGtfbk9XN0FUalF5VWhCNGlEemNMSm9FMEQ1b1lpZC1DUG5OZ0R3ZVJYeTlXdDNGS0ZnS3c?oc=5",
-   "published": "2026-12-30T11:40:48.000Z",
-   "feed": "PitchBook News"
-  },
-  {
-   "headline": "Let the games begin",
+   "headline": "Some ways AI use may be stunting your growth",
    "source": "Morning Brew",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uTHhrTk1CUzJGcFM4QzRfRnluRk1iYjJsVkM4WlZMU2N6ZnJYaDYtTGtVRDBfZWotUmRIZl9WcW02dUlmYUl2SXE1WTl1SGtSOHpOZzlXZGtLcUM5bE9CNGpzNlE?oc=5",
-   "published": "2026-12-30T11:33:08.000Z",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcVRMMnYwTXJXUXZCdkJ4UUNsb0JsaVBqbUl1WFh1aW1jcnBnRndyRVVPcVl4ak9rcmFBTUQyZDdfbTZaZE56UjViT2xDd2xzY1B4dWZoeWRtMEhPTVJHcVRlVERjc01MTFQ0US1TY3NKQ3h2dEl2VjV5bUctU2k0TnRMdUltNWs?oc=5",
+   "published": "2026-12-31T06:01:00.000Z",
    "feed": "Morning Brew"
   },
   {
-   "headline": "Journey Medical Secures Up To $65 Million Oaktree Credit Facility To Refinance Runway Growth Loan",
-   "source": "Pulse 2.0",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRzRoVzV2a2FtQXdpQnRocVRsWFJ6XzBmZkpub1VNa2Vpd2tSclJOYlVSZDh4YjBfdVVMQkI1czRySThpQTJpN051Um9ZS2Mya25saDBXeWVEQkw1RHZzeUIxMmduck9UUXMzU3VoVm41bFJnSXhyZWJkYjA5R3JiZ0h1aUFRTFZncmdSV0xBemsyY3M0eEJzdEVZT1RWTWtreEtKNWZUZHV4MElOMk9TTDk5UG8xRVU?oc=5",
-   "published": "2026-12-30T11:09:39.000Z",
-   "feed": "Refinancing"
+   "headline": "Think systems, not goals",
+   "source": "Morning Brew",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MWEV0emZMVWlMdDBMSGRrUXRMaUd2SG1GVGRFenM2SnlxVXd0ckF6Wm8tcWN0Ym9lVEEtcTI2S1ptckJCUWNJQVlOaDJsbENfNU5tU2dGczBfaDUwUE8wUlQ5X0xvMHdJVEtj?oc=5",
+   "published": "2026-12-31T06:01:00.000Z",
+   "feed": "Morning Brew"
   },
   {
-   "headline": "Fed minutes to detail debate over inflation, longer-term economic changes",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
-   "published": "2026-12-30T11:03:44.000Z",
-   "feed": "Federal Reserve"
+   "headline": "Gulf Private Credit Gains Ground Amid Regional Turmoil",
+   "source": "Global Finance Magazine",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM082dVBQZFZXZnQzRUNMUVRlQWJZU0tXaTczN1RtTm1LSzU4aVhfWUJDSWlETlpYRGZ2TVZvRzJjRjBuYnRCZENYWGloMGwya1RoRENqZXp0am9OcUJXaXFxaDA0WS01RkVuZlNGT0NJUnV2c3FHUnhLTngwNVMzS0lySW1TTXZyYkF4bE5iT2E1Zw?oc=5",
+   "published": "2026-12-31T06:00:00.000Z",
+   "feed": "Private credit"
   },
   {
-   "headline": "Hartford AAA CLO ETF Q3 2026 Commentary",
-   "source": "Seeking Alpha",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYWlGRlExSXo4alFnbTlTV3VFeUNkMFBvWDZLeGMzd0djWUV0MVQzcjhHNnctczZJRGNvc2dEN2Q0Q3VDSGlDY2wxRXF3MURZUkhBZnFkS3Q5RjNPV0FXbmpfWF9tOFdJa0FGY093Nmo4c3pqbnNmdGdlWjQtekpHSmp1dzRMUHM?oc=5",
-   "published": "2026-12-30T09:52:00.000Z",
-   "feed": "CLOs"
+   "headline": "Filing Alert: Montauk Renewables Chapter 11",
+   "source": "Bondoro",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aV3FRYlVrWmtiaDBET18ycGpyM0dXblVfb2JkUjRDNHFBZDNBU3cyUlRNbkI2RDFqM3VjMjFkcGhKTWJyRUppVG1kN2l1RWtSMlo3LWtMR0xNVXVYMUZmS1Rn?oc=5",
+   "published": "2026-12-31T05:43:42.000Z",
+   "feed": "Restructuring"
   },
   {
-   "headline": "Themes of the Year: Managers turn capital to waste",
-   "source": "Infrastructure Investor",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRFRzdklJNy00eHJUS252ZkNidnozcGZNaXVXdG9ZWFBtQ0swd2oza2p4TUN6X1FKTWFHcHh0LTBlbXBRN3ZmSFpJZks0aU5YeVdlcXpIcVNmWGdQMGgwMER5VkJUZk1lbExSUjd6R2JINFpObm02UHhEdWNiUWtjLUZ2aWpUczZHSXN1TFBFelg1Uzg?oc=5",
-   "published": "2026-12-30T09:30:16.000Z",
+   "headline": "SIIC Environment Receives Take-Private Proposal",
+   "source": "Finimize",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZmRmLThKLVZucXF2eTJvT1p0Y1lSQ0ltU2pEU3lHMk4wLTBFU3FjTWVnM3ZBc1lhRWJCUGx5MUxpVDVtRk9hOXJWZXRnMm1wblp2Qnk1ZjgwUUh6WWo1VUdmU1ExXzlBZnVGWlFRNmd6RFE0S0U3OWwxa0M2MFF4cGhn?oc=5",
+   "published": "2026-12-31T05:12:31.000Z",
    "feed": "LBOs"
   },
   {
-   "headline": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027.",
-   "source": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMWFtb0w2LVVDRkVXQ01FdTUzOVNZQXNIZzAtcFVndElFM1lneE5GZWtiQ0h2bVhzeWlQdVNPVFpmS2xIeWY5UGU5UWtsZ2x1OFUwTUNCZXdLN0dKd3RqdmVmaXd4UHpvZmw5bE40RHJlMEttOVA5bGpQVVBYSmJMbVNTVmNvR2lOQnhhcVJULTNyNVhNQnc?oc=5",
-   "published": "2026-12-30T09:26:01.000Z",
+   "headline": "CCC Stockholders Approve GTCR and Elliott Take-Private Offer at $7.75 a Share",
+   "source": "Briefs Finance",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWjJ5N0d6bzhNbEdtdWFCOVhxN2N4Z19mck5aamgzdEFNbUw5bGFYYzFvMjgxMjFIZ1BWWTVOZ3BOZm1penFHdVRidXozb0xYcnFYdWxfQnF4OGw4NUd3SlU3LVMtcEFTWXlsOWM4aG9WTm9SNGVOanVaQTFLN3JnbkFuMTNGMWxGX20xX19RbDNTZw?oc=5",
+   "published": "2026-12-31T00:22:00.000Z",
+   "feed": "LBOs"
+  },
+  {
+   "headline": "San Diego mega ADU-developer files for bankruptcy with $22M in debt",
+   "source": "Times of San Diego",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTk56aTZfUG1jdm1RMzV3eldnX2oxSDBaNW95RGRScHotZmxRNllQMHpFT210UWJlQ1FoUW4yZXY0VURmTTkxWHBlTGVndG5WRWtKSWsxb3BzVlEtRjZtSXp0NWNPWTVsSXZXM2VmbXppcDVlSFVPVjFiMUgzdGNreWI4YmZVMVFqV2F1bm9URUZNdw?oc=5",
+   "published": "2026-12-30T23:35:18.000Z",
+   "feed": "Restructuring"
+  },
+  {
+   "headline": "CCC Shareholders Approve $7.75 Cash Take-Private by GTCR",
+   "source": "GuruFocus",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbmdkLWRLd2pGdElPZG0ta1p5VWxSYmtyT2g3a3FxUTJsel9oNU5fdWNPSjhMdGx5c0dkeW9VaWNEYzA2VzY2emJ6aFcxazdRSlAxZDZoNEhRaXZIU3VZRndsMkx1ZXRnOVh3VFI0LU40R2UyaGZETG1iYW9nLWtDTzh1bERRSng0aE92THJEOHNwdzNYTmhR?oc=5",
+   "published": "2026-12-30T21:34:42.000Z",
+   "feed": "LBOs"
+  },
+  {
+   "headline": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+   "source": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMWFFb3J4UEs3VDRjVGxzVXJyWmR3czJxWVo1NlFKamhkSVRSbmptREhVV2Nka2ktdlEtUG5HMjFLcnc4dXR4bV9McmJWY3dFTW53SzdsNkV4Y3VtemYzTERmVDhBcU12UEhuRmV6Tkt2eFhRektheVA1S1QyZ0NFVUZuOGU5TlprNWxSUmRMVVlyOGthQ2Mw?oc=5",
+   "published": "2026-12-30T21:20:00.000Z",
    "feed": "Federal Reserve"
   },
   {
-   "headline": "US Dollar Fatigue Builds Ahead of CPI, AUD/USD and USD/CHF Signal a Turn",
-   "source": "Forex.com",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMUJJTEJIMEpwdXRDQzBoSFdUNFVJTXJzbndpeEQ5ZDZsYjZ3YldCdnVxWUFMYVpEVlZqakxKcFdkSzdzVm9EclVVbzRKdlkyOGY5UjhMclBsMk5INVJwZ2MyQ3poRUw2Nk5zS2RvaTYwcnVCZE15N2Nxb3hWUlB0UzRKNlNCN0NIRkNqN3c3QVRFRUdSVDVQUU9IZTd6ZXZqSXZuSWF3OEFiUjQ1THdMaTBSb2VlNWhJNVE?oc=5",
-   "published": "2026-12-30T08:50:27.000Z",
-   "feed": "Inflation"
+   "headline": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
+   "published": "2026-12-30T20:50:41.000Z",
+   "feed": "Federal Reserve"
+  },
+  {
+   "headline": "Fed officials see 'gradual' rate hikes, but jumbo hikes are on the table for 2027",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPV0VzWE1ZWjh0OTFxYkd3S2UtbnVoZXJLbF9HZi1BVk0wS3BCRUFOM1RhSjlESi1QMjRRSl9FSnJJd25ZTzBJM2U1dTZxdWtYR1ZtMnQySF8yUmEtcWhqeVc2cVhyWGIxNl9reWpvQmNhNFJpc19WMFQ5R2hOQ3RkQ3hGb2w1bmhXYVhJbXotNFZyZkszQ09RUTVkMkJuSUtEYmF0U0NLS0VoVjZ1RGV6VzNwd0hiNlNjWlRQZDU4ZThJZVlWTVJGVFZxS25pWHZJ?oc=5",
+   "published": "2026-12-30T19:56:13.000Z",
+   "feed": "Federal Reserve"
+  },
+  {
+   "headline": "- Morning Brew",
+   "source": "Morning Brew",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRTUyYS10VldFQUc3TWx5azhrR0YyVWlGVl83WExJMTROeS0xOS1ma0VpREZxYVJKa2dTelNxcmhlcG5YY3MyZUtXWHNlTERlcFJNRGdqeGJuTVMxaVUyN0doZ0RzODM3YkJkN1VPSzR3UUNCX2lQZ1hNaGI1MEFZMHlhek9ZTHNYMmxMaTZNTmdKYkhZaDNjT2FEeTBfdDhfWnFfbTR3WERSVW55Z2hqLVB0Q1JQOUJ5ODRFSmdVRQ?oc=5",
+   "published": "2026-12-30T11:21:19.000Z",
+   "feed": "Morning Brew"
   }
  ]
 }
