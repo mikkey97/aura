@@ -380,6 +380,22 @@
         });
       });
     },
+    /* Kitchen photos: short-lived links to show your private files (1 hour), and deleting one. Only your own folder. */
+    signedUrls: function (paths) {
+      return authed.then(function () {
+        var mine = (paths || []).filter(function (p) { return typeof p === 'string' && p.indexOf(uid + '/') === 0; });
+        if (!mine.length) return {};
+        return sb.storage.from('kitchen-media').createSignedUrls(mine, 3600).then(function (res) {
+          var o = {}; (res.data || []).forEach(function (x) { if (x && x.path && x.signedUrl) o[x.path] = x.signedUrl; }); return o;
+        });
+      });
+    },
+    removeFile: function (path) {
+      return authed.then(function () {
+        if (typeof path !== 'string' || path.indexOf(uid + '/') !== 0) return { ok: false };
+        return sb.storage.from('kitchen-media').remove([path]).then(function (res) { return { ok: !res.error }; });
+      });
+    },
     /* Calls one of your Supabase server functions as you (e.g. Opportunities research). Returns its JSON. */
     invoke: function (name, body) {
       return authed.then(function () { return sb.functions.invoke(name, { body: body }); }).then(function (res) {

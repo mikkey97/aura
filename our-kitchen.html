@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#ffffff">
+<title>Our Kitchen</title>
+<!-- Our Kitchen: the shared recipe page for Mike's AURA Kitchen.
+     It knows nothing about AURA. It only talks to one Supabase function ("kitchen-share"), sending the secret code
+     from the link (#t=...). That function decides what this page may see and do. Nothing is stored in this browser. -->
+<style>
+  :root{--ink:#1d1726;--ink-2:#4e4560;--ink-3:#857b96;--line:#e3dcef;--line-3:#eee9f5;--panel:#fff;--panel-2:#f7f4fb;--acc:#6a3fd1;--pink:#c2187a;--crit:#c42b42;--good:#18794e;--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fff;background-image:radial-gradient(1200px 500px at 10% -10%,rgba(224,6,127,.07),transparent 60%),radial-gradient(900px 500px at 110% 0%,rgba(139,92,246,.09),transparent 60%);background-attachment:fixed;min-height:100vh}
+  .wrap{max-width:860px;margin:0 auto;padding:18px 14px calc(40px + env(safe-area-inset-bottom))}
+  h1{font-size:26px;letter-spacing:-.01em;margin:6px 0 2px}
+  .lede{color:var(--ink-3);font-size:14px;margin:0 0 14px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;box-shadow:0 8px 30px -22px rgba(80,40,120,.45)}
+  .pad{padding:16px}
+  .eyebrow{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);margin:0 0 8px}
+  input,select{font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px 12px;min-width:0;width:100%}
+  .save{display:grid;grid-template-columns:1fr;gap:8px}
+  @media (min-width:700px){.save{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) auto}}
+  .btn{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;min-height:44px;padding:0 15px;border-radius:10px;border:1px solid rgba(106,63,209,.45);color:var(--acc);background:rgba(106,63,209,.06);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;text-decoration:none;white-space:nowrap}
+  .btn.go{color:#fff;border-color:transparent;background:linear-gradient(180deg,#e0067f,#8b5cf6)}
+  .btn.ghost{border-color:var(--line);color:var(--ink-2);background:transparent}
+  .btn.sm{min-height:40px;padding:0 12px;font-size:10px}
+  .btn.wide{width:100%}
+  .btn.bad{color:var(--crit);border-color:rgba(196,43,66,.45);background:rgba(196,43,66,.05)}
+  .btn[disabled]{opacity:.45}
+  .msg{font-size:13.5px;margin-top:8px;color:var(--ink-2)}.msg.bad{color:var(--crit)}.msg.good{color:var(--good)}
+  h2{font-size:13px;font-family:var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2);margin:22px 2px 10px;font-weight:600}
+  .meals{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+  .rc{overflow:hidden;display:flex;flex-direction:column}
+  .rc .in{padding:12px 14px 14px;display:flex;flex-direction:column;flex:1}
+  .cover{position:relative;display:block;width:100%;aspect-ratio:16/9;background:linear-gradient(135deg,#fbe7f3,#ece6fb);overflow:hidden}
+  .cover img{width:100%;height:100%;object-fit:cover;display:block}
+  .cover .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(106,63,209,.65)}
+  .slot{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
+  .title{font-size:16.5px;font-weight:600;line-height:1.25;margin-top:4px}
+  .sub{font-size:12.5px;color:var(--ink-3);margin-top:3px;line-height:1.4}
+  .tag{display:inline-block;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;padding:3px 7px;border-radius:6px;border:1px solid rgba(214,4,122,.4);color:var(--pink);margin:6px 6px 0 0}
+  .tag.acc{color:var(--acc);border-color:rgba(106,63,209,.45)}
+  .acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+  .ibtn{min-width:44px;min-height:40px;border-radius:10px;border:1px solid var(--line-3);background:transparent;color:var(--ink-2);cursor:pointer;font-size:14px;padding:0 10px}
+  .ibtn[aria-pressed="true"]{color:var(--pink);border-color:rgba(214,4,122,.45);background:rgba(214,4,122,.05)}
+  .empty{color:var(--ink-3);font-size:14px;padding:22px 16px;text-align:center;border:1.5px dashed var(--line);border-radius:14px;background:rgba(255,255,255,.7)}
+  .bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+  .bar input{flex:1 1 200px;width:auto}.bar select{flex:0 1 210px;width:auto}
+  .note{border:1px solid rgba(139,92,246,.35);background:linear-gradient(90deg,rgba(224,6,127,.05),rgba(139,92,246,.07));border-radius:12px;padding:10px 12px;margin-top:10px;font-size:14px}
+  .photos{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+  .photos img{width:70px;height:70px;object-fit:cover;border-radius:8px;display:block}
+  details summary{cursor:pointer;min-height:40px;display:flex;align-items:center;font-size:13px;color:var(--ink-3)}
+  .sheet-bg{position:fixed;inset:0;background:rgba(40,20,50,.35);z-index:50;display:flex;align-items:flex-end;justify-content:center}
+  @media (min-width:700px){.sheet-bg{align-items:center}}
+  .sheet{background:#fff;width:min(560px,100%);max-height:88vh;overflow:auto;border-radius:18px 18px 0 0;padding:18px 18px calc(22px + env(safe-area-inset-bottom))}
+  @media (min-width:700px){.sheet{border-radius:18px}}
+  .sheet h3{margin:0 0 10px;font-size:18px}
+  .pick{display:flex;gap:10px;align-items:center;width:100%;text-align:left;min-height:56px;border:1px solid var(--line-3);border-radius:12px;background:transparent;padding:10px 12px;margin-top:8px;cursor:pointer;font:inherit;color:var(--ink)}
+  .foot{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap;margin-top:16px}
+  .toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translateX(-50%);background:#24142e;color:#fff;border-radius:12px;padding:12px 16px;z-index:60;font-size:14px;max-width:92vw}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .stop{max-width:460px;margin:18vh auto 0;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap" id="app"><div class="stop"><h1>Our Kitchen</h1><p class="lede">Loading…</p></div></div>
+<script>
+(function () {
+  'use strict';
+  var FN = 'https://moxdmsustizcbbuaszvn.supabase.co/functions/v1/kitchen-share';
+  var KEY = 'sb_publishable_LWiVNheqjjIOEyb12W9yhg_P7JIRiVz';   // public project key; it can't read anything by itself
+  var token = (location.hash.match(/[#&]t=([A-Za-z0-9_-]{32,80})/) || [])[1] || '';
+  var app = document.getElementById('app');
+  var data = null, err = '', q = '', filter = 'all', msg = null, busy = false, form = { title: '', url: '' }, toastT;
+
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function safe(u) { try { var x = new URL(u); return x.protocol === 'https:' || x.protocol === 'http:' ? String(u) : ''; } catch (e) { return ''; } }
+  function nice(iso) { if (!iso) return ''; var d = /^\d{4}-\d{2}-\d{2}$/.test(iso) ? new Date(iso + 'T12:00:00') : new Date(iso); return isNaN(d) ? '' : d.toLocaleDateString(undefined, { month: 'short', day: 'numeric' }); }
+  function label(p) { return { TikTok: 'Watch on TikTok', Instagram: 'Watch on Instagram', YouTube: 'Watch on YouTube' }[p] || 'Open original recipe'; }
+  function N() { return (data && data.names) || { mike: 'Mike', guest: 'Line' }; }
+  function call(op, body) {
+    return fetch(FN, { method: 'POST', headers: { 'content-type': 'application/json', apikey: KEY }, body: JSON.stringify(Object.assign({ t: token, op: op }, body || {})), cache: 'no-store', referrerPolicy: 'no-referrer' })
+      .then(function (r) { return r.json().catch(function () { return { error: 'Something went wrong.' }; }).then(function (j) { if (!r.ok && !j.error) j.error = 'Something went wrong.'; return j; }); }, function () { return { error: 'No connection. Check your internet and try again.', offline: true }; });
+  }
+  function toast(t) { var o = document.querySelector('.toast'); if (o) o.remove(); var d = document.createElement('div'); d.className = 'toast'; d.setAttribute('role', 'status'); d.textContent = t; document.body.appendChild(d); clearTimeout(toastT); toastT = setTimeout(function () { d.remove(); }, 4500); }
+  function load(quiet) {
+    if (!token) { err = 'This link is incomplete. Ask ' + 'Mike for the full Our Kitchen link.'; render(); return Promise.resolve(); }
+    return call('get').then(function (j) {
+      if (j.error) { if (!j.offline || !data) { err = j.error; data = j.offline ? data : null; } if (!quiet) render(); return; }
+      err = ''; data = j; render();
+    });
+  }
+  function byName(r) { return 'Added by ' + (r.addedBy === 'guest' ? N().guest : N().mike); }
+  function wantTag(r) { var n = N(); if (r.want.mike && r.want.guest) return '<span class="tag">Both want to try</span>'; if (r.want.guest) return '<span class="tag">You want to try</span>'; if (r.want.mike) return '<span class="tag">' + esc(n.mike) + ' wants to try</span>'; return ''; }
+  function cover(r) {
+    var img = (r.photos && r.photos[0] && r.photos[0].url) || r.thumb || '', u = safe(r.url);
+    var inner = img ? '<img src="' + esc(img) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">' : '<span class="ph">' + esc(r.platform || 'Recipe') + '</span>';
+    return u ? '<a class="cover" href="' + esc(u) + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(label(r.platform) + ': ' + r.title) + '">' + inner + '</a>' : '<div class="cover">' + inner + '</div>';
+  }
+  function watch(r, cls) { var u = safe(r.url); return u ? '<a class="btn ' + (cls || 'sm') + '" href="' + esc(u) + '" target="_blank" rel="noopener noreferrer">' + esc(label(r.platform)) + ' \u2197</a>' : ''; }
+  function rec(id) { return (data && data.recipes || []).filter(function (r) { return r.id === id; })[0]; }
+  function mySugg(slot) { return (data && data.suggestions || []).filter(function (s) { return s.slot === slot; })[0]; }
+
+  function mealCard(slot) {
+    var s = data.week.slots[slot], r = s && s.id ? rec(s.id) : null, sg = mySugg(slot), sr = sg && rec(sg.recipe);
+    var pending = sg ? '<div class="note">You suggested <b>' + esc(sr ? sr.title : 'a recipe') + '</b>. Waiting for ' + esc(N().mike) + '. <button class="btn sm ghost" data-a="unsugg" data-id="' + esc(sg.id) + '" style="margin-left:4px">Withdraw</button></div>' : '';
+    if (!r) return '<div class="card pad"><div class="slot">Meal ' + (slot + 1) + '</div><div class="title" style="color:var(--ink-3);font-weight:500">' + (s && s.private ? 'A recipe ' + esc(N().mike) + ' hasn\u2019t shared' : 'Not picked yet') + '</div>' + pending +
+      '<div class="acts"><button class="btn sm" data-a="suggest-slot" data-slot="' + slot + '">Suggest a meal</button></div></div>';
+    return '<div class="card rc">' + cover(r) + '<div class="in"><div class="slot">Meal ' + (slot + 1) + '</div><div class="title">' + esc(r.title) + '</div><div class="sub">' + esc(r.platform) + ' \u00b7 ' + esc(byName(r)) + '</div>' + pending +
+      '<div class="acts">' + watch(r, 'go wide') + '<button class="btn sm ghost" data-a="suggest-slot" data-slot="' + slot + '">Suggest a change</button></div></div></div>';
+  }
+  function list() {
+    var rs = (data.recipes || []).slice(), t = q.toLowerCase().trim();
+    rs = rs.filter(function (r) {
+      if (filter === 'mine') return r.want.guest; if (filter === 'his') return r.want.mike; if (filter === 'both') return r.want.mike && r.want.guest;
+      if (filter === 'new') return !r.cooked; if (filter === 'made') return r.cooked > 0; if (filter === 'added') return r.addedBy === 'guest';
+      return true;
+    });
+    if (t) rs = rs.filter(function (r) { return r.title.toLowerCase().indexOf(t) >= 0; });
+    return rs;
+  }
+  function render() {
+    var keep = document.activeElement && document.activeElement.id, sel = keep && document.activeElement.selectionStart;
+    if (document.getElementById('ok-title')) form = { title: document.getElementById('ok-title').value, url: document.getElementById('ok-url').value };
+    if (err && !data) { app.innerHTML = '<div class="stop"><h1>Our Kitchen</h1><p class="lede">' + esc(err) + '</p></div>'; return; }
+    if (!data) return;
+    var n = N(), rs = list();
+    var opts = [['all', 'All recipes'], ['mine', 'I want to try'], ['his', n.mike + ' wants to try'], ['both', 'We both want to try'], ['new', 'Not made yet'], ['made', 'Made before'], ['added', 'Added by me']]
+      .map(function (o) { return '<option value="' + o[0] + '"' + (filter === o[0] ? ' selected' : '') + '>' + esc(o[1]) + '</option>'; }).join('');
+    app.innerHTML = '<h1>Our Kitchen</h1><p class="lede">' + esc(n.mike) + ' &amp; ' + esc(n.guest) + '\u2019s recipes</p>' +
+      (err ? '<div class="msg bad">' + esc(err) + '</div>' : '') +
+      '<div class="card pad"><div class="eyebrow">Save a recipe</div><form class="save" id="ok-form" novalidate>' +
+      '<label class="sr" for="ok-title">Meal name</label><input id="ok-title" maxlength="140" autocomplete="off" placeholder="Meal name" value="' + esc(form.title) + '">' +
+      '<label class="sr" for="ok-url">Recipe link</label><input id="ok-url" type="url" inputmode="url" autocomplete="off" placeholder="TikTok, Instagram, YouTube or website link" value="' + esc(form.url) + '">' +
+      '<button class="btn go" type="submit"' + (busy ? ' disabled' : '') + '>Save recipe</button></form>' + (msg ? '<div class="msg ' + esc(msg.c) + '" role="status">' + esc(msg.t) + '</div>' : '') + '</div>' +
+      '<h2>This week</h2><div class="meals">' + mealCard(0) + mealCard(1) + '</div>' +
+      '<div class="sub" style="margin:8px 2px 0">Suggestions go to ' + esc(n.mike) + ', who confirms them.</div>' +
+      '<h2>Recipes (' + data.recipes.length + ')</h2>' +
+      '<div class="bar"><input type="search" id="ok-q" placeholder="Search by meal name" value="' + esc(q) + '" autocomplete="off"><select id="ok-f" aria-label="Show">' + opts + '</select></div>' +
+      (rs.length ? '<div class="grid">' + rs.map(function (r) {
+        var mine = r.addedBy === 'guest';
+        return '<div class="card rc">' + cover(r) + '<div class="in"><div class="title">' + esc(r.title) + '</div>' +
+          '<div class="sub">' + esc(r.platform) + ' \u00b7 ' + esc(byName(r)) + ' \u00b7 ' + esc(nice(r.createdAt)) + '</div>' +
+          (r.cooked ? '<div class="sub">Made ' + r.cooked + '\u00d7 \u00b7 last ' + esc(nice(r.lastCooked)) + '</div>' : '') +
+          '<div>' + wantTag(r) + '</div>' +
+          (r.photos && r.photos.length ? '<div class="photos">' + r.photos.slice(0, 4).map(function (p) { return '<img src="' + esc(p.url) + '" alt="Meal photo" loading="lazy">'; }).join('') + '</div>' : '') +
+          '<div class="acts">' + watch(r) +
+          '<button class="ibtn" data-a="want" data-id="' + esc(r.id) + '" aria-pressed="' + !!r.want.guest + '" aria-label="' + (r.want.guest ? 'Remove from want to try' : 'I want to try this') + '">\u2665</button>' +
+          '<button class="btn sm ghost" data-a="suggest" data-id="' + esc(r.id) + '">Suggest</button></div>' +
+          (mine ? '<details><summary>Edit or remove</summary><div class="acts" style="padding-top:4px"><button class="btn sm ghost" data-a="rename" data-id="' + esc(r.id) + '">Rename</button><button class="btn sm ghost" data-a="relink" data-id="' + esc(r.id) + '">Change link</button><button class="btn sm bad" data-a="remove" data-id="' + esc(r.id) + '">Remove</button></div></details>' : '') +
+          '</div></div>';
+      }).join('') + '</div>' : '<div class="empty">' + (data.recipes.length ? 'No recipe matches.' : 'No shared recipes yet. Save the first one above.') + '</div>');
+    if (keep && document.getElementById(keep)) { var el = document.getElementById(keep); el.focus({ preventScroll: true }); try { if (sel != null) el.setSelectionRange(sel, sel); } catch (e) {} }
+  }
+  function sheet(html, ready) {
+    close(); var bg = document.createElement('div'); bg.className = 'sheet-bg'; bg.id = 'sheet';
+    bg.innerHTML = '<div class="sheet" role="dialog" aria-modal="true">' + html + '</div>';
+    bg.onclick = function (e) { if (e.target === bg || e.target.closest('[data-close]')) close(); };
+    document.body.appendChild(bg); ready && ready(bg.querySelector('.sheet'));
+  }
+  function close() { var s = document.getElementById('sheet'); if (s) s.remove(); }
+  function after(j, okText) { if (j.error) { toast(j.error); return false; } if (okText) toast(okText); return load(true); }
+
+  function suggestFor(id) {
+    var r = rec(id); if (!r) return;
+    var b = function (i) { var s = data.week.slots[i], cur = s && s.id ? rec(s.id) : null; return '<button class="pick" data-slot="' + i + '"><span><b>Meal ' + (i + 1) + '</b><div class="sub">' + (cur ? 'Now: ' + esc(cur.title) : s && s.private ? 'Now: a recipe not shared' : 'Not picked yet') + '</div></span></button>'; };
+    sheet('<h3>Suggest ' + esc(r.title) + '</h3><div class="sub">For which meal? ' + esc(N().mike) + ' gets a notice and confirms it.</div>' + b(0) + b(1) + '<div class="foot"><button class="btn ghost" data-close>Cancel</button></div>', function (el) {
+      el.querySelectorAll('[data-slot]').forEach(function (x) { x.onclick = function () { close(); call('suggest', { id: id, slot: Number(x.dataset.slot) }).then(function (j) { after(j, 'Suggestion sent to ' + N().mike + '.'); }); }; });
+    });
+  }
+  function pickFor(slot) {
+    var rs = data.recipes.slice().sort(function (a, b) { return (b.want.guest + b.want.mike) - (a.want.guest + a.want.mike); });
+    sheet('<h3>Suggest meal ' + (slot + 1) + '</h3><input type="search" id="pk-q" placeholder="Search by meal name" autocomplete="off"><div id="pk-l"></div><div class="foot"><button class="btn ghost" data-close>Cancel</button></div>', function (el) {
+      function draw(t) {
+        t = (t || '').toLowerCase();
+        var f = rs.filter(function (r) { return !t || r.title.toLowerCase().indexOf(t) >= 0; });
+        el.querySelector('#pk-l').innerHTML = f.length ? f.map(function (r) { return '<button class="pick" data-id="' + esc(r.id) + '"><span><b>' + esc(r.title) + '</b><div class="sub">' + esc(r.platform) + '</div>' + wantTag(r) + '</span></button>'; }).join('') : '<div class="sub" style="margin-top:10px">' + (rs.length ? 'No recipe matches.' : 'No shared recipes yet.') + '</div>';
+        el.querySelectorAll('[data-id]').forEach(function (x) { x.onclick = function () { close(); call('suggest', { id: x.dataset.id, slot: slot }).then(function (j) { after(j, 'Suggestion sent to ' + N().mike + '.'); }); }; });
+      }
+      draw(''); el.querySelector('#pk-q').oninput = function (e) { draw(e.target.value); };
+    });
+  }
+  function ask(title, value, type, cb) {
+    sheet('<h3>' + esc(title) + '</h3><input id="ask-v" ' + (type === 'url' ? 'type="url" inputmode="url"' : 'maxlength="140"') + ' value="' + esc(value) + '" autocomplete="off"><div class="foot"><button class="btn ghost" data-close>Cancel</button><button class="btn go" id="ask-ok">Save</button></div>', function (el) {
+      var i = el.querySelector('#ask-v'); i.focus(); el.querySelector('#ask-ok').onclick = function () { var v = i.value.trim(); if (!v) { i.focus(); return; } close(); cb(v); };
+    });
+  }
+
+  document.addEventListener('submit', function (e) {
+    if (e.target.id !== 'ok-form') return; e.preventDefault();
+    var t = document.getElementById('ok-title').value.trim(), u = document.getElementById('ok-url').value.trim();
+    if (!t || !u) { msg = { t: !t && !u ? 'Add the meal name and paste its link.' : !t ? 'Add the meal name.' : 'Paste the recipe link.', c: 'bad' }; render(); return; }
+    busy = true; msg = null; render();
+    call('add', { title: t, url: u }).then(function (j) {
+      busy = false;
+      if (j.error) { msg = { t: j.error, c: 'bad' }; render(); return; }
+      if (j.dup) { msg = { t: j.title ? 'Already saved as \u201c' + j.title + '\u201d.' : 'That link is already saved.', c: '' }; form = { title: '', url: '' }; render(); return; }
+      form = { title: '', url: '' }; msg = { t: 'Saved ' + t + '. ' + N().mike + ' sees it too.', c: 'good' };
+      document.getElementById('ok-title').value = ''; document.getElementById('ok-url').value = '';
+      load(true);
+    });
+  });
+  document.addEventListener('input', function (e) { if (e.target.id === 'ok-q') { q = e.target.value; render(); } });
+  document.addEventListener('change', function (e) { if (e.target.id === 'ok-f') { filter = e.target.value; render(); } });
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-a]'); if (!b || !data) return;
+    var a = b.dataset.a, id = b.dataset.id, r = id && rec(id);
+    if (a === 'want' && r) { r.want.guest = !r.want.guest; render(); call('want', { id: id, on: r.want.guest }).then(function (j) { if (j.error) { r.want.guest = !r.want.guest; render(); toast(j.error); } }); }
+    if (a === 'suggest') suggestFor(id);
+    if (a === 'suggest-slot') pickFor(Number(b.dataset.slot));
+    if (a === 'unsugg') call('unsuggest', { id: id }).then(function (j) { after(j, 'Suggestion withdrawn.'); });
+    if (a === 'rename' && r) ask('Rename', r.title, 'text', function (v) { call('rename', { id: id, title: v }).then(function (j) { after(j, 'Renamed.'); }); });
+    if (a === 'relink' && r) ask('Change link', r.url, 'url', function (v) { call('relink', { id: id, url: v }).then(function (j) { after(j, 'Link updated.'); }); });
+    if (a === 'remove' && r) sheet('<h3>Remove ' + esc(r.title) + '?</h3><div class="sub">It leaves Our Kitchen for both of you.</div><div class="foot"><button class="btn ghost" data-close>Cancel</button><button class="btn bad" id="rm-ok">Remove</button></div>', function (el) { el.querySelector('#rm-ok').onclick = function () { close(); call('remove', { id: id }).then(function (j) { after(j, 'Removed.'); }); }; });
+  });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+  /* Keep in step with Mike: refresh every 20 seconds while the page is open, and when you come back to it. */
+  setInterval(function () { if (document.visibilityState === 'visible' && !document.getElementById('sheet')) load(true); }, 20000);
+  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') load(true); });
+  load();
+})();
+</script>
+</body>
+</html>
