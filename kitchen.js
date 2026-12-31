@@ -9,7 +9,7 @@
      klines/<planId>__<key> one optional grocery line for ONE week (have / removed / note / extras) → every week starts fresh
      kcooks/<id>            one time you cooked a recipe: date, optional stars, again, notes, photos (+ name and link copied)
      kguest/<recipeId>      Line's "want to try" mark (written only by the share function)
-     ksugg/<id>             Line's suggestion for a meal; waits for you (written by the share function)
+     ksugg/<id>             Line's meal changes (kind "set": a notice with Undo) and older suggestions (written by the share function)
      kshare/link            your Our Kitchen link: the code, its hash (what the server checks), on/off
      state/kitchen          which week is active, and Kitchen settings (names, sharing default, grocery target)
    Older recipes may still carry fields from the earlier "recipe reading" version (source, partial, steps, creator):
@@ -273,7 +273,9 @@
   function imgOf(r) {
     var p = coverPath(r), u = p ? photoUrl(p) : '';
     if (u) return { url: u, own: true };
-    var y = ytThumb(r.key); return y ? { url: y, own: false } : null;
+    var y = ytThumb(r.key); if (y) return { url: y, own: false };
+    var w = r.platform === 'Website' && /^https:\/\//.test(String(r.thumb || '')) ? r.thumb : '';
+    return w ? { url: w, own: false } : null;
   }
   function coverHtml(r) {
     var im = imgOf(r), w = safeUrl(r.url);
@@ -394,9 +396,17 @@
     var r = { id: 'r' + rid(), url: c.url, key: c.key, platform: c.platform, title: t, ingredients: [], notes: '', favorite: false, archived: false,
       shared: settings().shareNew !== false, addedBy: 'mike', want: {}, createdAt: nowIso(), version: 1 };
     recipes = recipes.concat([r]); render.form = { name: '', link: '' }; render.keepForm = true;
-    saveRecipe(r).then(function () { say('Saved ' + t + '.', 'good'); }, function () { recipes = recipes.filter(function (x) { return x.id !== r.id; }); render.form = { name: t, link: raw }; render.keepForm = true; say('Couldn\u2019t save. Check your connection and try again.', 'bad'); })
+    saveRecipe(r).then(function () { say('Saved ' + t + '.', 'good'); fetchThumb(r.id); }, function () { recipes = recipes.filter(function (x) { return x.id !== r.id; }); render.form = { name: t, link: raw }; render.keepForm = true; say('Couldn\u2019t save. Check your connection and try again.', 'bad'); })
       .then(function () { setTimeout(function () { delete creating[c.key]; }, 1500); });
     render.keepForm = true; render();
+  }
+  /* Recipe websites publish their own picture; a small server function reads it (no AI). TikTok/Instagram don't share one. */
+  function fetchThumb(id) {
+    var r = recipe(id); if (!r || r.platform !== 'Website' || !window.AuraCloud || !window.AuraCloud.invoke) return;
+    window.AuraCloud.invoke('kitchen-meta', { url: r.url }).then(function (res) {
+      var cur = recipe(id); if (!cur || cur.url !== r.url || cur.thumb) return;
+      if (res && res.ok && res.thumb && /^https:\/\//.test(res.thumb)) patchRecipe(id, { thumb: res.thumb });
+    }, function () {});
   }
   function focusLater(id) { setTimeout(function () { var x = $(id); if (x) x.focus(); }, 30); }
 
@@ -425,6 +435,10 @@
   }
 
   /* ---------- Line's suggestions ---------- */
+  function setText(s) {
+    var r = recipe(s.recipe), f = s.from && recipe(s.from);
+    return '<b>' + esc(names().guest) + '</b> set Meal ' + (s.slot + 1) + ' to <b>' + esc(r ? r.title || 'a recipe' : 'a recipe') + '</b>' + (s.from ? ' (was ' + esc(f ? f.title || 'another recipe' : 'a removed recipe') + ')' : '') + '.';
+  }
   function suggText(s) {
     var r = recipe(s.recipe), plan = activePlan(), cur = plan && plan.slots ? recipe(plan.slots[s.slot]) : null;
     return '<b>' + esc(names().guest) + '</b> suggests <b>' + esc(r ? r.title || 'a recipe' : 'a recipe') + '</b> for Meal ' + (s.slot + 1) + (cur ? ' instead of ' + esc(cur.title || 'the current one') : '') + '.';
@@ -433,6 +447,10 @@
     var ss = openSugg(); if (!ss.length) return '';
     return ss.map(function (s) {
       var r = recipe(s.recipe);
+      if (s.kind === 'set') return '<div class="k-note-card" data-sugg="' + esc(s.id) + '"><div class="t">' + setText(s) + '</div><div class="k-acts" style="margin-top:8px">' +
+        '<button class="k-btn sm go" data-k="sugg-seen" data-id="' + esc(s.id) + '">OK</button>' +
+        '<button class="k-btn sm ghost" data-k="sugg-undo" data-id="' + esc(s.id) + '">Undo</button>' + (r ? watchBtn(r, 'sm ghost') : '') +
+        (where === 'today' ? '<button class="k-btn sm ghost" data-k="open-kitchen">Open Kitchen</button>' : '') + '</div></div>';
       return '<div class="k-note-card" data-sugg="' + esc(s.id) + '"><div class="t">' + suggText(s) + '</div><div class="k-acts" style="margin-top:8px">' +
         '<button class="k-btn sm go" data-k="sugg-ok" data-id="' + esc(s.id) + '">Accept</button>' +
         '<button class="k-btn sm ghost" data-k="sugg-no" data-id="' + esc(s.id) + '">Dismiss</button>' + (r ? watchBtn(r, 'sm ghost') : '') +
@@ -440,6 +458,12 @@
     }).join('');
   }
   function closeSugg(s, status) { var d = Object.assign({}, s, { status: status, closedAt: nowIso() }); delete d.id; sugg = sugg.map(function (x) { return x.id === s.id ? Object.assign({ id: s.id }, d) : x; }); render(); return DB.doc('ksugg/' + s.id).set(d); }
+  function undoSet(s) {
+    var plan = activePlan();
+    if (!plan || plan.id !== s.plan || (plan.slots || [])[s.slot] !== s.recipe) { closeSugg(s, 'seen'); toast('Meal ' + (s.slot + 1) + ' has changed since, so there\u2019s nothing to undo.'); return; }
+    var from = s.from && recipe(s.from) ? s.from : null;
+    putInWeek(from, s.slot, true).then(function (ok) { if (ok) { closeSugg(s, 'undone'); toast('Meal ' + (s.slot + 1) + ' is back to ' + (from ? (recipe(from).title || 'the previous recipe') : 'empty') + '.'); } });
+  }
   function acceptSugg(s) {
     var r = recipe(s.recipe);
     if (!r || r.deleted) { closeSugg(s, 'dismissed'); toast('That recipe was removed, so the suggestion was dismissed.'); return; }
@@ -547,7 +571,7 @@
       '<label for="k-d-add">Add ingredients \u2014 a comma list or one per line</label><textarea id="k-d-add" style="min-height:60px" placeholder="Chicken breast, paprika, garlic powder, heavy cream, parmesan and penne"></textarea>' +
       '<div style="margin-top:6px"><button class="k-btn sm" type="button" data-k="d-parse">Add these</button></div></details>' +
       (hist ? '<details class="k-fold" open><summary>Cooking history (' + st.n + ')</summary>' + hist + '</details>' : '') +
-      '<details class="k-fold"><summary>Archive or delete</summary><div class="k-acts" style="margin-top:4px"><button class="k-btn sm ghost" data-k="d-arch">' + (r0.archived ? 'Unarchive' : 'Archive') + '</button><button class="k-btn sm bad" data-k="d-del">Delete</button></div></details>' +
+      '<div class="k-acts" style="margin-top:16px"><button class="k-btn sm ghost" data-k="d-arch">' + (r0.archived ? 'Unarchive' : 'Archive') + '</button><button class="k-btn sm bad" data-k="d-del">Delete recipe</button></div>' +
       '<div class="k-foot"><button class="k-btn ghost" data-k="close">Close</button><button class="k-btn go" data-k="d-save">Save changes</button></div>',
       function (el) {
         function sync() { el.querySelectorAll('[data-ing]').forEach(function (x) { var i = ings[Number(x.dataset.ing)]; if (i) i[x.dataset.f] = x.value; }); }
@@ -567,7 +591,7 @@
             var c = checkLink(rawUrl); if (c.err) { el.querySelector('#k-d-url').focus(); toast(c.err); return; }
             var dup = live().filter(function (x) { return x.key === c.key && x.id !== id; })[0];
             if (dup) { toast('That link is already saved as ' + (dup.title || 'another recipe') + '.'); return; }
-            patch.url = c.url; patch.key = c.key; patch.platform = c.platform;
+            patch.url = c.url; patch.key = c.key; patch.platform = c.platform; patch.thumb = ''; patch.relinked = true;
           }
           patch.title = t; patch.notes = el.querySelector('#k-d-notes').value.slice(0, 4000);
           patch.favorite = el.querySelector('#k-d-fav').checked;
@@ -575,7 +599,8 @@
           if (cur.addedBy !== 'guest') patch.shared = el.querySelector('#k-d-shared').checked;
           patch.ingredients = ings.filter(function (i) { return canon(i.name); }).map(function (i) { return { id: i.id || rid(), name: String(i.name).trim().slice(0, 120), amount: String(i.amount || '').trim().slice(0, 40), src: 'mike' }; });
           var b = el.querySelector('[data-k="d-save"]'); b.disabled = true;
-          patchRecipe(id, patch).then(function () { closeSheet(); toast('Saved.'); }, function () { b.disabled = false; toast('Couldn\u2019t save. Try again.'); });
+          var relinked = patch.relinked; delete patch.relinked;
+          patchRecipe(id, patch).then(function () { closeSheet(); toast('Saved.'); if (relinked) fetchThumb(id); }, function () { b.disabled = false; toast('Couldn\u2019t save. Try again.'); });
         };
       }, true);
   }
@@ -819,7 +844,8 @@
           (r.archived || inWeek ? '' : '<button class="k-btn sm ghost" data-k="toweek" data-id="' + esc(r.id) + '">' + (s.n ? 'Make again' : 'Add to this week') + '</button>') +
           '<button class="k-ibtn" data-k="want" data-id="' + esc(r.id) + '" aria-pressed="' + w.mike + '" aria-label="' + (w.mike ? 'Remove from my want to try' : 'I want to try this') + '" title="Want to try">\u2665</button>' +
           '<button class="k-ibtn" data-k="fav" data-id="' + esc(r.id) + '" aria-pressed="' + !!r.favorite + '" aria-label="' + (r.favorite ? 'Remove from favorites' : 'Add to favorites') + '" title="Favorite">' + (r.favorite ? '\u2605' : '\u2606') + '</button>' +
-          '<button class="k-ibtn" data-k="detail" data-id="' + esc(r.id) + '" aria-label="Details and edit" title="Details">\u22ef</button></div></div></div>';
+          '<button class="k-ibtn" data-k="detail" data-id="' + esc(r.id) + '" aria-label="Details and edit" title="Details">\u22ef</button>' +
+          '<button class="k-ibtn" data-k="del" data-id="' + esc(r.id) + '" aria-label="Delete ' + esc(r.title || 'recipe') + '" title="Delete">\ud83d\uddd1</button></div></div></div>';
       }).join('') + '</div>' : '<div class="empty">' + (live().length ? 'No recipe matches.' : 'No recipes yet. Add a meal name and its link at the top.') + '</div>');
   }
   function historyHtml() {
@@ -904,7 +930,7 @@
   document.addEventListener('click', function (e) {
     var tc = e.target.closest('#k-todaycard [data-k="open"],#k-todaycard [data-k="open-kitchen"]'); if (tc) { view = 'week'; goKitchen(); return; }
     var sb = e.target.closest('#k-todaycard [data-k^="sugg-"],#v-kitchen [data-k^="sugg-"]');
-    if (sb) { var s = sugg.filter(function (x) { return x.id === sb.dataset.id; })[0]; if (s) { if (sb.dataset.k === 'sugg-ok') acceptSugg(s); else closeSugg(s, 'dismissed').then(function () { toast('Suggestion dismissed.'); }); } return; }
+    if (sb) { var s = sugg.filter(function (x) { return x.id === sb.dataset.id; })[0]; if (s) { var sk = sb.dataset.k; if (sk === 'sugg-ok') acceptSugg(s); else if (sk === 'sugg-undo') undoSet(s); else if (sk === 'sugg-seen') closeSugg(s, 'seen'); else closeSugg(s, 'dismissed').then(function () { toast('Suggestion dismissed.'); }); } return; }
     if (e.target.closest('[data-k="close"]') && e.target.closest('.k-sheet')) { closeSheet(); return; }
     var b = e.target.closest('#v-kitchen [data-k]'); if (!b) return;
     var k = b.dataset.k, plan = activePlan(), id = b.dataset.id, r = id && recipe(id);
@@ -912,6 +938,7 @@
     if (k === 'hview') { histView = b.dataset.v; render(); return; }
     if (k === 'pick') { sheetPick(Number(b.dataset.slot)); return; }
     if (k === 'detail' && r) { sheetDetail(r.id); return; }
+    if (k === 'del' && r) { deleteRecipe(r.id); return; }
     if ((k === 'toweek' || k === 'again') && r) { addToWeek(r.id); return; }
     if (k === 'cooked' && r) { sheetCook(r.id); return; }
     if (k === 'cook-edit') { var c = cooks.filter(function (x) { return x.id === b.dataset.cook; })[0]; if (c) sheetCook(c.recipe, c); return; }

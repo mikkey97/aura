@@ -104,15 +104,14 @@
   }
   function watch(r, cls) { var u = safe(r.url); return u ? '<a class="btn ' + (cls || 'sm') + '" href="' + esc(u) + '" target="_blank" rel="noopener noreferrer">' + esc(label(r.platform)) + ' \u2197</a>' : ''; }
   function rec(id) { return (data && data.recipes || []).filter(function (r) { return r.id === id; })[0]; }
-  function mySugg(slot) { return (data && data.suggestions || []).filter(function (s) { return s.slot === slot; })[0]; }
+  function inWeek(id) { return data.week.slots.some(function (s) { return s && s.id === id; }); }
 
   function mealCard(slot) {
-    var s = data.week.slots[slot], r = s && s.id ? rec(s.id) : null, sg = mySugg(slot), sr = sg && rec(sg.recipe);
-    var pending = sg ? '<div class="note">You suggested <b>' + esc(sr ? sr.title : 'a recipe') + '</b>. Waiting for ' + esc(N().mike) + '. <button class="btn sm ghost" data-a="unsugg" data-id="' + esc(sg.id) + '" style="margin-left:4px">Withdraw</button></div>' : '';
-    if (!r) return '<div class="card pad"><div class="slot">Meal ' + (slot + 1) + '</div><div class="title" style="color:var(--ink-3);font-weight:500">' + (s && s.private ? 'A recipe ' + esc(N().mike) + ' hasn\u2019t shared' : 'Not picked yet') + '</div>' + pending +
-      '<div class="acts"><button class="btn sm" data-a="suggest-slot" data-slot="' + slot + '">Suggest a meal</button></div></div>';
-    return '<div class="card rc">' + cover(r) + '<div class="in"><div class="slot">Meal ' + (slot + 1) + '</div><div class="title">' + esc(r.title) + '</div><div class="sub">' + esc(r.platform) + ' \u00b7 ' + esc(byName(r)) + '</div>' + pending +
-      '<div class="acts">' + watch(r, 'go wide') + '<button class="btn sm ghost" data-a="suggest-slot" data-slot="' + slot + '">Suggest a change</button></div></div></div>';
+    var s = data.week.slots[slot], r = s && s.id ? rec(s.id) : null;
+    if (!r) return '<div class="card pad"><div class="slot">Meal ' + (slot + 1) + '</div><div class="title" style="color:var(--ink-3);font-weight:500">' + (s && s.private ? 'A recipe ' + esc(N().mike) + ' hasn\u2019t shared' : 'Not picked yet') + '</div>' +
+      '<div class="acts"><button class="btn sm" data-a="pick-slot" data-slot="' + slot + '">' + (s && s.private ? 'Change meal' : 'Pick a meal') + '</button></div></div>';
+    return '<div class="card rc">' + cover(r) + '<div class="in"><div class="slot">Meal ' + (slot + 1) + '</div><div class="title">' + esc(r.title) + '</div><div class="sub">' + esc(r.platform) + ' \u00b7 ' + esc(byName(r)) + '</div>' +
+      '<div class="acts">' + watch(r, 'go wide') + '<button class="btn sm ghost" data-a="pick-slot" data-slot="' + slot + '">Change meal</button></div></div></div>';
   }
   function list() {
     var rs = (data.recipes || []).slice(), t = q.toLowerCase().trim();
@@ -139,7 +138,7 @@
       '<label class="sr" for="ok-url">Recipe link</label><input id="ok-url" type="url" inputmode="url" autocomplete="off" placeholder="TikTok, Instagram, YouTube or website link" value="' + esc(form.url) + '">' +
       '<button class="btn go" type="submit"' + (busy ? ' disabled' : '') + '>Save recipe</button></form>' + (msg ? '<div class="msg ' + esc(msg.c) + '" role="status">' + esc(msg.t) + '</div>' : '') + '</div>' +
       '<h2>This week</h2><div class="meals">' + mealCard(0) + mealCard(1) + '</div>' +
-      '<div class="sub" style="margin:8px 2px 0">Suggestions go to ' + esc(n.mike) + ', who confirms them.</div>' +
+      '<div class="sub" style="margin:8px 2px 0">Two meals for lunch and dinner. Changes show up for ' + esc(n.mike) + ' right away.</div>' +
       '<h2>Recipes (' + data.recipes.length + ')</h2>' +
       '<div class="bar"><input type="search" id="ok-q" placeholder="Search by meal name" value="' + esc(q) + '" autocomplete="off"><select id="ok-f" aria-label="Show">' + opts + '</select></div>' +
       (rs.length ? '<div class="grid">' + rs.map(function (r) {
@@ -147,11 +146,11 @@
         return '<div class="card rc">' + cover(r) + '<div class="in"><div class="title">' + esc(r.title) + '</div>' +
           '<div class="sub">' + esc(r.platform) + ' \u00b7 ' + esc(byName(r)) + ' \u00b7 ' + esc(nice(r.createdAt)) + '</div>' +
           (r.cooked ? '<div class="sub">Made ' + r.cooked + '\u00d7 \u00b7 last ' + esc(nice(r.lastCooked)) + '</div>' : '') +
-          '<div>' + wantTag(r) + '</div>' +
+          '<div>' + wantTag(r) + (inWeek(r.id) ? '<span class="tag acc">This week</span>' : '') + '</div>' +
           (r.photos && r.photos.length ? '<div class="photos">' + r.photos.slice(0, 4).map(function (p) { return '<img src="' + esc(p.url) + '" alt="Meal photo" loading="lazy">'; }).join('') + '</div>' : '') +
           '<div class="acts">' + watch(r) +
           '<button class="ibtn" data-a="want" data-id="' + esc(r.id) + '" aria-pressed="' + !!r.want.guest + '" aria-label="' + (r.want.guest ? 'Remove from want to try' : 'I want to try this') + '">\u2665</button>' +
-          '<button class="btn sm ghost" data-a="suggest" data-id="' + esc(r.id) + '">Suggest</button></div>' +
+          (inWeek(r.id) ? '' : '<button class="btn sm ghost" data-a="toweek" data-id="' + esc(r.id) + '">Add to this week</button>') + '</div>' +
           (mine ? '<details><summary>Edit or remove</summary><div class="acts" style="padding-top:4px"><button class="btn sm ghost" data-a="rename" data-id="' + esc(r.id) + '">Rename</button><button class="btn sm ghost" data-a="relink" data-id="' + esc(r.id) + '">Change link</button><button class="btn sm bad" data-a="remove" data-id="' + esc(r.id) + '">Remove</button></div></details>' : '') +
           '</div></div>';
       }).join('') + '</div>' : '<div class="empty">' + (data.recipes.length ? 'No recipe matches.' : 'No shared recipes yet. Save the first one above.') + '</div>');
@@ -166,21 +165,30 @@
   function close() { var s = document.getElementById('sheet'); if (s) s.remove(); }
   function after(j, okText) { if (j.error) { toast(j.error); return false; } if (okText) toast(okText); return load(true); }
 
-  function suggestFor(id) {
+  /* Put a shared recipe in Meal 1 or Meal 2. The server refuses if the week changed since this page last loaded. */
+  function setMeal(id, slot) {
+    return call('set', { id: id, slot: slot, rev: data.week.rev }).then(function (j) {
+      if (j.changed) { toast('This week just changed. Here\u2019s the latest \u2014 try again.'); return load(true); }
+      return after(j, (rec(id) ? rec(id).title : 'It') + ' is now Meal ' + (slot + 1) + '.');
+    });
+  }
+  function toWeek(id) {
     var r = rec(id); if (!r) return;
-    var b = function (i) { var s = data.week.slots[i], cur = s && s.id ? rec(s.id) : null; return '<button class="pick" data-slot="' + i + '"><span><b>Meal ' + (i + 1) + '</b><div class="sub">' + (cur ? 'Now: ' + esc(cur.title) : s && s.private ? 'Now: a recipe not shared' : 'Not picked yet') + '</div></span></button>'; };
-    sheet('<h3>Suggest ' + esc(r.title) + '</h3><div class="sub">For which meal? ' + esc(N().mike) + ' gets a notice and confirms it.</div>' + b(0) + b(1) + '<div class="foot"><button class="btn ghost" data-close>Cancel</button></div>', function (el) {
-      el.querySelectorAll('[data-slot]').forEach(function (x) { x.onclick = function () { close(); call('suggest', { id: id, slot: Number(x.dataset.slot) }).then(function (j) { after(j, 'Suggestion sent to ' + N().mike + '.'); }); }; });
+    var free = data.week.slots[0] ? (data.week.slots[1] ? -1 : 1) : 0;
+    if (free >= 0) { setMeal(id, free); return; }
+    var b = function (i) { var s = data.week.slots[i], cur = s && s.id ? rec(s.id) : null; return '<button class="pick" data-slot="' + i + '"><span><b>Meal ' + (i + 1) + '</b><div class="sub">Now: ' + (cur ? esc(cur.title) : 'a recipe not shared') + '</div></span></button>'; };
+    sheet('<h3>Add ' + esc(r.title) + ' to this week</h3><div class="sub">Both meals are picked. Which one should it replace? The other recipe stays in the collection.</div>' + b(0) + b(1) + '<div class="foot"><button class="btn ghost" data-close>Cancel</button></div>', function (el) {
+      el.querySelectorAll('[data-slot]').forEach(function (x) { x.onclick = function () { close(); setMeal(id, Number(x.dataset.slot)); }; });
     });
   }
   function pickFor(slot) {
-    var rs = data.recipes.slice().sort(function (a, b) { return (b.want.guest + b.want.mike) - (a.want.guest + a.want.mike); });
-    sheet('<h3>Suggest meal ' + (slot + 1) + '</h3><input type="search" id="pk-q" placeholder="Search by meal name" autocomplete="off"><div id="pk-l"></div><div class="foot"><button class="btn ghost" data-close>Cancel</button></div>', function (el) {
+    var other = data.week.slots[1 - slot], rs = data.recipes.filter(function (r) { return !(other && other.id === r.id); }).sort(function (a, b) { return (b.want.guest + b.want.mike) - (a.want.guest + a.want.mike); });
+    sheet('<h3>Pick meal ' + (slot + 1) + '</h3><input type="search" id="pk-q" placeholder="Search by meal name" autocomplete="off"><div id="pk-l"></div><div class="foot"><button class="btn ghost" data-close>Cancel</button></div>', function (el) {
       function draw(t) {
         t = (t || '').toLowerCase();
         var f = rs.filter(function (r) { return !t || r.title.toLowerCase().indexOf(t) >= 0; });
-        el.querySelector('#pk-l').innerHTML = f.length ? f.map(function (r) { return '<button class="pick" data-id="' + esc(r.id) + '"><span><b>' + esc(r.title) + '</b><div class="sub">' + esc(r.platform) + '</div>' + wantTag(r) + '</span></button>'; }).join('') : '<div class="sub" style="margin-top:10px">' + (rs.length ? 'No recipe matches.' : 'No shared recipes yet.') + '</div>';
-        el.querySelectorAll('[data-id]').forEach(function (x) { x.onclick = function () { close(); call('suggest', { id: x.dataset.id, slot: slot }).then(function (j) { after(j, 'Suggestion sent to ' + N().mike + '.'); }); }; });
+        el.querySelector('#pk-l').innerHTML = f.length ? f.map(function (r) { return '<button class="pick" data-id="' + esc(r.id) + '"><span><b>' + esc(r.title) + '</b><div class="sub">' + esc(r.platform) + '</div>' + wantTag(r) + '</span></button>'; }).join('') : '<div class="sub" style="margin-top:10px">' + (rs.length ? 'No recipe matches.' : 'No shared recipes yet. Save one first.') + '</div>';
+        el.querySelectorAll('[data-id]').forEach(function (x) { x.onclick = function () { close(); setMeal(x.dataset.id, slot); }; });
       }
       draw(''); el.querySelector('#pk-q').oninput = function (e) { draw(e.target.value); };
     });
@@ -211,9 +219,8 @@
     var b = e.target.closest('[data-a]'); if (!b || !data) return;
     var a = b.dataset.a, id = b.dataset.id, r = id && rec(id);
     if (a === 'want' && r) { r.want.guest = !r.want.guest; render(); call('want', { id: id, on: r.want.guest }).then(function (j) { if (j.error) { r.want.guest = !r.want.guest; render(); toast(j.error); } }); }
-    if (a === 'suggest') suggestFor(id);
-    if (a === 'suggest-slot') pickFor(Number(b.dataset.slot));
-    if (a === 'unsugg') call('unsuggest', { id: id }).then(function (j) { after(j, 'Suggestion withdrawn.'); });
+    if (a === 'toweek') toWeek(id);
+    if (a === 'pick-slot') pickFor(Number(b.dataset.slot));
     if (a === 'rename' && r) ask('Rename', r.title, 'text', function (v) { call('rename', { id: id, title: v }).then(function (j) { after(j, 'Renamed.'); }); });
     if (a === 'relink' && r) ask('Change link', r.url, 'url', function (v) { call('relink', { id: id, url: v }).then(function (j) { after(j, 'Link updated.'); }); });
     if (a === 'remove' && r) sheet('<h3>Remove ' + esc(r.title) + '?</h3><div class="sub">It leaves Our Kitchen for both of you.</div><div class="foot"><button class="btn ghost" data-close>Cancel</button><button class="btn bad" id="rm-ok">Remove</button></div>', function (el) { el.querySelector('#rm-ok').onclick = function () { close(); call('remove', { id: id }).then(function (j) { after(j, 'Removed.'); }); }; });
