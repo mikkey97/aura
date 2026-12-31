@@ -703,8 +703,9 @@
     },
 
     /* ---- Savings buckets: Wealthfront money labeled for a trip or plan (a reserved commitment with a budget) ---- */
-    addBucket(state, { date, name, budget, tripDate = null, notes = '' }, L) {
-      posAmount(budget, 'Budget');
+    addBucket(state, { date, name, budget = 0, tripDate = null, notes = '' }, L) {
+      if (budget == null) budget = 0;
+      if (!Number.isSafeInteger(budget) || budget < 0) throw new FinError('Budget must be zero or more');
       const setAside = budget;
       if (L && budget > L.primary) throw new FinError(`Your Wealthfront Primary only has ${Money.format(Math.max(L.primary, 0))}. Use a budget of that much or less for now, and raise it later.`);
       if (!name || !name.trim()) throw new FinError('Give the bucket a name');
@@ -744,7 +745,8 @@
       const c = state.commitments.find(x => x.id === id);
       const view = L.commitments.find(x => x.id === id);
       if (!c || !c.bucket || !view) throw new FinError('Bucket not found');
-      posAmount(budget, 'Budget');
+      if (budget == null) budget = 0;
+      if (!Number.isSafeInteger(budget) || budget < 0) throw new FinError('Budget must be zero or more');
       if (!name || !name.trim()) throw new FinError('Give the bucket a name');
       if (tripDate && !D.valid(tripDate)) throw new FinError('Enter a valid trip date');
       const updated = { ...c, name: name.trim(), budget, tripDate: tripDate || null, notes: notes === undefined ? c.notes : notes };
