@@ -168,7 +168,17 @@ async function brewLatest() {
   // without a date we can't tell today's issue from an old one, so skip it (the Google News results fill the slot)
   return title && pub ? { title, url: canon, summary: '', published: pub } : null;
 }
-const SLOT_OF = { 'Torsten Slok (Apollo)': 'slok', 'Morning Brew': 'brew', 'Federal Reserve': 'rates', 'Inflation': 'rates', 'Treasury yields': 'rates' };
+/* ---------- NYT DealBook: the newest DealBook piece from the NYT's own DealBook RSS feed ---------- */
+const DEALBOOK_RSS = 'https://rss.nytimes.com/services/xml/rss/nyt/Dealbook.xml';
+async function dealbookLatest() {
+  const items = parseRss(await getText(DEALBOOK_RSS))
+    .filter(x => /nytimes\.com\/\d{4}\/\d{2}\/\d{2}\/business\/dealbook\//.test(x.url) && !isNaN(Date.parse(x.published)))
+    .sort((a, b) => Date.parse(b.published) - Date.parse(a.published));
+  console.log(`DealBook: ${items.length} articles in the feed${items[0] ? ', newest "' + items[0].title + '"' : ''}`);
+  const it = items[0];
+  return it ? { title: it.title, url: it.url.split('?')[0], summary: it.snippet || '', published: new Date(it.published) } : null;
+}
+const SLOT_OF = { 'Torsten Slok (Apollo)': 'slok', 'Morning Brew': 'brew', 'DealBook (NYT)': 'dealbook', 'Federal Reserve': 'rates', 'Inflation': 'rates', 'Treasury yields': 'rates' };
 
 /* ---------- Run ---------- */
 
@@ -435,6 +445,18 @@ async function main() {
     }
   } catch (e) { console.warn('Morning Brew failed:', e.message); }
 
+  // 3c) NYT DealBook: newest DealBook piece (its own card)
+  let dbId = null, dbStory = null;
+  try {
+    const db = await dealbookLatest();
+    if (db && now - db.published.getTime() < 3 * 864e5) {
+      dbId = idOf('dealbook ' + db.url);
+      dbStory = { headline: db.title, summary: db.summary.slice(0, 500), slot: 'dealbook', date: dateET(db.published), published: db.published.toISOString(),
+        tags: ['sponsors'], feed: 'DealBook (NYT)', sources: [{ name: 'The New York Times · DealBook', url: db.url }], auto: true, added: todayET };
+      await createDoc('stories/' + dbId, dbStory);
+    }
+  } catch (e) { console.warn('DealBook failed:', e.message); }
+
   // 4) Today's Morning Intelligence: Slok + Rates + Morning Brew + credit stories (up to 8), each with a short summary
   const prev = await getDoc('state/brief');
   const keep = (prev && prev.date === todayET && Array.isArray(prev.storyIds)) ? prev.storyIds : [];
@@ -443,11 +465,13 @@ async function main() {
   const pick = [];
   if (slokId) pick.push({ id: slokId, story: slokStory });
   if (brewId) pick.push({ id: brewId, story: brewStory });
+  if (dbId) pick.push({ id: dbId, story: dbStory });
   for (const sl of brewId ? ['rates'] : ['rates', 'brew']) { const x = firstOf(sl); if (x) pick.push(x); }
-  for (const x of fresh8) if (!pick.includes(x) && !(slokId && x.slot === 'slok') && !(brewId && x.slot === 'brew')) pick.push(x);
+  if (!dbId) { const x = firstOf('dealbook'); if (x) pick.push(x); }
+  for (const x of fresh8) if (!pick.includes(x) && !(slokId && x.slot === 'slok') && !(brewId && x.slot === 'brew') && !(dbId && x.slot === 'dealbook')) pick.push(x);
   // Fill up to 8 cards. Slok and Morning Brew always stay; every other card needs a real summary,
   // so stories whose article can't be read are swapped for the next one (then for fresh Google Alerts hits).
-  const fixed = [slokId, brewId].filter(Boolean);
+  const fixed = [slokId, brewId, dbId].filter(Boolean);
   const oldBrew = idOf('brew https://www.morningbrew.com/issues/latest');   // the stuck pre-fix Morning Brew card (same id every day)
   const pool = [...new Set([...pick.map(x => x.id), ...keep])].filter(id => !fixed.includes(id) && id !== oldBrew);
   const seenUrl = new Set();
@@ -466,7 +490,7 @@ async function main() {
     const entry = pick.find(x => x.id === id) || {};
     const d = entry.story || await getDoc('stories/' + id);
     if (!d) continue;
-    let ok = (Array.isArray(d.connections) && d.connections.length) || (d.slot === 'slok' && d.summary);
+    let ok = (Array.isArray(d.connections) && d.connections.length) || ((d.slot === 'slok' || d.slot === 'dealbook') && d.summary);
     if (!ok && tries < 24) {
       tries++;
       const link = d.sources?.[0]?.url || '';

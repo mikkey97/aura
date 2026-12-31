@@ -107,5 +107,5 @@
   else setSec('gym');
 })();
 
-/* load the menu icons (tab-icons.js) without another change to index.html */
-(function () { if (document.querySelector('script[src="tab-icons.js"]')) return; var s = document.createElement('script'); s.src = 'tab-icons.js'; document.body.appendChild(s); })();
+/* load small add-ons (menu icons, DealBook card label) without another change to index.html */
+['tab-icons.js', 'dealbook-slot.js'].forEach(function (f) { if (document.querySelector('script[src="' + f + '"]')) return; var s = document.createElement('script'); s.src = f; document.body.appendChild(s); });

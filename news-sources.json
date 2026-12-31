@@ -5,6 +5,7 @@
   "searches": [
     { "name": "Morning Brew",            "q": "site:morningbrew.com",                     "tag": "rates",          "max": 3 },
     { "name": "Torsten Slok (Apollo)",   "q": "\"Torsten Slok\" OR site:apolloacademy.com", "tag": "rates",          "max": 3 },
+    { "name": "DealBook (NYT)",          "q": "site:nytimes.com/2026 dealbook OR site:nytimes.com/2027 dealbook", "tag": "sponsors", "max": 2 },
     { "name": "PitchBook News",          "q": "site:pitchbook.com/news",                  "tag": "private-credit", "max": 4 },
     { "name": "Federal Reserve",         "q": "Federal Reserve interest rates",           "tag": "fed",            "max": 3 },
     { "name": "Inflation",               "q": "CPI OR PCE inflation report",              "tag": "inflation",      "max": 2 },
