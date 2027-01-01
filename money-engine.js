@@ -142,10 +142,20 @@
     { id: 'discover', name: 'Discover', short: 'Discover', kind: 'credit' },
     { id: 'united', name: 'United Explorer', short: 'United', kind: 'credit' },
   ];
+  const BUILTIN_IDS = ACCOUNT_DEFS.map(a => a.id);
   const ACCOUNT_IDS = ACCOUNT_DEFS.map(a => a.id);
-  const isCash = id => id === 'wealthfront' || id === 'checking';
+  const isCash = id => (ACCOUNT_DEFS.find(a => a.id === id) || {}).kind === 'cash';
   const isCredit = id => (ACCOUNT_DEFS.find(a => a.id === id) || {}).kind === 'credit';
   const CREDIT_IDS = ACCOUNT_DEFS.filter(a => a.kind === 'credit').map(a => a.id);
+  /* Cards and accounts Mike adds himself live in state.accounts with custom: true
+     ({id, name, kind: 'credit' | 'cash', connects: [...], ...}). Keep the shared lists above in step with them.
+     The arrays are changed in place, so every part of the app that holds them sees the update. */
+  function syncAccounts(accounts) {
+    const custom = (accounts || []).filter(a => a && a.custom && a.id && !BUILTIN_IDS.includes(a.id) && (a.kind === 'credit' || a.kind === 'cash'));
+    ACCOUNT_DEFS.splice(BUILTIN_IDS.length, ACCOUNT_DEFS.length, ...custom.map(a => ({ id: a.id, name: a.name, short: a.short || a.name, kind: a.kind, custom: true })));
+    ACCOUNT_IDS.splice(0, ACCOUNT_IDS.length, ...ACCOUNT_DEFS.map(a => a.id));
+    CREDIT_IDS.splice(0, CREDIT_IDS.length, ...ACCOUNT_DEFS.filter(a => a.kind === 'credit').map(a => a.id));
+  }
   const zeroByAccount = () => Object.fromEntries(ACCOUNT_IDS.map(id => [id, 0]));
 
   const DEFAULT_CATEGORIES = ['Food', 'Groceries', 'Restaurants', 'Shopping', 'Housing', 'Transportation', 'Entertainment', 'Travel', 'Subscriptions', 'Personal', 'Education', 'Miscellaneous'];
@@ -216,6 +226,7 @@
      LEDGER REPLAY — the single source of truth for every balance and report
      ========================================================================== */
   function ledger(state, opts = {}) {
+    syncAccounts(state.accounts);
     const today = opts.today || D.fromLocal();
     const txs = sortTx(state.transactions);
     const bal = Object.fromEntries(ACCOUNT_IDS.map(id => [id, 0]));
@@ -231,7 +242,7 @@
     const issues = [];
 
     const reservedTotal = () => Object.values(commits).reduce((s, c) => s + c.remaining, 0);
-    const avail = () => bal.wealthfront + bal.checking - CREDIT_IDS.reduce((s, id) => s + bal[id], 0) - reservedTotal();
+    const avail = () => ACCOUNT_IDS.reduce((s, id) => s + (isCash(id) ? bal[id] : 0), 0) - CREDIT_IDS.reduce((s, id) => s + bal[id], 0) - reservedTotal();
 
     const month = mk => months[mk] || (months[mk] = {
       key: mk, earnedIncome: 0, otherIncome: 0, spending: 0, newSpending: 0, reservedPayments: 0,
@@ -380,10 +391,8 @@
         ? { key: 'wealthfront', label: 'Wealthfront Primary', amount: bal.wealthfront - bucketReserved, why: `Your Wealthfront total (${Money.format(bal.wealthfront)}) minus the ${Money.format(bucketReserved)} sitting in your trip buckets. Bucket money is spoken for, so only Primary counts as free.` }
         : { key: 'wealthfront', label: 'Wealthfront Savings', amount: bal.wealthfront, why: 'Cash you hold, so it is added.' },
       { key: 'checking', label: 'Checking / Debit', amount: bal.checking, why: 'Cash you hold, so it is added.' },
-      { key: 'chase', label: 'Chase Freedom owed', amount: -bal.chase, why: 'Money already spent on the card. You will have to pay it, so it is subtracted.' },
-      { key: 'apple', label: 'Apple Card owed', amount: -bal.apple, why: 'Money already spent on the card. You will have to pay it, so it is subtracted.' },
-      { key: 'discover', label: 'Discover owed', amount: -bal.discover, why: 'Money already spent on the card. You will have to pay it, so it is subtracted.' },
-      { key: 'united', label: 'United Explorer owed', amount: -bal.united, why: 'Money already spent on the card. You will have to pay it, so it is subtracted.' },
+      ...ACCOUNT_DEFS.filter(a => a.custom && a.kind === 'cash').map(a => ({ key: a.id, label: a.name, amount: bal[a.id], why: 'Cash you hold, so it is added.' })),
+      ...CREDIT_IDS.filter(id => bal[id] || !(state.accounts.find(a => a.id === id) || {}).closed).map(id => ({ key: id, label: `${accName(id)} owed`, amount: -bal[id], why: 'Money already spent on the card. You will have to pay it, so it is subtracted.' })),
       { key: 'upcoming', label: 'Upcoming expenses (remaining)', amount: -upcomingReserved, why: 'Money you have set aside for future obligations. It is reserved, so it is subtracted.' },
     ];
 
@@ -493,10 +502,10 @@
         break;
       case 'transfer': needAcc('from'); needAcc('to');
         if (t.from === t.to) errs.push('Choose two different accounts');
-        if (!isCash(t.from) || !isCash(t.to)) errs.push('Transfers move money between Wealthfront and Checking');
+        if (!isCash(t.from) || !isCash(t.to)) errs.push('Transfers move money between your cash accounts');
         break;
       case 'cc_payment': needAcc('from'); needAcc('to');
-        if (!isCash(t.from)) errs.push('Pay a card from Wealthfront or Checking');
+        if (!isCash(t.from)) errs.push('Pay a card from a cash account (Wealthfront, Checking or one you added)');
         if (!isCredit(t.to)) errs.push('Choose a credit card to pay');
         break;
       case 'commit_add': case 'commit_change': case 'commit_release':
@@ -512,6 +521,7 @@
 
   /** Validate a full state (used for backups/imports). */
   function validateState(s) {
+    if (s && Array.isArray(s.accounts)) syncAccounts(s.accounts);
     const errs = [];
     if (!s || typeof s !== 'object') return ['Backup is not a valid object'];
     for (const store of STORES) if (!Array.isArray(s[store])) errs.push(`Missing list: ${store}`);
@@ -524,7 +534,7 @@
       if (e.length) errs.push(`Transaction ${t.id} (${t.date}): ${e.join('; ')}`);
       if (errs.length > 20) { errs.push('…more problems not shown'); break; }
     }
-    for (const id of ACCOUNT_IDS) if (!s.accounts.some(a => a.id === id)) errs.push(`Missing account ${id}`);
+    for (const id of BUILTIN_IDS) if (!s.accounts.some(a => a.id === id)) errs.push(`Missing account ${id}`);
     return errs;
   }
 
@@ -565,6 +575,30 @@
   const accName = id => (ACCOUNT_DEFS.find(a => a.id === id) || { name: id }).name;
 
   const Commands = {
+    /** Add a credit card or a cash account (bank / savings) that Mike names himself. */
+    addAccount(state, { kind, name, date, balance = 0, creditLimit = null, statementDay = null, dueDay = null, connects = [] }) {
+      name = String(name || '').trim();
+      if (!name) throw new FinError('Give it a name');
+      if (name.length > 40) throw new FinError('Keep the name under 40 characters');
+      if (kind !== 'credit' && kind !== 'cash') throw new FinError('Choose credit card or bank account');
+      syncAccounts(state.accounts);
+      if (ACCOUNT_DEFS.some(a => a.name.toLowerCase() === name.toLowerCase() || (a.short || '').toLowerCase() === name.toLowerCase())) throw new FinError(`You already have an account called ${name}`);
+      if (!D.valid(date)) throw new FinError('Enter a valid date');
+      if (!Number.isSafeInteger(balance)) throw new FinError('Check the amount');
+      const day = (v, what) => { if (v == null || v === '') return null; const n = Number(v); if (!Number.isInteger(n) || n < 1 || n > 31) throw new FinError(`${what} must be a day from 1 to 31`); return n; };
+      const ids = ACCOUNT_IDS;
+      const cons = [...new Set((connects || []).filter(c => c === 'upcoming' || (ids.includes(c) && isCash(c))))];
+      if (kind === 'credit' && !cons.some(c => c !== 'upcoming')) throw new FinError('Choose the account that pays this card');
+      const acc = { id: uid('acc'), name, short: name, kind, custom: true, connects: cons, createdAt: new Date().toISOString() };
+      if (kind === 'credit') { acc.creditLimit = creditLimit; acc.statementDay = day(statementDay, 'Statement day'); acc.dueDay = day(dueDay, 'Payment due day'); }
+      const txs = balance ? [{ type: 'opening', date, account: acc.id, amount: balance, description: `Starting balance — ${name}` }] : [];
+      let cs;
+      // The new account is known only while its opening balance is checked; nothing is kept until it is saved.
+      syncAccounts([...state.accounts, acc]);
+      try { cs = txs.length ? txCs(state, txs, { put: { accounts: [acc] } }) : { put: { accounts: [acc] }, del: {} }; }
+      finally { syncAccounts(state.accounts); }
+      return { cs, summary: `Added ${name}` };
+    },
     initialize(state, { date, balances, limits = {}, statementDays = {}, dueDays = {} }) {
       if (!D.valid(date)) throw new FinError('Enter a valid start date');
       const txs = [];
@@ -1023,7 +1057,7 @@
     return { ...data, schemaVersion: SCHEMA_VERSION };
   }
 
-  const api = { SCHEMA_VERSION, Money, D, ACCOUNT_DEFS, ACCOUNT_IDS, isCash, isCredit, INCOME_KINDS, TX_TYPES, DEFAULT_CATEGORIES,
+  const api = { SCHEMA_VERSION, Money, D, ACCOUNT_DEFS, ACCOUNT_IDS, BUILTIN_IDS, CREDIT_IDS, syncAccounts, isCash, isCredit, INCOME_KINDS, TX_TYPES, DEFAULT_CATEGORIES,
     uid, emptyState, settingsOf, sortTx, ledger, snapshotAt, monthSummary, applyChangeSet, invertChangeSet, validateTx, validateState,
     Commands, FinError, notifications, scheduleDates, seriesDaily, insights, toCSV, makeBackup, readBackup, accName, STORES };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;

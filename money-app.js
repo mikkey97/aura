@@ -20,8 +20,12 @@ const fmt = (c, o) => M.format(c, o);
 const accName = E.accName;
 /* A credit card Mike deleted (closed): hidden from the Money tab and the pickers, history kept. */
 const isClosed = id => !!((store.state && store.state.accounts || []).find(a => a.id === id) || {}).closed;
-const CARD_IDS = ['chase', 'apple', 'discover', 'united'];
-const openCards = () => CARD_IDS.filter(id => !isClosed(id));
+const cardIds = () => E.ACCOUNT_DEFS.filter(a => a.kind === 'credit').map(a => a.id);
+const openCards = () => cardIds().filter(id => !isClosed(id));
+/* The account that pays a card by default: the first cash account it's connected to. */
+const payFromOf = id => { const a = ((store.state && store.state.accounts) || []).find(x => x.id === id) || {}; return (a.connects || []).find(c => E.isCash(c)) || null; };
+const EXTRA_COLORS = ['#0B6E4F', '#B45309', '#0891B2', '#9333EA', '#64748B', '#D9263B'];
+const colorOf = k => SERIES_HEX[k] || EXTRA_COLORS[Math.max(0, cardIds().concat(E.ACCOUNT_DEFS.filter(a => a.custom).map(a => a.id)).indexOf(k)) % EXTRA_COLORS.length];
 const shortName = id => (E.ACCOUNT_DEFS.find(a => a.id === id) || {}).short || id;
 const reducedMotion = () => { try { return window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (_) { return false; } };
 const lsGet = k => { try { return localStorage.getItem(k); } catch (_) { return null; } };
@@ -272,9 +276,11 @@ function TxRow({ t, account }) {
 function computeImpact(cs) {
   const s0 = store.state, L0 = store.L;
   const s1 = E.applyChangeSet(s0, cs);
-  const L1 = E.ledger(s1, { today: store.today() });
-  const rows = [];
-  for (const a of E.ACCOUNT_DEFS) if (L0.balances[a.id] !== L1.balances[a.id]) rows.push({ label: a.kind === 'credit' ? `${a.name} owed` : a.name, from: L0.balances[a.id], to: L1.balances[a.id] });
+  let L1; const rows = [];
+  try {
+    L1 = E.ledger(s1, { today: store.today() });
+    for (const a of E.ACCOUNT_DEFS) if ((L0.balances[a.id] || 0) !== L1.balances[a.id]) rows.push({ label: a.kind === 'credit' ? `${a.name} owed` : a.name, from: L0.balances[a.id] || 0, to: L1.balances[a.id] });
+  } finally { E.syncAccounts(s0.accounts); } // a previewed new account is not real until it is saved
   if (L0.reserved !== L1.reserved) rows.push({ label: (L1.bucketReserved || L0.bucketReserved) ? 'Reserved (upcoming + buckets)' : 'Upcoming expenses reserved', from: L0.reserved, to: L1.reserved });
   for (const c of L1.commitments) { const o = L0.commitments.find(x => x.id === c.id); if (o && o.remaining !== c.remaining) rows.push({ label: `${c.name} remaining`, from: o.remaining, to: c.remaining, info: true }); }
   for (const d of L1.debts) { const o = L0.debts.find(x => x.id === d.id); const f = o ? o.signed : 0; if (f !== d.signed) rows.push({ label: `Debt — ${d.person}`, from: f, to: d.signed, info: true }); }
@@ -594,8 +600,9 @@ function TransferForm({ prefill = {}, onClose }) {
 /* ---------------- Credit card payment ---------------- */
 function PayCardForm({ prefill = {}, onClose }) {
   const L = store.L;
-  const [card, setCard] = useState(prefill.to || 'chase');
-  const [from, setFrom] = useState('wealthfront');
+  const [card, setCardRaw] = useState(prefill.to || openCards()[0] || 'chase');
+  const [from, setFrom] = useState(prefill.from || payFromOf(prefill.to || openCards()[0]) || 'wealthfront');
+  const setCard = v => { setCardRaw(v); const pf = payFromOf(v); if (pf) setFrom(pf); };
   const [amount, setAmount] = useState('');
   const [date, setDate] = useState(store.today());
   const [allow, setAllow] = useState(false);
@@ -929,6 +936,40 @@ function CardDeleteForm({ prefill = {}, onClose }) {
   <//>`;
 }
 
+/* ---------------- Add a credit card or a bank / savings account ---------------- */
+function AccountAddForm({ prefill = {}, onClose }) {
+  const [kind, setKind] = useState(prefill.kind || 'credit');
+  const [name, setName] = useState('');
+  const [bal, setBal] = useState('');
+  const [limit, setLimit] = useState('');
+  const [st, setSt] = useState('');
+  const [due, setDue] = useState('');
+  const cashIds = E.ACCOUNT_DEFS.filter(a => a.kind === 'cash' && !isClosed(a.id)).map(a => a.id);
+  const [cons, setCons] = useState(['wealthfront']);
+  const toggle = id => setCons(p => p.includes(id) ? p.filter(x => x !== id) : [...p, id]);
+  const credit = kind === 'credit';
+  const build = () => {
+    if (!name.trim()) return null;
+    const b = bal === '' ? 0 : need(bal, credit ? 'the amount owed' : 'the balance');
+    const l = !credit || limit === '' ? null : need(limit, 'a credit limit');
+    const ordered = [...cashIds.filter(id => cons.includes(id)), ...(cons.includes('upcoming') ? ['upcoming'] : [])];
+    return E.Commands.addAccount(store.state, { kind, name, date: store.today(), balance: b, creditLimit: l, statementDay: credit ? st : null, dueDay: credit ? due : null, connects: ordered });
+  };
+  return html`<${FormShell} title="Add card or account" build=${build} onClose=${onClose} submitLabel="Add">
+    <div class="seg" role="group" aria-label="What are you adding">${[['credit', 'Credit card'], ['cash', 'Bank or savings account']].map(([k, l]) => html`<button type="button" class=${kind === k ? 'on' : ''} aria-pressed=${kind === k} onClick=${() => setKind(k)}>${l}</button>`)}</div>
+    <${Field} label="Name"><input id="f-accname" type="text" maxlength="40" placeholder=${credit ? 'e.g. Amex Gold' : 'e.g. Ally Savings'} value=${name} onInput=${e => setName(e.target.value)} autofocus /><//>
+    <${Field} label=${credit ? 'Amount owed right now' : 'Balance right now'} hint="Leave empty for $0."><${MoneyInput} id="f-accbal" value=${bal} onInput=${setBal} /><//>
+    ${credit ? html`<${Field} label="Credit limit (optional)" hint="Used only for utilization."><${MoneyInput} id="f-acclimit" value=${limit} onInput=${setLimit} /><//>
+    <div class="grid2">
+      <${Field} label="Statement day (1–31)"><input type="number" min="1" max="31" value=${st} onInput=${e => setSt(e.target.value)} /><//>
+      <${Field} label="Payment due day (1–31)" hint="Reminder 5 days before."><input type="number" min="1" max="31" value=${due} onInput=${e => setDue(e.target.value)} /><//>
+    </div>` : null}
+    <${Field} label="Connects to" hint=${credit ? 'The first account you tick pays this card: it is filled in when you pay it. Lines on your money map follow these.' : 'Lines on your money map follow these.'}>
+      <div style="display:grid;gap:6px">${[...cashIds, 'upcoming'].map(id => html`<label class="check"><input type="checkbox" checked=${cons.includes(id)} onChange=${() => toggle(id)} /> ${id === 'upcoming' ? 'Upcoming expenses (commitments)' : accName(id)}${credit && id === [...cashIds].find(x => cons.includes(x)) ? html` <span class="pill">pays this card</span>` : null}</label>`)}</div>
+    <//>
+  <//>`;
+}
+
 /* ---------------- Manual setup ---------------- */
 function SetupForm({ onClose }) {
   const [date, setDate] = useState(store.today());
@@ -1108,7 +1149,7 @@ const FORMS = {
   commitAdd: CommitmentForm, commitEdit: CommitmentForm, commitPay: CommitPayForm, commitRelease: ReleaseForm,
   bucketAdd: BucketForm, bucketEdit: BucketForm, bucketMove: BucketMoveForm, bucketTransfer: BucketTransferForm,
   debtAdd: DebtForm, debtEdit: DebtForm, debtSettle: SettleForm, reimburse: ReimburseForm, shared: SharedForm,
-  goal: GoalForm, cardSettings: CardSettingsForm, cardDelete: CardDeleteForm, pastSpending: PastSpendingForm, setup: SetupForm, txEdit: TxEditForm,
+  goal: GoalForm, cardSettings: CardSettingsForm, cardDelete: CardDeleteForm, accountAdd: AccountAddForm, pastSpending: PastSpendingForm, setup: SetupForm, txEdit: TxEditForm,
 };
 
 /* ==========================================================================
@@ -1116,15 +1157,37 @@ const FORMS = {
    Animations are visual only; they never gate or alter financial operations.
    ========================================================================== */
 const NODE_IDS = ['wealthfront', 'checking', 'chase', 'apple', 'discover', 'united', 'upcoming', 'debt', 'income'];
+const BASE_NODES = NODE_IDS.slice();
 const LAYOUTS = {
   desktop: { center: [0.5, 0.5], wealthfront: [0.21, 0.32], checking: [0.19, 0.73], chase: [0.5, 0.12], apple: [0.79, 0.27], discover: [0.83, 0.66], united: [0.91, 0.46], upcoming: [0.62, 0.88], debt: [0.37, 0.89], income: [0.07, 0.13] },
   mobile: { center: [0.5, 0.48], wealthfront: [0.2, 0.2], checking: [0.17, 0.72], chase: [0.5, 0.09], apple: [0.81, 0.24], discover: [0.84, 0.7], united: [0.86, 0.47], upcoming: [0.66, 0.9], debt: [0.33, 0.9], income: [0.12, 0.05] },
 };
 const LINKS = [['income', 'wealthfront'], ['wealthfront', 'checking'], ['wealthfront', 'chase'], ['wealthfront', 'apple'], ['wealthfront', 'discover'], ['wealthfront', 'united'], ['wealthfront', 'upcoming'], ['checking', 'upcoming'], ['checking', 'debt'], ['checking', 'chase']];
 const SPOKES = ['wealthfront', 'checking', 'chase', 'apple', 'discover', 'united', 'upcoming', 'debt'];
+const BASE_LINKS = LINKS.slice();
+/* Spots for cards and accounts Mike adds, in order, until he drags them somewhere else. */
+const EXTRA_SPOTS = {
+  desktop: [[0.07, 0.52], [0.33, 0.13], [0.68, 0.11], [0.93, 0.86], [0.08, 0.88], [0.66, 0.66], [0.34, 0.66], [0.93, 0.08]],
+  mobile: [[0.12, 0.47], [0.33, 0.06], [0.69, 0.07], [0.88, 0.9], [0.1, 0.9], [0.62, 0.68], [0.36, 0.68], [0.9, 0.06]],
+};
+/** Rebuild the map's bubbles and lines from the accounts (added ones in, deleted ones out). Arrays change in place. */
+function syncMap(state) {
+  const accs = (state && state.accounts) || [];
+  const closed = id => !!(accs.find(a => a.id === id) || {}).closed;
+  const extra = accs.filter(a => a.custom && !a.closed && E.ACCOUNT_IDS.includes(a.id));
+  const ids = BASE_NODES.filter(id => !closed(id));
+  ids.splice(ids.indexOf('upcoming'), 0, ...extra.map(a => a.id));
+  NODE_IDS.splice(0, NODE_IDS.length, ...ids);
+  SPOKES.splice(0, SPOKES.length, ...ids.filter(id => id !== 'income'));
+  const links = BASE_LINKS.filter(([a, b]) => !closed(a) && !closed(b));
+  for (const a of extra) for (const c of (a.connects || [])) if (ids.includes(c)) links.push([c, a.id]);
+  LINKS.splice(0, LINKS.length, ...links);
+  return extra.map(a => a.id);
+}
 const MENU_ITEMS = [
   ['income', 'Add income'], ['expense', 'Add expense'], ['transfer', 'Transfer money'], ['payCard', 'Pay credit card'],
   ['commitAdd', 'Add upcoming expense'], ['debtAdd', 'Add debt'], ['reimburse', 'Record reimbursement'], ['shared', 'Split a shared expense'],
+  ['accountAdd', 'Add card or account'],
 ];
 
 function curve(a, b) {
@@ -1141,6 +1204,7 @@ function nodeInfo(id, L, state) {
   const b = L.balances;
   if (id === 'wealthfront') { const nb = L.commitments.filter(c => c.bucket && c.status === 'active').length; return { nm: 'Wealthfront', val: fmt(b.wealthfront), st: nb ? html`Primary <b>${fmt(L.primary, { noCents: true })}</b> · ${nb} bucket${nb > 1 ? 's' : ''}` : html`Savings · <b>cash</b>`, neg: b.wealthfront < 0 }; }
   if (id === 'checking') return { nm: 'Chase Debit', val: fmt(b.checking), st: b.checking < 2000 ? html`<b>Low</b> · debit` : html`Debit · <b>cash</b>`, neg: b.checking < 0, alert: b.checking < 0 };
+  if (E.isCash(id)) return { nm: shortName(id), val: fmt(b[id] || 0), st: html`Account · <b>cash</b>`, neg: (b[id] || 0) < 0 };
   if (E.isCredit(id)) {
     const acc = state.accounts.find(a => a.id === id) || {};
     const util = acc.creditLimit ? Math.round((b[id] / acc.creditLimit) * 1000) / 10 : null;
@@ -1179,8 +1243,11 @@ function Network() {
   const layoutKey = mobile ? 'layoutMobile' : 'layout';
   const ui = s.uiMeta();
   const saved = ui[layoutKey];
-  if (!pos.current || pos.current.__key !== layoutKey + JSON.stringify(saved || null)) {
-    pos.current = { ...LAYOUTS[mobile ? 'mobile' : 'desktop'], ...(saved || {}), __key: layoutKey + JSON.stringify(saved || null) };
+  const extraIds = syncMap(s.state);
+  const posKey = layoutKey + JSON.stringify(saved || null) + extraIds.join(',');
+  if (!pos.current || pos.current.__key !== posKey) {
+    const spots = {}; extraIds.forEach((id, i) => { spots[id] = EXTRA_SPOTS[mobile ? 'mobile' : 'desktop'][i % 8]; });
+    pos.current = { ...LAYOUTS[mobile ? 'mobile' : 'desktop'], ...spots, ...(saved || {}), __key: posKey };
   }
   const dims = useMemo(() => {
     const w = size.w;
@@ -1270,8 +1337,23 @@ function Network() {
     return () => { document.removeEventListener('keydown', key); document.removeEventListener('pointerdown', out); window.removeEventListener('scroll', sc); };
   }, [menu]);
 
+  const press = useRef(null);
+  const cardMenu = (id, cx, cy) => {
+    if (!E.isCredit(id)) return false;
+    const r = box.current.getBoundingClientRect();
+    const mw = 230, mh = 3 * 40 + 14;
+    setMenu({ x: Math.min(Math.max(8, cx - r.left), r.width - mw - 8), y: Math.min(Math.max(8, cy - r.top), r.height - mh - 8),
+      title: accName(id), items: [['Pay this card', () => bus.openForm('payCard', { to: id })], ['Edit limit & dates', () => bus.openForm('cardSettings', { id })], ['Delete card', () => bus.openForm('cardDelete', { id })]] });
+    return true;
+  };
+  const onNodeContext = (id, e) => { if (cardMenu(id, e.clientX, e.clientY)) { e.preventDefault(); clearTimeout(press.current); } };
   const onNodeDown = (id, e) => {
     if (e.button !== undefined && e.button !== 0) return;
+    clearTimeout(press.current);
+    if (E.isCredit(id) && e.pointerType !== 'mouse') {
+      const cx = e.clientX, cy = e.clientY;
+      press.current = setTimeout(() => { const d = drag.current; if (d && d.id === id && !d.moved) { drag.current = null; suppress.current = true; setTimeout(() => { suppress.current = false; }, 400); cardMenu(id, cx, cy); } }, 550);
+    }
     const r = box.current.getBoundingClientRect();
     drag.current = { id, sx: e.clientX, sy: e.clientY, ox: pos.current[id][0], oy: pos.current[id][1], moved: false, w: r.width, h: r.height, pid: e.pointerId };
     try { e.currentTarget.setPointerCapture(e.pointerId); } catch (_) {}
@@ -1280,7 +1362,7 @@ function Network() {
     const d = drag.current; if (!d || d.id !== id) return;
     const dx = e.clientX - d.sx, dy = e.clientY - d.sy;
     if (!d.moved && Math.hypot(dx, dy) < 5) return;
-    d.moved = true;
+    d.moved = true; clearTimeout(press.current);
     els.current[id] && els.current[id].classList.add('dragging');
     const rad = diam(id) / 2;
     const nx = Math.min(Math.max(d.ox + dx / d.w, rad / d.w), 1 - rad / d.w);
@@ -1288,12 +1370,13 @@ function Network() {
     pos.current[id] = [nx, ny];
   };
   const onNodeUp = (id, e) => {
+    clearTimeout(press.current);
     const d = drag.current; drag.current = null;
     els.current[id] && els.current[id].classList.remove('dragging');
     if (d && d.moved) {
       suppress.current = true; setTimeout(() => { suppress.current = false; }, 50);
       const { __key, ...layout } = pos.current;
-      const out = {}; for (const k of Object.keys(LAYOUTS.desktop)) if (layout[k]) out[k] = [Math.round(layout[k][0] * 1000) / 1000, Math.round(layout[k][1] * 1000) / 1000];
+      const out = {}; for (const k of new Set([...Object.keys(LAYOUTS.desktop), ...NODE_IDS, ...Object.keys((ui[layoutKey]) || {})])) if (layout[k]) out[k] = [Math.round(layout[k][0] * 1000) / 1000, Math.round(layout[k][1] * 1000) / 1000];
       store.saveUi({ [layoutKey]: out });
     }
   };
@@ -1322,13 +1405,13 @@ function Network() {
   };
 
   const avail = L.available;
-  const nodes = NODE_IDS.filter(id => !isClosed(id)).map(id => {
+  const nodes = NODE_IDS.map(id => {
     const info = nodeInfo(id, L, s.state);
     const d = diam(id);
     return html`<button type="button" key=${id} class=${`node ${info.credit ? 'credit' : ''} ${info.alert ? 'alert' : ''} ${id === 'income' ? 'mini' : ''}`}
       style=${`--d:${d}px`} ref=${el => { if (el) els.current[id] = el; }}
       aria-label=${id === 'income' ? 'Add income' : `${info.nm}: ${info.val}. Open panel`}
-      onPointerDown=${e => onNodeDown(id, e)} onPointerMove=${e => onNodeMove(id, e)} onPointerUp=${e => onNodeUp(id, e)} onPointerCancel=${e => onNodeUp(id, e)}
+      onContextMenu=${e => onNodeContext(id, e)} onPointerDown=${e => onNodeDown(id, e)} onPointerMove=${e => onNodeMove(id, e)} onPointerUp=${e => onNodeUp(id, e)} onPointerCancel=${e => onNodeUp(id, e)}
       onClick=${() => openNode(id)}>
       <div class="node-body"><div>
         <div class="nm">${info.nm}</div>
@@ -1340,8 +1423,8 @@ function Network() {
   return html`<div class="network" ref=${box} onPointerDown=${onBgDown} onPointerUp=${onBgUp} aria-label="Financial network. Click empty space for quick actions.">
     <svg class="links" ref=${svgRef} aria-hidden="true">
       <defs><linearGradient id="lg-link" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E8458F" /><stop offset="1" stop-color="#7C5CF0" /></linearGradient></defs>
-      ${SPOKES.filter(id => !isClosed(id)).map(id => html`<path class="link-spoke" ref=${el => { if (el) paths.current[`spoke-${id}`] = el; }} />`)}
-      ${LINKS.filter(([a, b]) => !isClosed(a) && !isClosed(b)).map(([a, b]) => { const k = `${a}-${b}`; paths.current[k] = []; return html`<g><path class="link-base" ref=${el => { if (el && !paths.current[k].includes(el)) paths.current[k].push(el); }} /><path class="link-flow" style=${`animation-delay:${-(a.length + b.length) * 0.23}s`} ref=${el => { if (el && !paths.current[k].includes(el)) paths.current[k].push(el); }} /></g>`; })}
+      ${SPOKES.map(id => html`<path class="link-spoke" ref=${el => { if (el) paths.current[`spoke-${id}`] = el; }} />`)}
+      ${LINKS.map(([a, b]) => { const k = `${a}-${b}`; paths.current[k] = []; return html`<g><path class="link-base" ref=${el => { if (el && !paths.current[k].includes(el)) paths.current[k].push(el); }} /><path class="link-flow" style=${`animation-delay:${-(a.length + b.length) * 0.23}s`} ref=${el => { if (el && !paths.current[k].includes(el)) paths.current[k].push(el); }} /></g>`; })}
     </svg>
     <button type="button" class=${`node center ${avail < 0 ? 'negative' : ''}`} style=${`--d:${dims.center}px`} ref=${el => { if (el) els.current.center = el; }}
       aria-label=${`Available after commitments: ${fmt(avail)}. Show the calculation`} onClick=${() => openNode('center')}>
@@ -1353,7 +1436,7 @@ function Network() {
     </button>
     ${nodes}
     ${menu ? html`<div class="action-menu" role="menu" style=${`left:${menu.x}px;top:${menu.y}px`}>
-      ${MENU_ITEMS.map(([k, l]) => html`<button type="button" role="menuitem" onClick=${() => { setMenu(null); bus.openForm(k, {}); }}><span class="dot"></span>${l}</button>`)}
+      ${menu.items ? html`<div class="eyebrow" style="padding:6px 12px 4px">${menu.title}</div>${menu.items.map(([l, fn]) => html`<button type="button" role="menuitem" style=${/Delete/.test(l) ? 'color:var(--neg)' : ''} onClick=${() => { setMenu(null); fn(); }}><span class="dot"></span>${l}</button>`)}` : MENU_ITEMS.map(([k, l]) => html`<button type="button" role="menuitem" onClick=${() => { setMenu(null); bus.openForm(k, {}); }}><span class="dot"></span>${l}</button>`)}
     </div>` : null}
     <div class="network-hint">Drag circles to rearrange. Click empty space for quick actions. Click a circle for details.</div>
   </div>`;
@@ -1665,11 +1748,11 @@ function BarChart({ groups, keys, height = 250, label }) {
           const r = Math.min(4, bw / 2, h);
           const d = h <= 0 ? '' : `M${x},${base}V${base - h + r}Q${x},${base - h} ${x + r},${base - h}H${x + bw - r}Q${x + bw},${base - h} ${x + bw},${base - h + r}V${base}Z`;
           return html`<g><rect x=${x - 1} y=${pad.t} width=${bw + 2} height=${base - pad.t} fill="transparent" onPointerEnter=${() => setHover({ i, k, x: x + bw / 2, y: base - h })} />
-            <path d=${d} fill=${SERIES_HEX[k]} opacity=${hover && (hover.i !== i || hover.k !== k) ? 0.45 : 1} style="pointer-events:none" /></g>`;
+            <path d=${d} fill=${colorOf(k)} opacity=${hover && (hover.i !== i || hover.k !== k) ? 0.45 : 1} style="pointer-events:none" /></g>`;
         });
       })}
     </svg>
-    ${hover ? html`<div class="tip" style=${`left:${Math.min(Math.max(hover.x, 80), w - 80)}px;top:${hover.y}px`}><div class="muted" style="font-size:11px">${groups[hover.i].full}</div><span style=${`color:${SERIES_HEX[hover.k]}`}>●</span> ${shortName(hover.k)}: <b>${fmt(groups[hover.i].values[hover.k])}</b></div>` : null}
+    ${hover ? html`<div class="tip" style=${`left:${Math.min(Math.max(hover.x, 80), w - 80)}px;top:${hover.y}px`}><div class="muted" style="font-size:11px">${groups[hover.i].full}</div><span style=${`color:${colorOf(hover.k)}`}>●</span> ${shortName(hover.k)}: <b>${fmt(groups[hover.i].values[hover.k])}</b></div>` : null}
   </div>`;
 }
 
@@ -1779,8 +1862,8 @@ function Analytics() {
   const fromStart = pts => (since ? pts.map(p => (p.date < since ? { ...p, value: null } : p)) : pts);
   const savings = useMemo(() => { const [a, b] = rangeDates(range, today); return thin(fromStart(E.seriesDaily(L, a, b, x => x.bal.wealthfront))); }, [L, range, today, since]);
   const position = useMemo(() => { const [a, b] = rangeDates(posRange, today); return thin(fromStart(E.seriesDaily(L, a, b, x => x.available))); }, [L, posRange, today, since]);
-  const groups = useMemo(() => Array.from({ length: 6 }, (_, i) => D.addMonths(curMk, i - 5)).map(mk => { const m = L.months[mk]; return { label: D.monthLabel(mk, true), full: D.monthLabel(mk), values: { chase: m ? m.byAccount.chase : 0, apple: m ? m.byAccount.apple : 0, discover: m ? m.byAccount.discover : 0, united: m ? (m.byAccount.united || 0) : 0, checking: m ? m.byAccount.checking : 0 } }; }), [L, curMk]);
-  const keys = ['chase', 'apple', 'discover', 'united', 'checking'].filter(k => !isClosed(k) || groups.some(g => g.values[k]));
+  const groups = useMemo(() => Array.from({ length: 6 }, (_, i) => D.addMonths(curMk, i - 5)).map(mk => { const m = L.months[mk]; return { label: D.monthLabel(mk, true), full: D.monthLabel(mk), values: Object.fromEntries([...cardIds(), 'checking'].map(k => [k, m ? (m.byAccount[k] || 0) : 0])) }; }), [L, curMk]);
+  const keys = [...cardIds(), 'checking'].filter(k => !isClosed(k) || groups.some(g => g.values[k]));
   const ins = E.insights(L, curMk);
   const cm = L.months[catMk];
   const cats = cm ? Object.entries(cm.byCategory).sort((a, b) => b[1] - a[1]) : [];
@@ -1811,7 +1894,7 @@ function Analytics() {
       <div class="chart-card span2">
         <div class="chart-head"><div><h3>Spending by card and debit</h3><p>Purchases counted in the month they happened. Card payments are not counted again.</p></div></div>
         <${BarChart} label="Monthly spending by account" groups=${groups} keys=${keys} />
-        <div class="legend">${keys.map(k => html`<span><i style=${`background:${SERIES[k]}`}></i>${k === 'checking' ? 'Checking / Debit' : accName(k)}</span>`)}</div>
+        <div class="legend">${keys.map(k => html`<span><i style=${`background:${colorOf(k)}`}></i>${k === 'checking' ? 'Checking / Debit' : accName(k)}</span>`)}</div>
         <details class="table-view"><summary>Show as table</summary><div class="scroll-x"><table class="data"><thead><tr><th>Month</th>${keys.map(k => html`<th class="r">${shortName(k)}</th>`)}<th class="r">Total</th></tr></thead>
           <tbody>${groups.map(g => html`<tr><td>${g.full}</td>${keys.map(k => html`<td class="r">${fmt(g.values[k])}</td>`)}<td class="r">${fmt(keys.reduce((a, k) => a + g.values[k], 0))}</td></tr>`)}</tbody></table></div></details>
       </div>
@@ -2244,7 +2327,7 @@ function SettingsSection() {
       <div class="panel">
         <h3>Credit cards</h3>
         ${openCards().map(id => { const a = s.state.accounts.find(x => x.id === id) || {}; return html`<div class="item-top" style="align-items:center"><div><b>${accName(id)}</b><div class="muted" style="font-size:12.5px">Limit ${a.creditLimit != null ? fmt(a.creditLimit) : 'not set'} · statement ${a.statementDay ? `day ${a.statementDay}` : '—'} · due ${a.dueDay ? `day ${a.dueDay}` : '—'}</div></div><div class="actions" style="margin:0"><button class="btn sm" onClick=${() => bus.openForm('cardSettings', { id })}>Edit</button><button class="btn sm danger" aria-label=${`Delete ${accName(id)}`} onClick=${() => bus.openForm('cardDelete', { id })}>Delete</button></div></div>`; })}
-        ${CARD_IDS.filter(isClosed).length ? html`<div class="muted" style="font-size:12.5px;margin-top:10px">Deleted cards (their past purchases and payments stay in your history)</div>${CARD_IDS.filter(isClosed).map(id => html`<div class="item-top" style="align-items:center"><div><b style="opacity:.7">${accName(id)}</b></div><button class="btn sm" onClick=${() => bus.openForm('cardDelete', { id, restore: true })}>Bring back</button></div>`)}` : null}
+        ${cardIds().filter(isClosed).length ? html`<div class="muted" style="font-size:12.5px;margin-top:10px">Deleted cards (their past purchases and payments stay in your history)</div>${cardIds().filter(isClosed).map(id => html`<div class="item-top" style="align-items:center"><div><b style="opacity:.7">${accName(id)}</b></div><button class="btn sm" onClick=${() => bus.openForm('cardDelete', { id, restore: true })}>Bring back</button></div>`)}` : null}
       </div>
       <div class="panel">
         <h3>Expense categories</h3>

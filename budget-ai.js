@@ -92,10 +92,12 @@
     lines.push('Today: ' + today);
     lines.push('AVAILABLE AFTER COMMITMENTS (free money right now): ' + usd(L.available));
     lines.push('Cash: Wealthfront total ' + usd(b.wealthfront) + ' (Primary ' + usd(L.primary) + ', in trip buckets ' + usd(L.bucketReserved) + '), Checking ' + usd(b.checking));
-    ['apple', 'chase', 'discover', 'united'].forEach(function (id) {
+    if (window.FinanceEngine) FinanceEngine.ACCOUNT_DEFS.filter(function (d) { return d.custom && d.kind === 'cash' && !(accts[d.id] || {}).closed; }).forEach(function (d) { lines.push('Other cash account ' + d.name + ': ' + usd(b[d.id] || 0)); });
+    var credIds = (window.FinanceEngine && FinanceEngine.ACCOUNT_DEFS) ? FinanceEngine.ACCOUNT_DEFS.filter(function (d) { return d.kind === 'credit'; }).map(function (d) { return d.id; }) : ['apple', 'chase', 'discover', 'united'];
+    credIds.forEach(function (id) {
       var a = accts[id] || {};
       if (a.closed && !b[id]) return; // a card Mike deleted
-      lines.push(NAMES[id] + ': owed ' + usd(b[id]) + (a.creditLimit ? ', limit ' + usd(a.creditLimit) : '') + (a.dueDay ? ', payment due day ' + a.dueDay + ' of the month' : ''));
+      lines.push((NAMES[id] || (window.FinanceEngine ? FinanceEngine.accName(id) : id)) + ': owed ' + usd(b[id]) + (a.creditLimit ? ', limit ' + usd(a.creditLimit) : '') + (a.dueDay ? ', payment due day ' + a.dueDay + ' of the month' : ''));
     });
     lines.push('Reserved for upcoming expenses (already subtracted from available): ' + usd(L.upcomingReserved));
     var open = (L.commitments || []).filter(function (c) { return !c.removed && !c.closed && (c.remaining > 0 || c.bucket); });
