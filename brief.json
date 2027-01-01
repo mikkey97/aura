@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "generatedAt": "2027-01-01T11:02:18.548Z",
+ "generatedAt": "2027-01-01T17:55:49.110Z",
  "databaseSaved": true,
  "stories": [
   {
@@ -11,7 +11,7 @@
    "connections": [],
    "slot": "slok",
    "date": "2027-01-01",
-   "published": "2027-01-01T11:02:02.844Z",
+   "published": "2027-01-01T17:55:25.895Z",
    "tags": [
     "rates"
    ],
@@ -26,12 +26,12 @@
   {
    "id": "d88059e6312c0efc388e",
    "headline": "Level Up Brew",
-   "summary": "Morning Brew provides quick, daily business updates covering Wall Street and Silicon Valley. The text contains no specific financial numbers.",
+   "summary": "Morning Brew provides daily, quick, and insightful business updates spanning from Wall Street to Silicon Valley. The publication sets the stage for growth as of December 31st, 2026.",
    "facts": [
-    "Morning Brew provides quick, daily business updates covering Wall Street and Silicon Valley. The text contains no specific financial numbers."
+    "Morning Brew provides daily, quick, and insightful business updates spanning from Wall Street to Silicon Valley. The publication sets the stage for growth as of December 31st, 2026."
    ],
    "connections": [
-    "This daily business overview is irrelevant to interest rates, credit markets, or deal-making based on the provided text."
+    "This update lacks specific financial metrics, interest rate data, or credit market details, making it irrelevant for deal-making or macroeconomic analysis."
    ],
    "slot": "brew",
    "date": "2026-12-31",
@@ -66,50 +66,122 @@
    ]
   },
   {
-   "id": "2e6c3c053f214e25f0b9",
-   "headline": "China Vanke Drops as Builder Mulls Broad Onshore Debt Restructuring After Bond Extension Setbacks",
-   "summary": "China Vanke shares fell 2% after the distressed developer proposed a comprehensive onshore restructuring of CNY 13 billion in domestic debt following failed bond extension talks amid severe liquidity pressure.",
+   "id": "108e91d36bd90625860d",
+   "headline": "New York hotel group files for Chapter 11 bankruptcy",
+   "summary": "Premier Hotels 9 LLC, operating the Sheraton New York Downtown, filed for Chapter 11 bankruptcy. The company listed $100–$500 million in assets, $50–$100 million in liabilities, and $57 million in outstanding debt.",
    "facts": [
-    "China Vanke shares fell 2% after the distressed developer proposed a comprehensive onshore restructuring of CNY 13 billion in domestic debt following failed bond extension talks amid severe liquidity pressure."
+    "Premier Hotels 9 LLC, operating the Sheraton New York Downtown, filed for Chapter 11 bankruptcy. The company listed $100–$500 million in assets, $50–$100 million in liabilities, and $57 million in outstanding debt."
    ],
    "connections": [
-    "It highlights deepening credit distress in China's real estate sector as major developers struggle with mounting debt defaults and unsuccessful bondholder negotiations."
+    "This highlights ongoing credit risk and debt restructuring challenges within the commercial real estate and hospitality sectors."
    ],
    "slot": "credit",
    "date": "2027-01-01",
-   "published": "2027-01-01T08:57:19.000Z",
+   "published": "2027-01-01T17:19:18.000Z",
    "tags": [
     "distressed"
    ],
    "feed": "Restructuring",
    "sources": [
     {
-     "name": "Yicai Global",
-     "url": "https://www.yicaiglobal.com/news/china-vanke-drops-after-builder-proposed-overall-onshore-debt-restructuring"
+     "name": "www.thestreet.com",
+     "url": "https://www.thestreet.com/travel/new-york-hotel-group-premier-hotels-nine-files-for-chapter-11-bankruptcy"
     }
    ]
   },
   {
-   "id": "bb123ba128917fede7fd",
-   "headline": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report",
-   "summary": "On the final trading day of 2026, the 10-year U.S. Treasury yield jumped over 14 basis points to 5.20%—its highest annual close since 2001—while the 2-year yield rose to 4.983% and WTI crude oil surged 5.9% to $80.87.",
+   "id": "715327a766af50f52a28",
+   "headline": "Alts-to-wealth faced its first real test in 2026. 2027 is the retake.",
+   "summary": "In 2026, retail-focused direct lending funds totaling over $674 billion in the US faced a $20 billion redemption surge, testing semiliquid structures. Despite challenges and new Department of Labor 401(k) rules, alternatives managers plan to expand private wealth access in 2027.",
    "facts": [
-    "On the final trading day of 2026, the 10-year U.S. Treasury yield jumped over 14 basis points to 5.20%—its highest annual close since 2001—while the 2-year yield rose to 4.983% and WTI crude oil surged 5.9% to $80.87."
+    "In 2026, retail-focused direct lending funds totaling over $674 billion in the US faced a $20 billion redemption surge, testing semiliquid structures. Despite challenges and new Department of Labor 401(k) rules, alternatives managers plan to expand private wealth access in 2027."
    ],
    "connections": [
-    "Geopolitical tensions and rising oil prices amplify inflation fears, driving up yields and increasing borrowing costs across mortgages, credit cards, and corporate capital markets."
+    "Managing liquidity mismatches and retail outflows in private credit directly impacts private debt market stability, credit availability, and future deal-making velocity."
    ],
-   "slot": "rates",
-   "date": "2026-12-31",
-   "published": "2026-12-31T08:51:40.000Z",
+   "slot": "credit",
+   "date": "2027-01-01",
+   "published": "2027-01-01T16:17:00.000Z",
    "tags": [
-    "treasuries"
+    "private-credit"
    ],
-   "feed": "Treasury yields",
+   "feed": "PitchBook News",
    "sources": [
     {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+     "name": "PitchBook",
+     "url": "https://pitchbook.com/news/articles/alts-wealth-review-outlook-2027"
+    }
+   ]
+  },
+  {
+   "id": "259c6022bdc186db5580",
+   "headline": "2026 was eventful year for Federal Reserve; 2027 could be much of the same",
+   "summary": "In 2026, Federal Reserve Chairman Kevin Warsh and colleagues pursued monetary policy contrary to Wall Street and presidential projections, with further rate hikes expected in 2027.",
+   "facts": [
+    "In 2026, Federal Reserve Chairman Kevin Warsh and colleagues pursued monetary policy contrary to Wall Street and presidential projections, with further rate hikes expected in 2027."
+   ],
+   "connections": [
+    "This unexpected hawkish trajectory directly impacts borrowing costs, credit market pricing, and deal-making valuations throughout 2027."
+   ],
+   "slot": "rates",
+   "date": "2027-01-01",
+   "published": "2027-01-01T13:36:38.000Z",
+   "tags": [
+    "fed"
+   ],
+   "feed": "Federal Reserve",
+   "sources": [
+    {
+     "name": "Baltimore Sun",
+     "url": "https://www.baltimoresun.com/2027/01/01/2026-was-eventful-year-for-federal-reserve-2027-could-be-much-of-the-same/"
+    }
+   ]
+  },
+  {
+   "id": "d29deff1c6f0c7fa55ec",
+   "headline": "FAAA: Fidelity Now Offers AAA-Rated CLOs ETF (NASDAQ:FAAA)",
+   "summary": "Fidelity launched the FAAA ETF to target the AAA-rated CLO market, offering a 4.8% yield with a 0.20% expense ratio, though its $444M in assets trail competitors like JAAA and PAAA.",
+   "facts": [
+    "Fidelity launched the FAAA ETF to target the AAA-rated CLO market, offering a 4.8% yield with a 0.20% expense ratio, though its $444M in assets trail competitors like JAAA and PAAA."
+   ],
+   "connections": [
+    "It highlights the growing popularity of safe, income-producing CLO ETFs among investors seeking yield in credit markets."
+   ],
+   "slot": "credit",
+   "date": "2027-01-01",
+   "published": "2027-01-01T13:00:00.000Z",
+   "tags": [
+    "clo"
+   ],
+   "feed": "CLOs",
+   "sources": [
+    {
+     "name": "Seeking Alpha",
+     "url": "https://seekingalpha.com/article/4981321-faaa-fidelity-now-offers-aaa-rated-clos-etf"
+    }
+   ]
+  },
+  {
+   "id": "c29a5104d27bcdf0f8e9",
+   "headline": "Holland & Knight Adds Real Estate Finance Partner John Lerner In Boston",
+   "summary": "Holland & Knight hired real estate finance partner John Lerner in Boston from Nutter to advise institutional lenders on commercial loans. This follows market data showing roughly $652 billion in commercial and multifamily mortgage debt scheduled to mature in 2027.",
+   "facts": [
+    "Holland & Knight hired real estate finance partner John Lerner in Boston from Nutter to advise institutional lenders on commercial loans. This follows market data showing roughly $652 billion in commercial and multifamily mortgage debt scheduled to mature in 2027."
+   ],
+   "connections": [
+    "It highlights how law firms are expanding deal-making capacity to capture advisory fees amid surging commercial real estate debt maturities and private credit growth."
+   ],
+   "slot": "credit",
+   "date": "2027-01-01",
+   "published": "2027-01-01T12:14:19.000Z",
+   "tags": [
+    "clo"
+   ],
+   "feed": "CLOs",
+   "sources": [
+    {
+     "name": "Pulse 2.0",
+     "url": "https://pulse2.com/holland-knight-adds-real-estate-finance-partner-john-lerner-in-boston/"
     }
    ]
   }
@@ -123,18 +195,67 @@
  },
  "latest": [
   {
-   "headline": "Treasury Yields Snapshot: December 31, 2026",
-   "source": "Seeking Alpha",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZlBoby1sNk5QRHVpdERwXy1SWDJIVGVnUERsOXc4X3pSbHJsN3NCYVZjbEl5R2V1ZTR2Q3RhbXZoa0dtMVo0ZDhYT0hJdUNUMm1IaS16NE9RMFdIdm0yZHlDSnFrdmV6UVpHTC1vTk56aFVlU3VpNGtnc3FiVzZqYVl0anlHYU1aZEE?oc=5",
-   "published": "2027-01-01T10:26:00.000Z",
-   "feed": "Treasury yields"
+   "headline": "New York hotel group files for Chapter 11 bankruptcy",
+   "source": "www.thestreet.com",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPclRFM1ByLUVOSHhBVFVEY3Q4N3BLVlRlaTlUbE5URTd4b3N2TXJpajlrSkZ0T2hBU1MzZEtYdzhYcU9sWnk0TzNjZW45ME5QdjJwdklWVnB0SGZTYVhNdnk3QkpUcFFlR0EtZVNRSWlrUHluaWJuY0RoVl8yWEpiTUtwcmJ0UkM2OHdlamd6NWxDczFaeDhDMXQwdjJyRzVFeGNLVzdPQkg?oc=5",
+   "published": "2027-01-01T17:19:18.000Z",
+   "feed": "Restructuring"
   },
   {
-   "headline": "Rally or Roller Coaster? What Could Make or Break Markets in 2027.",
-   "source": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQODZSNG42amVNQUpZcTdmN0FRNHF1RmQ0YkN5QWNPcDBJUXRSbnRjcnR5b1oyTzE4TjZjSzVOS2ZhYndCNzJVaVBxVkRYb2Z3Tm1XY090TlJxSzRfTmZ5cW8wWUEtYjBOMERvNTV4dThJMldtZldHNDUyd0ZFNDJyd1NvSnBZT2lFam9qUTVR?oc=5",
-   "published": "2027-01-01T09:35:37.000Z",
-   "feed": "DealBook (NYT)"
+   "headline": "Alts-to-wealth faced its first real test in 2026. 2027 is the retake.",
+   "source": "PitchBook",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03akpPc1NkY2U1WUxxVjZ5RGJadmNHbTN5TmRDMUxXNzhaZWttTHJxSEp4TmpOUWtWWFZpdWN1cVNwbHBPWEY5bFgtMDFLQXJtOEhhRDFnaUhJaVhyREhJY1VMX0tkM2ZoaGxnei12T1l5ZW9Xa3c?oc=5",
+   "published": "2027-01-01T16:17:00.000Z",
+   "feed": "PitchBook News"
+  },
+  {
+   "headline": "If the Fed Hikes Again in January, Here's What History Says Is Coming for the Stock Market",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVXROeXJBb0RrWEFueHVuUE1rT0dZQ2w0Y3ZGRXJBdHpPbUVBNUhDMURuODljZmJXcEx3N0Qydy14c2o1WEhmMENCNUlLcXJlcmo4MDB2OTh3bXRYNGlmRUJxcXpsd1RuX2JiWEp5MHRXcUEtQWREZWl2cG5DNWpOdEpCQW9GVzNwVk52YmdEUkN4MXJoOXJaMWxB?oc=5",
+   "published": "2027-01-01T15:35:02.000Z",
+   "feed": "Federal Reserve"
+  },
+  {
+   "headline": "Brevet Capital Management",
+   "source": "yespress.io",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HMGhOY0ZMb2cwem5Xd0pVOVJ4eFNVZXNMZXZKMmZFeExpbDdhSjNmS1NHczE2Qk5JOFZubjFCQWdjd01mX0U2d3hQcjRCOE9pR1JsVDZVaVk?oc=5",
+   "published": "2027-01-01T14:44:27.000Z",
+   "feed": "Private credit"
+  },
+  {
+   "headline": "2026 was eventful year for Federal Reserve; 2027 could be much of the same",
+   "source": "Baltimore Sun",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPalhRbE1nZVdOdjdDRmVBdkZBS21FNmo1UDJzN0hzaDhLbjUwMG9yQ1ZhUTJDcER5NzNQcnRybE5aWTVaVENoLUlWenUyS2VYd0gwWlk0SVFCTWlkTl9ORG1BWEZJc2lTbzY5cWNWTkNzS0hlNFRwVFFrN3AyVU0wWk5fdEVLWGJhMm5fRndCSjdtQ041bERjeWRwMm5qd2htcy1UMEJXUHlyVnFCODVWWlJVOUE?oc=5",
+   "published": "2027-01-01T13:36:38.000Z",
+   "feed": "Federal Reserve"
+  },
+  {
+   "headline": "FAAA: Fidelity Now Offers AAA-Rated CLOs ETF (NASDAQ:FAAA)",
+   "source": "Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZktxQUxtazZFb1N4X3dWQi0ybXhHMy1rSk1LVXRLWWtfQkg2dlFFMGJtRFBBYm90VHRWdVR6dHBucENoS200MHBwUTNzSDFQdUlzS1VNdlA2MUYyakV0c2ZnSDA2SW1iX1MxbmttQnRFVzJxYUlrV1dzSTFWOE1xcF9sTldTSEpoT3ZwTA?oc=5",
+   "published": "2027-01-01T13:00:00.000Z",
+   "feed": "CLOs"
+  },
+  {
+   "headline": "Holland & Knight Adds Real Estate Finance Partner John Lerner In Boston",
+   "source": "Pulse 2.0",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcVN0dEowUm93Sm5QTjRFdkJDdUlMUW5EcHN6YnVSS0hqN1dSRC1DZVh4UEpFbjFmR1Z2TG9fVWZzZHNGVXlZcGN1SmoxaWVFRUwyVjE4YmhDYmRVNFYxc1d6b2ttSFZFWFFXdElRMG5yLU03ejdUSzlWNjlBZUZZaGlIUzVUNktzd3hHTlJTcGhoN0k?oc=5",
+   "published": "2027-01-01T12:14:19.000Z",
+   "feed": "CLOs"
+  },
+  {
+   "headline": "Bridgepoint eyes take-private of London-listed EKF Diagnostics",
+   "source": "Sky News",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbl8zTkpmU2FKM0RmdjFla3UzdzBDLUpWN2R6dDhZd2p1Y192MENhMTlmT3lQWV82TWJSSFhGc2NXQ1c2bl95S282eTRHYnFCQ3ZVaFliRFNmaG9lQUEtZXNQQzdqZktVemtCbFhtbXprOTNweE1PenBPNEEzb1hVcjBTdDY1dDhJSjZRbkI3VWg5bDRlc0ZMamhwSmZiUVk?oc=5",
+   "published": "2027-01-01T12:00:15.000Z",
+   "feed": "LBOs"
+  },
+  {
+   "headline": "Treasury yields notch two-month high in New Year’s Eve sell-off",
+   "source": "Scotsman Guide",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcWlxVGlWSVVDQXhXbjVpazlUeEcxa0hSMENMNnJjZW9ybUVwUzZEdHNqYVdrcU1wdGNTVzN6Y1oyQXdzZVNxQ1l3ek13bUdrNnA1R05WTUZibEVGQWo5c1RvcGgyaFpDaHZNckZOTXV6QjNBcjdRSERUVG9Ham1IVGotV2lNa1ZoNDc4OXhuSzNZekpkUENiNW5NRkFnX1k?oc=5",
+   "published": "2027-01-01T11:00:20.000Z",
+   "feed": "Treasury yields"
   },
   {
    "headline": "China Vanke Drops as Builder Mulls Broad Onshore Debt Restructuring After Bond Extension Setbacks",
@@ -144,18 +265,11 @@
    "feed": "Restructuring"
   },
   {
-   "headline": "Batter & Berries Restaurant Chain Files for Chapter 11 Bankruptcy in Chicago",
-   "source": "Around Prague",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWW5ZQW1hUUNuS0xKS3pHMVA4VzJHdXhYVWhZREN0Y3FiYVY2MEF0U1E0UVV5NUJ1dkdGQzY5RmV6UTZOVUphZlhqckVKVVI5dERIQ3ZsbzNrUDFFQ0F2MWo4OFA5blQ1TjRWcFhBVUJGai01dHZneVRMRkFsa3JTQk43cU1VMlc2YXFCNy16Vkt0VENkVXZ4YW8ycE9EV1VneTktamI4RllpcEVXaC1zaEpxQ1g?oc=5",
-   "published": "2027-01-01T08:04:40.000Z",
-   "feed": "Restructuring"
-  },
-  {
-   "headline": "Compare Today's Mortgage Interest Rates",
-   "source": "NerdWallet",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mYUhVU09pZkpOYUR0TEl5M0xtRHZMS082M0Z3LVZrWWJ1NWdTZUlYc25kY1l6N3JtSmliYm52OEdDSy1yUWh0MUtIcWo4Vk1aZWphWmZyTHNMc2pKTnN3TA?oc=5",
-   "published": "2027-01-01T07:59:40.000Z",
-   "feed": "Federal Reserve"
+   "headline": "US dollar forecast: Fed set to deliver a dovish rate hike?",
+   "source": "Forex.com",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZTFBM2FOUFZOcXZDckczNlJ1dFh3Y3RqcXdwNXU4VldMN29ZSkNQWHdBQTRXR29mNDI1anRJbFdRV2NUMjc1RTQwbkRxbE5RbVhKQXg4MjFNSy0wOGhPRzNfSUlLekFZTXpPNGNIQ1JLVjVoODY5ZGRzOTIyUDdGdVpmM3RGMjVQMzMzTjFMSTl6eVI1YWN6SU9fZ2wySUVRM1ZiNkpB?oc=5",
+   "published": "2027-01-01T01:55:52.000Z",
+   "feed": "Inflation"
   },
   {
    "headline": "Q4 2026 Global VC First Look",
@@ -163,6 +277,20 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rbGxOREQ1LUpueW9LNXVHRkllNXFnUEljeUU5NF9Qd3IxLTR6cjFiRWdwbGNhVm04R0ZRNm02VXB6cjVaT01vZFFNWDVGdmFfcFgtbUgwQXBSQ0xYOW5UaUMxZWRtQ0xpeEFKV3ZSLXM?oc=5",
    "published": "2026-12-31T22:22:40.000Z",
    "feed": "PitchBook News"
+  },
+  {
+   "headline": "Medical Properties Trust Stock In Focus After Debt Refinance Extends Maturities To 2029",
+   "source": "Simply Wall St",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcTVVbkluRGZDQ0xyZlJiY181Y21jc0ZWV3BVYmt5aHNKWGRqWE1oVEdGT3pEYkM5VFV1NHgzcGtxaXBuVml0a0NxamFLYnU2X0l5Z1pwYTNUTXpid0pTYTRNMHdZZ0c2WE14eDQ2ZzJBeXFYYXZBSjdRdjFNRVl2VGE5ZFFKYWNNbW5oTWVoSDVqNUlNV1daMjNPdEg3WU8tbElRdC1QTG5wX1RaQzQ5YldELU1kWHFpNzR2MEt5Z0R5QmVNdXpHa2dyWFd3Z00tTGlteFN6RHZPMXPSAeABQVVfeXFMT3ptdTFpX1ZKUmVibXRuZllVRERvWHNOLXZMcXNBdGFycjAyNWM4Q0dsYjkwVFRMYjd6OElTa29HelRnaVZFNWh4WnRYcmU0MUU2R2FHNEI3ODQtM2lfT1VDTFFpdzJra0xMM2ZPUTVBXzZZSko5WkhtVDhwOEUzMDVGWU45UnZOLW1jbVVPcnh0WWpXM2ZXd2lPOUs3VElZS0R3MmJSQ3ZFZVF6X3NWTkY0N2UxMFdycjNGMWxMWFdYRHdaazJwV3pGblJlbEN3eDNXV0xqTHg2YlZiVEdSa0o?oc=5",
+   "published": "2026-12-31T21:10:43.000Z",
+   "feed": "Refinancing"
+  },
+  {
+   "headline": "Report: Goldman Sees AI’s Inflation Boost Reversing in 2028",
+   "source": "The Defiant",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeEtWQm12Y2oyOUhqNk1pN242R3FtYmdYTjVobHJrcWN3NFNBWjEtN3NDRFRySUk0TWFxazJWMkNOVXEtazZjSWx3dFQ1ZHo3SkIyY0VkZ0Rtbkg1X2NtVWpVZ0ZpaXhWazZHVVg1ZGV0cU1TWUszQ0ZqZkM1MGc5Sk9hOTEwYUhXMENjRWJ0ZGhnR2gtOGF3?oc=5",
+   "published": "2026-12-31T20:18:43.000Z",
+   "feed": "Inflation"
   },
   {
    "headline": "BKLN: Rising Credit Risk Challenges The Floating-Rate Income Premium In 2027",
@@ -177,62 +305,6 @@
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdHZGS3QyWjM5VUxKdWJOTlMzTzc0Q1VETW01bnZsR3V3dUc4SmVSSVFaOWhwVWNOWTdiMC1LZXVTb2FFMUdNTU92TzhaVW0zOEw4a01uNDcwRzhGekhhMHZTenkwRml4bWphR1BEb3ZVanBuTEk4dXhWZ0pKUUQxOEQzbkpXWXBGZlU1U21vRldyd0VIV29tSms4R0ptdV9QQ3ZNUFBQNEdwZw?oc=5",
    "published": "2026-12-31T17:07:00.000Z",
    "feed": "Restructuring"
-  },
-  {
-   "headline": "Carlyle backs founder-led take-private of Italy's GPI at €434.8m valuation",
-   "source": "Private Equity Wire",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVTFiUm9ZVlF5YnhYM251dG1OOS1rcDlRRm1NMmdGamtyVnR2M1lSR0R4QUxPVnp4MkJ6c1N1WnBua1VJSi1nTEdCazVMX0xqOEJwajZWR3ZnN2g5dUxfTnlUcFJUVjBLejRBWk00V3plSkdMdVA5dzQxUGUzeTYyUVJyR21zR1kxbXFBbXhLN1VMWDhiTkhMelBiTmJSSnBDUkZtNFBlSC1qdDg?oc=5",
-   "published": "2026-12-31T15:30:10.000Z",
-   "feed": "LBOs"
-  },
-  {
-   "headline": "CLO market volatility likely ramping up in 2027",
-   "source": "Asset Securitization Report",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSUVNSlBYRS00dW9zeE5BWTVzNkxGWFNMWkdIRzNpclY3bk42V3N0b0Y4dG1rNi1Xa1hITWtYLWRBRS1tWG50eXlGSnNrZDhZemJYN2pHTk45TTFseTBtYUFOOUVod0NaaFpxc0ZaZ3ZzRVRJVi00VWVyV0NlMmlhWFM4SDJ3RWpFcl8zN0ZFQWZZZw?oc=5",
-   "published": "2026-12-31T15:30:00.000Z",
-   "feed": "Leveraged loans"
-  },
-  {
-   "headline": "- PitchBook",
-   "source": "PitchBook",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQlFMSGJiZ2d2UXlETG52Vm02aG9uOGpuQVo1dENpUWlZYU9Vb3JvdC1kR1hKSGQ1OFUtYmYzTC1WVFhCZnFnaFl6ZFQtaHNuNm1BZ0tKM0xnckhwMGF1TnBOTEF4bU9vWlFBR0RiV2FFSDJNMmg4aDdQaldONDRiZmsxTWFqakl5b21wSGd5NTV6U196ak5kMmZObURuMkFaXzA0TW54MDl4N3VhMklnWXNxdGdZNklVU3ZsM2dkQVVDbXpQaG1JZTktdUh5bTV0U2pnaWtnYUdMSC1KZXdXcFR3?oc=5",
-   "published": "2026-12-31T15:18:31.000Z",
-   "feed": "PitchBook News"
-  },
-  {
-   "headline": "NEWS - PitchBook",
-   "source": "PitchBook",
-   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQWVRwM2xYaUlmd2VrSWszc0QwT2E0amk5c2JEcU1kT0g5Z21vaXFSbEZnVjBwdmtpRThTeTV4LXQ1Z2hra2pLejRRNDd6UUQ5cG1IOERmeFcyZ3JkY2FWUWlMSmJiSlQxa2tOTGFLWFI1eUZ5eVIxMV9DNlJ5S3RzUUlWVS0ySW11UzdtUWNuUUJKNzdCcmczTnMwcUZPQ0N3OEVOM0U5a1F6aHpGQjc3WUFLb0JpQzc4VHlPZXM3U2Y2Nm5CaVhLLVF3U0Z4SENDa3dVbnVoSGMxd09QVTVDUFU0dlNZajQxWVEtcTNFSGRyRGlhMGNlbnFfcVotUmI3elhfeFpGMA?oc=5",
-   "published": "2026-12-31T15:16:55.000Z",
-   "feed": "PitchBook News"
-  },
-  {
-   "headline": "Getty Images to exit bankruptcy in January as court approves take-private plan",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRTIxRHhKVUVNbUpDUTVZSmhHbFpXZUk4OW1NN0NOV28zaDdxc3d3SXdoOEl2YmtacF9Ta3kxb3B0ME5CWGFtZVFzVldfbEdmbW5ORXlVR1N4czJla3ZZYmFPeE1XbGJiVHotU1FDX2t3TWtYRWczM2VJZncwUVVCb2xEb2cxZDhkeXQxTXM5dHE2SUp5c3pRM0ctLXBkS3dXaVJaZ0lxRGZ3WGdKdGx2d1h5b241QVlrS0hSM0c4SQ?oc=5",
-   "published": "2026-12-31T15:16:28.000Z",
-   "feed": "LBOs"
-  },
-  {
-   "headline": "Week Ahead for FX, Bonds: U.S. Jobs Data in Focus in First Trading Week of 2027",
-   "source": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcExMcFNZVW0zb3dWTlZyMEY4NkpsaFRXUmFKWUJNcHRNVk8zWHU0clNDdmRtYkd3dHhWbV9zN3ltd2FOYTBVWUc4RW5ZX0tWMF9od1lSZ0w1MmxzaGVjTHBvXzh0Y2dtZTFfY1ZQQThFdHNyRXc1SkdmcGFmUVJKQS1CTGpHS3ZBSFA0WU1BLWZSeS1ZZ0M5d3NteTNTR2UtQ1dBUV9VekxUODlZaTYxYUVMWWJrOXhnSUZpVE1uZElyRmU0Ulg1Nw?oc=5",
-   "published": "2026-12-31T11:52:00.000Z",
-   "feed": "Federal Reserve"
-  },
-  {
-   "headline": "Is WHIAX a Strong Bond Fund Right Now?",
-   "source": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSi1BSE9uMWE5M0ZiV2tJSnNsOUZSa1JwcXgxX3lCUW9GVTE4dWtWX2NJSWw0NUE0VzhtVUF0RzJyWDZZMDQ2djJXUFhJdkdkbElXdGtac2t4elBXczNkVUZUNjZMMVdkNVFfdU5jbklvRnUtZUp3QndQTDdFYy1NR00xTVJVQTFGU0FNeV91RXc4TXk4dVlB?oc=5",
-   "published": "2026-12-31T11:00:01.000Z",
-   "feed": "High-yield bonds"
-  },
-  {
-   "headline": "California Apples Made Martinelli’s Fizz. Now the Market Has Gone Flat.",
-   "source": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTUxBU2FrME9DWHpnMU11cDh5amRreF9QZm5VUm80eC1BSEtRcWlyX3hHY0N2eVp5QkJKTGl3TDhqT19IaWxmNnZ6dTdrdU1lOWV2ZjhnaXh4SzA3Z3A4aXFCN2l0d056dGJVWHdtRUpYcE1fRV9NMU5JRXZkZFUyVWVjRXNMU0hwZVp6MTYyS1BCUEgzX28tNW1fWUV3TFBtZVlaMUFXSE95aENtVU9Jbw?oc=5",
-   "published": "2026-12-31T10:00:40.000Z",
-   "feed": "DealBook (NYT)"
   }
  ]
 }
