@@ -1,17 +1,17 @@
 {
- "date": "2026-12-31",
- "generatedAt": "2026-12-31T20:59:47.319Z",
+ "date": "2027-01-01",
+ "generatedAt": "2027-01-01T11:02:18.548Z",
  "databaseSaved": true,
  "stories": [
   {
-   "id": "51ba64f2018b60b779bd",
-   "headline": "Family Health Coverage Now Costs $28K a Year",
-   "summary": "The annual cost of an employer-sponsored family health plan has reached $28,303 in 2026, up from $22,186 in 2021, according to the Kaiser Family Foundation Employer Health Benefits Survey, see chart below. Subscribe for daily updates.",
+   "id": "514f13156b715a28329a",
+   "headline": "High-Grade Credit: Resilient Through the Cycle",
+   "summary": "Even when GDP shrinks, high-quality investment-grade spreads widen only about 20 basis points on average, compared with roughly 70 for high yield, which shows that high-quality credit offers resilience through the cycle. Subscribe for daily updates.",
    "facts": [],
    "connections": [],
    "slot": "slok",
-   "date": "2026-12-31",
-   "published": "2026-12-31T20:59:42.224Z",
+   "date": "2027-01-01",
+   "published": "2027-01-01T11:02:02.844Z",
    "tags": [
     "rates"
    ],
@@ -19,19 +19,19 @@
    "sources": [
     {
      "name": "Apollo · The Daily Spark",
-     "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/family-health-coverage-now-costs-28k-a-year"
+     "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/high-grade-credit-resilient-through-the-cycle"
     }
    ]
   },
   {
    "id": "d88059e6312c0efc388e",
    "headline": "Level Up Brew",
-   "summary": "Morning Brew provides daily, quick updates on the business world spanning Wall Street and Silicon Valley. The text contains no specific financial numbers or growth data.",
+   "summary": "Morning Brew provides quick, daily business updates covering Wall Street and Silicon Valley. The text contains no specific financial numbers.",
    "facts": [
-    "Morning Brew provides daily, quick updates on the business world spanning Wall Street and Silicon Valley. The text contains no specific financial numbers or growth data."
+    "Morning Brew provides quick, daily business updates covering Wall Street and Silicon Valley. The text contains no specific financial numbers."
    ],
    "connections": [
-    "This publication overview lacks actionable data on interest rates, credit markets, or deal-making."
+    "This daily business overview is irrelevant to interest rates, credit markets, or deal-making based on the provided text."
    ],
    "slot": "brew",
    "date": "2026-12-31",
@@ -66,154 +66,103 @@
    ]
   },
   {
-   "id": "06ef3cf35bc620e06705",
-   "headline": "Treasury Yields Snapshot: December 31, 2026",
-   "summary": "In 2026, the 10-year Treasury yield traded between 3.97% and 5.31%, closing the year at 5.21%—its first year-end close above 5% since 2001. Meanwhile, the 2-year note finished at 4.98%, and the 30-year fixed mortgage rate stood at 7.25%.",
+   "id": "2e6c3c053f214e25f0b9",
+   "headline": "China Vanke Drops as Builder Mulls Broad Onshore Debt Restructuring After Bond Extension Setbacks",
+   "summary": "China Vanke shares fell 2% after the distressed developer proposed a comprehensive onshore restructuring of CNY 13 billion in domestic debt following failed bond extension talks amid severe liquidity pressure.",
    "facts": [
-    "In 2026, the 10-year Treasury yield traded between 3.97% and 5.31%, closing the year at 5.21%—its first year-end close above 5% since 2001. Meanwhile, the 2-year note finished at 4.98%, and the 30-year fixed mortgage rate stood at 7.25%."
+    "China Vanke shares fell 2% after the distressed developer proposed a comprehensive onshore restructuring of CNY 13 billion in domestic debt following failed bond extension talks amid severe liquidity pressure."
    ],
    "connections": [
-    "These elevated benchmark yields and borrowing costs dictate higher corporate credit pricing, tighter financing conditions, and stricter deal-making valuations."
-   ],
-   "slot": "rates",
-   "date": "2026-12-31",
-   "published": "2026-12-31T20:11:53.000Z",
-   "tags": [
-    "treasuries"
-   ],
-   "feed": "Treasury yields",
-   "sources": [
-    {
-     "name": "Advisor Perspectives",
-     "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/31/treasury-yields-snapshot-december-31-2026?topic=energy"
-    }
-   ]
-  },
-  {
-   "id": "205f49a043f1fb1d6355",
-   "headline": "Bitcoin Miner Riot Pushes $573M Loan to Feb. 28 Amid Refinancing Plans",
-   "summary": "Riot Platforms extended its $573M Morgan Stanley credit line maturity to February 2027 to refinance a Texas data center. The extension raises the SOFR interest margin from 2.75 to 4.00 percentage points.",
-   "facts": [
-    "Riot Platforms extended its $573M Morgan Stanley credit line maturity to February 2027 to refinance a Texas data center. The extension raises the SOFR interest margin from 2.75 to 4.00 percentage points."
-   ],
-   "connections": [
-    "It highlights how extending bridge financing increases corporate borrowing costs and refinancing risks in volatile sectors like crypto infrastructure."
+    "It highlights deepening credit distress in China's real estate sector as major developers struggle with mounting debt defaults and unsuccessful bondholder negotiations."
    ],
    "slot": "credit",
-   "date": "2026-12-30",
-   "published": "2026-12-30T23:31:41.000Z",
-   "tags": [
-    "refi"
-   ],
-   "feed": "Refinancing",
-   "sources": [
-    {
-     "url": "https://cryptonews.net/news/mining/33968644/",
-     "name": "Cryptonews.net"
-    }
-   ]
-  },
-  {
-   "id": "525b84ac0d19e110be2e",
-   "headline": "After More Than Two Decades, a Stockbridge Italian Staple Files for Chapter 11 Bankruptcy",
-   "summary": "Serafino’s Italian Restaurant, LLC filed for Chapter 11 bankruptcy in Georgia on December 30, listing assets and liabilities between $100,000 and $500,000 while planning to continue operating.",
-   "facts": [
-    "Serafino’s Italian Restaurant, LLC filed for Chapter 11 bankruptcy in Georgia on December 30, listing assets and liabilities between $100,000 and $500,000 while planning to continue operating."
-   ],
-   "connections": [
-    "It illustrates how small businesses utilize court-supervised debt restructuring and asset-liability management during financial distress."
-   ],
-   "slot": "credit",
-   "date": "2026-12-31",
-   "published": "2026-12-31T11:22:26.000Z",
+   "date": "2027-01-01",
+   "published": "2027-01-01T08:57:19.000Z",
    "tags": [
     "distressed"
    ],
    "feed": "Restructuring",
    "sources": [
     {
-     "url": "https://whatnow.com/news/bankruptcy/after-more-than-two-decades-a-stockbridge-italian-staple-files-for-chapter-11-bankruptcy/",
-     "name": "Whatnow"
+     "name": "Yicai Global",
+     "url": "https://www.yicaiglobal.com/news/china-vanke-drops-after-builder-proposed-overall-onshore-debt-restructuring"
     }
    ]
   },
   {
-   "id": "8b9120f282915ad1c62a",
-   "headline": "Compass Diversified: The Recovery Is Priced In, But Refinancing Risk Isn't (NYSE:CODI)",
-   "summary": "Compass Diversified shares have nearly doubled despite ongoing financial instability, and refinancing its debt at 8% could reduce adjusted EPS by almost half.",
+   "id": "bb123ba128917fede7fd",
+   "headline": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report",
+   "summary": "On the final trading day of 2026, the 10-year U.S. Treasury yield jumped over 14 basis points to 5.20%—its highest annual close since 2001—while the 2-year yield rose to 4.983% and WTI crude oil surged 5.9% to $80.87.",
    "facts": [
-    "Compass Diversified shares have nearly doubled despite ongoing financial instability, and refinancing its debt at 8% could reduce adjusted EPS by almost half."
+    "On the final trading day of 2026, the 10-year U.S. Treasury yield jumped over 14 basis points to 5.20%—its highest annual close since 2001—while the 2-year yield rose to 4.983% and WTI crude oil surged 5.9% to $80.87."
    ],
    "connections": [
-    "It highlights how rising borrowing costs can severely impact the profitability and credit profiles of leveraged companies."
+    "Geopolitical tensions and rising oil prices amplify inflation fears, driving up yields and increasing borrowing costs across mortgages, credit cards, and corporate capital markets."
    ],
-   "slot": "credit",
+   "slot": "rates",
    "date": "2026-12-31",
-   "published": "2026-12-31T16:46:44.000Z",
+   "published": "2026-12-31T08:51:40.000Z",
    "tags": [
-    "refi"
+    "treasuries"
    ],
-   "feed": "Refinancing",
+   "feed": "Treasury yields",
    "sources": [
     {
-     "url": "https://seekingalpha.com/article/4981337-compass-diversified-the-recovery-is-priced-in-but-refinancing-risk-isnt",
-     "name": "Seeking Alpha"
-    }
-   ]
-  },
-  {
-   "id": "8f2c1147cefdd39697b4",
-   "headline": "Carlyle backs founder-led take-private of Italy's GPI at €434.8m valuation",
-   "summary": "Carlyle is backing a €434.8m take-private deal for Italian healthcare software provider GPI alongside founder Fausto Manzana, offering €15.05 per share to delist the company from the Milan stock exchange.",
-   "facts": [
-    "Carlyle is backing a €434.8m take-private deal for Italian healthcare software provider GPI alongside founder Fausto Manzana, offering €15.05 per share to delist the company from the Milan stock exchange."
-   ],
-   "connections": [
-    "This transaction highlights ongoing take-private activity in European public markets, combining private equity equity, debt financing, and debt refinancing for mid-market acquisitions."
-   ],
-   "slot": "credit",
-   "date": "2026-12-31",
-   "published": "2026-12-31T15:30:10.000Z",
-   "tags": [
-    "lbo"
-   ],
-   "feed": "LBOs",
-   "sources": [
-    {
-     "url": "https://privateequitywire.com/news/carlyle-backs-founder-led-take-private-of-italys-gpi-at-434-8m-valuation",
-     "name": "Private Equity Wire"
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
     }
    ]
   }
  ],
  "quote": {
-  "date": "2026-12-31",
-  "quote": "Be like the promontory against which the waves continually break, but it stands firm and tames the fury of the water around it.",
-  "author": "Marcus Aurelius",
-  "source": "Meditations IV.49, George Long translation (1862)",
-  "theme": "Stand firm"
+  "date": "2027-01-01",
+  "quote": "Men learn while they teach.",
+  "author": "Seneca",
+  "source": "Moral Letters to Lucilius, Letter 7, Richard M. Gummere translation",
+  "theme": "Teach to learn"
  },
  "latest": [
+  {
+   "headline": "Treasury Yields Snapshot: December 31, 2026",
+   "source": "Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZlBoby1sNk5QRHVpdERwXy1SWDJIVGVnUERsOXc4X3pSbHJsN3NCYVZjbEl5R2V1ZTR2Q3RhbXZoa0dtMVo0ZDhYT0hJdUNUMm1IaS16NE9RMFdIdm0yZHlDSnFrdmV6UVpHTC1vTk56aFVlU3VpNGtnc3FiVzZqYVl0anlHYU1aZEE?oc=5",
+   "published": "2027-01-01T10:26:00.000Z",
+   "feed": "Treasury yields"
+  },
   {
    "headline": "Rally or Roller Coaster? What Could Make or Break Markets in 2027.",
    "source": "The New York Times",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQODZSNG42amVNQUpZcTdmN0FRNHF1RmQ0YkN5QWNPcDBJUXRSbnRjcnR5b1oyTzE4TjZjSzVOS2ZhYndCNzJVaVBxVkRYb2Z3Tm1XY090TlJxSzRfTmZ5cW8wWUEtYjBOMERvNTV4dThJMldtZldHNDUyd0ZFNDJyd1NvSnBZT2lFam9qUTVR?oc=5",
-   "published": "2026-12-31T20:14:02.000Z",
+   "published": "2027-01-01T09:35:37.000Z",
    "feed": "DealBook (NYT)"
   },
   {
-   "headline": "Treasury Yields Snapshot: December 31, 2026",
-   "source": "Advisor Perspectives",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMV9nc0lvcDd0QUNuUmg1OFRxUC1zbmdDX193cHV2R09YMG1xSm9LTWQ4dENEV3hhTk9DWEVzX1Y3eUdfeDBmNnNOdjg2WkozUXpBaUg3dTh2ZmduVjFqN3FTNjlJcHlUTTBtQ0JXRFY3T1JZSjJqWmZKdW1NNWJYZFJoMFR0bE1QdWJ0RXRlT3pNeDkxSkhNd0pHNVVQdjM0dkJpOHpiUFpLQmh3U0pOcWJ0d0pUX2c?oc=5",
-   "published": "2026-12-31T20:11:53.000Z",
-   "feed": "Treasury yields"
+   "headline": "China Vanke Drops as Builder Mulls Broad Onshore Debt Restructuring After Bond Extension Setbacks",
+   "source": "Yicai Global",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTkNVdmE2dHluMFNSMkpuSEM2VXhNd0lvUmVjdU10Mlk5NU12c2xxUzByT2k2MTJMUUYyWmNyM3gyQmZfMXJYVEZTRTJvdGxUUmxzbFpKUV9qa1MzcFNTNGZVMHhOTmNacHdMSnRaT3p0QWd3Y1dBd0RyZUlEUS1vZFdxdHpHbTc3TnZaTmxUVF9TWVItdGZsV0kyNTRHbXBfLWlOYTZtcG5ZLUdv?oc=5",
+   "published": "2027-01-01T08:57:19.000Z",
+   "feed": "Restructuring"
   },
   {
-   "headline": "Traders expect three Fed rate hikes by June as inflation risks rise",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
-   "published": "2026-12-31T19:20:48.000Z",
+   "headline": "Batter & Berries Restaurant Chain Files for Chapter 11 Bankruptcy in Chicago",
+   "source": "Around Prague",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWW5ZQW1hUUNuS0xKS3pHMVA4VzJHdXhYVWhZREN0Y3FiYVY2MEF0U1E0UVV5NUJ1dkdGQzY5RmV6UTZOVUphZlhqckVKVVI5dERIQ3ZsbzNrUDFFQ0F2MWo4OFA5blQ1TjRWcFhBVUJGai01dHZneVRMRkFsa3JTQk43cU1VMlc2YXFCNy16Vkt0VENkVXZ4YW8ycE9EV1VneTktamI4RllpcEVXaC1zaEpxQ1g?oc=5",
+   "published": "2027-01-01T08:04:40.000Z",
+   "feed": "Restructuring"
+  },
+  {
+   "headline": "Compare Today's Mortgage Interest Rates",
+   "source": "NerdWallet",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mYUhVU09pZkpOYUR0TEl5M0xtRHZMS082M0Z3LVZrWWJ1NWdTZUlYc25kY1l6N3JtSmliYm52OEdDSy1yUWh0MUtIcWo4Vk1aZWphWmZyTHNMc2pKTnN3TA?oc=5",
+   "published": "2027-01-01T07:59:40.000Z",
    "feed": "Federal Reserve"
+  },
+  {
+   "headline": "Q4 2026 Global VC First Look",
+   "source": "PitchBook",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rbGxOREQ1LUpueW9LNXVHRkllNXFnUEljeUU5NF9Qd3IxLTR6cjFiRWdwbGNhVm04R0ZRNm02VXB6cjVaT01vZFFNWDVGdmFfcFgtbUgwQXBSQ0xYOW5UaUMxZWRtQ0xpeEFKV3ZSLXM?oc=5",
+   "published": "2026-12-31T22:22:40.000Z",
+   "feed": "PitchBook News"
   },
   {
    "headline": "BKLN: Rising Credit Risk Challenges The Floating-Rate Income Premium In 2027",
@@ -230,20 +179,6 @@
    "feed": "Restructuring"
   },
   {
-   "headline": "Compass Diversified: The Recovery Is Priced In, But Refinancing Risk Isn't (NYSE:CODI)",
-   "source": "Seeking Alpha",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRkpxdG5uT0czXzF6S1ItTklLeHBzNGxaNzZ0RHh3ZjFIWHRMdUl0RFkxZkdveGJSdGZEczlIWkx4RTVVZGNzSjMzOVd3R0V5QlA4VmZXNzMyYXQ4X0hlemI3SElWQkdRSl9yT25YRkkyRkV1ZmdsM21GbWk1SXFpemJ1VDEzcTVCLVY5M1ZhTlVncEF1NmpvTm5PUkRGbldTcEVLYnNETTZBUUh2VkFNXzFR?oc=5",
-   "published": "2026-12-31T16:46:44.000Z",
-   "feed": "Refinancing"
-  },
-  {
-   "headline": "Private Credit Finds Opportunity in the AI Boom That Rattled It",
-   "source": "Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSVpPLTF6RXlQT24yQ0taN3JFa3RDaHVjMTU3V3NKQ3ktcExRNm1KUDlxbFYwaXdlSFRwNnBDc250YU9GTUU5eTVxY0YwV3NJc3dRVWNiOU9TUzRidWtQV2hVOV95eEZiaVRYNlZfaTYwdUtrRllta2ZHNHFrZ1NBZVIzcEkxQkVkd2lqc2R5Qk02aXJOOTFMUkd4WVJZVVFkVTBEbFRDMmw3Z19BQ29GSmZZM20?oc=5",
-   "published": "2026-12-31T16:03:14.000Z",
-   "feed": "Private credit"
-  },
-  {
    "headline": "Carlyle backs founder-led take-private of Italy's GPI at €434.8m valuation",
    "source": "Private Equity Wire",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVTFiUm9ZVlF5YnhYM251dG1OOS1rcDlRRm1NMmdGamtyVnR2M1lSR0R4QUxPVnp4MkJ6c1N1WnBua1VJSi1nTEdCazVMX0xqOEJwajZWR3ZnN2g5dUxfTnlUcFJUVjBLejRBWk00V3plSkdMdVA5dzQxUGUzeTYyUVJyR21zR1kxbXFBbXhLN1VMWDhiTkhMelBiTmJSSnBDUkZtNFBlSC1qdDg?oc=5",
@@ -258,18 +193,25 @@
    "feed": "Leveraged loans"
   },
   {
+   "headline": "- PitchBook",
+   "source": "PitchBook",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQlFMSGJiZ2d2UXlETG52Vm02aG9uOGpuQVo1dENpUWlZYU9Vb3JvdC1kR1hKSGQ1OFUtYmYzTC1WVFhCZnFnaFl6ZFQtaHNuNm1BZ0tKM0xnckhwMGF1TnBOTEF4bU9vWlFBR0RiV2FFSDJNMmg4aDdQaldONDRiZmsxTWFqakl5b21wSGd5NTV6U196ak5kMmZObURuMkFaXzA0TW54MDl4N3VhMklnWXNxdGdZNklVU3ZsM2dkQVVDbXpQaG1JZTktdUh5bTV0U2pnaWtnYUdMSC1KZXdXcFR3?oc=5",
+   "published": "2026-12-31T15:18:31.000Z",
+   "feed": "PitchBook News"
+  },
+  {
+   "headline": "NEWS - PitchBook",
+   "source": "PitchBook",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQWVRwM2xYaUlmd2VrSWszc0QwT2E0amk5c2JEcU1kT0g5Z21vaXFSbEZnVjBwdmtpRThTeTV4LXQ1Z2hra2pLejRRNDd6UUQ5cG1IOERmeFcyZ3JkY2FWUWlMSmJiSlQxa2tOTGFLWFI1eUZ5eVIxMV9DNlJ5S3RzUUlWVS0ySW11UzdtUWNuUUJKNzdCcmczTnMwcUZPQ0N3OEVOM0U5a1F6aHpGQjc3WUFLb0JpQzc4VHlPZXM3U2Y2Nm5CaVhLLVF3U0Z4SENDa3dVbnVoSGMxd09QVTVDUFU0dlNZajQxWVEtcTNFSGRyRGlhMGNlbnFfcVotUmI3elhfeFpGMA?oc=5",
+   "published": "2026-12-31T15:16:55.000Z",
+   "feed": "PitchBook News"
+  },
+  {
    "headline": "Getty Images to exit bankruptcy in January as court approves take-private plan",
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRTIxRHhKVUVNbUpDUTVZSmhHbFpXZUk4OW1NN0NOV28zaDdxc3d3SXdoOEl2YmtacF9Ta3kxb3B0ME5CWGFtZVFzVldfbEdmbW5ORXlVR1N4czJla3ZZYmFPeE1XbGJiVHotU1FDX2t3TWtYRWczM2VJZncwUVVCb2xEb2cxZDhkeXQxTXM5dHE2SUp5c3pRM0ctLXBkS3dXaVJaZ0lxRGZ3WGdKdGx2d1h5b241QVlrS0hSM0c4SQ?oc=5",
    "published": "2026-12-31T15:16:28.000Z",
    "feed": "LBOs"
-  },
-  {
-   "headline": "Getty Images Gets Court Approval For Restructuring Plan, Expects Chapter 11 Exit In January 2027",
-   "source": "Nasdaq",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTHkweXJsek8tRUxkWFVlZERBUmVMSHViZkVGQ2hmU045Q0o5bDNSUGFPTVU2dVlZd1FzdDRVTkVsQWR1WGFWYlVJd0hDcVRhZU1xSVBjejJlYlRTSG9EWTdEazdKYlB3eTVqYTFxd0RheEQ5RFl4WllyNUZtRWh6WlpKNmlYZFNhM2RKZ2R4T3NIOGlYTm5PNFFQdnVYQ0t3RlZHNUFSY05EQm9HRnNWUTlVVUNlZWFMdFFRSw?oc=5",
-   "published": "2026-12-31T15:01:00.000Z",
-   "feed": "Restructuring"
   },
   {
    "headline": "Week Ahead for FX, Bonds: U.S. Jobs Data in Focus in First Trading Week of 2027",
@@ -279,32 +221,18 @@
    "feed": "Federal Reserve"
   },
   {
-   "headline": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
-   "source": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13S21aQjdUSnRfQm9pVlBicER6QVBJX0N0TEJhZll5aERlMS04ZkdVUmJ2NzlBM0w2eHZhaVp1YVo3cVdCc3ZRSThTLUU0MVdXNkVxRVVfbWxmT2hUbzJqc2tHWWZjMnNFYVZDbW530gFzQVVfeXFMT3Jhd0Z0UElWM2pPTFo0OUwzQlZBaVpCZzBfOHA4bDZrQnlOQ3lSaWhsazZCT1dBMGNvOWtHczdKRENKUDM3eWw3dzZPV2lBenllcnY5ekRiTjF2UFNuVzVDSzlGbFZRekhheUdMSjFoZ1FKTQ?oc=5",
-   "published": "2026-12-31T08:51:40.000Z",
-   "feed": "Treasury yields"
-  },
-  {
-   "headline": "Masayoshi Son's Other Job: Unveiling the Hidden Side of SoftBank's Visionary Leader",
-   "source": "36Kr",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DRHJzeWdEZHRQLWZZYmtMTEpIZHgyU3c0UHNkLXcwVVh6UmJBb20yWEtvQnJiaUNJUzh5TldRd29XYUtQT21pWk5RR1A1QW1zdXp3?oc=5",
-   "published": "2026-12-31T08:40:54.000Z",
+   "headline": "Is WHIAX a Strong Bond Fund Right Now?",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSi1BSE9uMWE5M0ZiV2tJSnNsOUZSa1JwcXgxX3lCUW9GVTE4dWtWX2NJSWw0NUE0VzhtVUF0RzJyWDZZMDQ2djJXUFhJdkdkbElXdGtac2t4elBXczNkVUZUNjZMMVdkNVFfdU5jbklvRnUtZUp3QndQTDdFYy1NR00xTVJVQTFGU0FNeV91RXc4TXk4dVlB?oc=5",
+   "published": "2026-12-31T11:00:01.000Z",
    "feed": "High-yield bonds"
   },
   {
-   "headline": "Houlihan Lokey (HLI) Stock May Be 26% Undervalued On Equity Returns",
-   "source": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUGJxUENVWWpCVWNnbllYSndmdFR6Q0NXUE1uN1RkUDR6N21YbUpiMUxLTkJVUXk2VEJMekVaNzA4WmtJVkczR3hDcFJUc1RtNVlJcUQyT1MxWUxNSGNaU3NJTUVOWTZYZGJ2MHpXT3hiV2ZpOW5rUTE3UWYxWGdXVFQwajc0alJYRmJmbEtTbW1qNURzRHN6VA?oc=5",
-   "published": "2026-12-31T07:07:08.000Z",
-   "feed": "Houlihan Lokey"
-  },
-  {
-   "headline": "Some ways AI use may be stunting your growth",
-   "source": "Morning Brew",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcVRMMnYwTXJXUXZCdkJ4UUNsb0JsaVBqbUl1WFh1aW1jcnBnRndyRVVPcVl4ak9rcmFBTUQyZDdfbTZaZE56UjViT2xDd2xzY1B4dWZoeWRtMEhPTVJHcVRlVERjc01MTFQ0US1TY3NKQ3h2dEl2VjV5bUctU2k0TnRMdUltNWs?oc=5",
-   "published": "2026-12-31T06:01:00.000Z",
-   "feed": "Morning Brew"
+   "headline": "California Apples Made Martinelli’s Fizz. Now the Market Has Gone Flat.",
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTUxBU2FrME9DWHpnMU11cDh5amRreF9QZm5VUm80eC1BSEtRcWlyX3hHY0N2eVp5QkJKTGl3TDhqT19IaWxmNnZ6dTdrdU1lOWV2ZjhnaXh4SzA3Z3A4aXFCN2l0d056dGJVWHdtRUpYcE1fRV9NMU5JRXZkZFUyVWVjRXNMU0hwZVp6MTYyS1BCUEgzX28tNW1fWUV3TFBtZVlaMUFXSE95aENtVU9Jbw?oc=5",
+   "published": "2026-12-31T10:00:40.000Z",
+   "feed": "DealBook (NYT)"
   }
  ]
 }
