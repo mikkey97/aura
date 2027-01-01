@@ -938,7 +938,7 @@
       if (next && next.date !== c.dueDate) out.push({ key: `s:${c.id}:${next.date}:${c.remaining}`, kind: 'soon', ref: { type: 'commitment', id: c.id }, title: `${c.name} installment`, amount: next.amount, date: next.date, days: D.diff(next.date, today) });
     }
     for (const a of state.accounts) {
-      if (!isCredit(a.id) || !a.dueDay) continue;
+      if (!isCredit(a.id) || !a.dueDay || a.closed) continue;
       const owed = L.balances[a.id];
       if (owed <= 0) continue;
       const due = D.nextDay(today, a.dueDay);

@@ -94,6 +94,7 @@
     lines.push('Cash: Wealthfront total ' + usd(b.wealthfront) + ' (Primary ' + usd(L.primary) + ', in trip buckets ' + usd(L.bucketReserved) + '), Checking ' + usd(b.checking));
     ['apple', 'chase', 'discover', 'united'].forEach(function (id) {
       var a = accts[id] || {};
+      if (a.closed && !b[id]) return; // a card Mike deleted
       lines.push(NAMES[id] + ': owed ' + usd(b[id]) + (a.creditLimit ? ', limit ' + usd(a.creditLimit) : '') + (a.dueDay ? ', payment due day ' + a.dueDay + ' of the month' : ''));
     });
     lines.push('Reserved for upcoming expenses (already subtracted from available): ' + usd(L.upcomingReserved));

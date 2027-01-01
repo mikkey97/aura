@@ -18,6 +18,10 @@ const userIsTyping = () => { const a = ROOT.activeElement || document.activeElem
 const { Money: M, D } = E;
 const fmt = (c, o) => M.format(c, o);
 const accName = E.accName;
+/* A credit card Mike deleted (closed): hidden from the Money tab and the pickers, history kept. */
+const isClosed = id => !!((store.state && store.state.accounts || []).find(a => a.id === id) || {}).closed;
+const CARD_IDS = ['chase', 'apple', 'discover', 'united'];
+const openCards = () => CARD_IDS.filter(id => !isClosed(id));
 const shortName = id => (E.ACCOUNT_DEFS.find(a => a.id === id) || {}).short || id;
 const reducedMotion = () => { try { return window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (_) { return false; } };
 const lsGet = k => { try { return localStorage.getItem(k); } catch (_) { return null; } };
@@ -216,7 +220,7 @@ function Field({ label, children, hint, help }) {
 function AccountSelect({ id, value, onChange, kinds = ['cash', 'credit'], showBalance = true }) {
   const L = store.L;
   return html`<select id=${id} value=${value} onChange=${e => onChange(e.target.value)}>
-    ${E.ACCOUNT_DEFS.filter(a => kinds.includes(a.kind)).map(a => html`<option value=${a.id}>${a.name}${showBalance ? ` — ${a.kind === 'credit' ? 'owed ' : ''}${fmt(L.balances[a.id])}` : ''}</option>`)}
+    ${E.ACCOUNT_DEFS.filter(a => kinds.includes(a.kind) && (!isClosed(a.id) || a.id === value)).map(a => html`<option value=${a.id}>${a.name}${showBalance ? ` — ${a.kind === 'credit' ? 'owed ' : ''}${fmt(L.balances[a.id])}` : ''}</option>`)}
   </select>`;
 }
 function CategorySelect({ id, value, onChange }) {
@@ -908,6 +912,23 @@ function CardSettingsForm({ prefill = {}, onClose }) {
   <//>`;
 }
 
+/* ---------------- Delete (close) or bring back a credit card ---------------- */
+function CardDeleteForm({ prefill = {}, onClose }) {
+  const acc = store.state.accounts.find(a => a.id === prefill.id);
+  const restore = !!prefill.restore;
+  const owed = store.L.balances[prefill.id] || 0;
+  const build = () => {
+    if (!acc || !E.isCredit(acc.id)) throw new E.FinError('Only credit cards can be deleted');
+    if (!restore && owed !== 0) throw new E.FinError(`${accName(acc.id)} still shows ${fmt(owed)} ${owed > 0 ? 'owed' : 'in credit'}. Pay it off (or correct the balance) until it shows $0.00, then delete it.`);
+    const next = { ...acc };
+    if (restore) delete next.closed; else next.closed = true;
+    return { cs: { put: { accounts: [next] }, del: {} }, summary: restore ? `Brought back ${accName(acc.id)}` : `Deleted ${accName(acc.id)}` };
+  };
+  return html`<${FormShell} title=${restore ? `Bring back ${accName(prefill.id)}` : `Delete ${accName(prefill.id)}`} build=${build} onClose=${onClose} submitLabel=${restore ? 'Bring back' : 'Delete card'}>
+    <p class="muted" style="margin:0">${restore ? 'The card shows up again on your money map, in the pickers and in Settings.' : 'The card disappears from your money map, the pickers, reminders and Settings. Its past purchases and payments stay in your history, so older months and totals don\u2019t change. You can bring it back here any time.'}</p>
+  <//>`;
+}
+
 /* ---------------- Manual setup ---------------- */
 function SetupForm({ onClose }) {
   const [date, setDate] = useState(store.today());
@@ -934,7 +955,7 @@ function SetupForm({ onClose }) {
       <${Field} label="Wealthfront Savings"><${MoneyInput} id="s-wealthfront" value=${v.wealthfront} onInput=${x => set('wealthfront', x)} autofocus /><//>
       <${Field} label="Checking / Debit"><${MoneyInput} id="s-checking" value=${v.checking} onInput=${x => set('checking', x)} /><//>
     </div>
-    ${['chase', 'apple', 'discover', 'united'].map(k => html`<div class="grid3">
+    ${openCards().map(k => html`<div class="grid3">
       <${Field} label=${`${accName(k)} owed`}><${MoneyInput} id=${`s-${k}`} value=${v[k]} onInput=${x => set(k, x)} /><//>
       <${Field} label="Credit limit"><${MoneyInput} value=${lim[k]} onInput=${x => setLim(p => ({ ...p, [k]: x }))} /><//>
       <${Field} label="Statement day"><input type="number" min="1" max="31" value=${stmt[k]} onInput=${e => { const val = e.target.value; setStmt(p => ({ ...p, [k]: val })); }} /><//>
@@ -987,7 +1008,7 @@ function PastSpendingForm({ prefill = {}, onClose }) {
   // Remember what the form first showed: after saving, the starting balance can be $0.
   const seen = useRef({});
   const openingFor = id => { const o = E.sortTx(st.transactions).find(t => t.type === 'opening' && t.account === id && t.amount > 0); if (o) seen.current[id] = o; return o || null; };
-  const [cards] = useState(() => ['chase', 'apple', 'discover', 'united'].filter(id => openingFor(id)));
+  const [cards] = useState(() => openCards().filter(id => openingFor(id)));
   const [card, setCard] = useState(prefill.account && cards.includes(prefill.account) ? prefill.account : cards[0] || 'chase');
   const op = openingFor(card) || seen.current[card] || null;
   const [amount, setAmount] = useState(op ? M.toInput(op.amount) : '');
@@ -1087,7 +1108,7 @@ const FORMS = {
   commitAdd: CommitmentForm, commitEdit: CommitmentForm, commitPay: CommitPayForm, commitRelease: ReleaseForm,
   bucketAdd: BucketForm, bucketEdit: BucketForm, bucketMove: BucketMoveForm, bucketTransfer: BucketTransferForm,
   debtAdd: DebtForm, debtEdit: DebtForm, debtSettle: SettleForm, reimburse: ReimburseForm, shared: SharedForm,
-  goal: GoalForm, cardSettings: CardSettingsForm, pastSpending: PastSpendingForm, setup: SetupForm, txEdit: TxEditForm,
+  goal: GoalForm, cardSettings: CardSettingsForm, cardDelete: CardDeleteForm, pastSpending: PastSpendingForm, setup: SetupForm, txEdit: TxEditForm,
 };
 
 /* ==========================================================================
@@ -1301,7 +1322,7 @@ function Network() {
   };
 
   const avail = L.available;
-  const nodes = NODE_IDS.map(id => {
+  const nodes = NODE_IDS.filter(id => !isClosed(id)).map(id => {
     const info = nodeInfo(id, L, s.state);
     const d = diam(id);
     return html`<button type="button" key=${id} class=${`node ${info.credit ? 'credit' : ''} ${info.alert ? 'alert' : ''} ${id === 'income' ? 'mini' : ''}`}
@@ -1319,8 +1340,8 @@ function Network() {
   return html`<div class="network" ref=${box} onPointerDown=${onBgDown} onPointerUp=${onBgUp} aria-label="Financial network. Click empty space for quick actions.">
     <svg class="links" ref=${svgRef} aria-hidden="true">
       <defs><linearGradient id="lg-link" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E8458F" /><stop offset="1" stop-color="#7C5CF0" /></linearGradient></defs>
-      ${SPOKES.map(id => html`<path class="link-spoke" ref=${el => { if (el) paths.current[`spoke-${id}`] = el; }} />`)}
-      ${LINKS.map(([a, b]) => { const k = `${a}-${b}`; paths.current[k] = []; return html`<g><path class="link-base" ref=${el => { if (el && !paths.current[k].includes(el)) paths.current[k].push(el); }} /><path class="link-flow" style=${`animation-delay:${-(a.length + b.length) * 0.23}s`} ref=${el => { if (el && !paths.current[k].includes(el)) paths.current[k].push(el); }} /></g>`; })}
+      ${SPOKES.filter(id => !isClosed(id)).map(id => html`<path class="link-spoke" ref=${el => { if (el) paths.current[`spoke-${id}`] = el; }} />`)}
+      ${LINKS.filter(([a, b]) => !isClosed(a) && !isClosed(b)).map(([a, b]) => { const k = `${a}-${b}`; paths.current[k] = []; return html`<g><path class="link-base" ref=${el => { if (el && !paths.current[k].includes(el)) paths.current[k].push(el); }} /><path class="link-flow" style=${`animation-delay:${-(a.length + b.length) * 0.23}s`} ref=${el => { if (el && !paths.current[k].includes(el)) paths.current[k].push(el); }} /></g>`; })}
     </svg>
     <button type="button" class=${`node center ${avail < 0 ? 'negative' : ''}`} style=${`--d:${dims.center}px`} ref=${el => { if (el) els.current.center = el; }}
       aria-label=${`Available after commitments: ${fmt(avail)}. Show the calculation`} onClick=${() => openNode('center')}>
@@ -1714,7 +1735,7 @@ function Overview() {
       <div style="display:grid;gap:18px;align-content:start;min-width:0">
         <div class="ledger-card scroll-x">
           <table class="acct-table"><thead><tr><th>Account</th><th>Start</th><th>End</th><th>Change</th></tr></thead><tbody>
-            ${E.ACCOUNT_DEFS.map(a => { const st = sum.start.bal[a.id], en = sum.end.bal[a.id]; return html`<tr><td>${a.name}${a.kind === 'credit' ? html` <span class="muted">owed</span>` : ''}</td><td>${fmt(st)}</td><td>${fmt(en)}</td><td class=${en - st === 0 ? 'muted' : ''}>${fmt(en - st, { sign: true })}</td></tr>`; })}
+            ${E.ACCOUNT_DEFS.filter(a => !isClosed(a.id) || sum.start.bal[a.id] || sum.end.bal[a.id]).map(a => { const st = sum.start.bal[a.id], en = sum.end.bal[a.id]; return html`<tr><td>${a.name}${a.kind === 'credit' ? html` <span class="muted">owed</span>` : ''}</td><td>${fmt(st)}</td><td>${fmt(en)}</td><td class=${en - st === 0 ? 'muted' : ''}>${fmt(en - st, { sign: true })}</td></tr>`; })}
             <tr><td>Upcoming reserved</td><td>${fmt(sum.start.reserved)}</td><td>${fmt(sum.end.reserved)}</td><td class=${sum.end.reserved - sum.start.reserved === 0 ? 'muted' : ''}>${fmt(sum.end.reserved - sum.start.reserved, { sign: true })}</td></tr>
           </tbody></table>
         </div>
@@ -1759,7 +1780,7 @@ function Analytics() {
   const savings = useMemo(() => { const [a, b] = rangeDates(range, today); return thin(fromStart(E.seriesDaily(L, a, b, x => x.bal.wealthfront))); }, [L, range, today, since]);
   const position = useMemo(() => { const [a, b] = rangeDates(posRange, today); return thin(fromStart(E.seriesDaily(L, a, b, x => x.available))); }, [L, posRange, today, since]);
   const groups = useMemo(() => Array.from({ length: 6 }, (_, i) => D.addMonths(curMk, i - 5)).map(mk => { const m = L.months[mk]; return { label: D.monthLabel(mk, true), full: D.monthLabel(mk), values: { chase: m ? m.byAccount.chase : 0, apple: m ? m.byAccount.apple : 0, discover: m ? m.byAccount.discover : 0, united: m ? (m.byAccount.united || 0) : 0, checking: m ? m.byAccount.checking : 0 } }; }), [L, curMk]);
-  const keys = ['chase', 'apple', 'discover', 'united', 'checking'];
+  const keys = ['chase', 'apple', 'discover', 'united', 'checking'].filter(k => !isClosed(k) || groups.some(g => g.values[k]));
   const ins = E.insights(L, curMk);
   const cm = L.months[catMk];
   const cats = cm ? Object.entries(cm.byCategory).sort((a, b) => b[1] - a[1]) : [];
@@ -1825,7 +1846,7 @@ function calendarEvents(L, state, from, to, today) {
   }
   for (const d of L.debts) if (d.status === 'open' && d.dueDate && d.dueDate >= from && d.dueDate <= to) ev.push({ date: d.dueDate, kind: 'debt', title: d.direction === 'owed' ? `${d.person} pays you` : `Repay ${d.person}`, amount: d.remaining, ref: { type: 'debt', id: d.id } });
   for (const a of state.accounts) {
-    if (!E.isCredit(a.id)) continue;
+    if (!E.isCredit(a.id) || a.closed) continue;
     for (let mk = D.month(from); mk <= D.month(to); mk = D.addMonths(mk, 1)) {
       if (a.statementDay) { const dd = D.nextDay(D.monthStart(mk), a.statementDay); if (dd && dd >= from && dd <= to && D.month(dd) === mk) ev.push({ date: dd, kind: 'card', title: `${shortName(a.id)} statement`, ref: { type: 'account', id: a.id } }); }
       if (a.dueDay) { const dd = D.nextDay(D.monthStart(mk), a.dueDay); if (dd && dd >= from && dd <= to && D.month(dd) === mk) ev.push({ date: dd, kind: 'card', title: `${shortName(a.id)} payment due`, amount: L.balances[a.id] > 0 ? L.balances[a.id] : null, ref: { type: 'account', id: a.id } }); }
@@ -1933,7 +1954,7 @@ function HistorySection() {
     <div class="filters">
       <input type="search" id="h-search" placeholder="Search description, category, amount…" value=${q} onInput=${e => setQ(e.target.value)} aria-label="Search transactions" />
       <select aria-label="Filter by type" value=${type} onChange=${e => setType(e.target.value)}><option value="">All types</option>${Object.entries(E.TX_TYPES).map(([k, l]) => html`<option value=${k}>${l}</option>`)}</select>
-      <select aria-label="Filter by account" value=${acct} onChange=${e => setAcct(e.target.value)}><option value="">All accounts</option>${E.ACCOUNT_DEFS.map(a => html`<option value=${a.id}>${a.name}</option>`)}</select>
+      <select aria-label="Filter by account" value=${acct} onChange=${e => setAcct(e.target.value)}><option value="">All accounts</option>${E.ACCOUNT_DEFS.map(a => html`<option value=${a.id}>${a.name}${isClosed(a.id) ? ' (deleted)' : ''}</option>`)}</select>
       <select aria-label="Filter by month" value=${month} onChange=${e => setMonth(e.target.value)}><option value="">All months</option>${monthsAvail.map(m => html`<option value=${m}>${D.monthLabel(m)}</option>`)}</select>
     </div>
     ${list.length ? html`<div class="ledger-card scroll-x" style="padding:6px 8px">
@@ -2155,7 +2176,7 @@ function ImportReview({ data, onClose }) {
       ${data.ignored.length ? html`<details><summary class="muted" style="cursor:pointer">Not imported (${data.ignored.length})</summary><ul style="font-size:13px;color:var(--ink-2)">${data.ignored.map(x => html`<li>${x}</li>`)}</ul></details>` : null}
       ${error ? html`<div class="err">${error}</div>` : null}`
     : html`<div class="infobox">${mode === 'replace' ? 'All current records in this mode will be replaced by the selected values.' : 'The selected values will be added to your records.'}</div>
-      ${L1 ? html`<div class="impact">${E.ACCOUNT_DEFS.map(a => html`<div class="row"><span>${a.name}${a.kind === 'credit' ? ' owed' : ''}</span><b class="num">${fmt(L1.balances[a.id])}</b></div>`)}
+      ${L1 ? html`<div class="impact">${E.ACCOUNT_DEFS.filter(a => !isClosed(a.id) || L1.balances[a.id]).map(a => html`<div class="row"><span>${a.name}${a.kind === 'credit' ? ' owed' : ''}</span><b class="num">${fmt(L1.balances[a.id])}</b></div>`)}
         <div class="row"><span>Upcoming reserved</span><b class="num">${fmt(L1.reserved)}</b></div>
         <div class="row center-row"><span>Available after commitments</span><b class=${`num ${L1.available < 0 ? 'neg' : ''}`}>${fmt(L1.available)}</b></div></div>` : null}`}
   <//>`;
@@ -2222,7 +2243,8 @@ function SettingsSection() {
       </div>
       <div class="panel">
         <h3>Credit cards</h3>
-        ${['chase', 'apple', 'discover', 'united'].map(id => { const a = s.state.accounts.find(x => x.id === id) || {}; return html`<div class="item-top" style="align-items:center"><div><b>${accName(id)}</b><div class="muted" style="font-size:12.5px">Limit ${a.creditLimit != null ? fmt(a.creditLimit) : 'not set'} · statement ${a.statementDay ? `day ${a.statementDay}` : '—'} · due ${a.dueDay ? `day ${a.dueDay}` : '—'}</div></div><button class="btn sm" onClick=${() => bus.openForm('cardSettings', { id })}>Edit</button></div>`; })}
+        ${openCards().map(id => { const a = s.state.accounts.find(x => x.id === id) || {}; return html`<div class="item-top" style="align-items:center"><div><b>${accName(id)}</b><div class="muted" style="font-size:12.5px">Limit ${a.creditLimit != null ? fmt(a.creditLimit) : 'not set'} · statement ${a.statementDay ? `day ${a.statementDay}` : '—'} · due ${a.dueDay ? `day ${a.dueDay}` : '—'}</div></div><div class="actions" style="margin:0"><button class="btn sm" onClick=${() => bus.openForm('cardSettings', { id })}>Edit</button><button class="btn sm danger" aria-label=${`Delete ${accName(id)}`} onClick=${() => bus.openForm('cardDelete', { id })}>Delete</button></div></div>`; })}
+        ${CARD_IDS.filter(isClosed).length ? html`<div class="muted" style="font-size:12.5px;margin-top:10px">Deleted cards (their past purchases and payments stay in your history)</div>${CARD_IDS.filter(isClosed).map(id => html`<div class="item-top" style="align-items:center"><div><b style="opacity:.7">${accName(id)}</b></div><button class="btn sm" onClick=${() => bus.openForm('cardDelete', { id, restore: true })}>Bring back</button></div>`)}` : null}
       </div>
       <div class="panel">
         <h3>Expense categories</h3>
@@ -2377,7 +2399,7 @@ function App() {
 function summary() {
   if (!store.ready) return { ready: false };
   const L = store.L, today = store.today();
-  const cards = ['chase', 'apple', 'discover', 'united'].map(id => { const a = store.state.accounts.find(x => x.id === id) || {}; return { id, name: accName(id), owed: L.balances[id], util: a.creditLimit ? Math.round((L.balances[id] / a.creditLimit) * 1000) / 10 : null }; });
+  const cards = openCards().map(id => { const a = store.state.accounts.find(x => x.id === id) || {}; return { id, name: accName(id), owed: L.balances[id], util: a.creditLimit ? Math.round((L.balances[id] / a.creditLimit) * 1000) / 10 : null }; });
   const due = calendarEvents(L, store.state, today, D.addDays(today, 7), today).filter(e => e.amount).map(e => ({ ...e, days: D.diff(e.date, today) }));
   const overdue = L.commitments.filter(c => c.urgency === 'overdue').map(c => ({ title: c.name, amount: c.remaining, date: c.dueDate, days: c.daysLeft, kind: 'overdue' }));
   return { ready: true, mode: store.mode, storageError: store.storageError, initialized: !!store.state.transactions.length,
