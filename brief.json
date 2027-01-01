@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "generatedAt": "2027-01-01T17:55:49.110Z",
+ "generatedAt": "2027-01-01T19:43:14.263Z",
  "databaseSaved": true,
  "stories": [
   {
@@ -11,7 +11,7 @@
    "connections": [],
    "slot": "slok",
    "date": "2027-01-01",
-   "published": "2027-01-01T17:55:25.895Z",
+   "published": "2027-01-01T19:42:54.485Z",
    "tags": [
     "rates"
    ],
@@ -26,12 +26,12 @@
   {
    "id": "d88059e6312c0efc388e",
    "headline": "Level Up Brew",
-   "summary": "Morning Brew provides daily, quick, and insightful business updates spanning from Wall Street to Silicon Valley. The publication sets the stage for growth as of December 31st, 2026.",
+   "summary": "Morning Brew provides daily, quick, and insightful business updates spanning from Wall Street to Silicon Valley. The publication sets the growth stage with business news.",
    "facts": [
-    "Morning Brew provides daily, quick, and insightful business updates spanning from Wall Street to Silicon Valley. The publication sets the stage for growth as of December 31st, 2026."
+    "Morning Brew provides daily, quick, and insightful business updates spanning from Wall Street to Silicon Valley. The publication sets the growth stage with business news."
    ],
    "connections": [
-    "This update lacks specific financial metrics, interest rate data, or credit market details, making it irrelevant for deal-making or macroeconomic analysis."
+    "This media update has no direct impact on interest rates, credit markets, or deal-making."
    ],
    "slot": "brew",
    "date": "2026-12-31",
@@ -66,6 +66,30 @@
    ]
   },
   {
+   "id": "db63e7aa75f7d0c7e326",
+   "headline": "Inflation fears push up Treasury yields",
+   "summary": "US Treasury yields spiked at the end of the year, with the 10-year rate hitting 5.2 percent—its highest final-trading-day level since 1999—driven by oil price surges, new copper tariffs, and sticky inflation.",
+   "facts": [
+    "US Treasury yields spiked at the end of the year, with the 10-year rate hitting 5.2 percent—its highest final-trading-day level since 1999—driven by oil price surges, new copper tariffs, and sticky inflation."
+   ],
+   "connections": [
+    "Higher rates increase corporate refinancing costs, squeeze the housing market, and push up borrowing expenses for consumers and commercial real estate."
+   ],
+   "slot": "rates",
+   "date": "2027-01-01",
+   "published": "2027-01-01T16:00:00.000Z",
+   "tags": [
+    "treasuries"
+   ],
+   "feed": "Treasury yields",
+   "sources": [
+    {
+     "name": "Taipei Times",
+     "url": "https://www.taipeitimes.com/News/biz/archives/2027/01/02/2003870473"
+    }
+   ]
+  },
+  {
    "id": "108e91d36bd90625860d",
    "headline": "New York hotel group files for Chapter 11 bankruptcy",
    "summary": "Premier Hotels 9 LLC, operating the Sheraton New York Downtown, filed for Chapter 11 bankruptcy. The company listed $100–$500 million in assets, $50–$100 million in liabilities, and $57 million in outstanding debt.",
@@ -84,8 +108,8 @@
    "feed": "Restructuring",
    "sources": [
     {
-     "name": "www.thestreet.com",
-     "url": "https://www.thestreet.com/travel/new-york-hotel-group-premier-hotels-nine-files-for-chapter-11-bankruptcy"
+     "url": "https://www.thestreet.com/travel/new-york-hotel-group-premier-hotels-nine-files-for-chapter-11-bankruptcy",
+     "name": "www.thestreet.com"
     }
    ]
   },
@@ -108,8 +132,8 @@
    "feed": "PitchBook News",
    "sources": [
     {
-     "name": "PitchBook",
-     "url": "https://pitchbook.com/news/articles/alts-wealth-review-outlook-2027"
+     "url": "https://pitchbook.com/news/articles/alts-wealth-review-outlook-2027",
+     "name": "PitchBook"
     }
    ]
   },
@@ -132,8 +156,8 @@
    "feed": "Federal Reserve",
    "sources": [
     {
-     "name": "Baltimore Sun",
-     "url": "https://www.baltimoresun.com/2027/01/01/2026-was-eventful-year-for-federal-reserve-2027-could-be-much-of-the-same/"
+     "url": "https://www.baltimoresun.com/2027/01/01/2026-was-eventful-year-for-federal-reserve-2027-could-be-much-of-the-same/",
+     "name": "Baltimore Sun"
     }
    ]
   },
@@ -156,32 +180,8 @@
    "feed": "CLOs",
    "sources": [
     {
-     "name": "Seeking Alpha",
-     "url": "https://seekingalpha.com/article/4981321-faaa-fidelity-now-offers-aaa-rated-clos-etf"
-    }
-   ]
-  },
-  {
-   "id": "c29a5104d27bcdf0f8e9",
-   "headline": "Holland & Knight Adds Real Estate Finance Partner John Lerner In Boston",
-   "summary": "Holland & Knight hired real estate finance partner John Lerner in Boston from Nutter to advise institutional lenders on commercial loans. This follows market data showing roughly $652 billion in commercial and multifamily mortgage debt scheduled to mature in 2027.",
-   "facts": [
-    "Holland & Knight hired real estate finance partner John Lerner in Boston from Nutter to advise institutional lenders on commercial loans. This follows market data showing roughly $652 billion in commercial and multifamily mortgage debt scheduled to mature in 2027."
-   ],
-   "connections": [
-    "It highlights how law firms are expanding deal-making capacity to capture advisory fees amid surging commercial real estate debt maturities and private credit growth."
-   ],
-   "slot": "credit",
-   "date": "2027-01-01",
-   "published": "2027-01-01T12:14:19.000Z",
-   "tags": [
-    "clo"
-   ],
-   "feed": "CLOs",
-   "sources": [
-    {
-     "name": "Pulse 2.0",
-     "url": "https://pulse2.com/holland-knight-adds-real-estate-finance-partner-john-lerner-in-boston/"
+     "url": "https://seekingalpha.com/article/4981321-faaa-fidelity-now-offers-aaa-rated-clos-etf",
+     "name": "Seeking Alpha"
     }
    ]
   }
@@ -196,7 +196,7 @@
  "latest": [
   {
    "headline": "New York hotel group files for Chapter 11 bankruptcy",
-   "source": "www.thestreet.com",
+   "source": "TheStreet",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPclRFM1ByLUVOSHhBVFVEY3Q4N3BLVlRlaTlUbE5URTd4b3N2TXJpajlrSkZ0T2hBU1MzZEtYdzhYcU9sWnk0TzNjZW45ME5QdjJwdklWVnB0SGZTYVhNdnk3QkpUcFFlR0EtZVNRSWlrUHluaWJuY0RoVl8yWEpiTUtwcmJ0UkM2OHdlamd6NWxDczFaeDhDMXQwdjJyRzVFeGNLVzdPQkg?oc=5",
    "published": "2027-01-01T17:19:18.000Z",
    "feed": "Restructuring"
@@ -207,6 +207,13 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03akpPc1NkY2U1WUxxVjZ5RGJadmNHbTN5TmRDMUxXNzhaZWttTHJxSEp4TmpOUWtWWFZpdWN1cVNwbHBPWEY5bFgtMDFLQXJtOEhhRDFnaUhJaVhyREhJY1VMX0tkM2ZoaGxnei12T1l5ZW9Xa3c?oc=5",
    "published": "2027-01-01T16:17:00.000Z",
    "feed": "PitchBook News"
+  },
+  {
+   "headline": "Inflation fears push up Treasury yields",
+   "source": "Taipei Times",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FdmJJbmFFb2FUeUtWZHN6V2lqSW1oYTM3RENidk0ybjd5SHpadG9ib01aWXNlcVQ4MGVFa1JFaWVYam1xV0NxV1MtcWdlZ3h2REhyZzRidFRZX21ZZTRIMWxQb3JKY3NsUGlNdkRWY2FsNl9ZM3c?oc=5",
+   "published": "2027-01-01T16:00:00.000Z",
+   "feed": "Treasury yields"
   },
   {
    "headline": "If the Fed Hikes Again in January, Here's What History Says Is Coming for the Stock Market",
@@ -251,11 +258,11 @@
    "feed": "LBOs"
   },
   {
-   "headline": "Treasury yields notch two-month high in New Year’s Eve sell-off",
-   "source": "Scotsman Guide",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcWlxVGlWSVVDQXhXbjVpazlUeEcxa0hSMENMNnJjZW9ybUVwUzZEdHNqYVdrcU1wdGNTVzN6Y1oyQXdzZVNxQ1l3ek13bUdrNnA1R05WTUZibEVGQWo5c1RvcGgyaFpDaHZNckZOTXV6QjNBcjdRSERUVG9Ham1IVGotV2lNa1ZoNDc4OXhuSzNZekpkUENiNW5NRkFnX1k?oc=5",
-   "published": "2027-01-01T11:00:20.000Z",
-   "feed": "Treasury yields"
+   "headline": "How to Select U.S. AI Stocks in 2027? Morningstar’s “Undervalued” List and Forbes’ “Underweight Magnificent Seven” Portfolio",
+   "source": "Moomoo",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcXZyVTY1cmlpbE5lRVBfNFZKeVhfdUc2cWNlckRPRzJ2dHQxdnN2OERSVzd4c0pYYzNXcTlHRUNmZWJJTGVGTzRkNHpqX1FnWXVmTTdqQW40MTF4aWlsYWtOOWlSMW9rU0ZPUmxuSkVYVW02SWh1RTB4U1RVdktVT0c1RHhIQVR1QkJiRV9qc2FBT05FY3dZ?oc=5",
+   "published": "2027-01-01T11:10:19.000Z",
+   "feed": "Houlihan Lokey"
   },
   {
    "headline": "China Vanke Drops as Builder Mulls Broad Onshore Debt Restructuring After Bond Extension Setbacks",
@@ -279,6 +286,13 @@
    "feed": "PitchBook News"
   },
   {
+   "headline": "MS&AD shifts to private credit to rebuild life arm",
+   "source": "Briefs Finance",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMTBlX0ZrMl9YcVVEb3Fub2FvMm1jVlR1dmpmVHcyT3hlcUEzV3F3VW9heG8wMUNNWXNWMnlJdl9rZmJYNjN0bXMxWi1jODhja1RpRFVzTkFyVWY2eXBiWHBYNnphdjZXcTFoUE4xWTZQdnBTalVXQjQwVTBKSHV1TGJiZUpDcU1rZ2xuMmtmLTl6Zw?oc=5",
+   "published": "2026-12-31T22:00:00.000Z",
+   "feed": "Private credit"
+  },
+  {
    "headline": "Medical Properties Trust Stock In Focus After Debt Refinance Extends Maturities To 2029",
    "source": "Simply Wall St",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcTVVbkluRGZDQ0xyZlJiY181Y21jc0ZWV3BVYmt5aHNKWGRqWE1oVEdGT3pEYkM5VFV1NHgzcGtxaXBuVml0a0NxamFLYnU2X0l5Z1pwYTNUTXpid0pTYTRNMHdZZ0c2WE14eDQ2ZzJBeXFYYXZBSjdRdjFNRVl2VGE5ZFFKYWNNbW5oTWVoSDVqNUlNV1daMjNPdEg3WU8tbElRdC1QTG5wX1RaQzQ5YldELU1kWHFpNzR2MEt5Z0R5QmVNdXpHa2dyWFd3Z00tTGlteFN6RHZPMXPSAeABQVVfeXFMT3ptdTFpX1ZKUmVibXRuZllVRERvWHNOLXZMcXNBdGFycjAyNWM4Q0dsYjkwVFRMYjd6OElTa29HelRnaVZFNWh4WnRYcmU0MUU2R2FHNEI3ODQtM2lfT1VDTFFpdzJra0xMM2ZPUTVBXzZZSko5WkhtVDhwOEUzMDVGWU45UnZOLW1jbVVPcnh0WWpXM2ZXd2lPOUs3VElZS0R3MmJSQ3ZFZVF6X3NWTkY0N2UxMFdycjNGMWxMWFdYRHdaazJwV3pGblJlbEN3eDNXV0xqTHg2YlZiVEdSa0o?oc=5",
@@ -291,20 +305,6 @@
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeEtWQm12Y2oyOUhqNk1pN242R3FtYmdYTjVobHJrcWN3NFNBWjEtN3NDRFRySUk0TWFxazJWMkNOVXEtazZjSWx3dFQ1ZHo3SkIyY0VkZ0Rtbkg1X2NtVWpVZ0ZpaXhWazZHVVg1ZGV0cU1TWUszQ0ZqZkM1MGc5Sk9hOTEwYUhXMENjRWJ0ZGhnR2gtOGF3?oc=5",
    "published": "2026-12-31T20:18:43.000Z",
    "feed": "Inflation"
-  },
-  {
-   "headline": "BKLN: Rising Credit Risk Challenges The Floating-Rate Income Premium In 2027",
-   "source": "Seeking Alpha",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSGhkeEhodEN0OVFSdVdOcTd2QWM2VU5LazlNUk9HMDVYMjVTci1kanc0NlB5N1oyNWpDOEpROGdDRFhNcVU3Z010aUV5b0NhQ0JuUFNiQ09NWF9hYU80VHBfYUhVRjNIQm1WVVNSX0h1Wjl3NDN1Mk02RmFKamx0U0xTY3FDalFiVVNEOE1xTTZSa1ZacjNqM2lqcG9tLVp4T21BNFBNU1c0dHZWNUQza3dNOWo1aG8?oc=5",
-   "published": "2026-12-31T17:08:09.000Z",
-   "feed": "Leveraged loans"
-  },
-  {
-   "headline": "Broward healthcare business files Chapter 11 with over $16M in debts",
-   "source": "The Business Journals",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdHZGS3QyWjM5VUxKdWJOTlMzTzc0Q1VETW01bnZsR3V3dUc4SmVSSVFaOWhwVWNOWTdiMC1LZXVTb2FFMUdNTU92TzhaVW0zOEw4a01uNDcwRzhGekhhMHZTenkwRml4bWphR1BEb3ZVanBuTEk4dXhWZ0pKUUQxOEQzbkpXWXBGZlU1U21vRldyd0VIV29tSms4R0ptdV9QQ3ZNUFBQNEdwZw?oc=5",
-   "published": "2026-12-31T17:07:00.000Z",
-   "feed": "Restructuring"
   }
  ]
 }
