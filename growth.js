@@ -108,4 +108,4 @@
 })();
 
 /* load small add-ons (menu icons, DealBook card label) without another change to index.html */
-['tab-icons.js', 'dealbook-slot.js'].forEach(function (f) { if (document.querySelector('script[src="' + f + '"]')) return; var s = document.createElement('script'); s.src = f; document.body.appendChild(s); });
+['tab-icons.js', 'dealbook-slot.js', 'aura-fonts.js'].forEach(function (f) { if (document.querySelector('script[src="' + f + '"]')) return; var s = document.createElement('script'); s.src = f; document.body.appendChild(s); });
