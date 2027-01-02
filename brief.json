@@ -1,17 +1,17 @@
 {
- "date": "2027-01-01",
- "generatedAt": "2027-01-01T19:43:14.263Z",
+ "date": "2027-01-02",
+ "generatedAt": "2027-01-02T11:02:58.995Z",
  "databaseSaved": true,
  "stories": [
   {
-   "id": "514f13156b715a28329a",
-   "headline": "High-Grade Credit: Resilient Through the Cycle",
-   "summary": "Even when GDP shrinks, high-quality investment-grade spreads widen only about 20 basis points on average, compared with roughly 70 for high yield, which shows that high-quality credit offers resilience through the cycle. Subscribe for daily updates.",
+   "id": "8c8978d47780f50ff231",
+   "headline": "Aviation's Quiet Miracle",
+   "summary": "Flying has gone from roughly five fatalities per million passengers in 1970 to essentially zero today, one of the most dramatic safety improvements in modern industrial history, see chart below. Subscribe for daily updates.",
    "facts": [],
    "connections": [],
    "slot": "slok",
-   "date": "2027-01-01",
-   "published": "2027-01-01T19:42:54.485Z",
+   "date": "2027-01-02",
+   "published": "2027-01-02T11:01:26.078Z",
    "tags": [
     "rates"
    ],
@@ -19,23 +19,19 @@
    "sources": [
     {
      "name": "Apollo · The Daily Spark",
-     "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/high-grade-credit-resilient-through-the-cycle"
+     "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/aviations-quiet-miracle"
     }
    ]
   },
   {
-   "id": "d88059e6312c0efc388e",
-   "headline": "Level Up Brew",
-   "summary": "Morning Brew provides daily, quick, and insightful business updates spanning from Wall Street to Silicon Valley. The publication sets the growth stage with business news.",
-   "facts": [
-    "Morning Brew provides daily, quick, and insightful business updates spanning from Wall Street to Silicon Valley. The publication sets the growth stage with business news."
-   ],
-   "connections": [
-    "This media update has no direct impact on interest rates, credit markets, or deal-making."
-   ],
+   "id": "7ea0dc9025d6ab1805f1",
+   "headline": "Reengaged",
+   "summary": "",
+   "facts": [],
+   "connections": [],
    "slot": "brew",
-   "date": "2026-12-31",
-   "published": "2026-12-31T12:00:00.000Z",
+   "date": "2027-01-02",
+   "published": "2027-01-02T12:00:00.000Z",
    "tags": [],
    "feed": "Morning Brew",
    "sources": [
@@ -66,140 +62,131 @@
    ]
   },
   {
-   "id": "db63e7aa75f7d0c7e326",
-   "headline": "Inflation fears push up Treasury yields",
-   "summary": "US Treasury yields spiked at the end of the year, with the 10-year rate hitting 5.2 percent—its highest final-trading-day level since 1999—driven by oil price surges, new copper tariffs, and sticky inflation.",
+   "id": "5f8f69506c4a330f19b1",
+   "headline": "Gold News Marker: US jobs, CPI and Fed 2027 — Indicator by realkenchigbo",
+   "summary": "This TradingView article introduces a technical indicator for gold traders that marks three major US data releases—jobs reports (NFP), CPI inflation, and Fed rate decisions—while showing historical one-hour price movement ranges without predicting direction.",
    "facts": [
-    "US Treasury yields spiked at the end of the year, with the 10-year rate hitting 5.2 percent—its highest final-trading-day level since 1999—driven by oil price surges, new copper tariffs, and sticky inflation."
+    "This TradingView article introduces a technical indicator for gold traders that marks three major US data releases—jobs reports (NFP), CPI inflation, and Fed rate decisions—while showing historical one-hour price movement ranges without predicting direction."
    ],
    "connections": [
-    "Higher rates increase corporate refinancing costs, squeeze the housing market, and push up borrowing expenses for consumers and commercial real estate."
+    "It matters for interest rates by helping market participants track key macroeconomic data releases that drive monetary policy expectations and volatility."
    ],
    "slot": "rates",
    "date": "2027-01-01",
-   "published": "2027-01-01T16:00:00.000Z",
+   "published": "2027-01-01T21:15:59.000Z",
    "tags": [
-    "treasuries"
+    "inflation"
    ],
-   "feed": "Treasury yields",
+   "feed": "Inflation",
    "sources": [
     {
-     "name": "Taipei Times",
-     "url": "https://www.taipeitimes.com/News/biz/archives/2027/01/02/2003870473"
+     "name": "TradingView",
+     "url": "https://www.tradingview.com/script/wLxVIbdp-Gold-News-Marker-US-jobs-CPI-and-Fed-2027/"
     }
    ]
   },
   {
-   "id": "108e91d36bd90625860d",
-   "headline": "New York hotel group files for Chapter 11 bankruptcy",
-   "summary": "Premier Hotels 9 LLC, operating the Sheraton New York Downtown, filed for Chapter 11 bankruptcy. The company listed $100–$500 million in assets, $50–$100 million in liabilities, and $57 million in outstanding debt.",
+   "id": "4b7f585e7eab2d54f37f",
+   "headline": "Fausto Manzana Keeps Control in Carlyle-Backed GPI Take-Private Bid",
+   "summary": "Fausto Manzana and a Carlyle credit vehicle launched a €434.8 million take-private bid for Italian healthcare firm GPI at €15.05 per share, offering a thin premium under 1% while the founder retains control.",
    "facts": [
-    "Premier Hotels 9 LLC, operating the Sheraton New York Downtown, filed for Chapter 11 bankruptcy. The company listed $100–$500 million in assets, $50–$100 million in liabilities, and $57 million in outstanding debt."
+    "Fausto Manzana and a Carlyle credit vehicle launched a €434.8 million take-private bid for Italian healthcare firm GPI at €15.05 per share, offering a thin premium under 1% while the founder retains control."
    ],
    "connections": [
-    "This highlights ongoing credit risk and debt restructuring challenges within the commercial real estate and hospitality sectors."
+    "It highlights how private credit vehicles are increasingly funding take-private deals for family-owned public companies while allowing founders to maintain majority control."
    ],
    "slot": "credit",
    "date": "2027-01-01",
-   "published": "2027-01-01T17:19:18.000Z",
-   "tags": [
-    "distressed"
-   ],
-   "feed": "Restructuring",
-   "sources": [
-    {
-     "url": "https://www.thestreet.com/travel/new-york-hotel-group-premier-hotels-nine-files-for-chapter-11-bankruptcy",
-     "name": "www.thestreet.com"
-    }
-   ]
-  },
-  {
-   "id": "715327a766af50f52a28",
-   "headline": "Alts-to-wealth faced its first real test in 2026. 2027 is the retake.",
-   "summary": "In 2026, retail-focused direct lending funds totaling over $674 billion in the US faced a $20 billion redemption surge, testing semiliquid structures. Despite challenges and new Department of Labor 401(k) rules, alternatives managers plan to expand private wealth access in 2027.",
-   "facts": [
-    "In 2026, retail-focused direct lending funds totaling over $674 billion in the US faced a $20 billion redemption surge, testing semiliquid structures. Despite challenges and new Department of Labor 401(k) rules, alternatives managers plan to expand private wealth access in 2027."
-   ],
-   "connections": [
-    "Managing liquidity mismatches and retail outflows in private credit directly impacts private debt market stability, credit availability, and future deal-making velocity."
-   ],
-   "slot": "credit",
-   "date": "2027-01-01",
-   "published": "2027-01-01T16:17:00.000Z",
+   "published": "2027-01-02T02:50:14.000Z",
    "tags": [
     "private-credit"
    ],
-   "feed": "PitchBook News",
+   "feed": "Private credit",
    "sources": [
     {
-     "url": "https://pitchbook.com/news/articles/alts-wealth-review-outlook-2027",
-     "name": "PitchBook"
-    }
-   ]
-  },
-  {
-   "id": "259c6022bdc186db5580",
-   "headline": "2026 was eventful year for Federal Reserve; 2027 could be much of the same",
-   "summary": "In 2026, Federal Reserve Chairman Kevin Warsh and colleagues pursued monetary policy contrary to Wall Street and presidential projections, with further rate hikes expected in 2027.",
-   "facts": [
-    "In 2026, Federal Reserve Chairman Kevin Warsh and colleagues pursued monetary policy contrary to Wall Street and presidential projections, with further rate hikes expected in 2027."
-   ],
-   "connections": [
-    "This unexpected hawkish trajectory directly impacts borrowing costs, credit market pricing, and deal-making valuations throughout 2027."
-   ],
-   "slot": "rates",
-   "date": "2027-01-01",
-   "published": "2027-01-01T13:36:38.000Z",
-   "tags": [
-    "fed"
-   ],
-   "feed": "Federal Reserve",
-   "sources": [
-    {
-     "url": "https://www.baltimoresun.com/2027/01/01/2026-was-eventful-year-for-federal-reserve-2027-could-be-much-of-the-same/",
-     "name": "Baltimore Sun"
-    }
-   ]
-  },
-  {
-   "id": "d29deff1c6f0c7fa55ec",
-   "headline": "FAAA: Fidelity Now Offers AAA-Rated CLOs ETF (NASDAQ:FAAA)",
-   "summary": "Fidelity launched the FAAA ETF to target the AAA-rated CLO market, offering a 4.8% yield with a 0.20% expense ratio, though its $444M in assets trail competitors like JAAA and PAAA.",
-   "facts": [
-    "Fidelity launched the FAAA ETF to target the AAA-rated CLO market, offering a 4.8% yield with a 0.20% expense ratio, though its $444M in assets trail competitors like JAAA and PAAA."
-   ],
-   "connections": [
-    "It highlights the growing popularity of safe, income-producing CLO ETFs among investors seeking yield in credit markets."
-   ],
-   "slot": "credit",
-   "date": "2027-01-01",
-   "published": "2027-01-01T13:00:00.000Z",
-   "tags": [
-    "clo"
-   ],
-   "feed": "CLOs",
-   "sources": [
-    {
-     "url": "https://seekingalpha.com/article/4981321-faaa-fidelity-now-offers-aaa-rated-clos-etf",
-     "name": "Seeking Alpha"
+     "name": "CEOWORLD magazine",
+     "url": "https://ceoworld.biz/2027/01/02/fausto-manzana-keeps-control-in-carlyle-backed-gpi-take-private-bid/"
     }
    ]
   }
  ],
  "quote": {
-  "date": "2027-01-01",
-  "quote": "Men learn while they teach.",
-  "author": "Seneca",
-  "source": "Moral Letters to Lucilius, Letter 7, Richard M. Gummere translation",
-  "theme": "Teach to learn"
+  "date": "2027-01-02",
+  "quote": "Receive wealth or prosperity without arrogance; and be ready to let it go.",
+  "author": "Marcus Aurelius",
+  "source": "Meditations VIII.33, George Long translation (1862)",
+  "theme": "Hold money loosely"
  },
  "latest": [
   {
-   "headline": "New York hotel group files for Chapter 11 bankruptcy",
-   "source": "TheStreet",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPclRFM1ByLUVOSHhBVFVEY3Q4N3BLVlRlaTlUbE5URTd4b3N2TXJpajlrSkZ0T2hBU1MzZEtYdzhYcU9sWnk0TzNjZW45ME5QdjJwdklWVnB0SGZTYVhNdnk3QkpUcFFlR0EtZVNRSWlrUHluaWJuY0RoVl8yWEpiTUtwcmJ0UkM2OHdlamd6NWxDczFaeDhDMXQwdjJyRzVFeGNLVzdPQkg?oc=5",
-   "published": "2027-01-01T17:19:18.000Z",
-   "feed": "Restructuring"
+   "headline": "US and Israeli strikes reignite Iran war",
+   "source": "Morning Brew",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVWEwejd2WGJCaHJLYzQzblVzTmt6bHdabUdhaXlJTGlrbVQxc1hDY0hhNGc1MFFYTjd6ZXE4WnNVWk1wTzhsT1NQTnlGbkFzWXRZQkluSXhWRmRJWGRxRzd0SDJCMUgzUGZpYzRNdHJueHYxNUJvUjhFSFNnWHRpNHVn?oc=5",
+   "published": "2027-01-02T09:45:00.000Z",
+   "feed": "Morning Brew"
+  },
+  {
+   "headline": "Federal Reserve raises interest rates for the 1st time since 2023",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYktxZlJxRVNrdUZFRWViQjVMLUh3OGJwNGhrVFpJY2E5QTAyajNfcnFSb09rZUVkSnVMUHd4WkpsYktvZGczX05nRzVhSTdKNWtfU2hWb09IYnNQQ01tTlMwMV95YzJkbWVDMklwZ19XMC1RNmVsckpGS3FpNUpiRlUxZkVtNXk5NE5YRnpBSTI4eEhVOWxaUlBzZDlxb3p1ZVBFeHFR0gGrAUFVX3lxTFBrZzU3UXhjRlBBblFYNzJZZ3dINVFwMnpIOFQwRlJ1NmRTa3JNUGlkamJyS08wRjM5UlFuMkRJcHAtUEQxYjF3b2Yyc2E2V1hOOEhQRHRPckpidllEOHpLRG9VUTFxSUwyaE95SzNNZ0pkemQwQkNBYkZPbTBpN0ZMYTBWU25nT3FrUVNNal9Eb0lCNnJwZTVFUVVhM0dDRlMzQ1pQTF8xRTV6bw?oc=5",
+   "published": "2027-01-02T09:42:43.000Z",
+   "feed": "Federal Reserve"
+  },
+  {
+   "headline": "California wants you to be able to speak to a human",
+   "source": "Morning Brew",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYa1VlV3NhXzhhT2QtNjVoTjJJY3pudXNxNzNUNWJDQXF1bFZIZUc3aWkwRmFaTkRyNkYxVjQwZ3hieWZoSlNMbVhpeXozUkNGakFPYS1lY0pBeHZlVUMwQ1dwVE54U1lDTVI0cmtqSGo?oc=5",
+   "published": "2027-01-02T05:01:00.000Z",
+   "feed": "Morning Brew"
+  },
+  {
+   "headline": "What to expect when you’re expecting a new congress",
+   "source": "Morning Brew",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWNXROZEthUDgzMGNSWE1QNTFqX2sxUEpIeFlROWlJdGpYN2g3YVRFVmNNbjZSNkJtaDZSR1MyMnpNcjhuV3gwc2FvcWZVR1Y1MnpnN1lyV1hmVkNQekE2WWFDNWM3aGtLQ2Q1ckxFOWw?oc=5",
+   "published": "2027-01-02T05:01:00.000Z",
+   "feed": "Morning Brew"
+  },
+  {
+   "headline": "Fausto Manzana Keeps Control in Carlyle-Backed GPI Take-Private Bid",
+   "source": "CEOWORLD magazine",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUDFVYVMwT1d2MGROX2ZidmVNb2R4OW81NUlleGNBVjNOeVlzZHY5bW1OZmRZWENKeUtuVGsxVnc2bl9nTUx2Tkhvb3FHWXpDd2k0UXFBb241R1ZJSDlGOFJmWW50QnY0VklkZTlwWnhtT2cwZVdnWnQ2bDJSTkdwTDEwQUFRSzNJS2UwdnhjcE9QOFZrRmdfdWRfdVZlbF9XTlE?oc=5",
+   "published": "2027-01-02T02:50:14.000Z",
+   "feed": "Private credit"
+  },
+  {
+   "headline": "Wall Street Week Ahead: Jobs data could provide early 2027 jolt for US stocks",
+   "source": "Business Recorder",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pSG9aX3dXQ2NnQzVpMEFQbmlfUUpRVTJIblJVWmlwdzMwSEFjbUxmXzItRmN4RE8yNU9BUVRoYTBqZ29TaW5MMlowMlA3OTcw0gFWQVVfeXFMT2pzRURjSEUyaTh4M1VXYUExcUFGYXRVM1lZWC13LUMyWUQ1RG1tdE0tYkt5VlkwOWZObG44bDQxVHh0WTE5Mm9BTkZHZ21HNmpYZ2gzWXc?oc=5",
+   "published": "2027-01-02T00:37:10.000Z",
+   "feed": "Refinancing"
+  },
+  {
+   "headline": "Colbeck Capital Management",
+   "source": "yespress.io",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9reWpoLTV3SUtjSHVjMFVaMHR2QkU5YXBRLTJLLVFjc0lHbUFFM1d6c2tZY2FrUU50M0JIS1QzRnhnU0lPaUMyVHhiV0lUdTc4dGRnX3lsMUJ1QQ?oc=5",
+   "published": "2027-01-01T21:31:12.000Z",
+   "feed": "Private credit"
+  },
+  {
+   "headline": "Brightwood Capital - Middle Market Private Credit",
+   "source": "yespress.io",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA3Y2VNRWZ0cWdQNmw0ZzFyQkhBaER6NTViLXh2Z2tVWU9PTGJRQk1sMXpKcU1tZXpZSVBTT2s0Qk9BdzlCanBHb19rMUY5Zlk?oc=5",
+   "published": "2027-01-01T21:25:06.000Z",
+   "feed": "Private credit"
+  },
+  {
+   "headline": "Gold News Marker: US jobs, CPI and Fed 2027 — Indicator by realkenchigbo",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ2g1MDZ6ODJlMUwxUW05ZDVWSnJXU0d5Q24xSk9hUk5RY2Q3aWxzR2VSRlR0T2Vka1daRDJVVlRaRWdqSV9sMDNURGh6cjNEZ2l6bVBGbkpDSWoxQVU4ZjJuNnMzUHhIRDhxckl0Q0xWSzRsUExVZm82cTR6WXNtLVRNbklTQ1pncjVkNVN0TQ?oc=5",
+   "published": "2027-01-01T21:15:59.000Z",
+   "feed": "Inflation"
+  },
+  {
+   "headline": "Bridgepoint Explores Take-Private Bid for EKF Diagnostics",
+   "source": "Dosya Haber",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaGYyZGZWSmgwV3NuajdRUkRhVjJMckpMRld0MkZSQkZldUg3ZkRMNnFEQ2F1SFpYQ3lld3ROUDl6V0o3MnNMaGQtWlJJblhJNWUxUzI4WHJTbE9JVXlsdDJJLXdpXzduVjZMakxuWWJtdXNqY2N4RkluVFBnd0pOdC0tVk85a0diaFNleldXX1pNVllONUNEekZoTnNDZ1UzS3c?oc=5",
+   "published": "2027-01-01T17:38:03.000Z",
+   "feed": "LBOs"
   },
   {
    "headline": "Alts-to-wealth faced its first real test in 2026. 2027 is the retake.",
@@ -223,88 +210,25 @@
    "feed": "Federal Reserve"
   },
   {
-   "headline": "Brevet Capital Management",
-   "source": "yespress.io",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HMGhOY0ZMb2cwem5Xd0pVOVJ4eFNVZXNMZXZKMmZFeExpbDdhSjNmS1NHczE2Qk5JOFZubjFCQWdjd01mX0U2d3hQcjRCOE9pR1JsVDZVaVk?oc=5",
-   "published": "2027-01-01T14:44:27.000Z",
-   "feed": "Private credit"
-  },
-  {
-   "headline": "2026 was eventful year for Federal Reserve; 2027 could be much of the same",
-   "source": "Baltimore Sun",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPalhRbE1nZVdOdjdDRmVBdkZBS21FNmo1UDJzN0hzaDhLbjUwMG9yQ1ZhUTJDcER5NzNQcnRybE5aWTVaVENoLUlWenUyS2VYd0gwWlk0SVFCTWlkTl9ORG1BWEZJc2lTbzY5cWNWTkNzS0hlNFRwVFFrN3AyVU0wWk5fdEVLWGJhMm5fRndCSjdtQ041bERjeWRwMm5qd2htcy1UMEJXUHlyVnFCODVWWlJVOUE?oc=5",
-   "published": "2027-01-01T13:36:38.000Z",
-   "feed": "Federal Reserve"
-  },
-  {
-   "headline": "FAAA: Fidelity Now Offers AAA-Rated CLOs ETF (NASDAQ:FAAA)",
-   "source": "Seeking Alpha",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZktxQUxtazZFb1N4X3dWQi0ybXhHMy1rSk1LVXRLWWtfQkg2dlFFMGJtRFBBYm90VHRWdVR6dHBucENoS200MHBwUTNzSDFQdUlzS1VNdlA2MUYyakV0c2ZnSDA2SW1iX1MxbmttQnRFVzJxYUlrV1dzSTFWOE1xcF9sTldTSEpoT3ZwTA?oc=5",
-   "published": "2027-01-01T13:00:00.000Z",
-   "feed": "CLOs"
-  },
-  {
-   "headline": "Holland & Knight Adds Real Estate Finance Partner John Lerner In Boston",
-   "source": "Pulse 2.0",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcVN0dEowUm93Sm5QTjRFdkJDdUlMUW5EcHN6YnVSS0hqN1dSRC1DZVh4UEpFbjFmR1Z2TG9fVWZzZHNGVXlZcGN1SmoxaWVFRUwyVjE4YmhDYmRVNFYxc1d6b2ttSFZFWFFXdElRMG5yLU03ejdUSzlWNjlBZUZZaGlIUzVUNktzd3hHTlJTcGhoN0k?oc=5",
-   "published": "2027-01-01T12:14:19.000Z",
-   "feed": "CLOs"
-  },
-  {
-   "headline": "Bridgepoint eyes take-private of London-listed EKF Diagnostics",
-   "source": "Sky News",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbl8zTkpmU2FKM0RmdjFla3UzdzBDLUpWN2R6dDhZd2p1Y192MENhMTlmT3lQWV82TWJSSFhGc2NXQ1c2bl95S282eTRHYnFCQ3ZVaFliRFNmaG9lQUEtZXNQQzdqZktVemtCbFhtbXprOTNweE1PenBPNEEzb1hVcjBTdDY1dDhJSjZRbkI3VWg5bDRlc0ZMamhwSmZiUVk?oc=5",
-   "published": "2027-01-01T12:00:15.000Z",
-   "feed": "LBOs"
-  },
-  {
-   "headline": "How to Select U.S. AI Stocks in 2027? Morningstar’s “Undervalued” List and Forbes’ “Underweight Magnificent Seven” Portfolio",
-   "source": "Moomoo",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcXZyVTY1cmlpbE5lRVBfNFZKeVhfdUc2cWNlckRPRzJ2dHQxdnN2OERSVzd4c0pYYzNXcTlHRUNmZWJJTGVGTzRkNHpqX1FnWXVmTTdqQW40MTF4aWlsYWtOOWlSMW9rU0ZPUmxuSkVYVW02SWh1RTB4U1RVdktVT0c1RHhIQVR1QkJiRV9qc2FBT05FY3dZ?oc=5",
-   "published": "2027-01-01T11:10:19.000Z",
-   "feed": "Houlihan Lokey"
-  },
-  {
-   "headline": "China Vanke Drops as Builder Mulls Broad Onshore Debt Restructuring After Bond Extension Setbacks",
-   "source": "Yicai Global",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTkNVdmE2dHluMFNSMkpuSEM2VXhNd0lvUmVjdU10Mlk5NU12c2xxUzByT2k2MTJMUUYyWmNyM3gyQmZfMXJYVEZTRTJvdGxUUmxzbFpKUV9qa1MzcFNTNGZVMHhOTmNacHdMSnRaT3p0QWd3Y1dBd0RyZUlEUS1vZFdxdHpHbTc3TnZaTmxUVF9TWVItdGZsV0kyNTRHbXBfLWlOYTZtcG5ZLUdv?oc=5",
-   "published": "2027-01-01T08:57:19.000Z",
-   "feed": "Restructuring"
-  },
-  {
-   "headline": "US dollar forecast: Fed set to deliver a dovish rate hike?",
-   "source": "Forex.com",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZTFBM2FOUFZOcXZDckczNlJ1dFh3Y3RqcXdwNXU4VldMN29ZSkNQWHdBQTRXR29mNDI1anRJbFdRV2NUMjc1RTQwbkRxbE5RbVhKQXg4MjFNSy0wOGhPRzNfSUlLekFZTXpPNGNIQ1JLVjVoODY5ZGRzOTIyUDdGdVpmM3RGMjVQMzMzTjFMSTl6eVI1YWN6SU9fZ2wySUVRM1ZiNkpB?oc=5",
-   "published": "2027-01-01T01:55:52.000Z",
-   "feed": "Inflation"
-  },
-  {
-   "headline": "Q4 2026 Global VC First Look",
+   "headline": "- PitchBook",
    "source": "PitchBook",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rbGxOREQ1LUpueW9LNXVHRkllNXFnUEljeUU5NF9Qd3IxLTR6cjFiRWdwbGNhVm04R0ZRNm02VXB6cjVaT01vZFFNWDVGdmFfcFgtbUgwQXBSQ0xYOW5UaUMxZWRtQ0xpeEFKV3ZSLXM?oc=5",
-   "published": "2026-12-31T22:22:40.000Z",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYVBWUGViZC1YTXo2Q1Q3VDVvU2RObUFHaHMyTU40Y0FXV3hFTHdzeG1mMGlDM2JTVWNxajk0MGNfSkd0Q093a09TOGdGaS1CeTZYUXZHR1I0Wm1VV09lT0w2OW1ITk9rUGVybmkzM3dWWGF4b1FBWXMwSVN3NUlhWl9fWC1HSlVpNklDSW5yODlrT2hSUVFLX2hZSW9yOEUyb2Y5U1Mxd2xDVGJHcDdweXlDeHVQRmdXRXFJZWp4ZUpoTlYwbU1z?oc=5",
+   "published": "2027-01-01T15:02:28.000Z",
    "feed": "PitchBook News"
   },
   {
-   "headline": "MS&AD shifts to private credit to rebuild life arm",
-   "source": "Briefs Finance",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMTBlX0ZrMl9YcVVEb3Fub2FvMm1jVlR1dmpmVHcyT3hlcUEzV3F3VW9heG8wMUNNWXNWMnlJdl9rZmJYNjN0bXMxWi1jODhja1RpRFVzTkFyVWY2eXBiWHBYNnphdjZXcTFoUE4xWTZQdnBTalVXQjQwVTBKSHV1TGJiZUpDcU1rZ2xuMmtmLTl6Zw?oc=5",
-   "published": "2026-12-31T22:00:00.000Z",
-   "feed": "Private credit"
+   "headline": "PAG Stock Surges Today – Everything To Know About Its $16.3B Take-Private Deal",
+   "source": "Stocktwits",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdVloTFVtWEROUmFjTG5fWjdjRG8xLXRjbkoyazY4dm9SeGR1Rl9RU3l2Y0NHT1psTkNWSTdMYnFEY05xbGEtQXBWdGhudXVCZ2NaUEt6SjBpeVJBNU9feEhtRWhYMzZsNm5mbVhEdlNZN21WVkVRQldBUEx2bUJmZmRiMWstYTNucDhnWUo3YWctcnBjNVYyQmJTdGFvTUZ0MGtraWJ1RWtsLVZJWmdLNDE4UUw3ZUJaVDBrQUEycnJRSEVEbGNkWHNRMkVaUi10alFIOF9Paw?oc=5",
+   "published": "2027-01-01T14:38:45.000Z",
+   "feed": "LBOs"
   },
   {
-   "headline": "Medical Properties Trust Stock In Focus After Debt Refinance Extends Maturities To 2029",
-   "source": "Simply Wall St",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcTVVbkluRGZDQ0xyZlJiY181Y21jc0ZWV3BVYmt5aHNKWGRqWE1oVEdGT3pEYkM5VFV1NHgzcGtxaXBuVml0a0NxamFLYnU2X0l5Z1pwYTNUTXpid0pTYTRNMHdZZ0c2WE14eDQ2ZzJBeXFYYXZBSjdRdjFNRVl2VGE5ZFFKYWNNbW5oTWVoSDVqNUlNV1daMjNPdEg3WU8tbElRdC1QTG5wX1RaQzQ5YldELU1kWHFpNzR2MEt5Z0R5QmVNdXpHa2dyWFd3Z00tTGlteFN6RHZPMXPSAeABQVVfeXFMT3ptdTFpX1ZKUmVibXRuZllVRERvWHNOLXZMcXNBdGFycjAyNWM4Q0dsYjkwVFRMYjd6OElTa29HelRnaVZFNWh4WnRYcmU0MUU2R2FHNEI3ODQtM2lfT1VDTFFpdzJra0xMM2ZPUTVBXzZZSko5WkhtVDhwOEUzMDVGWU45UnZOLW1jbVVPcnh0WWpXM2ZXd2lPOUs3VElZS0R3MmJSQ3ZFZVF6X3NWTkY0N2UxMFdycjNGMWxMWFdYRHdaazJwV3pGblJlbEN3eDNXV0xqTHg2YlZiVEdSa0o?oc=5",
-   "published": "2026-12-31T21:10:43.000Z",
+   "headline": "Luxembourg plans €3.25bn bond issuance in 2027 as borrowing costs rise",
+   "source": "Luxembourg Times",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcEVwRzlEZWo5UHNYc0dkMldYVGZOOThVN0xHcm5oay1lYzBKMzM3bUdjNmdrVzFHS3d4ckVKRXdmeVQ3Y2VybHJwTnlDUTJRcnJqYWhGUGozSkltY1NPcTdkWnBhYzE0ZFFpYUg0YlBTM2lsREdjQ00xcjZmZTExenllSGVqblBsc3AtRXdSMlJBNGg4aWwtR3czVHp3cURIY0R4UzZBUUJmc0NhRmRxMWQtTU9seEd0V2tSNw?oc=5",
+   "published": "2027-01-01T14:30:00.000Z",
    "feed": "Refinancing"
-  },
-  {
-   "headline": "Report: Goldman Sees AI’s Inflation Boost Reversing in 2028",
-   "source": "The Defiant",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeEtWQm12Y2oyOUhqNk1pN242R3FtYmdYTjVobHJrcWN3NFNBWjEtN3NDRFRySUk0TWFxazJWMkNOVXEtazZjSWx3dFQ1ZHo3SkIyY0VkZ0Rtbkg1X2NtVWpVZ0ZpaXhWazZHVVg1ZGV0cU1TWUszQ0ZqZkM1MGc5Sk9hOTEwYUhXMENjRWJ0ZGhnR2gtOGF3?oc=5",
-   "published": "2026-12-31T20:18:43.000Z",
-   "feed": "Inflation"
   }
  ]
 }
